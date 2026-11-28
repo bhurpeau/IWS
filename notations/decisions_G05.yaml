@@ -1,0 +1,294 @@
+# G0.5 — Journal structuré des arbitrages rendus par l'auteur (source des reports en G0.5e et de l'intégration en G0.6).
+# Une entrée par décision. Les décisions ne modifient ni les références figées (reference_305, reference_E, reference_F),
+# ni les manuscrits. Leurs conséquences sur le registre, la table et le catalogue sont listées ici et reportées en G0.5e.
+# type : SCI (scientifique), SEM (sémantique), NOT (notationnelle), EDI (éditoriale).
+
+meta:
+  phase: G0.5
+  base: 2703b44
+
+decisions:
+- id: S1
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s1
+  option: A enrichie
+  types: [SEM, SCI]
+  collisions: [COL-X-01, COL-SYN-06, COL-RESP-01, COL-PRES-01]
+  objets: [I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE, II.HYB.STATE_SPACE]
+  relations: [X043, X044, X010, X011, X026]
+  enonce:
+    - "La généralité du domaine 𝔛 est intentionnelle et préservée."
+    - "𝔛 désigne un domaine déclaré de réalisations soumises à comparaison observationnelle."
+    - "𝔛 n'est pas restreint aux états complets d'un système fixé ; la comparaison des états d'un même système est un cas particulier du cadre général."
+    - "Les réalisations de systèmes de constitutions distinctes peuvent être comparées, sous réserve des hypothèses d'exécutabilité et de comparabilité des réponses."
+    - "\\mathcal X (volume II) demeure réservé à l'espace des états complets du système considéré ; aucune identification globale entre 𝔛 et \\mathcal X."
+    - "Lecture terminale : exige que la réalisation obtenue après exécution soit bien définie et appartienne au domaine de la lecture ; n'impose pas, par elle-même, qu'elle soit un état d'un système fixé ; les conditions de définition et de stabilité du domaine sous les transitions sont précisées dans les énoncés qui les requièrent."
+    - "Présentations : celles du volume I ne sont pas assimilées automatiquement à la notion formelle du volume II ; leur rapprochement éventuel reste à établir."
+  contraintes:
+    - "Ne postuler ni espace fibré, ni projection canonique, ni union disjointe d'espaces d'états."
+    - "Ne pas introduire de théorie des interactions ou des réseaux d'IWS en G0."
+  question_ouverte: "La structure mathématique générale du domaine des réalisations reste une question de recherche ouverte."
+  consequences:
+    table:
+      - {relation: X043, effet: "maintenue UNK au niveau général"}
+      - {relation: X044, effet: "maintenue UNK au niveau général"}
+      - {relation: X010, effet: "maintenue conditionnelle (candidate) : licite dans le cas particulier où les réalisations comparées sont des états d'un même système et où H-EXEC vaut pour \\Madm_x"}
+      - {relation: X011, effet: "maintenue conditionnelle (candidate), même condition"}
+      - {relation: X026, effet: "maintenue conditionnelle (candidate) ; la compatibilité (a) se lit désormais comme le cas particulier admis par S1, non comme une restriction de 𝔛"}
+    registre:
+      - {objet: I.G.REALIZATION_SPACE, effet: "à reporter en G0.5e : désignation « domaine déclaré de réalisations soumises à comparaison observationnelle » ; motif du statut AMBIGUOUS à requalifier (niveau fixé par S1, libellé de l'annexe G l. 46 à harmoniser)"}
+      - {objet: I.III.REALIZATION_SPACE, effet: "à reporter en G0.5e, même désignation"}
+    catalogue:
+      - {collision: COL-X-01, effet: "arbitrage scientifique et sémantique rendu ; niveau N4 conservé comme diagnostic ; volet notationnel et éditorial (libellé des déclarations, proximité graphique avec \\mathcal X) renvoyé en G0.5c–d"}
+      - {collision: COL-SYN-06, effet: "synonymie Φ_{\\mathcal H}/End et Exec : conditionnelle au cas particulier des états d'un même système ; pas d'harmonisation globale"}
+      - {collision: COL-RESP-01, effet: "synonymie \\mathcal R_X^ρ / R_x^{ρ_int} : conditionnelle (X026) ; pas d'harmonisation globale"}
+      - {collision: COL-PRES-01, effet: "les présentations du volume I ne sont pas assimilées à celles du volume II : homonymie confirmée ; arbitrage terminologique en G0.5c"}
+    occurrences: audits/G0/G0_05_arbitrages/S1_mathfrak_X_review.csv
+  hypotheses_locales:
+    H-EXEC: "exécutabilité : toute histoire de la classe considérée possède une exécution et une lecture bien définies depuis la réalisation (annexe G l. 128)"
+    H-STAB: "stabilité du domaine : la réalisation obtenue après une transition appartient à 𝔛 (typage Φ_e : 𝔛→𝔛)"
+    H-COMP: "comparabilité des réponses : même classe 𝔅, même résolution ρ, même espace de lecture \\mathcal Y_ρ pour les réalisations comparées"
+    H-TERM: "la réalisation terminale Φ_{\\mathcal H}(X) est définie et appartient au domaine de la lecture terminale ; invariance par prolongation de la relaxation (O2′)"
+    H-SUFF: "compatibilité au suffixe d'une lecture de chemin (annexe G l. 248–262)"
+    H-REPOS: "notion de repos (et de regraine) définie pour la réalisation considérée"
+    H-RAFF: "raffinement des résolutions et compatibilité des projections ((O3)–(O4))"
+    H-RES: "résumé défini sur toutes les réalisations comparées"
+  intervention_manuscrits: "aucune en G0.5 ; les précisions locales sont des propositions éditoriales à valider ultérieurement"
+
+- id: S4
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s4
+  option: A (lecture L1)
+  types: [SCI, SEM, EDI]
+  collisions: [COL-RHO-08, COL-RESP-01, COL-RESP-02, COL-RESP-03, COL-OME-01]
+  objets: [I.K.CLASS_RESPONSE, I.III.RESPONSE]
+  anomalies: [A-G02-05]
+  enonce:
+    - "Introduire explicitement dans l'annexe G l'application globale de réponse sur une classe d'histoires déclarée : \\mathcal R^{\\mathfrak B,\\rho} : \\mathfrak X \\to \\mathcal Y_\\rho^{\\mathfrak B}, X \\mapsto (\\mathcal R_X^\\rho(\\mathcal H))_{\\mathcal H\\in\\mathfrak B}."
+    - "La définition suppose satisfaites les conditions d'exécutabilité et de comparabilité des réponses précisées par S1 (H-EXEC, H-COMP)."
+    - "Elle n'introduit aucune structure supplémentaire sur l'espace des lectures ni sur le domaine des réalisations."
+    - "L'équivalence observationnelle existante (annexe G, éq. annexe-G-equivalence) est l'égalité des images par cette application : X ∼_{𝔅,ρ} Y ⇔ \\mathcal R^{𝔅,ρ}(X) = \\mathcal R^{𝔅,ρ}(Y)."
+    - "(P5) (annexe K) : préciser que la lecture dépend de l'exécution produite et non de la convention de factorisation entre état et loi ; (P5) ne suppose pas directement l'égalité des cartes de réponse des deux présentations ; cette égalité reste une conséquence de l'identité des exécutions (lemme K) et de l'invariance de leur lecture."
+    - "D-08 : contenu scientifique conservé ; la distinction déclarative entre état et loi n'est pas, en général, déterminée par l'application globale de réponse."
+  distinctions_maintenues:
+    - "réponse individuelle \\mathcal R_X^\\rho(\\mathcal H) (annexe G l. 228–247)"
+    - "application globale de réponse \\mathcal R^{\\mathfrak B,\\rho} (nouvelle définition, annexe G)"
+    - "quotient d'observation \\mathfrak X/{\\sim_{\\mathfrak B,\\rho}} (annexe G l. 302–325)"
+  placement: "définition dans l'annexe G (section « Équivalence et quotient d'observation », avant l'éq. annexe-G-equivalence) ; renvoi depuis l'annexe K ((P5), D-08)"
+  notation: "choix définitif des symboles (\\mathcal R^{\\mathfrak B,\\rho}, \\mathcal Y_\\rho^{\\mathfrak B}) reporté à l'arbitrage notationnel (G0.5d) ; \\mathcal Y_\\rho^{\\mathfrak B} n'a aucune occurrence dans les sources gelées"
+  reserve_scientifique:
+    id: R-G0-17
+    objet: "formulation de (P4), annexe K l. 95–98"
+    contenu: "(P4) semble supposer l'identité des exécutions (« les deux présentations définissent une même exécution déterministe ») que le lemme K (l. 128–139) est chargé d'établir ; distinguer le déterminisme propre à chaque présentation de l'identité de leurs exécutions sous identification canonique"
+    statut: "consignée ; théorème non modifié ; aucune démonstration engagée"
+  consequences:
+    anomalie: {id: A-G02-05, effet: "lecture arbitrée (L1) ; définition à introduire en G0.7 ; anomalie levée à l'intégration"}
+    registre:
+      - {objet: I.K.CLASS_RESPONSE, effet: "à reporter en G0.5e : désignation « application globale de réponse sur 𝔅 », définition rattachée à l'annexe G ; statut AMBIGUOUS à requalifier"}
+    catalogue:
+      - {collision: COL-RHO-08, effet: "ambiguïté levée par S4 (L1) ; niveau N4 conservé comme diagnostic ; notation en G0.5d"}
+      - {collision: COL-RESP-01, effet: "l'application globale est construite sur \\mathcal R_X^\\rho ; aucune incidence sur la synonymie conditionnelle avec R_x^{ρ_int} (X026)"}
+      - {collision: COL-RESP-02, effet: "une forme de plus dans la famille \\mathcal R du volume I ; à examiner en G0.5d"}
+      - {collision: COL-RESP-03, effet: "idem"}
+      - {collision: COL-OME-01, effet: "terme « carte de réponse » déjà employé pour Ω_{\\mathcal P,\\rho} (annexe H l. 36, 266) et \\widehat Ω (annexe K l. 274) : distinguer « application globale de réponse » de ces cartes en G0.5d"}
+    manuscrits: "aucune modification avant G0.7"
+  intervention_manuscrits: "aucune en G0.5"
+
+- id: S3
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s3
+  option: A (avec précision de portée)
+  types: [SCI, SEM, EDI]
+  collisions: [COL-RHO-07, COL-RHO-01]
+  objets: [I.I.OBSERVATION_DISTANCE, I.L.SEPARABILITY_PSEUDOMETRIC]
+  anomalies: [A-G02-04]
+  enonce:
+    - "d_ρ désigne une distance déclarée sur l'espace de lecture \\mathcal Y_ρ, dans le cadre particulier de l'étude quantitative de l'extinction approchée (annexe I l. 492–507)."
+    - "L'existence et le choix de cette distance ne sont pas des hypothèses générales du cadre observationnel d'IWS."
+    - "La résolution ρ ne détermine pas nécessairement une distance canonique."
+  portee_scientifique:
+    - "La borne de l'annexe I demeure une estimation conditionnelle, dont l'établissement exige des hypothèses de régularité supplémentaires."
+    - "La déclaration d'une distance ne suffit pas à établir cette borne."
+    - "Lecture binaire : la distance discrète est retenue pour la remarque relative au voisinage des frontières de réponse."
+  distinctions_maintenues:
+    - "d_ρ (distance déclarée sur les lectures, \\mathcal Y_ρ) est distincte de la pseudo-ultramétrique d_{c,\\mathfrak B,\\rho} (annexe L l. 176–184, sur le domaine des réalisations) ; aucune relation postulée entre elles."
+  placement: "formulation locale dans le paragraphe « Extinction approchée » de l'annexe I, du type : « Si l'espace de lecture \\mathcal Y_ρ est muni d'une distance déclarée d_ρ, une borne de la forme […] exige une régularité locale supplémentaire […]. »"
+  notation: "notation définitive reportée à l'arbitrage de la famille ρ (COL-RHO-01, G0.5c)"
+  consequences:
+    anomalie: {id: A-G02-04, effet: "nature de d_ρ arbitrée ; formulation locale à introduire à l'application ; anomalie levée à l'intégration"}
+    registre:
+      - {objet: I.I.OBSERVATION_DISTANCE, effet: "à reporter en G0.5e : « distance déclarée sur \\mathcal Y_ρ, locale à l'extinction approchée, non canonique » ; statut AMBIGUOUS à requalifier"}
+      - {objet: I.L.SEPARABILITY_PSEUDOMETRIC, effet: "inchangé ; distinction avec d_ρ à mentionner"}
+    table: "aucune relation créée entre d_ρ et d_{c,𝔅,ρ}"
+    catalogue:
+      - {collision: COL-RHO-07, effet: "ambiguïté levée (S3, option A) ; niveau N4 conservé comme diagnostic ; distinction avec d_{c,𝔅,ρ} confirmée ; notation renvoyée à la famille ρ"}
+      - {collision: COL-RHO-01, effet: "d_ρ à intégrer à l'arbitrage de l'indice ρ (G0.5c)"}
+    manuscrits: "aucune modification avant la phase d'application des décisions"
+  statut_scientifique_preserve: "caractère conditionnel de la remarque de l'annexe I et de la proposition H (prop:H-extinction-approchee, rattachée à QO-74) inchangé"
+  intervention_manuscrits: "aucune en G0.5"
+
+- id: S6
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s6
+  option: A
+  types: [SEM, SCI]
+  collisions: [COL-DEPTH-01, COL-EQ-02]
+  objets: [I.L.SEPARABILITY_DEPTH, I.L.COMPLEXITY, I.L.BUDGET_FILTRATION, II.DEPTH.DEPTH_RANK, II.OPAC.DEPTH_EQUIVALENCE]
+  relations: [X037, X036]
+  enonce:
+    - "La profondeur de séparabilité du volume I et la profondeur événementielle du volume II sont deux objets mathématiques distincts."
+    - "Volume I : ℓ_{c,\\mathfrak B,\\rho}(X,Y) mesure l'infimum des complexités des histoires permettant de distinguer deux réalisations dans un cadre observationnel déclaré (annexe L l. 70–96)."
+    - "Volume II : k compte les Kairos successifs pris en considération dans la comparaison des chemins structurels, sous une histoire commune fixée (volume II l. 320, 1116–1120)."
+    - "Aucune identité, spécialisation, monotonie commune ni relation quantitative n'est postulée entre les deux profondeurs."
+    - "La distinction des objets n'affirme pas l'impossibilité de toute relation future."
+  terminologie:
+    volume_I: "profondeur de séparabilité"
+    volume_II: "profondeur événementielle, ou profondeur en nombre de Kairos"
+    statut: "désignations à privilégier ; choix terminologique et notationnel définitif en G0.5c"
+  reserve_recherche:
+    id: R-G0-18
+    contenu: "Une éventuelle correspondance entre la complexité des histoires et le nombre de Kairos effectivement traversés exigerait des hypothèses et des résultats supplémentaires ; en particulier, le nombre de Kairos produits par une histoire peut dépendre de la réalisation initiale, alors qu'une fonction de complexité est définie sur les seules histoires."
+    statut: "question de recherche ; aucune démonstration engagée en G0"
+  consequences:
+    table:
+      - {relation: X037, effet: "UNK → DIST (décision S6) ; report dans crosswalk_relations.yaml en G0.5e ; reference_E inchangée"}
+      - {relation: X036, effet: "maintenue ANA, candidate : analogie entre les deux mécanismes de raffinement"}
+    registre:
+      - {objet: I.L.SEPARABILITY_DEPTH, effet: "à reporter en G0.5e : désignation « profondeur de séparabilité »"}
+      - {objet: II.DEPTH.DEPTH_RANK, effet: "à reporter en G0.5e : désignation « profondeur événementielle (nombre de Kairos) », sous réserve de G0.5c"}
+    catalogue:
+      - {collision: COL-DEPTH-01, effet: "réexamen F1 demandé par S6 : N2 → N3, motivé par la proximité de rôle (non automatique) ; niveau_G04_initial N2 et reclassement_F1 consignés"}
+      - {collision: COL-EQ-02, effet: "N2 maintenu au réexamen ; relations distinctes, X036 conservée"}
+  intervention_manuscrits: "aucune"
+
+- id: S2
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s2
+  option: A enrichie
+  types: [SEM, SCI]
+  collisions: [COL-CHI-01, COL-S-01, COL-THETA-01, COL-SYN-01, COL-SYN-02]
+  objets: [I.R2.INTERFACE_VARIABLE, I.H.FAST_INTERFACE, I.F.INTERFACE_MEMORY, I.III.SLOW_MEMORY, I.H.MEMORY_CONTENT, I.H.SLOW_CLOCK, I.C.SCALAR_DIAGONAL_REDUCTION, I.I.ALIGNED_SLOW_STATE]
+  anomalies: [A-G02-10, A-G02-13]
+  enonce:
+    - "Les annexes H–K sont un cadre observationnel général, non une abstraction exclusivement fondée sur R2 ; cette généralité est intentionnelle et préservée."
+    - "R2 est un mécanisme dynamique particulier susceptible de fournir une réalisation du cadre fonctionnel des annexes H–K ; son statut de réalisation effective reste à établir."
+    - "Ne pas supposer que R2 satisfait automatiquement les hypothèses d'extinction, de survivance mnésique et de réponse des annexes H–K ; ne pas imposer les équations particulières de R2 au cadre général."
+  variables:
+    chi: "correspondance fonctionnelle candidate entre la variable d'interface de R2 (annexe E l. 506–530, livre II l. 1019–1056) et celle des annexes H–K (annexe H l. 55) ; la proximité des rôles ne suffit pas à établir l'identité mathématique"
+    s: "correspondance candidate entre les mémoires de R2 (s, \\boldsymbol s, \\mathbf s du livre II et de l'annexe F), du livre III (\\vec s) et des annexes H–K (\\mathbf s) ; distinguer (i) le mécanisme dynamique de constitution de la mémoire, (ii) le contenu mnésique étudié dans le cadre observationnel, (iii) les représentations scalaires, vectorielles et alignées ; ne pas déduire de l'identité de certaines lois une identité générale des objets ; ne pas confondre séparation des échelles temporelles et persistance asymptotique de la mémoire"
+    theta: "objets déclarés distincts : composante de trace (annexes C–F, livre II) et horloge ou phase intermédiaire (annexes H–K) ; homonymie traitée en G0.5d, identifiants Lean existants préservés"
+  notation: "ne pas imposer une notation différente à chaque variable générique et à chacune de ses réalisations candidates ; portées et risques de confusion examinés en G0.5d"
+  reserve_recherche:
+    id: R-G0-19
+    contenu: "Raccord formel entre R2 et le cadre observationnel des annexes H–K : hypothèses d'extinction, nature de la survivance mnésique, dimensions des variables, conditions de comparabilité des réponses."
+    statut: "question de recherche distincte ; aucune démonstration engagée en G0"
+  consequences:
+    registre:
+      - {objet: I.R2.INTERFACE_VARIABLE, effet: "à reporter en G0.5e : relation intra homonyme_a_instruire → correspondance fonctionnelle candidate avec I.H.FAST_INTERFACE (identité non établie)"}
+      - {objet: I.III.SLOW_MEMORY, effet: "à reporter en G0.5e : homonyme_a_instruire → correspondance candidate avec I.H.MEMORY_CONTENT et I.F.INTERFACE_MEMORY ; mécanisme, contenu et représentations distingués"}
+      - {objet: I.F.INTERFACE_MEMORY, effet: "idem"}
+      - {objet: I.H.SLOW_CLOCK, effet: "à reporter en G0.5e : distinct de la composante de trace (I.C.SCALAR_DIAGONAL_REDUCTION et objets R2)"}
+    table: "aucune relation intervolumes concernée (correspondances internes au volume I)"
+    catalogue:
+      - {collision: COL-CHI-01, effet: "correspondance fonctionnelle candidate (R2 ↔ H–K), identité non établie ; examen des portées en G0.5d"}
+      - {collision: COL-S-01, effet: "correspondance candidate des mémoires ; mécanisme, contenu et représentations distingués ; G0.5d"}
+      - {collision: COL-THETA-01, effet: "θ trace et θ horloge déclarés distincts ; homonymie en G0.5d ; identifiants Lean préservés"}
+      - {collision: COL-SYN-01, effet: "θ de la réduction scalaire = composante de trace (côté R2), distinct de l'horloge H–K"}
+      - {collision: COL-SYN-02, effet: "θ_∞ et θ_0(g) relèvent de la composante de trace ; sans incidence sur θ des annexes H–K"}
+  lean: "identifiants θ des annexes C–D (24 fichiers) préservés ; aucun objet des annexes H–K formalisé"
+  intervention_manuscrits: "aucune"
+
+- id: S7
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s7
+  option: A, complétée par une convention d'écriture
+  types: [SCI, NOT, EDI]
+  collisions: [COL-SYN-08]
+  objets: [I.CORE.PRESSURE_RESET, I.R2.EVENT_CYCLE]
+  relations_intravolume: [R002]
+  anomalies: [A-G02-08]
+  reserves: [R-G0-16]
+  enonce:
+    - "Noyau : l'équivalence entre reset proportionnel (P⁺ = r_P P⁻) et reset au seuil (P⁺ = r_P Θ) demeure établie dans le cadre des exécutions admissibles déjà instruites (R002, E6)."
+    - "R2 : l'équivalence est retenue uniquement dans le cadre du cycle au repos de l'annexe E, où les événements interviennent à p⁻ = Θ."
+    - "Ne pas étendre cette équivalence à l'ensemble des exécutions de R2 sans justification supplémentaire."
+  convention_ecriture:
+    - "Privilégier l'expression proportionnelle p⁺ = r_P p⁻ pour décrire le mécanisme général de relaxation."
+    - "Conserver p⁺ = r_P Θ dans les développements où le déclenchement exact au seuil est explicitement établi."
+    - "Présenter p⁺ = r_P Θ comme une spécialisation conditionnelle de p⁺ = r_P p⁻ (sous p⁻ = Θ)."
+    - "Aucune modification implicite des domaines de définition ou des gardes."
+  lean:
+    - "Conserver les définitions et énoncés existants de l'annexe A (jumpStep : P := r_P Θ au nœud sélectionné, IWS/Core/NonExplosion/JumpMechanics.lean l. 463–470 ; garde P_i = Θ ; domaine FlowAdmissible Θ, 0 ≤ P_i ≤ Θ)."
+    - "Documenter leur correspondance avec l'écriture proportionnelle sous la condition de déclenchement exact au seuil ; le README de iws-lean l'énonce déjà (l. 127–131 : sur C, garde P_i = Θ ↔ P_i ≥ Θ, reset r_P Θ ↔ r_P P_i^- ; hors de C, sémantiques divergentes, non traité)."
+    - "Aucune modification des fichiers Lean ; R2 n'est pas formalisé."
+  reserve_scientifique:
+    id: R-G0-16
+    statut: "maintenue"
+    conditions_d_extension: "préciser la garde, la continuité de la pression pendant le flot, les conditions initiales admissibles et l'effet des autres événements (dossier S7, conditions (i)–(v))"
+    demonstration: "aucune engagée"
+  consequences:
+    catalogue:
+      - {collision: COL-SYN-08, effet: "portée arbitrée (noyau : équivalence établie ; R2 : cycle au repos de l'annexe E seulement) ; convention d'écriture fixée (r_P p⁻ générale, r_P Θ spécialisation conditionnelle) ; casse P/p examinée en G0.5d"}
+    anomalie: {id: A-G02-08, effet: "portée et convention arbitrées ; application site par site à l'intégration, sans modification des gardes"}
+    registre: "à reporter en G0.5e : I.CORE.PRESSURE_RESET et I.R2.EVENT_CYCLE, écriture générale et spécialisation conditionnelle"
+    table: "R002 inchangée (établie pour le noyau)"
+  intervention_manuscrits: "aucune"
+
+- id: S5
+  date: '2026-11-28'
+  dossier: audits/G0/G0_05a_scientific_dossiers.md#s5
+  option: A, complétée par B (éditorial)
+  types: [SCI, SEM, EDI]
+  collisions: [COL-SUPP-01]
+  objets: [II.EFF.REACH, II.EFF.SUPPORT]
+  anomalies: [A-G02-02]
+  enonce:
+    - "L'accessibilité est définie existentiellement, par union sur les exécutions admissibles issues du domaine initial I sous les histoires de la classe considérée."
+    - "Reach^{flow}_{\\mathcal B}(I) : union des ensembles d'états visités pendant les phases de flot des exécutions admissibles issues de I sous \\mathcal B ; réemploi des objets d'exécution du volume II ; aucun nouvel objet constitutif si les notations existantes suffisent."
+    - "Reach^{G_1}_{\\mathcal B}(I) : états des phases de flot retenues à cette granularité et deux bords de chaque cascade, pour toutes les exécutions admissibles considérées ; quantification explicite ; distinction G_0 / G_1 strictement préservée."
+    - "Supp^{G_1}_{\\mathcal B}(I) = I ∪ Reach^{G_1}_{\\mathcal B}(I) conservée."
+    - "Supp^{G_1}_{\\mathcal B}(C) = C résulte de l'inclusion du domaine initial dans le support et de l'invariance d'admissibilité de tous les états retenus à cette granularité ; ce n'est ni un résultat de contrôlabilité ni d'accessibilité mutuelle entre états de C."
+    - "Ligne 300 : préciser la classe d'histoires maximale et la granularité visées ; ne pas affirmer l'indépendance du support vis-à-vis de la granularité sans justification."
+  editorial:
+    - "définition avant le premier usage, ou renvoi explicite vers une définition ultérieure si l'ordre logique le justifie"
+    - "notations Reach et Supp du volume II préservées"
+  objets_reemployes: ["γ_{x,\\mathcal H} = Exec(x,\\mathcal H) et dom γ (l. 87–89)", "\\mathcal B_x = \\mathcal B ∩ \\Madm_x (l. 202)", "régime maximal I = C, \\mathcal B = \\M (l. 167, 231)", "\\bar γ, \\mathcal T_ev(γ), γ^±(t), convention γ^-(0) = x_0 (l. 467–477)", "invariance d'admissibilité (l. 91–95)"]
+  verifications:
+    V1_segments_duree_nulle: "voir dossier § 18.2 : dom γ n'est pas précisé (l. 89) et « phase de flot » n'est pas définie ; une union sur toutes les composantes de dom γ, intervalles dégénérés compris, réintroduirait les états intermédiaires des cascades ; une définition par \\bar γ hors de \\mathcal T_ev(γ) les exclut"
+    V2_invariance: "voir dossier § 18.2 : états de flot et bords γ^+ couverts directement par l'invariance (valeurs de γ) ; γ^-(0) = x_0 ∈ I ; γ^-(t), t > 0, est une limite à gauche : couvert si elle est une valeur de γ sur dom γ (intervalles de flot fermés, continuité des phases de flot) ou si C est fermé, ce que le socle n'énonce pas (la fermeture de C figure seulement parmi les conditions suffisantes, l. 95) → réserve R-G0-20"
+    V3_ligne_300: "voir dossier § 18.2 : régime maximal I = C, \\mathcal B = \\M (l. 167) ; granularité non précisée, l. 300 précédant la section des granularités (l. 461) ; seule définition disponible : G_1 ; Supp à G_0 non défini"
+  reserve:
+    id: R-G0-20
+    contenu: "couverture des bords gauches γ^-(t), t > 0, par l'invariance d'admissibilité : requiert que la limite à gauche soit une valeur de l'exécution sur son domaine hybride (forme de dom γ non précisée) ou que C soit fermé (condition suffisante, non propriété du socle)"
+    statut: "documentaire et scientifique, faible ; aucune démonstration engagée"
+  consequences:
+    anomalie: {id: A-G02-02, effet: "résolution sémantique consignée, sous réserve des vérifications (R-G0-20) ; levée à l'intégration"}
+    registre:
+      - {objet: II.EFF.REACH, effet: "à reporter en G0.5e : définition existentielle, quantification sur \\mathcal B_x, x ∈ I ; statut AMBIGUOUS à requalifier"}
+      - {objet: II.EFF.SUPPORT, effet: "à reporter en G0.5e : Supp^{G_1}_{\\mathcal B}(I) ; l. 300 lue comme Supp^{G_1}_{\\M}(C)"}
+    catalogue:
+      - {collision: COL-SUPP-01, effet: "résolution sémantique consignée ; N4 conservé comme diagnostic historique"}
+    g0_5b: "convention du volume II à stabiliser en G0.5b (F3)"
+  intervention_manuscrits: "aucune"
+
+- id: CLOTURE-G05a
+  date: '2026-11-28'
+  types: [SCI, SEM, EDI]
+  enonce:
+    - "Les sept arbitrages S1 à S7 sont définitivement validés."
+  complements_S5:
+    - "Définition de Reach^{flow}_{\\mathcal B}(I) validée : à partir de la trajectoire à granularité G_1, \\bar γ, hors des temps d'événement \\mathcal T_ev(γ), en réemployant les objets du volume II : Reach^{flow}_{\\mathcal B}(I) = ⋃_{x∈I} ⋃_{\\mathcal H∈\\mathcal B_x} { \\bar γ_{x,\\mathcal H}(s) : s ∉ \\mathcal T_ev(γ_{x,\\mathcal H}) } (forme indicative du dossier § 18.2 ; rédaction définitive à l'application)."
+    - "Quantification existentielle sur les états initiaux et les histoires admissibles conservée."
+    - "Ouverture de R-G0-20 validée ; la fermeture de C n'est pas imposée au socle général pour la résoudre."
+    - "Supp^{G_1}_{\\M}(C) = C reste conditionnelle tant que l'admissibilité des bords gauches des cascades n'est pas établie."
+    - "Recensement des énoncés dépendants (Rep^{max} notamment) : dossier § 19.2 ; aucune démonstration."
+  validations:
+    - {objet: COL-DEPTH-01, decision: "reclassement N2 → N3 définitivement validé"}
+    - {objet: COL-EQ-02, decision: "maintien en N2"}
+    - {objet: A-G02-16, decision: "anomalie ζ_min enregistrée dans le circuit de correction scientifique ; infimum retenu comme définition générale ; hypothèses exactes des résultats Lean respectées, notamment ζ < 1 pour l'équivalence d'existence ; résultats numériques non modifiés sans vérification préalable"}
+    - {objet: [R-G0-16, R-G0-17, R-G0-18, R-G0-19, R-G0-20], decision: "maintenues ouvertes"}
+  reserve_documentaire:
+    id: R-G0-21
+    contenu: "références LaTeX non résolues signalées dans le volume I (compilation locale) ; compilation propre et comparaison avec G0.0 en G0.7 ; aucune intervention sur les fichiers auxiliaires locaux"
+  commit: "autorisé sur harmonisation/g0, après contrôles, sorties locales de compilation exclues ; pas de fusion dans main"
+  suite: "préparer les dossiers G0.5b (conventions internes du volume II) ; arrêt avant G0.5c"

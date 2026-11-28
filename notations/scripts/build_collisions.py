@@ -219,6 +219,7 @@ def main():
                                          for n in sorted(NIVEAUX)},
                 reclassements=[dict(id=r['id'], de=r['niveau_G04_initial'], vers=r['niveau']) for r in rows
                                if r['niveau_G04_initial'] != r['niveau']],
+                decisions_G05=sorted(c['id'] for c in cat['collisions'] if c.get('decision_G05')),
                 facteur_aggravant_reservation=sum(1 for r in rows if r['facteur_aggravant']),
                 par_categorie=dict(C(r['categorie'] for r in rows)),
                 par_arbitrage=dict(C(r['arbitrage'] for r in rows)),

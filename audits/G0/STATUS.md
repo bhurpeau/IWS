@@ -1,10 +1,10 @@
 # G0 — État d'avancement
 
 **Dernière mise à jour :** 28 novembre 2026
-**Phase courante :** G0.4 **clôturée** (F2) ; G0.5 **ouverte** (F4), étape G0.5a : préparation des dossiers d'arbitrage scientifique
+**Phase courante :** G0.5 **ouverte** (F4) ; **G0.5a clôturée le 28/11/2026** (S1 à S7 validées) ; G0.5b : dossiers en préparation ; G0.5c–e non entamées
 **Commit de base :** `c74fa047171ff51e308f1855d8f636add2ac33ca` (IWS, tag `g0-baseline`)
 **Branche de travail :** `harmonisation/g0` (poussée sur `origin`, non fusionnée dans `main`)
-**Dernier commit de travail :** `fcf132a` (G0.3, registre 305 entrées, table figée ; poussé) ; G0.4 : commit « G0.4 » (catalogue figé `G0_04_collisions/reference_F/`)
+**Dernier commit de travail :** `fcf132a` (G0.3, registre 305 entrées, table figée ; poussé) ; `2703b44` (G0.4, catalogue figé `G0_04_collisions/reference_F/` ; poussé) ; clôture de G0.5a committée et poussée (voir `git log`)
 **PDF de référence :** prépublication [IWS — G0 Baseline](https://github.com/bhurpeau/IWS/releases/tag/g0-baseline) (4 PDF + `SHA256SUMS`, empreintes vérifiées après téléchargement)
 
 ## Références figées
@@ -28,7 +28,7 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | G0.2bis | **Validée, clôturée (D1)** | registre candidat intermédiaire, itération 2 (301 objets, YAML style bloc) ; `G0_02bis_completeness_report.md` ; `G0_02bis/` (journal de lecture, matrice de couverture, énoncés formels, classement des non-rattachés, revue des sites de définition, différentiel, échantillon) ; `RESERVES.md` ; scripts `registry_io.py`, `formal_environments.py`, `coverage_matrix.py`, `classify_unresolved.py`, `registry_diff.py`, tests |
 | G0.3 | **Validée, clôturée (E1)** | `notations/crosswalk.csv` (généré), `notations/crosswalk_relations.yaml` (source), `G0_03_crosswalk_report.md`, `G0_03_crosswalk/` (bilan par objet, décomptes, recalcul D2), script `build_crosswalk.py`, tests |
 | G0.4 | **Validée, clôturée (F2)** | `G0_04_collision_report.md`, `notations/collisions.yaml` (catalogue source), `G0_04_collisions/` (collisions, propagation, bilan des 50 clés, résumé, occurrences de 𝔛), script `build_collisions.py`, tests |
-| G0.5 | **Ouverte (F4)** ; G0.5a en préparation | `G0_05a_scientific_dossiers.md` (dossiers S1–S7, sans décision) |
+| G0.5 | **Ouverte (F4)** ; **G0.5a clôturée le 28/11/2026** (S1 à S7 validées ; `G0_05a_scientific_dossiers.md` §§ 12–19, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`) ; G0.5b : dossiers en préparation ; G0.5c–e non entamées | `G0_05a_scientific_dossiers.md`, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`, catalogue annoté (`decision_G05`) |
 | G0.6 – G0.9 | Non entamées | — |
 
 ## Résultats des contrôles G0.0
@@ -113,6 +113,17 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | Propagation | 3 619 occurrences distinctes côté à examiner (borne supérieure), dont 643 pour N3–N4 après F1 ; ρ : 395, rapprochées de l'audit historique (l'écart initial de 1 tenait à une occurrence de niveau 2 non sélectionnée) |
 | Non-régression | Registre identique à `reference_305` ; table identique à `reference_E` ; inventaire G0.1 : 0 différence ; 37 tests verts ; sources et dépôts connexes inchangés |
 
+## Résultats des contrôles G0.5a
+
+| Contrôle | Résultat |
+|---|---|
+| Journal des décisions | 8 entrées (S1, S4, S3, S6, S2, S7, S5, clôture) ; YAML valide ; collisions citées = collisions portant `decision_G05` au catalogue (19) |
+| Catalogue | 65 collisions ; bilan courant N0 4, N1 18, N2 31, N3 8, N4 4 (bilan figé de G0.4 dans `reference_F` : N2 32, N3 7) ; reclassements consignés : COL-PHI-01 et COL-C-01 (N3 → N2, F1), COL-DEPTH-01 (N2 → N3, réexamen S6, validé) ; corrections scientifiques SCI-01 à SCI-04 ; 0 erreur de validation |
+| Réserves | anomalies et réserves citées par le journal toutes présentes dans `RESERVES.md` ; A-G02-16 enregistrée ; R-G0-16 à R-G0-21 ouvertes |
+| Dossiers | addenda §§ 12–18 (un par décision) et clôture § 19 ; dossiers §§ 0–11 conservés en l'état de la remise |
+| Non-régression | registre identique à `reference_305` ; table identique à `reference_E` ; `reference_F` intacte ; sources inchangées depuis `2703b44` ; 37 tests verts ; dépôts connexes propres |
+| Reports différés | registre (désignations, relations intra, statuts AMBIGUOUS), table (X037 UNK → DIST) : G0.5e |
+
 ## Décisions rendues
 
 | Id | Date | Décision |
@@ -149,6 +160,14 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | F2 | 28/11/2026 | G0.4 clôturée après intégration de F1 ; commit et poussée autorisés sur `harmonisation/g0`, pas de fusion dans `main` ; catalogue figé avec contrôles, bilan et règles (`G0_04_collisions/reference_F/`) ; références antérieures préservées ; le diagnostic initial n'est pas effacé par les décisions ultérieures |
 | F3 | 28/11/2026 | Organisation de G0.5 : G0.5a arbitrages scientifiques (S1–S7, N4, questions de portée ; aucune nouvelle démonstration sans autorisation ; question non résolue conservable en réserve) ; G0.5b collisions internes au volume II (stabiliser les conventions cibles, réutiliser C2 et A-G02-07) ; G0.5c collisions N3 (primauté notationnelle du volume II, définitions du volume I inchangées) ; G0.5d N2 et examen des N0–N1 (réemplois légitimes conservés, pas d'unicité globale artificielle) ; G0.5e consolidation et préparation de G0.6 |
 | F4 | 28/11/2026 | G0.5 ouverte après clôture, commit et poussée de G0.4 ; validation humaine requise pour chaque arbitrage scientifique et notationnel ; dossiers d'arbitrage au format prescrit ; distinction états complets, réalisations du volume I et présentations du volume II (occurrences de 𝔛 documentées séparément ; l'absence d'occurrence explicite pour les présentations ne les exclut pas) ; A-G02-14, A-G02-15 et constat ζ_min dans un circuit distinct ; première étape : dossiers G0.5a seulement, arrêt avant toute décision et avant G0.5b |
+| S1 | 28/11/2026 | Option A enrichie : 𝔛 domaine déclaré de réalisations soumises à comparaison observationnelle, non restreint aux états complets d'un système fixé (cas particulier) ; réalisations de constitutions distinctes comparables sous hypothèses d'exécutabilité et de comparabilité des réponses ; \mathcal X réservé aux états complets, pas d'identification globale ; lecture terminale : réalisation terminale définie et dans le domaine de la lecture ; présentations du volume I non assimilées à celles du volume II ; X043, X044 UNK ; X010, X011, X026 conditionnelles ; ni fibré, ni projection canonique, ni union disjointe ; pas de théorie des interactions en G0 ; structure du domaine : question de recherche ouverte |
+| S4 | 28/11/2026 | Option A, lecture L1 : application globale de réponse \mathcal R^{𝔅,ρ} : 𝔛 → \mathcal Y_ρ^{𝔅}, X ↦ (\mathcal R_X^ρ(\mathcal H))_{\mathcal H∈𝔅}, à définir en annexe G (renvoi depuis K), sous H-EXEC et H-COMP, sans structure supplémentaire ; ∼_{𝔅,ρ} = égalité des images ; (P5) porte sur la dépendance de la lecture à l'exécution, l'égalité des réponses des présentations restant une conséquence du lemme K ; D-08 conservée ; réserve R-G0-17 sur (P4) ; symboles en G0.5d ; manuscrits inchangés avant G0.7 |
+| S3 | 28/11/2026 | Option A avec précision de portée : d_ρ distance déclarée sur \mathcal Y_ρ, locale à l'étude quantitative de l'extinction approchée ; ni hypothèse générale du cadre, ni distance canonique fournie par ρ ; borne de l'annexe I conditionnelle (régularité supplémentaire requise, la distance ne suffit pas) ; distance discrète pour la lecture binaire ; d_ρ distincte de d_{c,𝔅,ρ}, aucune relation postulée ; formulation locale en annexe I ; notation avec la famille ρ ; manuscrits inchangés avant l'application |
+| S6 | 28/11/2026 | Option A : profondeur de séparabilité ℓ_{c,𝔅,ρ} (volume I) et profondeur événementielle k (volume II) distinctes ; X037 UNK → DIST (report G0.5e) ; X036 conservée (ANA) ; aucune identité, spécialisation, monotonie commune ni relation quantitative postulée, sans exclure une relation future ; désignations explicites à privilégier, choix en G0.5c ; COL-DEPTH-01 réexaminée selon F1 : N2 → N3 (proximité de rôle et de contexte, terme non qualifié) ; COL-EQ-02 N2 maintenu ; réserve de recherche R-G0-18 ; aucun manuscrit modifié |
+| S2 | 28/11/2026 | Option A enrichie : annexes H–K cadre observationnel général (généralité intentionnelle) ; R2 réalisation possible, non établie ; pas d'hypothèses H–K présumées pour R2 ni d'équations R2 imposées au cadre ; χ : correspondance fonctionnelle candidate ; s : correspondance candidate, mécanisme, contenu et représentations distingués, séparation des échelles distincte de la persistance ; θ trace et θ horloge distincts (G0.5d, identifiants Lean préservés) ; pas de notation distincte imposée à chaque réalisation candidate ; réserve de recherche R-G0-19 ; aucun manuscrit modifié |
+| S7 | 28/11/2026 | Option A et convention d'écriture : équivalence des resets établie pour le noyau (R002) ; pour R2, retenue seulement sur le cycle au repos de l'annexe E (p⁻ = Θ), non étendue sans justification ; P⁺ = r_P P⁻ écriture générale, P⁺ = r_P Θ spécialisation conditionnelle là où le déclenchement exact au seuil est établi ; ni domaine ni garde modifiés implicitement ; Lean de l'annexe A conservé, correspondance documentée (README iws-lean l. 127–131) ; R-G0-16 maintenue ; aucun manuscrit modifié |
+| S5 | 28/11/2026 | Option A complétée par B : accessibilité définie existentiellement par union sur les exécutions admissibles issues de I sous \mathcal B (objets du volume II réemployés) ; Reach^{G_1} : phases de flot et bords de cascade, sans états intermédiaires, G_0/G_1 distinctes ; Supp^{G_1}_{\mathcal B}(I) = I ∪ Reach^{G_1}_{\mathcal B}(I) conservée ; Supp^{G_1}_{\mathcal B}(C) = C par inclusion et invariance, sans contrôlabilité ; l. 300 à indexer (classe maximale, granularité) ; définition avant usage ou renvoi ; N4 conservé comme diagnostic historique ; vérifications : réserve R-G0-20 |
+| Clôture G0.5a | 28/11/2026 | S1 à S7 définitivement validées ; S5 : Reach^{flow} défini par la trajectoire G_1 hors des temps d'événement, quantification existentielle conservée, R-G0-20 validée sans imposer la fermeture de C, Supp^{G_1}_{\M}(C) = C conditionnelle, énoncés dépendants recensés (dossier § 19.2) ; COL-DEPTH-01 N3 validé ; COL-EQ-02 N2 maintenu ; A-G02-16 (ζ_min) enregistrée : infimum comme définition générale, hypothèses exactes des résultats Lean (ζ < 1 pour l'équivalence), valeurs numériques inchangées sans vérification ; R-G0-16 à R-G0-20 maintenues ; réserve documentaire R-G0-21 ; commit et push autorisés sur `harmonisation/g0`, sorties locales de compilation exclues, pas de fusion dans `main` ; suite : dossiers G0.5b, arrêt avant G0.5c |
 
 ## Réserves
 
@@ -169,11 +188,16 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | A-G02-01 à 15 | Anomalies sémantiques (détail dans `RESERVES.md`) ; 01 instruite (C2), 03 et 08 instruites en G0.3 (R001, R002), 07 requalifiée, 14 instruite (D2), 15 nouvelle (annulation exacte en m₂) | Ouvertes, non corrigées | Auteur |
 | R-G0-13 | Registre du volume II sans entrées pour Q, M, Γ, D cités par renvoi | Traitée (E5) | — |
 | R-G0-15 | Appartenance du noyau à \Hyb (réserve de recherche du volume II) | Ouverte, recherche | Auteur |
-| R-G0-16 | Reset de pression : portée R2 non instruite | Ouverte | Auteur |
+| R-G0-16 | Reset de pression : portée R2 ; équivalence retenue seulement sur le cycle au repos de l'annexe E (S7) | Maintenue | Auteur |
+| R-G0-17 | (P4) de l'annexe K semble supposer l'identité des exécutions établie par le lemme K (S4) | Consignée ; théorème non modifié | Auteur |
+| R-G0-18 | Correspondance éventuelle entre complexité des histoires et nombre de Kairos traversés (S6) | Recherche ; aucune démonstration | Auteur |
+| R-G0-19 | Raccord formel entre R2 et le cadre observationnel des annexes H–K (S2) | Recherche ; aucune démonstration | Auteur |
+| R-G0-20 | Couverture des bords gauches de cascade par l'invariance d'admissibilité ; forme du domaine hybride et « phase de flot » non précisées (S5) | Ouverte ; faible | Auteur |
+| R-G0-21 | Références LaTeX non résolues signalées dans le volume I (compilation locale, non vérifiée ici ; G0.0 : 0 non résolue) | Ouverte ; documentaire | G0.7 (compilation propre, comparaison avec G0.0) |
 | R-G0-14 | 33 correspondances candidates et 3 indéterminées | Ouverte | Auteur (G0.3 → G0.5) |
 
 Aucune réserve n'est bloquante en l'état. A-G02-03 (appropriation), A-G02-10 et A-G02-13 (variantes notationnelles) ainsi que R-G0-12 (usages ambigus) conditionnent la lecture de G0.3.
 
 ## Prochaine action
 
-G0.5a : dossiers d'arbitrage scientifique S1–S7 remis pour décision de l'auteur ; arrêt avant toute décision définitive et avant G0.5b.
+G0.5b : préparer les dossiers d'arbitrage des conventions internes du volume II (options, conséquences, dépendances, recommandations), sans décision notationnelle définitive ; arrêt avant G0.5c.

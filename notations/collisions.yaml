@@ -36,6 +36,7 @@ collisions:
   objets: [I.III.READING, I.G.TERMINAL_READING, I.G.PATH_READING, II.PRES.READOUT, II.PRES.INTERNAL_READOUT]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
+  decision_G05: "S3 : d_ρ (distance déclarée sur \\mathcal Y_ρ) à intégrer à l'arbitrage de l'indice ρ"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : objets distincts (paramètre de protocole contre application des états) dans le même champ (lectures, réponses, équivalences) ; proximité de rôle suffisante pour compromettre l'interprétation"
@@ -158,6 +159,7 @@ collisions:
   objets: [I.I.OBSERVATION_DISTANCE, I.L.SEPARABILITY_PSEUDOMETRIC]
   nature: [AMBIGUITE]
   niveau: N4
+  decision_G05: "S3 rendue le 28/11/2026 (option A avec précision de portée, notations/decisions_G05.yaml) : d_ρ distance déclarée sur \\mathcal Y_ρ, locale à l'extinction approchée, non canonique, non hypothèse générale ; borne conditionnelle ; distance discrète pour la lecture binaire ; distincte de d_{c,𝔅,ρ}, aucune relation postulée ; niveau N4 conservé comme diagnostic ; notation avec la famille ρ"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-04]
@@ -177,6 +179,7 @@ collisions:
   objets: [I.K.CLASS_RESPONSE, I.III.RESPONSE]
   nature: [AMBIGUITE]
   niveau: N4
+  decision_G05: "S4 rendue le 28/11/2026 (option A, lecture L1, notations/decisions_G05.yaml) : application globale de réponse X ↦ (\\mathcal R_X^ρ(\\mathcal H))_{\\mathcal H∈𝔅}, à définir en annexe G ; ∼_{𝔅,ρ} est l'égalité des images ; niveau N4 conservé comme diagnostic ; notation en G0.5d"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-05]
@@ -198,6 +201,7 @@ collisions:
   objets: [I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE, II.HYB.STATE_SPACE, I.CORE.STATE_SPACE]
   nature: [AMBIGUITE, QUASI_COLLISION]
   niveau: N4
+  decision_G05: "S1 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : 𝔛 domaine déclaré de réalisations soumises à comparaison observationnelle, non restreint aux états d'un système fixé ; aucune identification à \\mathcal X ; niveau N4 conservé comme diagnostic ; volet notationnel et éditorial en G0.5c–d"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -241,6 +245,7 @@ collisions:
   objets: [I.K.PRESENTATIONS, II.PRES.PRESENTATION, I.G.REALIZATION_SPACE]
   nature: [HOMONYMIE]
   niveau: N3
+  decision_G05: "S1 : présentations du volume I non assimilées à celles du volume II ; homonymie confirmée ; arbitrage terminologique en G0.5c"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : même terme, objets distincts, contextes proches (présentation d'un système, invariance des réponses)"
@@ -326,6 +331,7 @@ collisions:
   objets: [II.OPAC.PARAM_DOMAIN, I.III.PROBE_FAMILY, I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
+  decision_G05: "S4 : le terme « carte de réponse » désigne déjà Ω_{\\mathcal P,ρ} et \\widehat Ω (annexes H, K) ; distinguer l'application globale de réponse en G0.5d"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : espace des paramètres de sonde contre domaine du paramètre caché (X077, ANA) : proximité de rôle"
@@ -415,6 +421,7 @@ collisions:
   objets: [I.III.RESPONSE, II.EFF.INTERNAL_RESPONSE]
   nature: [SYNONYMIE, QUASI_COLLISION]
   niveau: N2
+  decision_G05: "S1 : synonymie conditionnelle (X026) ; pas d'harmonisation globale ; S4 : l'application globale de réponse est construite sur \\mathcal R_X^ρ ; synonymie conditionnelle (X026) inchangée"
   intervention: A_ARBITRER
   portee: inter
   relations: [X026]
@@ -436,6 +443,7 @@ collisions:
   objets: [I.R2.RETURN_MAP, I.III.RESPONSE, I.II.HISTORY_RESPONSE_FUNCTION, II.OPAC.JOINT_REACHABLE_SET]
   nature: [HOMONYMIE]
   niveau: N1
+  decision_G05: "S4 : forme \\mathcal R^{𝔅,ρ} (application globale) ajoutée à la famille \\mathcal R ; examen en G0.5d"
   intervention: DOCUMENTER
   portee: inter
   relations: [X080, X027]
@@ -456,6 +464,7 @@ collisions:
   objets: [I.II.HISTORY_RESPONSE_FUNCTION, I.III.RESPONSE]
   nature: [AMBIGUITE, SYNONYMIE]
   niveau: N2
+  decision_G05: "S4 : distinguer réponse individuelle, application globale et quotient d'observation ; examen en G0.5d"
   intervention: A_ARBITRER
   portee: intra_I
   justification: "le livre III (l. 333–341) « précise » l'écriture du livre II comme \\mathcal R^ρ_{Φ_{\\mathcal H_0}(X_0)}(\\mathcal H_u) ; au livre II, la réponse est un triplet (T^*, g_app, \\mathcal A_∞) : la lecture ρ correspondante n'est pas explicitée"
@@ -498,6 +507,7 @@ collisions:
   objets: [I.III.FUNCTIONAL_HISTORY_EQUIVALENCE, I.L.BUDGET_FILTRATION, II.OPAC.DEPTH_EQUIVALENCE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N2
+  decision_G05: "S6 : ≡_b (budgets, annexe L) et ≡_k^{\\mathcal H} (profondeur événementielle, volume II) restent des relations distinctes ; analogie de filtration X036 conservée ; N2 maintenu au réexamen (validé par l'auteur, clôture de G0.5a) : le risque d'interprétation porte sur le terme « profondeur », traité dans COL-DEPTH-01, non sur le glyphe ≡ indexé"
   intervention: A_ARBITRER
   revue_F1: "N2 maintenu (F1) ; à réexaminer avec COL-DEPTH-01"
   portee: inter
@@ -545,10 +555,13 @@ collisions:
   symboles: ['« profondeur de séparabilité » \ell_{c,\mathfrak B,\rho}', '« profondeur comportementale » k (vol. II)', '\ell (réservé à l indice de coordonnées, V5.16) ; \ell_\pm (bloc conique)']
   objets: [I.L.SEPARABILITY_DEPTH, II.DEPTH.DEPTH_RANK, II.CONIC.BLOCK]
   nature: [HOMONYMIE, AMBIGUITE]
-  niveau: N2
+  niveau: N3
+  niveau_G04_initial: N2
+  reclassement_F1: "validé définitivement par l'auteur le 28/11/2026 (clôture de G0.5a) ; N2 → N3 (F1, réexamen après S6 du 28/11/2026, non automatique) : S6 établit deux objets distincts (X037 DIST) ; leurs rôles sont proches (chacun gradue la séparation de deux objets d'un système par des histoires et indexe une filtration décroissante d'équivalences, X036 ANA), et le terme commun, le plus souvent employé sans qualificatif (volume II : 49 emplois de « profondeur », un seul qualifié « comportementale », l. 318 ; volume I : emplois non qualifiés au livre III l. 2382, annexe G l. 617, annexe L l. 18, 283, 294, 343, introduction l. 174, 176, 265), relie dans les deux volumes la profondeur à l'équivalence comportementale (volume II l. 1114 ; volume I annexe G l. 14, 457, annexe L l. 298) : cette proximité peut faire lire ℓ_{c,𝔅,ρ} comme un nombre de Kairos, lecture que S6 exclut ; la réservation de ℓ (indice de coordonnées, ℓ_±) porte sur des rôles non proches et demeure un facteur aggravant"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
-  revue_F1: "N2 maintenu (F1) ; reclassement N3 à examiner si S6 (G0.5a) établit la distinction des deux profondeurs : toutes deux mesurent la profondeur de séparation par des histoires, mais X037 est UNK et la distinction des objets n'est pas établie"
+  revue_F1: "N2 maintenu (F1) ; reclassement N3 à examiner si S6 (G0.5a) établit la distinction des deux profondeurs : toutes deux mesurent la profondeur de séparation par des histoires, mais X037 est UNK et la distinction des objets n'est pas établie ; réexamen S6 : distinction établie et proximité de rôle constatée, N3 retenu (voir reclassement_F1)"
+  decision_G05: "S6 rendue le 28/11/2026 (option A, notations/decisions_G05.yaml) : profondeur de séparabilité ℓ_{c,𝔅,ρ} (volume I) et profondeur événementielle k (volume II) sont deux objets distincts ; X037 UNK → DIST (report en G0.5e) ; X036 conservée (ANA) ; aucune identité, spécialisation, monotonie commune ni relation quantitative postulée ; désignations explicites à privilégier, choix définitif en G0.5c ; réserve de recherche R-G0-18"
   portee: inter
   relations: [X037]
   justification: "même terme pour deux profondeurs de natures différentes (complexité de séparateurs contre nombre de Kairos) ; relation UNK ; de plus ℓ est réservé au volume II à un indice de coordonnées (V5.16) et y désigne ℓ_± dans le bloc conique"
@@ -739,6 +752,7 @@ collisions:
   objets: [I.R2.INTERFACE_VARIABLE, I.H.FAST_INTERFACE, I.III.SLOW_MEMORY, II.SA.SEMIALGEBRAIC_BLOCK]
   nature: [AMBIGUITE, HOMONYMIE]
   niveau: N2
+  decision_G05: "S2 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : annexes H–K cadre observationnel général ; R2 réalisation possible, non établie ; χ R2 ↔ χ H–K : correspondance fonctionnelle candidate, identité non établie ; portées en G0.5d"
   intervention: A_ARBITRER
   portee: inter
   justification: "homonymie intravolume à instruire (D4) : χ de R2 et χ des annexes H–K sont tous deux « variable d'interface » ; l'identité n'est pas établie (relation homonyme_a_instruire au registre) ; au volume II, χ_{ij} est un objet technique sans rapport"
@@ -759,6 +773,7 @@ collisions:
   objets: [I.CORE.SIMILARITY, I.C.STRUCTURAL_EQUILIBRIUM, I.C.EQUILIBRIUM_JACOBIAN, I.F.INTERFACE_MEMORY, I.H.MEMORY_CONTENT, I.III.SLOW_MEMORY, I.H.SWITCH_POINT]
   nature: [HOMONYMIE, SYNONYMIE, AMBIGUITE]
   niveau: N2
+  decision_G05: "S2 : mémoires R2, livre III et H–K en correspondance candidate ; mécanisme de constitution, contenu mnésique et représentations (scalaire, vectorielle, alignée) distingués ; pas d'identité générale déduite de lois communes ; G0.5d"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-13]
@@ -801,6 +816,7 @@ collisions:
   objets: [I.C.SCALAR_DIAGONAL_REDUCTION, I.H.SLOW_CLOCK, II.OPAC.JOINT_REACHABLE_SET, II.CONIC.BLOCK, I.D.REST_LOAD]
   nature: [HOMONYMIE, AMBIGUITE]
   niveau: N2
+  decision_G05: "S2 : θ composante de trace (C–F, livre II) et θ horloge ou phase intermédiaire (H–K) déclarés distincts ; homonymie traitée en G0.5d ; identifiants Lean préservés"
   intervention: A_ARBITRER
   portee: inter
   anomalies: [A-G02-10, A-G02-13]
@@ -970,6 +986,7 @@ collisions:
   objets: [I.C.SCALAR_DIAGONAL_REDUCTION]
   nature: [SYNONYMIE]
   niveau: N2
+  decision_G05: "S2 : le θ de la réduction scalaire est la composante de trace, distincte de l'horloge des annexes H–K"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-10]
@@ -989,6 +1006,7 @@ collisions:
   objets: [I.D.REST_LOAD]
   nature: [SYNONYMIE, HOMONYMIE]
   niveau: N2
+  decision_G05: "S2 : θ_∞ et θ_0(g) relèvent de la composante de trace ; sans incidence sur le θ des annexes H–K"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-13]
@@ -1067,6 +1085,7 @@ collisions:
   objets: [I.III.TRANSITIONS, II.HIST.END_STATE, I.III.EXECUTION, II.HYB.EXECUTION]
   nature: [SYNONYMIE]
   niveau: N2
+  decision_G05: "S1 : synonymie conditionnelle au cas particulier des états d'un même système ; pas d'harmonisation globale"
   intervention: A_ARBITRER
   portee: inter
   relations: [X010, X011]
@@ -1107,6 +1126,7 @@ collisions:
   objets: [I.CORE.PRESSURE_RESET]
   nature: [SYNONYMIE, AMBIGUITE]
   niveau: N2
+  decision_G05: "S7 rendue le 28/11/2026 (option A et convention d'écriture, notations/decisions_G05.yaml) : équivalence des resets établie pour le noyau (R002) ; pour R2, retenue seulement sur le cycle au repos de l'annexe E (p⁻=Θ) ; convention : P⁺=r_P P⁻ écriture générale, P⁺=r_P Θ spécialisation conditionnelle là où le déclenchement exact au seuil est établi ; gardes et domaines inchangés ; Lean conservé ; R-G0-16 maintenue ; casse P/p en G0.5d"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-08]
@@ -1227,6 +1247,7 @@ collisions:
   objets: [II.EFF.SUPPORT, II.EFF.REACH]
   nature: [AMBIGUITE]
   niveau: N4
+  decision_G05: "S5 rendue le 28/11/2026 (option A complétée par B, notations/decisions_G05.yaml) : Reach défini existentiellement par union sur les exécutions admissibles issues de I sous \\mathcal B ; Reach^{G_1} : phases de flot et bords de cascade, sans états intermédiaires ; Supp^{G_1}_{\\mathcal B}(I)=I∪Reach^{G_1}_{\\mathcal B}(I) conservée ; l. 300 à indexer (classe maximale \\M, granularité G_1) ; ni contrôlabilité ni indépendance de granularité affirmées ; réserve R-G0-20 ; N4 conservé comme diagnostic historique ; compléments de clôture : définition de Reach^{flow} par la trajectoire G_1 hors des temps d'événement validée ; Supp^{G_1}_{\\M}(C)=C conditionnelle tant que l'admissibilité des bords gauches n'est pas établie ; fermeture de C non imposée au socle"
   intervention: A_ARBITRER
   portee: intra_II
   anomalies: [A-G02-02]
@@ -1385,7 +1406,8 @@ collisions:
 corrections_scientifiques:
   - {id: SCI-01, anomalie: A-G02-14, objet: I.D.BRANCH_EXPANSION_COEFFS, nature: numérique, description: "c₁=−2,1779 et c₂=0,3220 ; valeurs anciennes −2,1774 (livre II l. 482, annexe D l. 809, annexe F l. 319) et 0,3216 (livre II l. 484) ; résultat dépendant annexe F l. 330", reference: "audits/G0/G0_03_crosswalk/D2_resistant_branch.md"}
   - {id: SCI-02, anomalie: A-G02-15, objet: I.D.BRANCH_EXPANSION_COEFFS, nature: scientifique, description: "annulation exacte des termes en m₂ ; énoncés « s'annulent presque » et « origine non établie » inexacts", reference: "audits/G0/G0_03_crosswalk/D2_resistant_branch.md"}
-  - {id: SCI-03, anomalie: null, objet: I.D.EFFECTIVE_WRITE_RATE, nature: scientifique, description: "constat en lecture seule : la formalisation Lean de l'annexe D signale que le minimum ζ_min(k) n'existe pas toujours (infimum non atteint pour k=0) et emploie ζ_inf(k) ; non instruit en G0 (aucune question mathématique résolue)", reference: "iws-lean/README.md, section « Correspondance Annexe D ↔ Lean », écarts signalés"}
+  - {id: SCI-03, anomalie: A-G02-16, objet: I.D.EFFECTIVE_WRITE_RATE, nature: scientifique, description: "constat en lecture seule : la formalisation Lean de l'annexe D signale que le minimum ζ_min(k) n'existe pas toujours (infimum non atteint pour k=0) et emploie ζ_inf(k) ; non instruit en G0 (aucune question mathématique résolue) ; enregistré comme A-G02-16 le 28/11/2026 : infimum retenu comme définition générale, hypothèses exactes des résultats Lean respectées (ζ < 1 pour l'équivalence), valeurs numériques inchangées sans vérification", reference: "iws-lean/README.md, section « Correspondance Annexe D ↔ Lean », écarts signalés"}
+  - {id: SCI-04, anomalie: null, objet: I.K.CLASS_RESPONSE, nature: scientifique, description: "réserve R-G0-17 (S4) : (P4), annexe K l. 95–98, semble supposer l'identité des exécutions que le lemme K (l. 128–139) établit ; distinguer déterminisme propre à chaque présentation et identité des exécutions sous identification canonique ; théorème non modifié", reference: "audits/G0/RESERVES.md (R-G0-17)"}
 
 # ======================================================================== Réservations du volume II (audit V5.16 et macros) : examen des usages au volume I
 reservations_V5_16:

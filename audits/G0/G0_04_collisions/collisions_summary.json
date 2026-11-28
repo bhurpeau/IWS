@@ -3,8 +3,8 @@
  "par_niveau": {
   "N0": 4,
   "N1": 18,
-  "N2": 32,
-  "N3": 7,
+  "N2": 31,
+  "N3": 8,
   "N4": 4
  },
  "par_nature": {
@@ -51,10 +51,10 @@
    "CORRECTION_CANDIDATE": 1
   },
   "N2": {
-   "A_ARBITRER": 32
+   "A_ARBITRER": 31
   },
   "N3": {
-   "A_ARBITRER": 7
+   "A_ARBITRER": 8
   },
   "N4": {
    "A_ARBITRER": 4
@@ -67,10 +67,36 @@
    "vers": "N2"
   },
   {
+   "id": "COL-DEPTH-01",
+   "de": "N2",
+   "vers": "N3"
+  },
+  {
    "id": "COL-C-01",
    "de": "N3",
    "vers": "N2"
   }
+ ],
+ "decisions_G05": [
+  "COL-CHI-01",
+  "COL-DEPTH-01",
+  "COL-EQ-02",
+  "COL-OME-01",
+  "COL-PRES-01",
+  "COL-RESP-01",
+  "COL-RESP-02",
+  "COL-RESP-03",
+  "COL-RHO-01",
+  "COL-RHO-07",
+  "COL-RHO-08",
+  "COL-S-01",
+  "COL-SUPP-01",
+  "COL-SYN-01",
+  "COL-SYN-02",
+  "COL-SYN-06",
+  "COL-SYN-08",
+  "COL-THETA-01",
+  "COL-X-01"
  ],
  "facteur_aggravant_reservation": 17,
  "par_categorie": {
@@ -138,7 +164,8 @@
    "N3": 1
   },
   "F8 profondeur": {
-   "N2": 3
+   "N2": 2,
+   "N3": 1
   },
   "F9 noyau": {
    "N1": 2,
@@ -183,11 +210,12 @@
   "X082"
  ],
  "propagation_cote_a_examiner": 3769,
- "propagation_N3_N4_cote_a_examiner": 697,
+ "propagation_N3_N4_cote_a_examiner": 725,
  "corrections_scientifiques": [
   "SCI-01",
   "SCI-02",
-  "SCI-03"
+  "SCI-03",
+  "SCI-04"
  ],
  "erreurs": []
 }
