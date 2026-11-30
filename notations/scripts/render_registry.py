@@ -35,6 +35,8 @@ OUT = {
     'conventions': 'notations/conventions.yaml',
     'patterns': 'notations/forbidden_patterns.yaml',
     'sty': 'notations/latex/iws-notations.sty',
+    # copie contrôlée pour la compilation autonome du volume I (G0.7, L0) : identique à 'sty', jamais éditée
+    'sty_vol1': 'Volume_I/iws-notations.sty',
     'test': 'notations/latex/test_iws_notations.tex',
     'doc': 'notations/NOTATIONS.md',
 }
@@ -314,7 +316,7 @@ def render():
     can = canonical(reg, pol)
     conv = conventions(pol, load(CAT))
     pat = patterns(pol)
-    return {'canonical': dump(can), 'conventions': dump(conv), 'patterns': dump(pat), 'sty': sty(pol),
+    return {'canonical': dump(can), 'conventions': dump(conv), 'patterns': dump(pat), 'sty': sty(pol), 'sty_vol1': sty(pol),
             'test': test_tex(pol), 'doc': doc(can, conv, pat, pol) + '\n'}, pol, reg, can
 
 

@@ -32,6 +32,10 @@ class Referentiel(unittest.TestCase):
         for k, txt in self.files.items():
             self.assertEqual(open(rr.OUT[k], encoding='utf-8').read(), txt, rr.OUT[k])
 
+    def test_copie_volume_I_identique(self):
+        self.assertEqual(self.files['sty_vol1'], self.files['sty'])
+        self.assertEqual(open(rr.OUT['sty_vol1'], encoding='utf-8').read(), open(rr.OUT['sty'], encoding='utf-8').read())
+
     def test_identifiants_stables(self):
         self.assertEqual([r['id'] for r in self.can['objets']], [o['id'] for o in self.reg['objets']])
 
