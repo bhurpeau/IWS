@@ -321,11 +321,11 @@ relations:
 - id: X037
   I: I.L.SEPARABILITY_DEPTH
   II: II.DEPTH.DEPTH_RANK
-  relation: UNK
-  statut: indeterminee
-  confiance: faible
+  relation: DIST
+  statut: etablie
+  confiance: haute
   conditions: "même terme « profondeur » ; ℓ_{c,\\mathfrak B,ρ} est un infimum de complexités de séparateurs, k un nombre de Kairos ; un rapport n'est envisageable que si la complexité c comptait les Kairos d'une histoire, ce qui n'est déclaré nulle part ; relation laissée indéterminée"
-  justification: "annexe L l. 70 ; volume II l. 320"
+  justification: "annexe L l. 70 ; volume II l. 320 ; G0.5e : UNK → DIST, décision S6, C6 (objets distincts)"
 - id: X038
   I: I.J.SIGNATURE
   II: II.HIST.STRUCTURAL_WORD

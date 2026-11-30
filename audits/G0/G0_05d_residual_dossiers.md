@@ -1117,6 +1117,6 @@ Corrections du catalogue à reporter : COL-X-02 (x_A, non X_A) ; COL-SYN-04 (lig
 - Dix ajouts dérivés de `collisions_summary.json` issus de D-C acceptés.
 - Anomalies A-G02-03, -09, -10, -11, -12, -13 : statut « arbitrée, à appliquer ; non corrigée » dans RESERVES.md, distinct de « corrigée » (réservé aux interventions appliquées en G0.7).
 - Préservés : références figées, diagnostics historiques (dont COL-DEPTH-01, reclassé en G0.5a), statuts des relations, réserves existantes ; R-G0-23 ouverte et non bloquante.
-- Journal : entrée CLOTURE-G05d (47 entrées au total, dont 46 décisions et compléments).
+- Journal : entrée CLOTURE-G05d (47 entrées au total : 43 décisions et compléments, 4 clôtures de sous-phase ; libellé corrigé en G0.5e).
 
 **G0.5d est clôturée.** Commit et push autorisés sur `harmonisation/g0` ; pas de fusion dans `main`. G0.5e (consolidation) s'ouvre après le push.

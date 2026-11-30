@@ -32,6 +32,8 @@ _meta:
     à un autre volume ou à une annexe), DERIVED (objet défini par une construction explicite à partir d''objets
     déjà enregistrés : union, composition, restriction, préimage) ; attribut indépendant de statut_definition ;
     classement DERIVED indicatif (E5)'
+  consolidation_G05e: 'G0.5e (30/11/2026) : bloc consolidation_G05 sur 177 objets, tiré de notations/consolidation_G05e.yaml
+    ; champs historiques inchangés ; notation_canonique vide jusqu''à G0.6 ; relations_intra requalifiées par S2'
 objets:
 - id: II.HYB.BASE_SYSTEM
   phase: G0.2a
@@ -113,6 +115,30 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - S1
+    collisions:
+    - COL-X-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X003 GEN (etablie) avec I.CORE.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_indeterminee
+      contenu: X043 UNK (indeterminee) avec I.G.REALIZATION_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
+    - categorie: correspondance_indeterminee
+      contenu: X044 UNK (indeterminee) avec I.III.REALIZATION_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: II.HYB.FLOW_SET
   phase: G0.2a
   designation: Ensemble de flot
@@ -153,6 +179,17 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-C-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X004 GEN (etablie) avec I.CORE.FLOW_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.HYB.FLOW_GENERATOR
   phase: G0.2a
   designation: Générateur continu
@@ -232,6 +269,24 @@ objets:
     nature: correction_selecteur
     motif: 'E5 : le sélecteur couvrait l. 75–700 et captait le D du noyau (l. 626–690), désormais II.KERNEL.JUMP_SET'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B8
+    - D-B1
+    collisions:
+    - COL-D-01
+    elements:
+    - categorie: type_portee
+      contenu: 'D : ensemble de saut ; D_{(φ,μ)} différentielle locale (l. 1709) conservée ; domaines D des annexes
+        J–K du volume I non assimilés'
+      decisions:
+      - B8
+      - D-B1
+    - categorie: correspondance_etablie
+      contenu: X005 GEN (etablie) avec I.CORE.JUMP_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.HYB.JUMP_OPERATOR
   phase: G0.2a
   designation: Opérateur de saut (élémentaire, granularité G0)
@@ -271,6 +326,23 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A5
+    collisions:
+    - COL-SYN-05
+    elements:
+    - categorie: type_portee
+      contenu: 'K : opérateur de saut de la classe ; correspondance avec \mathcal K limitée à l''instanciation du
+        noyau (X007), non universelle'
+      decisions:
+      - D-A5
+    - categorie: correspondance_etablie
+      contenu: X007 GEN (etablie) avec I.CORE.KAIROS_OPERATOR
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A5
 - id: II.HYB.CASCADE_MAP
   phase: G0.2a
   designation: Application de cascade (saut agrégé à granularité G1)
@@ -315,6 +387,23 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A5
+    collisions:
+    - COL-SYN-05
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X008 DER (candidate) avec I.CORE.KAIROS_OPERATOR
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A5
+    - categorie: lean
+      contenu: 'cascadeState : réalisation de la cascade K^* dans le noyau ; conditions et statut candidat de X008
+        préservés'
+      decisions:
+      - D-A5
 - id: II.HYB.EXEC_SEMANTICS
   phase: G0.2a
   designation: Sémantique d'exécution
@@ -394,6 +483,20 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - S1
+    collisions:
+    - COL-SYN-06
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X010 ID (candidate) avec I.III.EXECUTION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: II.HYB.WELL_POSEDNESS
   phase: G0.2a
   designation: Socle de bonne position H1–H4
@@ -433,6 +536,27 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B0
+    - B7
+    - CLOTURE-G05b
+    collisions:
+    - COL-H-01
+    elements:
+    - categorie: type_portee
+      contenu: 'l. 91 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+      decisions:
+      - B0
+    - categorie: type_portee
+      contenu: étiquettes H1–H4 conservées ; désignation qualifiée hors portée locale (A-G02-06)
+      decisions:
+      - B7
+    - categorie: correspondance_etablie
+      contenu: X073 DIST (etablie) avec C.TRANS.HYPOTHESES
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.HYB.ADMISSIBILITY_INVARIANCE
   phase: G0.2a
   designation: Invariance d'admissibilité
@@ -510,6 +634,21 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B3
+    collisions:
+    - COL-HYB-01
+    elements:
+    - categorie: designation_reference
+      contenu: classe ambiante
+      decisions:
+      - B3
+    - categorie: correspondance_candidate
+      contenu: X002 GEN (candidate) avec I.CORE.HYBRID_SYSTEM
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.MOR.AMBIENT_CATEGORY
   phase: G0.2a
   designation: Catégorie ambiante à granularité G et couche observationnelle
@@ -564,6 +703,32 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B0
+    - B3
+    collisions:
+    - COL-HYB-01
+    elements:
+    - categorie: designation_reference
+      contenu: catégorie ambiante à granularité G
+      decisions:
+      - B3
+    - categorie: type_portee
+      contenu: 'l. 504 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+      decisions:
+      - B0
+    - categorie: type_portee
+      contenu: statut provisoire des constructions préservé (B0) ; inclusion \Hyb_{G_0} ⊆ \Hyb_{G_1} renvoyée à
+        R-G0-22
+      decisions:
+      - B3
+      - B0
+    - categorie: reserve
+      contenu: 'R-G0-22 : nature de la relation \Hyb_{G_0} ⊆ \Hyb_{G_1}'
+      decisions:
+      - B3
 - id: II.HIST.MONOID
   phase: G0.2a
   designation: Monoïde des histoires (épisodes)
@@ -607,6 +772,38 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = BY_REFERENCE'
   provenance_definition: BY_REFERENCE
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B8
+    - C3
+    - D-B2
+    collisions:
+    - COL-EPS-01
+    elements:
+    - categorie: type_portee
+      contenu: 'ε : unité du monoïde'
+      decisions:
+      - B8
+    - categorie: correspondance_etablie
+      contenu: X013 ID (etablie) avec I.G.HISTORY_MONOID
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
+    - categorie: correspondance_candidate
+      contenu: X012 ANA (candidate) avec I.G.COMPOSITION_CONVENTION
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_candidate
+      contenu: X014 ID (candidate) avec I.III.HISTORIES
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
+    - categorie: correspondance_candidate
+      contenu: X015 DER (candidate) avec I.III.EPISODES
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
 - id: II.HIST.ADMISSIBLE_FAMILY
   phase: G0.2a
   designation: Famille des histoires admissibles depuis chaque état
@@ -723,6 +920,20 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - S1
+    collisions:
+    - COL-SYN-06
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X011 ID (candidate) avec I.III.TRANSITIONS
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: II.HIST.CONTINUATIONS
   phase: G0.2a
   designation: Continuations admissibles après un préfixe
@@ -834,6 +1045,24 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B0
+    - C4
+    - C4-COMPL
+    collisions:
+    - COL-PRES-01
+    elements:
+    - categorie: type_portee
+      contenu: 'l. 137 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+      decisions:
+      - B0
+    - categorie: correspondance_etablie
+      contenu: X042 DIST (etablie) avec I.K.PRESENTATIONS
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C4
 - id: II.PRES.READOUT
   phase: G0.2a
   designation: Lecture séparée (lecture complète de l'état)
@@ -875,6 +1104,35 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B4
+    - C1
+    collisions:
+    - COL-RHO-01
+    - COL-RHO-05
+    - COL-RHO-06
+    elements:
+    - categorie: type_portee
+      contenu: 'convention d''abréviation : ρ en indice au volume II abrège ρ_X'
+      decisions:
+      - B4
+    - categorie: correspondance_etablie
+      contenu: X022 ANA (etablie) avec I.III.READING
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
+    - categorie: correspondance_candidate
+      contenu: X023 ANA (candidate) avec I.G.TERMINAL_READING
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
+    - categorie: correspondance_candidate
+      contenu: X024 ANA (candidate) avec I.G.PATH_READING
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
 - id: II.PRES.STRUCT_READOUT
   phase: G0.2a
   designation: Lecture structurelle
@@ -945,6 +1203,19 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-C
+    collisions:
+    - COL-RHO-01
+    - COL-RHO-04
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X059 PROJ (etablie) avec I.CORE.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.PRES.STRUCT_VALUES
   phase: G0.2a
   designation: Espace des valeurs structurelles
@@ -979,6 +1250,23 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    collisions:
+    - COL-S-02
+    - COL-SSTRUCT-01
+    elements:
+    - categorie: type_portee
+      contenu: \Sstruct inchangée ; « s ∈ \mathcal S » du volume II (valeur structurelle) sans rapport avec le contenu
+        de l'annexe H
+      decisions:
+      - D-A3
+    - categorie: correspondance_etablie
+      contenu: X057 GEN (etablie) avec I.CORE.GRAPH_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.PRES.INTERNAL_OBS_SPACE
   phase: G0.2a
   designation: Espace des lectures internes
@@ -1144,6 +1432,21 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C3
+    collisions: []
+    elements:
+    - categorie: type_portee
+      contenu: classe \mathcal B du régime expérimental ; correspondance candidate avec \mathfrak B (X016)
+      decisions:
+      - C3
+    - categorie: correspondance_candidate
+      contenu: X016 ID (candidate) avec I.G.ADMISSIBLE_CLASS
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
 - id: II.PRES.ADMISSIBLE_PAIRS
   phase: G0.2a
   designation: Domaine des paires admissibles
@@ -1183,6 +1486,18 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-E-ALPH-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X079 DIST (etablie) avec I.G.HISTORY_MONOID
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-B3
 - id: II.PRES.ORGANISATION_FIBRE
   phase: G0.2a
   designation: Fibre d'organisation
@@ -1224,6 +1539,13 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-X-02
+    elements: []
 - id: II.PRES.OPACITY_FIBRE_READOUT
   phase: G0.2a
   designation: Fibre d'opacité complète (désignation provisoire, décision C2)
@@ -1279,6 +1601,22 @@ objets:
     motif: 'E5 : provenance_definition = DERIVED'
   granularite: element
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B1
+    collisions:
+    - COL-FIB-01
+    elements:
+    - categorie: designation_reference
+      contenu: fibre d'opacité complète
+      decisions:
+      - B1
+    - categorie: distinction
+      contenu: fibre complète ρ_X^{-1}(y) et fibre admissible au flot \mathcal O_y = ρ_X^{-1}(y) ∩ C distinctes
+        ; relation de restriction ; « fibre d'opacité » générique en portée locale non ambiguë
+      decisions:
+      - B1
 - id: II.OPAC.OPACITY_FIBRE
   phase: G0.2a
   designation: Fibre d'opacité admissible au flot \mathcal O_y (désignation provisoire, décision C2)
@@ -1329,6 +1667,23 @@ objets:
     motif: 'E5 : provenance_definition = DERIVED'
   granularite: element
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B1
+    - CLOTURE-G05b
+    collisions:
+    - COL-FIB-01
+    - COL-O-01
+    elements:
+    - categorie: designation_reference
+      contenu: fibre d'opacité admissible au flot
+      decisions:
+      - B1
+    - categorie: correspondance_etablie
+      contenu: X060 DER (etablie) avec I.CORE.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.HIST.EFFECTIVE_HISTORICITY
   phase: G0.2a
   designation: Historicité effective générale
@@ -1373,6 +1728,17 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B4
+    collisions:
+    - COL-RHO-05
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X032 ANA (candidate) avec I.III.FUNCTIONAL_HISTORY_EQUIVALENCE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.HIST.CHRONOLOGICAL_HISTORICITY
   phase: G0.2a
   designation: Historicité structurelle chronologique
@@ -1408,6 +1774,18 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C5
+    collisions:
+    - COL-HIST-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X034 DIST (etablie) avec I.CORE.STRUCTURAL_HISTORICITY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C5
 - id: II.HIST.STRUCTURAL_WORD
   phase: G0.2a
   designation: Mot structurel d'une exécution
@@ -1518,6 +1896,25 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B9
+    - C5
+    collisions:
+    - COL-HIST-01
+    elements:
+    - categorie: type_portee
+      contenu: 'titre de la l. 571 qualifié : « Transport attendu de l''historicité structurelle ordinale » (B9.1)
+        ; désignations du volume II préservées (C5)'
+      decisions:
+      - B9
+      - C5
+    - categorie: correspondance_etablie
+      contenu: X033 DIST (etablie) avec I.CORE.STRUCTURAL_HISTORICITY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C5
 - id: II.EFF.INTERNAL_RESPONSE
   phase: G0.2a
   designation: Application partielle de réponse interne
@@ -1556,6 +1953,36 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C2
+    - C8-C10
+    - D-A1
+    - D-A1-COMPL
+    - S1
+    - S4
+    collisions:
+    - COL-RESP-01
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X026 SPEC (candidate) avec I.III.RESPONSE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
+      - C2
+      - C8-C10
+      - D-A1
+      - D-A1-COMPL
+      - S1
+      - S4
+    - categorie: correspondance_candidate
+      contenu: X027 ANA (candidate) avec I.II.HISTORY_RESPONSE_FUNCTION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A1
+      - D-A1-COMPL
 - id: II.EFF.MAX_REPERTOIRE
   phase: G0.2a
   designation: Répertoire comportemental maximal d'une structure
@@ -1677,6 +2104,20 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B0
+    collisions: []
+    elements:
+    - categorie: type_portee
+      contenu: 'l. 330 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+      decisions:
+      - B0
+    - categorie: correspondance_candidate
+      contenu: X041 ANA (candidate) avec I.G.OBSERVATIONAL_RELATIVITY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.CLASS.C23_ACT
   phase: G0.2a
   designation: Renforcement actualisé de C23
@@ -1759,6 +2200,15 @@ objets:
     motif: 'non décomposé : témoins I1/I2 indexés par mécanisme : une famille paramétrée, non une collection d''objets
       hétérogènes'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B4
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    - COL-RHO-05
+    elements: []
 - id: II.GRAN.G1
   phase: G0.2a
   designation: Granularités G0 et G1 ; trajectoire G1, temps événementiels, bords de cascade
@@ -1807,6 +2257,12 @@ objets:
     nature: granularite
     motif: 'non décomposé : granularité et ses dérivées (γ̄, \mathcal T_ev, γ^±) définies ensemble'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-G-01
+    elements: []
 - id: II.MOR.DYNAMIC_MORPHISM
   phase: G0.2a
   designation: Morphisme dynamique, flèches observationnelles et structurelles
@@ -1860,6 +2316,20 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B6
+    - C11
+    collisions:
+    - COL-T-01
+    elements:
+    - categorie: type_portee
+      contenu: 'T : système cible d''un morphisme, horizon, ensemble de niveau (proposition orbitale), espace des
+        traces du noyau ; réemplois légitimes'
+      decisions:
+      - B6
+      - C11
 - id: II.DEPTH.DEPTH_RANK
   phase: G0.2a
   designation: Profondeur comportementale k et rang local r d'un Kairos
@@ -1909,6 +2379,28 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C6
+    - D-B2
+    - S6
+    collisions:
+    - COL-DEPTH-01
+    - COL-K-01
+    - COL-R-01
+    elements:
+    - categorie: designation_reference
+      contenu: profondeur événementielle (comptée en nombre de Kairos)
+      decisions:
+      - S6
+      - C6
+    - categorie: correspondance_indeterminee
+      contenu: X037 UNK (indeterminee) avec I.L.SEPARABILITY_DEPTH
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C6
+      - S6
 - id: II.OPAC.SECTION_PARAM
   phase: G0.2a
   designation: Coupe d'une fibre d'opacité et sa paramétrisation (Σ, Ω, Φ, ϑ)
@@ -2011,6 +2503,33 @@ objets:
     motif: chambre Ξ individualisée ; partition \mathcal P_k et Ω_w restent dans l'entrée (élément principal de
       la famille)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B0
+    - C6
+    - CLOTURE-G05b
+    - D-B3
+    - S6
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: type_portee
+      contenu: 'l. 873 : statut notationnel provisoire (« on note provisoirement ») ; statut sémantique inchangé
+        ; statut scientifique inchangé (attribution corrigée à la clôture de G0.5b)'
+      decisions:
+      - B0
+      - CLOTURE-G05b
+    - categorie: correspondance_candidate
+      contenu: X036 ANA (candidate) avec I.L.BUDGET_FILTRATION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C6
+      - S6
+    - categorie: correspondance_candidate
+      contenu: X081 ANA (candidate) avec I.III.RESPONSE_REGION
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.OPAC.DEPTH_EQUIVALENCE
   phase: G0.2a
   designation: Équivalence à profondeur k sous une histoire commune
@@ -2045,6 +2564,14 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B4
+    - S6
+    collisions:
+    - COL-EQ-02
+    elements: []
 - id: II.OPAC.NERODE_EQUIVALENCE
   phase: G0.2a
   designation: Équivalence comportementale de Nerode dans une fibre d'opacité
@@ -2078,6 +2605,33 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A4
+    collisions:
+    - COL-EQ-01
+    elements:
+    - categorie: type_portee
+      contenu: restriction à une fibre d'opacité admissible ; lecture ρ_int ; égalité explicite des domaines \Madm_x
+        = \Madm_{x'} ; équivalence (non quotient ni congruence)
+      decisions:
+      - D-A4
+    - categorie: correspondance_candidate
+      contenu: X028 SPEC (candidate) avec I.G.OBS_EQUIVALENCE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A4
+    - categorie: correspondance_candidate
+      contenu: X029 SPEC (candidate) avec I.III.RESPONSE_EQUIVALENCE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A4
+    - categorie: difficulte_documentee
+      contenu: rapport entre H-EXEC (volume I) et égalité des domaines admissibles non établi ; X028, X029 SPEC
+        candidates
+      decisions:
+      - D-A4
 - id: II.OPAC.SEPARATING_FAMILY
   phase: G0.2a
   designation: Famille séparante ; familles emboîtées de protocoles du noyau
@@ -2181,6 +2735,21 @@ objets:
     motif: 'non décomposé : bloc de murs du volume II ; composants sans homonyme candidat au volume I ; individualisation
       différée à G0.3 si nécessaire'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-DCAL-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X064 SPEC (etablie) avec I.CORE.SIMILARITY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_candidate
+      contenu: X040 ANA (candidate) avec I.J.CELL_RESPONSE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.SA.DEPENDENCE_SUPPORT
   phase: G0.2a
   designation: Support nodal de dépendance d'une coupe et comptages associés
@@ -2299,6 +2868,18 @@ objets:
     nature: granularite
     motif: 'non décomposé : bloc semi-algébrique du volume II ; composants techniques locaux à la preuve'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    collisions:
+    - COL-CHI-01
+    - COL-S-02
+    elements:
+    - categorie: type_portee
+      contenu: χ_{ij} polynôme du bloc semi-algébrique ; s_i réservé (V5.16, B9.7)
+      decisions:
+      - D-A3
 - id: II.KERNEL.DECOUPLED_READOUT
   phase: G0.2a
   designation: Lecture du noyau dans le régime découplé
@@ -2419,6 +3000,33 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    collisions:
+    - COL-X-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X003 GEN (etablie) avec II.HYB.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X056 PROJ (etablie) avec II.KERNEL.DECOUPLED_READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X058 PROJ (etablie) avec II.PRES.STRUCT_READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X059 PROJ (etablie) avec II.PRES.INTERNAL_READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X060 DER (etablie) avec II.OPAC.OPACITY_FIBRE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.NODAL_VARIABLES
   phase: G0.2b
   designation: 'Variables nodales : état rapide, vitesse, trace, pression'
@@ -2605,6 +3213,35 @@ objets:
     motif: 'motif de fichier ancré (IWS_PART_I ne capte plus IWS_PART_II ni IWS_PART_III) : défaut de G0.2 corrigé
       en G0.2bis'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A5
+    - D-B1
+    collisions:
+    - COL-DCAL-01
+    - COL-SYN-05
+    elements:
+    - categorie: type_portee
+      contenu: \mathcal K_i opérateurs nodaux partiels (domaine \mathcal D_i) ; \mathcal K opérateur sélectionné
+        du noyau ; aucun symbole de cascade au volume I
+      decisions:
+      - D-A5
+    - categorie: correspondance_etablie
+      contenu: X007 GEN (etablie) avec II.HYB.JUMP_OPERATOR
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A5
+    - categorie: correspondance_candidate
+      contenu: X008 DER (candidate) avec II.HYB.CASCADE_MAP
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A5
+    - categorie: lean
+      contenu: 'jumpNode, jumpStep, fullJumpStep : saut sélectionné \mathcal K (sélection P_i = Θ en Lean, P_i ≥
+        Θ au livre I : différence de présentation) ; aucune définition Lean dédiée aux opérateurs nodaux'
+      decisions:
+      - D-A5
 - id: I.CORE.REWIRING
   phase: G0.2b
   designation: 'Recâblage conservatif : nœud sélectionné, voisinages, similarité, nombre d''arêtes modifiées'
@@ -2657,6 +3294,22 @@ objets:
     nature: enrichissement
     motif: sélecteur du nœud sélectionné i*
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-M-01
+    - COL-SYN-07
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X062 DER (etablie) avec II.HIST.STRUCTURAL_WORD
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X063 DER (etablie) avec II.OPAC.SELECTION_MARGIN
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.DISSIPATION_PRECONDITIONER
   phase: G0.2b
   designation: Friction et préconditionneur dépendant de la trace
@@ -2792,6 +3445,13 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-E-01
+    elements: []
 - id: I.R1.PERMEABILITY
   phase: G0.2b
   designation: Perméabilité dynamique de l'interface (R1)
@@ -2842,6 +3502,13 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B4
+    collisions:
+    - COL-Q-01
+    elements: []
 - id: I.R1.REOPENING_RATE
   phase: G0.2b
   designation: Coefficient de réouverture de la perméabilité (R1)
@@ -2904,6 +3571,19 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-B4
+    collisions:
+    - COL-RHO-02
+    elements:
+    - categorie: type_portee
+      contenu: motif initial de COL-RHO-02 éteint par C1 (lecture ρ retirée du volume I) ; ρ de R1 conservé
+      decisions:
+      - D-B4
+      - C1
 - id: I.C.MODAL_EIGENVALUE
   phase: G0.2b
   designation: Valeur propre de la matrice relationnelle (mode du réseau)
@@ -2944,6 +3624,13 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-RHO-03
+    elements: []
 - id: I.E.SPECTRAL_RADIUS
   phase: G0.2b
   designation: Rayon spectral (analyse de Floquet de R2)
@@ -2980,6 +3667,14 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-RHO-03
+    - COL-RHO-04
+    elements: []
 - id: I.E.MONODROMY
   phase: G0.2b
   designation: Matrice fondamentale et matrice de monodromie du bloc réduit (R2)
@@ -3034,6 +3729,18 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-B3
+    - D-C
+    collisions:
+    - COL-A-01
+    - COL-CAL-01
+    - COL-LOC-03
+    - COL-PHI-01
+    elements: []
 - id: I.D.APPROPRIATION
   phase: G0.2b
   designation: Appropriation d'une interaction (définition par les bassins, annexe D)
@@ -3063,10 +3770,10 @@ objets:
   - I.II.AUTONOMOUS_ATTRACTORS
   - I.D.CONTACT_PROTOCOL
   relations_intra:
-  - type: meme_terme_definition_distincte
+  - type: equivalence_conditionnelle_etablie
     cible: I.II.APPROPRIATION
-    source: 'A-G02-03 : deux énoncés de définition ; signatures et portées documentées séparément ; équivalence
-      non affirmée'
+    source: 'G0.5e (D-C, D-C-COMPL) : équivalence des prédicats établie dans leur cadre commun, sous les conditions
+      documentées par R001 et E6 ; énoncé de l''annexe D référence documentaire (D-C) ; aucune identité inconditionnelle'
   selecteurs: []
   statut_definition: EXPLICIT
   motif_statut: \resultheading{Définition}{def:D-appropriation} ; \mathcal P « désigne le protocole de mise sous
@@ -3082,10 +3789,31 @@ objets:
     nature: requalification
     motif: 'A-G02-03 : objet restreint à def:D-appropriation ; signature, hypothèses et portée explicitées ; \mathcal
       P transféré à I.D.CONTACT_PROTOCOL'
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.II.APPROPRIATION : equivalence_conditionnelle_etablie (D-C, D-C-COMPL)'
+    formulation_anterieure: 'meme_terme_definition_distincte — A-G02-03 : deux énoncés de définition ; signatures
+      et portées documentées séparément ; équivalence non affirmée'
   signature: (g,T,\mathcal P) appropriée depuis z_0 ⇔ ω_0(Φ^T_{g,\mathcal P}(z_0))=\mathcal A_1, ω_0(z_0)=\mathcal
     A_0, \mathcal A_1≠\mathcal A_0
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    - D-C-COMPL
+    collisions:
+    - COL-SYN-09
+    elements:
+    - categorie: type_portee
+      contenu: énoncé de référence documentaire de l'appropriation (def:D-appropriation), notamment pour Lean
+      decisions:
+      - D-C
+    - categorie: lean
+      contenu: IsAppropriated (AnnexD/Appropriation.lean) suit def:D-appropriation (A₀, A₁) ; Lean non modifié
+      decisions:
+      - D-C
 - id: I.III.EPISODES_HISTORIES
   phase: G0.2c
   designation: Épisodes, transitions et histoires (livre III)
@@ -3166,6 +3894,27 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - D-B2
+    - S1
+    collisions:
+    - COL-X-01
+    - COL-X-02
+    elements:
+    - categorie: designation_reference
+      contenu: domaine déclaré de réalisations soumises à comparaison observationnelle
+      decisions:
+      - S1
+      - C2
+    - categorie: correspondance_indeterminee
+      contenu: X044 UNK (indeterminee) avec II.HYB.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: I.III.READING
   phase: G0.2c
   designation: Lecture (résolution d'observation) d'une sonde
@@ -3209,6 +3958,44 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C2
+    - D-B4
+    collisions:
+    - COL-RHO-01
+    - COL-RHO-02
+    elements:
+    - categorie: designation_reference
+      contenu: résolution d'observation
+      decisions:
+      - C1
+      - C2
+    - categorie: notation_historique
+      contenu:
+      - \rho
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathfrak r
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: distinction
+      contenu: '𝔯 (résolution du volume I) et ρ_X, ρ_int (volume II) : deux objets distincts ; aucune structure
+        attribuée par le choix de notation'
+      decisions:
+      - C1
+    - categorie: correspondance_etablie
+      contenu: X022 ANA (etablie) avec II.PRES.READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
 - id: I.III.EXECUTION
   phase: G0.2c
   designation: Exécution d'une sonde
@@ -3243,6 +4030,20 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - S1
+    collisions:
+    - COL-SYN-06
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X010 ID (candidate) avec II.HYB.EXECUTION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: I.III.RESPONSE
   phase: G0.2c
   designation: Réponse observée d'une réalisation sous une sonde et une lecture
@@ -3289,6 +4090,65 @@ objets:
     motif: exclut \mathcal R^{ρ,fin} (lecture ancrée sur le suffixe, I.G.SUFFIX_TRANSPORT)
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C2
+    - C8-C10
+    - C8-C10-COMPL
+    - D-A1
+    - D-A1-COMPL
+    - S1
+    - S4
+    collisions:
+    - COL-RESP-01
+    - COL-RESP-02
+    - COL-RESP-03
+    - COL-RHO-08
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal R_X^\rho(\mathcal H)
+      - \mathcal R_{\mathcal H_0}(u)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+    - categorie: notation_cible
+      contenu:
+      - \mathcal R_X^{\mathfrak r}(\mathcal H)
+      - \mathcal R_{\mathcal H_0}(\mathfrak u)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - u → \mathfrak u (paramètre de sonde)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+      application: G0.7
+    - categorie: type_portee
+      contenu: réponse individuelle \mathcal R_X^𝔯(\mathcal H) distincte de l'application globale (D-A1) ; synonymie
+        avec R_x^{ρ_int} conditionnelle (X026)
+      decisions:
+      - S1
+      - D-A1
+      - D-A1-COMPL
+    - categorie: correspondance_candidate
+      contenu: X026 SPEC (candidate) avec II.EFF.INTERNAL_RESPONSE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
+      - C2
+      - C8-C10
+      - D-A1
+      - D-A1-COMPL
+      - S1
+      - S4
+    - categorie: reserve
+      contenu: R-G0-23 (ouverte, non bloquante)
+      decisions:
+      - D-A1-COMPL
 - id: I.G.HISTORY_MONOID
   phase: G0.2d
   designation: Monoïde libre des histoires sur l'alphabet des épisodes (actifs et délais)
@@ -3330,6 +4190,33 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   remarques: 'Décision D-06 : l''alphabet comprend les épisodes actifs et les délais (l. 46).'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B8
+    - C3
+    - D-B1
+    - D-B2
+    - D-B3
+    collisions:
+    - COL-DCAL-01
+    - COL-E-ALPH-01
+    - COL-EPS-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X013 ID (etablie) avec II.HIST.MONOID
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
+    - categorie: correspondance_etablie
+      contenu: X079 DIST (etablie) avec II.PRES.ADMISSIBLE_PAIRS
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-B3
+    - categorie: rapprochement_non_instruit
+      contenu: '\mathcal D (épisodes d''attente) ↔ délais D (annexe F) et Δ (livre III) : non instruit'
+      decisions:
+      - D-B1
 - id: I.G.REALIZATION_SPACE
   phase: G0.2d
   designation: Ensemble des états complets ou des présentations admises (annexe G)
@@ -3365,6 +4252,33 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - C4
+    - C4-COMPL
+    - S1
+    collisions:
+    - COL-PRES-01
+    - COL-X-01
+    elements:
+    - categorie: designation_reference
+      contenu: domaine déclaré de réalisations soumises à comparaison observationnelle
+      decisions:
+      - S1
+      - C2
+    - categorie: statut_definition
+      contenu: 'AMBIGUOUS à requalifier : niveau de généralité fixé par S1 ; libellé de l''annexe G l. 46 à harmoniser
+        (G0.7) ; statut de la source inchangé avant application'
+      decisions:
+      - S1
+    - categorie: correspondance_indeterminee
+      contenu: X043 UNK (indeterminee) avec II.HYB.STATE_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
 - id: I.G.ADMISSIBLE_CLASS
   phase: G0.2d
   designation: Classe admissible d'histoires (déclarée) et continuations après un préfixe
@@ -3412,6 +4326,30 @@ objets:
     motif: 'E5 : provenance_definition = DERIVED'
   granularite: element
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C3
+    collisions: []
+    elements:
+    - categorie: type_portee
+      contenu: \mathfrak B (volume I) et \mathcal B (volume II) conservés ; correspondance candidate X016 documentée,
+        sans harmonisation
+      decisions:
+      - C3
+    - categorie: correspondance_candidate
+      contenu: X016 ID (candidate) avec II.EXP.REGIME
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
+    - categorie: correspondance_candidate
+      contenu: X017 GEN (candidate) avec II.HIST.ADMISSIBLE_FAMILY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_candidate
+      contenu: X018 GEN (candidate) avec II.HIST.CONTINUATIONS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.G.RESOLUTION
   phase: G0.2d
   designation: 'Résolution : lecture terminale, lecture de chemin, espace d''observation'
@@ -3458,6 +4396,29 @@ objets:
     nature: decomposition
     motif: espace d'observation, lecture terminale et lecture de chemin individualisés
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal Y_\rho
+      - \tau_\rho:\mathfrak X\to\mathcal Y_\rho
+      - \omega_\rho:\operatorname{Exec}\to\mathcal Y_\rho, \omega_\rho^{\mathrm{fin}}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal Y_{\mathfrak r}
+      - \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+      - \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.G.OBS_EQUIVALENCE
   phase: G0.2d
   designation: Équivalence observationnelle relative à (\mathfrak B,ρ) et quotient d'observation
@@ -3493,6 +4454,34 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-A4
+    collisions:
+    - COL-EQ-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - X\sim_{\mathfrak B,\rho}Y
+      - \mathfrak X/{\sim_{\mathfrak B,\rho}}, [X]_{\mathfrak B,\rho}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - X\sim_{\mathfrak B,\mathfrak r}Y
+      - \mathfrak X/{\sim_{\mathfrak B,\mathfrak r}}, [X]_{\mathfrak B,\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X028 SPEC (candidate) avec II.OPAC.NERODE_EQUIVALENCE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A4
 - id: I.H.SLOW_SUMMARY_VARIABLES
   phase: G0.2d
   designation: 'Variables du résumé lent : charge résiduelle, interface rapide, horloge lente, contenu mnésique'
@@ -3578,6 +4567,36 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - S3
+    collisions:
+    - COL-RHO-07
+    elements:
+    - categorie: designation_reference
+      contenu: distance déclarée sur \mathcal Y_𝔯, locale à l'extinction approchée, non canonique
+      decisions:
+      - S3
+    - categorie: notation_historique
+      contenu:
+      - d_\rho
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - d_{\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: statut_definition
+      contenu: 'UNDEFINED à requalifier : nature arbitrée (distance déclarée, non canonique) ; formulation locale
+        à introduire à l''application (A-G02-04)'
+      decisions:
+      - S3
 - id: I.K.CLASS_RESPONSE
   phase: G0.2d
   designation: Réponse relative à une classe (\mathfrak B, ρ) sans réalisation indiquée (cas d'étude)
@@ -3622,6 +4641,44 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-A1
+    - S4
+    collisions:
+    - COL-RHO-08
+    elements:
+    - categorie: designation_reference
+      contenu: application globale de réponse sur 𝔅
+      decisions:
+      - S4
+      - D-A1
+    - categorie: notation_historique
+      contenu:
+      - \mathcal R^{\mathfrak B,\rho}
+      decisions:
+      - S4
+      - C1
+      - D-A1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal R^{\mathfrak B,\mathfrak r}:\mathfrak X\to(\mathcal Y_{\mathfrak r})^{\mathfrak B},\ X\mapsto(\mathcal
+        R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}
+      remarque: application globale de réponse ; codomaine sans symbole ni structure supplémentaire ; définition
+        à introduire dans l'annexe G (G0.7)
+      decisions:
+      - S4
+      - C1
+      - D-A1
+      application: G0.7
+    - categorie: statut_definition
+      contenu: 'AMBIGUOUS à requalifier : lecture L1 arbitrée (S4), écriture fixée (D-A1) ; définition à introduire
+        en G0.7 ; anomalie A-G02-05 levée à l''intégration'
+      decisions:
+      - S4
+      - D-A1
 - id: I.K.AUGMENTED_STATE
   phase: G0.2d
   designation: État augmenté d'une présentation plastique et exécutions plastique / figée
@@ -3664,6 +4721,13 @@ objets:
     nature: granularite
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-X-02
+    elements: []
 - id: C.CERT.KERNEL_STATE_PARAMS
   phase: G0.2e
   designation: État, paramètre caché et données du protocole kept1 (compagnons)
@@ -3767,6 +4831,17 @@ objets:
     nature: enrichissement
     motif: suite de graphes A_r (sélecteur)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-SYN-07
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X072 ID (etablie) avec II.OPAC.SELECTION_MARGIN
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.KERNEL.EXTERNAL_VARIABLES
   phase: G0.2a
   designation: Variables et paramètres du noyau employés par le volume II sans redéfinition
@@ -3891,6 +4966,30 @@ objets:
     nature: granularite
     motif: 'non décomposé : bloc conique (V5.17) ; composants techniques locaux à la preuve'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B4
+    - B8
+    - B9
+    - C6
+    - CLOTURE-G05b
+    - D-B2
+    collisions:
+    - COL-DEPTH-01
+    - COL-EPS-01
+    - COL-M-01
+    - COL-PHIV-01
+    - COL-RHO-06
+    - COL-THETA-01
+    elements:
+    - categorie: type_portee
+      contenu: usage polaire local de ρ_j documenté (B4) ; ε et usages locaux documentés (B8) ; portées locales
+        B9 (ℓ, r_s, R, s_i, θ, S, K = B − B′)
+      decisions:
+      - B4
+      - B8
+      - B9
 - id: I.CORE.INPUT
   phase: G0.2b
   designation: Entrée exogène du noyau
@@ -3930,6 +5029,23 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C8-C10
+    collisions:
+    - COL-U-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X021 DER (etablie) avec II.KERNEL.INPUT_BOUND
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C8-C10
+    - categorie: correspondance_candidate
+      contenu: X020 GEN (candidate) avec II.HIST.ADMISSIBLE_FAMILY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C8-C10
 - id: I.CORE.LYAPUNOV
   phase: G0.2b
   designation: Fonction de Lyapunov pour le flot et sa variation au saut
@@ -3970,6 +5086,15 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    - COL-DELTA-01
+    elements: []
 - id: I.II.TWO_SYSTEM_COUPLING
   phase: G0.2b
   designation: Couplage unidirectionnel d'un système source A vers un système B ; intensité du couplage
@@ -4102,6 +5227,30 @@ objets:
     motif: 'évaluée : élément (une définition, un type, un rôle ; variantes S/T ou indices de la même notion)'
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C8-C10
+    collisions:
+    - COL-OME-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \Omega_{\mathcal P,\rho}
+      decisions:
+      - C1
+      - C8-C10
+    - categorie: notation_cible
+      contenu:
+      - \mathcal Q_{\mathcal P,\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Omega → \mathcal Q (cartes de réponse des annexes H–K ; décorations préservées)
+      decisions:
+      - C1
+      - C8-C10
+      application: G0.7
 - id: I.L.SEPARATION_GEOMETRY
   phase: G0.2d
   designation: Profondeur de séparabilité et pseudo-ultramétrique d'observation
@@ -4144,6 +5293,27 @@ objets:
     nature: decomposition
     motif: profondeur ℓ et pseudo-ultramétrique d individualisées
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \ell_{c,\mathfrak B,\rho}(X,Y)
+      - d_{c,\mathfrak B,\rho}(X,Y)=\exp[-\ell_{c,\mathfrak B,\rho}(X,Y)]
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \ell_{c,\mathfrak B,\mathfrak r}(X,Y)
+      - d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.CORE.FAST_STATE
   phase: G0.2bis
   designation: État rapide H_i
@@ -4267,6 +5437,29 @@ objets:
   - I.CORE.NODAL_VARIABLES
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C11
+    collisions: []
+    elements:
+    - categorie: type_portee
+      contenu: absence d'espace des traces nommé au volume I documentée
+      decisions:
+      - C11
+    - categorie: correspondance_etablie
+      contenu: X049 ID (etablie) avec II.KERNEL.TRACE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C11
+    - categorie: correspondance_etablie
+      contenu: X065 DER (etablie) avec II.KERNEL.ANTISYMMETRIC_TRACE_INCREMENT
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X066 DER (etablie) avec II.KERNEL.HIDDEN_TRACE_DIFFERENCE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.PRESSURE
   phase: G0.2bis
   designation: Pression de Kairos P_i (non physique)
@@ -4602,6 +5795,34 @@ objets:
   - I.CORE.DYNAMICS_PARAMETERS
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-B4
+    - S7
+    collisions:
+    - COL-R-01
+    - COL-SYN-08
+    elements:
+    - categorie: type_portee
+      contenu: 'écriture générale P⁺ = r_P P⁻ ; P⁺ = r_P Θ spécialisation conditionnelle (noyau : équivalence établie,
+        R002 ; R2 : cycle au repos de l''annexe E seulement)'
+      decisions:
+      - S7
+    - categorie: correspondance_etablie
+      contenu: R002 ID (etablie) avec None
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - S7
+    - categorie: lean
+      contenu: rP désigne r_P (coefficient de réinitialisation), non la norme de trace
+      decisions:
+      - D-B2
+    - categorie: reserve
+      contenu: 'R-G0-16 : équivalence des deux écritures du reset non établie hors du noyau'
+      decisions:
+      - S7
 - id: I.CORE.VELOCITY_RESET
   phase: G0.2bis
   designation: Coefficient de relaxation de la vitesse au saut r_V
@@ -4641,6 +5862,13 @@ objets:
   - I.CORE.DYNAMICS_PARAMETERS
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-R-01
+    elements: []
 - id: I.CORE.FRICTION
   phase: G0.2bis
   designation: Friction dépendant de la trace Γ(τ)
@@ -4983,6 +6211,23 @@ objets:
   - I.CORE.FLOW_JUMP_SETS
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C11
+    - D-B2
+    collisions:
+    - COL-C-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X004 GEN (etablie) avec II.HYB.FLOW_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X061 DER (etablie) avec II.KERNEL.ADMISSIBLE_READINGS
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C11
 - id: I.CORE.JUMP_SET
   phase: G0.2bis
   designation: Ensemble de saut du noyau D
@@ -5027,6 +6272,21 @@ objets:
   - I.CORE.FLOW_JUMP_SETS
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-D-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X005 GEN (etablie) avec II.HYB.JUMP_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X086 ID (etablie) avec II.KERNEL.JUMP_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.NODES
   phase: G0.2bis
   designation: Ensemble des nœuds \mathcal V et nombre de nœuds N
@@ -5064,6 +6324,17 @@ objets:
   - I.CORE.GRAPH
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X050 ID (etablie) avec II.KERNEL.NODE_COUNT
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.DIMENSION
   phase: G0.2bis
   designation: Dimension interne d d'un nœud
@@ -5098,6 +6369,16 @@ objets:
   - I.CORE.GRAPH
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-LOC-02
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X055 ID (etablie) avec II.KERNEL.EXTERNAL_VARIABLES
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.ADJACENCY
   phase: G0.2bis
   designation: Matrice d'adjacence A
@@ -5148,6 +6429,25 @@ objets:
   - I.CORE.GRAPH
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-A-01
+    elements:
+    - categorie: type_portee
+      contenu: le livre II ne désigne pas le graphe par A ; A(t) y est une linéarisation locale
+      decisions:
+      - D-B2
+    - categorie: correspondance_etablie
+      contenu: X045 ID (etablie) avec II.KERNEL.ADJACENCY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X069 DER (etablie) avec II.SYM.GRAPH_AUTOMORPHISMS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.GRAPH_SPACE
   phase: G0.2bis
   designation: Ensemble des graphes admissibles \mathfrak G_N
@@ -5184,6 +6484,21 @@ objets:
   - I.CORE.GRAPH
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-SYN-04
+    elements:
+    - categorie: type_portee
+      contenu: notation \mathfrak G_N (définition l. 165–169) seule retenue
+      decisions:
+      - D-C
+    - categorie: correspondance_etablie
+      contenu: X057 GEN (etablie) avec II.PRES.STRUCT_VALUES
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.CORE.RELATIONAL_MATRIX
   phase: G0.2bis
   designation: Matrice relationnelle normalisée \widetilde A
@@ -5272,6 +6587,16 @@ objets:
     motif: 'individualisation depuis I.CORE.REWIRING : définition propre (formule) ; aucun sélecteur (glyphe s polysémique,
       AMBIGU_LEXICAL)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-S-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X064 SPEC (etablie) avec II.WALLS.SCORES_WALLS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.H.RESIDUAL_LOAD
   phase: G0.2bis
   designation: Pression ou charge résiduelle p (résumé lent)
@@ -5347,6 +6672,18 @@ objets:
   - I.H.SLOW_SUMMARY_VARIABLES
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    - S2
+    collisions:
+    - COL-CHI-01
+    elements:
+    - categorie: type_portee
+      contenu: interface rapide déclarée sans équation, éteinte avant la sonde ; dynamique de R2 non imposée
+      decisions:
+      - D-A3
 - id: I.H.SLOW_CLOCK
   phase: G0.2bis
   designation: Horloge ou phase lente intermédiaire θ (résumé lent)
@@ -5384,6 +6721,20 @@ objets:
   - I.H.SLOW_SUMMARY_VARIABLES
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A2
+    - S2
+    collisions:
+    - COL-THETA-01
+    elements:
+    - categorie: distinction
+      contenu: horloge intermédiaire θ (H–K, livre III), distincte de la composante de trace (annexes C–F, livre
+        II) ; le parallélisme des triplets (p, χ, θ) n'induit aucune correspondance terme à terme
+      decisions:
+      - S2
+      - D-A2
 - id: I.H.MEMORY_CONTENT
   phase: G0.2bis
   designation: Contenu mnésique survivant \mathbf s
@@ -5424,6 +6775,21 @@ objets:
   - I.H.SLOW_SUMMARY_VARIABLES
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    - S2
+    collisions:
+    - COL-S-01
+    - COL-S-02
+    elements:
+    - categorie: type_portee
+      contenu: contenu survivant (persistance après extinction), distinct de la lenteur dynamique de R2 ; mécanisme,
+        contenu et représentation distingués ; typographie \mathbf s des annexes H–I préservée
+      decisions:
+      - D-A3
+      - S2
 - id: I.G.OBS_SPACE
   phase: G0.2bis
   designation: Espace d'observation \mathcal Y_ρ
@@ -5459,6 +6825,29 @@ objets:
   - I.G.RESOLUTION
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal Y_\rho
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal Y_{\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X025 ANA (candidate) avec II.PRES.OBS_SPACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.G.TERMINAL_READING
   phase: G0.2bis
   designation: Lecture terminale τ_ρ
@@ -5495,6 +6884,31 @@ objets:
   - I.G.RESOLUTION
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions:
+    - COL-RHO-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \tau_\rho:\mathfrak X\to\mathcal Y_\rho
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X023 ANA (candidate) avec II.PRES.READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
 - id: I.G.PATH_READING
   phase: G0.2bis
   designation: Lecture de chemin ω_ρ
@@ -5531,6 +6945,31 @@ objets:
   - I.G.RESOLUTION
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions:
+    - COL-RHO-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \omega_\rho:\operatorname{Exec}\to\mathcal Y_\rho, \omega_\rho^{\mathrm{fin}}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X024 ANA (candidate) avec II.PRES.READOUT
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C1
 - id: I.III.EPISODES
   phase: G0.2bis
   designation: Épisodes e∈\mathcal E (livre III)
@@ -5569,6 +7008,19 @@ objets:
   - I.III.EPISODES_HISTORIES
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C3
+    - D-B3
+    collisions:
+    - COL-E-ALPH-01
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X015 DER (candidate) avec II.HIST.MONOID
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C3
 - id: I.III.TRANSITIONS
   phase: G0.2bis
   designation: Transitions Φ_e et Φ_{\mathcal H}
@@ -5611,6 +7063,36 @@ objets:
   - I.III.EPISODES_HISTORIES
   granularite: element
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C2
+    - D-B2
+    - S1
+    collisions:
+    - COL-PHI-01
+    - COL-SYN-06
+    elements:
+    - categorie: type_portee
+      contenu: synonymie Φ_{\mathcal H} / End conditionnelle au cas des états d'un même système ; pas d'harmonisation
+        globale
+      decisions:
+      - S1
+    - categorie: correspondance_etablie
+      contenu: X078 DIST (etablie) avec II.OPAC.PARAMETRIZATION
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_candidate
+      contenu: X011 ID (candidate) avec II.HIST.END_STATE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C2
+      - S1
+    - categorie: derogation
+      contenu: 'Φ-1 : Φ_e, Φ_{\mathcal H} conservés malgré la réservation V5.16 de Φ (paramétrisation locale du
+        volume II, l. 875) ; objet central du cadre des histoires'
+      decisions:
+      - D-B2
 - id: I.III.HISTORIES
   phase: G0.2bis
   designation: Histoires \mathcal H=e_1\cdots e_n, histoire vide ε, concaténation
@@ -5736,6 +7218,20 @@ objets:
   - I.II.TWO_SYSTEM_COUPLING
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-C
+    collisions:
+    - COL-A-01
+    - COL-V-01
+    - COL-X-02
+    elements:
+    - categorie: type_portee
+      contenu: x_A coordonnée scalaire de la source (non X_A) ; indice de système X ∈ {A, B}
+      decisions:
+      - D-B2
 - id: II.KERNEL.ADJACENCY
   phase: G0.2bis
   designation: Matrice d'adjacence A du noyau (usage)
@@ -5779,6 +7275,17 @@ objets:
   - II.KERNEL.EXTERNAL_VARIABLES
   granularite: element
   provenance_definition: BY_REFERENCE
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-A-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X045 ID (etablie) avec I.CORE.ADJACENCY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.KERNEL.FAST_STATE
   phase: G0.2bis
   designation: État rapide H du noyau (usage)
@@ -6202,6 +7709,18 @@ objets:
   - II.OPAC.SECTION_PARAM
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C7
+    collisions:
+    - COL-SIG-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X076 DIST (etablie) avec I.H.EXTINCTION_REGIME
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C7
 - id: II.OPAC.PARAM_DOMAIN
   phase: G0.2bis
   designation: Domaine paramétrique Ω
@@ -6239,6 +7758,18 @@ objets:
   - II.OPAC.SECTION_PARAM
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C8-C10
+    collisions:
+    - COL-OME-01
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X077 ANA (candidate) avec I.III.PROBE_FAMILY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C8-C10
 - id: II.OPAC.PARAMETRIZATION
   phase: G0.2bis
   designation: Homéomorphisme de paramétrisation Φ:Ω→Σ
@@ -6275,6 +7806,17 @@ objets:
   - II.OPAC.SECTION_PARAM
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-PHI-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X078 DIST (etablie) avec I.III.TRANSITIONS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.OPAC.HIDDEN_PARAMETER
   phase: G0.2bis
   designation: Paramètre caché ϑ∈Ω
@@ -6311,6 +7853,20 @@ objets:
   - II.OPAC.SECTION_PARAM
   granularite: element
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C9
+    - C9-COMPL
+    collisions:
+    - COL-VTH-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X075 DIST (etablie) avec I.C.INTERNAL_DIAGONAL
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C9
+      - C9-COMPL
 - id: II.OPAC.CHAMBER
   phase: G0.2bis
   designation: 'Chambre Ξ : composante connexe d''une classe de mot'
@@ -6393,6 +7949,19 @@ objets:
   remarques: ε est ici un paramètre de déformation, (γ_1,λ)=ε(γ̄,λ̄) ; distinct du paramètre de terme croisé ε du
     volume I (annexe B)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B5
+    - C9
+    collisions:
+    - COL-Q-02
+    - COL-VTH-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X071 ID (etablie) avec II.TRANS.PROTOCOL_PARAMETER
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: C.CERT.KERNEL_PARAMS
   phase: G0.2bis
   designation: Jeu de paramètres du noyau déclaré par le certificat
@@ -6474,17 +8043,57 @@ objets:
   signature: (g,T,\mathcal P) appropriée depuis z_0 ⇔ ω_0(y_T)=\mathcal A, ω_0(z_0)=\mathcal A_0, \mathcal A≠\mathcal
     A_0
   relations_intra:
-  - type: meme_terme_definition_distincte
+  - type: equivalence_conditionnelle_etablie
     cible: I.D.APPROPRIATION
-    source: 'TABLE_ENONCES : def:t2-appropriation renvoie à « Ann. D.3 » ; différences relevées : état intermédiaire
-      y_T nommé (livre II), attracteur final noté \mathcal A (livre II) vs \mathcal A_1 (annexe D), extension explicite
-      aux régimes hybrides en annexe D ; équivalence non affirmée'
+    source: 'G0.5e (D-C, D-C-COMPL) : équivalence des prédicats établie dans leur cadre commun, sous les conditions
+      documentées par R001 et E6 ; différences d''écriture (y_T nommé ; attracteur final \mathcal A_1 après G0.7
+      ; extension aux régimes hybrides en annexe D) ; énoncé de l''annexe D référence documentaire (D-C) ; aucune
+      identité inconditionnelle'
   anomalie: A-G02-03
   revisions:
   - phase: G0.2bis
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.D.APPROPRIATION : equivalence_conditionnelle_etablie (D-C, D-C-COMPL)'
+    formulation_anterieure: 'meme_terme_definition_distincte — TABLE_ENONCES : def:t2-appropriation renvoie à «
+      Ann. D.3 » ; différences relevées : état intermédiaire y_T nommé (livre II), attracteur final noté \mathcal
+      A (livre II) vs \mathcal A_1 (annexe D), extension explicite aux régimes hybrides en annexe D ; équivalence
+      non affirmée'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    - D-C-COMPL
+    collisions:
+    - COL-SYN-09
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \omega_0(y_T)=\mathcal A,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A\neq\mathcal A_0
+      decisions:
+      - D-C
+    - categorie: notation_cible
+      contenu:
+      - \omega_0(y_T)=\mathcal A_1,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A_1\neq\mathcal A_0
+      remarque: attracteur final \mathcal A → \mathcal A_1 (l. 644, 648, 651) ; énoncé conservé
+      decisions:
+      - D-C
+      application: G0.7
+    - categorie: type_portee
+      contenu: définition du livre II conservée (contenu, hypothèses, identifiants) ; équivalence avec l'annexe
+        D non généralisée au-delà du cadre de R001 et E6
+      decisions:
+      - D-C
+      - D-C-COMPL
+    - categorie: correspondance_etablie
+      contenu: R001 ID (etablie) avec None
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-C
+      - D-C-COMPL
 - id: I.II.INTERFACE_PRIMING
   phase: G0.2bis
   designation: Amorçage d'interface
@@ -6553,6 +8162,25 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    - D-C
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: type_portee
+      contenu: \mathcal A → \mathcal A_1 pour l'attracteur final aux seuls sites du livre II l. 644, 648, 651 ;
+        \mathcal A conservé pour l'attracteur autonome générique (annexe C l. 1722) ; \mathcal A_0, \mathcal A_1
+        inchangés
+      decisions:
+      - D-C
+    - categorie: correspondance_etablie
+      contenu: attracteur final du livre II l. 644–651 (\mathcal A) = \mathcal A_1 du chapitre « Appropriation »
+        (l. 1728–1730), de l'annexe D et de Lean
+      decisions:
+      - D-C
 - id: I.D.CONTACT_PROTOCOL
   phase: G0.2bis
   designation: Protocole de mise sous contact \mathcal P
@@ -6588,6 +8216,18 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: rapprochement_non_instruit
+      contenu: '\mathcal P protocole de contact (livre II, annexes D–F) ↔ \mathcal P sonde (annexes H–K) : relation
+        non instruite, aucune correspondance candidate'
+      decisions:
+      - D-B3
 - id: I.D.INTERACTION_MAP
   phase: G0.2bis
   designation: Application d'interaction Φ^T_{g,\mathcal P}
@@ -6622,6 +8262,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-PHI-01
+    elements: []
 - id: I.D.LIMIT_SET
   phase: G0.2bis
   designation: Ensemble limite sous la dynamique autonome ω_0(z)
@@ -6692,6 +8339,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LOC-01
+    elements: []
 - id: I.A.NORM_INF2
   phase: G0.2bis
   designation: Norme ‖·‖_{∞,2}
@@ -6926,6 +8580,12 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-T-01
+    elements: []
 - id: I.B.CROSS_TERM_PARAMETER
   phase: G0.2bis
   designation: Paramètre du terme croisé ε de la fonctionnelle \mathcal L
@@ -6969,6 +8629,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-EPS-01
+    elements: []
 - id: I.B.UNIFORM_BOUNDS
   phase: G0.2bis
   designation: Bornes uniformes \bar Γ, μ et forçage f_i
@@ -7072,6 +8739,14 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-A-01
+    - COL-LOC-02
+    elements: []
 - id: I.B.JUMP_ENVELOPE
   phase: G0.2bis
   designation: Facteur de saut q, facteur de fenêtre r_J, bornes R et \widehat R, constante C=b/(2a)
@@ -7138,6 +8813,47 @@ objets:
     motif: 'variante notationnelle R_b (livre I) de \widehat R (annexe B) : A-G02-11'
   anomalie: A-G02-11
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-B4
+    - D-C
+    collisions:
+    - COL-C-01
+    - COL-Q-01
+    - COL-SYN-03
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - R, \widehat R=r_J(R+C)
+      - C=b/(2a)
+      - R_b=r_J(R+C)
+      decisions:
+      - D-B2
+      - D-C
+    - categorie: notation_cible
+      contenu:
+      - R, \widehat R=r_J(R+R_\infty)
+      - R_\infty=b/(2a)
+      - \widehat R=r_J(R+R_\infty)
+      regles:
+      - C = b/(2a) → R_\infty
+      - R_b → \widehat R (enveloppe ; livre I)
+      decisions:
+      - D-B2
+      - D-C
+      application: G0.7
+    - categorie: distinction
+      contenu: \widehat R = r_J(R + R_∞) enveloppe autorisée dans les fenêtres ; R_∞ = b/(2a) niveau asymptotique
+        de la borne de \mathcal L, sans statut de limite effective de la dynamique
+      decisions:
+      - D-B2
+      - D-C
+    - categorie: correspondance_etablie
+      contenu: 'synonymie R_b (livre I) ≡ \widehat R (annexe B) : définitions identiques terme à terme'
+      decisions:
+      - D-C
 - id: I.B.CONDITION_S
   phase: G0.2bis
   designation: Condition suffisante (S) de contrôle pendant le flot
@@ -7174,6 +8890,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LAB-01
+    elements: []
 - id: I.B.CONDITION_ZR
   phase: G0.2bis
   designation: Condition (Z_R^♯) sur les fenêtres de saut
@@ -7264,6 +8987,13 @@ objets:
     motif: occurrence du livre I (chapitre Réduction homogène)
   remarques: rappelée au livre I (l. 1441), définie en annexe C (l. 38)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-DELTA-01
+    elements: []
 - id: I.C.REDUCED_VARIABLES
   phase: G0.2bis
   designation: Variables réduites (h,v,θ,p) sur Δ
@@ -7327,6 +9057,15 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LOC-01
+    - COL-LOC-02
+    - COL-V-01
+    elements: []
 - id: I.C.INTERNAL_DIAGONAL
   phase: G0.2bis
   designation: Diagonale des composantes internes \mathcal D (d=2)
@@ -7362,6 +9101,43 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C9
+    - C9-COMPL
+    - D-B1
+    collisions:
+    - COL-DCAL-01
+    - COL-VTH-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal D=\{h=(x,x),v=(y,y),\theta=(\vartheta,\vartheta)\}
+      decisions:
+      - C9
+      - C9-COMPL
+    - categorie: notation_cible
+      contenu:
+      - \mathcal D=\{h=(x,x),v=(y,y),\theta=(\theta_D,\theta_D)\}
+      regles:
+      - \vartheta → \theta_D (composante diagonale, groupe A)
+      decisions:
+      - C9
+      - C9-COMPL
+      application: G0.7
+    - categorie: correspondance_etablie
+      contenu: X075 DIST (etablie) avec II.OPAC.HIDDEN_PARAMETER
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C9
+      - C9-COMPL
+    - categorie: lean
+      contenu: θ_D (manuscrit) ↔ ϑ (Reduction.lean, ιD) ; identifiants Lean conservés ; correspondance fichier par
+        fichier, pas de correspondance globale θ_D ↔ ϑ
+      decisions:
+      - C9
+      - C9-COMPL
 - id: I.C.STRUCTURAL_EQUILIBRIUM
   phase: G0.2bis
   designation: Équilibre structurel (h*,v*,θ*) et amplitude commune x_q
@@ -7419,6 +9195,12 @@ objets:
     nature: enrichissement
     motif: sélecteurs x*, ϑ* (annexe C, d=1 et d=2)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-S-01
+    elements: []
 - id: I.C.AMPLITUDE_FACTOR
   phase: G0.2bis
   designation: Facteurs Λ(h), Λ_q(x), Λ_q(x;k) et rapport k=α/β
@@ -7456,6 +9238,23 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-B4
+    collisions:
+    - COL-K-01
+    - COL-Q-01
+    elements:
+    - categorie: derogation
+      contenu: k = α/β conservé malgré la réservation de k (profondeur) ; portée locale des annexes C–D
+      decisions:
+      - D-B2
+    - categorie: lean
+      contenu: LambdaQ lam k (AnnexC/FrozenTrace.lean), appelé avec α/β
+      decisions:
+      - D-B2
 - id: I.C.IGNITION_TRACE_THRESHOLD
   phase: G0.2bis
   designation: Seuil de trace τ_ign qui déstabilise le repos
@@ -7536,6 +9335,22 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-M-01
+    - COL-R-01
+    elements:
+    - categorie: derogation
+      contenu: r = ‖τ‖ dans m(r) conservé malgré la réservation de r (rang local) ; central aux annexes C–D
+      decisions:
+      - D-B2
+    - categorie: lean
+      contenu: 'r = ‖τ‖ : paramètre de AnnexC/ScalarSystem.lean'
+      decisions:
+      - D-B2
 - id: I.C.REFERENCE_PARAMETERS
   phase: G0.2bis
   designation: Jeu de paramètres de référence
@@ -7650,6 +9465,23 @@ objets:
     nature: correction_selecteur
     motif: 'a_1, a_2 du livre II (l. 430–446) sont des coefficients de Taylor : rattachés à I.D.BRANCH_EXPANSION_COEFFS'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B4
+    collisions:
+    - COL-LOC-02
+    - COL-S-01
+    - COL-SYN-10
+    elements:
+    - categorie: type_portee
+      contenu: jeu de Routh–Hurwitz (a_0, a_1, a_2) conservé intégralement
+      decisions:
+      - D-B4
+    - categorie: lean
+      contenu: 'jeu de Routh–Hurwitz de l''annexe D : AnnexD/ForcedBranch.lean (a₂, a₁, a₀), charCoeffs, routhHurwitz_gap_eq'
+      decisions:
+      - D-B4
 - id: I.C.DIAGONAL_STABILITY_BLOCKS
   phase: G0.2bis
   designation: Blocs transverses J_⊥, J_± et coefficients κ_±, b_±, b_⊥
@@ -7733,6 +9565,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-DELTA-01
+    elements: []
 - id: I.C.LYAPUNOV_LAMBDA0
   phase: G0.2bis
   designation: Fonction de Lyapunov \mathcal V(h,v) du cas λ=0
@@ -7771,6 +9610,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements: []
 - id: I.D.SOURCE_PROJECTION
   phase: G0.2bis
   designation: Projection du système source w=tanh(x_A)
@@ -7870,6 +9716,26 @@ objets:
     motif: 'variante notationnelle θ_∞ (livre II) : A-G02-13'
   anomalie: A-G02-13
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A2
+    - D-B2
+    collisions:
+    - COL-R-01
+    - COL-SYN-02
+    - COL-THETA-01
+    elements:
+    - categorie: type_portee
+      contenu: θ_0 (condition initiale) et θ_∞^± (points fixes de la carte de trace R2) distincts ; égalités conditionnelles
+        (θ^*(x,g) en x = 0 ; √2 θ_∞ = τ_ign ; θ̄ = θ_ign) distinguées de la synonymie ; homonymie θ_0 / θ_0(g) non
+        étendue au livre II
+      decisions:
+      - D-A2
+    - categorie: correspondance_etablie
+      contenu: synonymie θ_∞ ≡ θ_0(g) dans le cadre vérifié (B exactement au repos, valeur gw/β)
+      decisions:
+      - D-A2
 - id: I.D.EQUILIBRIUM_RESIDUAL
   phase: G0.2bis
   designation: Résidu de la branche F(x,g), F_g(x) et quotient G(x,g)
@@ -7915,6 +9781,12 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-G-01
+    elements: []
 - id: I.D.RESISTANT_BRANCH
   phase: G0.2bis
   designation: Branche résistante x_res(g)
@@ -8022,6 +9894,42 @@ objets:
     nature: enrichissement
     motif: coefficients du livre II ; écart de valeur numérique relevé (A-G02-14)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    - D-B4
+    - D-B4-COMPL
+    collisions:
+    - COL-A-01
+    - COL-M-01
+    - COL-SYN-10
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - a_1, a_2, a_{xx}, a_{xg}, a_{gg}, c_1, c_2
+      - F_g(x)=x[a_1(g-g_c)+a_2x+a_3x^2+\cdots], a_1<0, a_2<0
+      decisions:
+      - D-B4
+      - D-B4-COMPL
+    - categorie: notation_cible
+      contenu:
+      - a_g, a_x, a_{xx}, a_{xg}, a_{gg}, c_1, c_2
+      - F_g(x)=x[a_{g}(g-g_c)+a_{x}x+a_3x^2+\cdots], a_{g}<0, a_{x}<0
+      regles:
+      - a_1, a_2 → a_g, a_x (développement de G(x,g), annexe D l. 661–758)
+      - a_1 → a_g (même développement, livre II l. 434–452)
+      - a_2 → a_x (même développement, livre II l. 434–452)
+      decisions:
+      - D-B4
+      - D-B4-COMPL
+      application: G0.7
+    - categorie: distinction
+      contenu: coefficients du développement (a_g, a_x, a_{xx}, a_{xg}, a_{gg}) distincts du jeu de Routh–Hurwitz
+        (a_0, a_1, a_2) ; a_g coefficient de δ (= m_1B), a_x coefficient de x (= m_1A)
+      decisions:
+      - D-B4
+      - D-B4-COMPL
 - id: I.D.HOPF_THRESHOLD
   phase: G0.2bis
   designation: Seuil de Hopf g_H et pulsation ω_H de la branche résistante (R0)
@@ -8137,6 +10045,12 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-T-01
+    elements: []
 - id: I.D.LINEAR_PREDICTOR
   phase: G0.2bis
   designation: 'Prédicteur linéaire de T^* : charge θ^{(0)}_{g,T}, matrice A_{g,T}(t), selle x_u, T^*_lin'
@@ -8195,6 +10109,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-A-01
+    elements: []
 - id: I.D.EFFECTIVE_WRITE_RATE
   phase: G0.2bis
   designation: Taux d'écriture effectif α_eff=α±g et seuil de compétition g_comp
@@ -8244,6 +10165,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-K-01
+    elements: []
 - id: I.R1.CLOSURE_RATE
   phase: G0.2bis
   designation: Coefficient de fermeture de la perméabilité η (R1)
@@ -8278,6 +10206,12 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-LOC-02
+    elements: []
 - id: I.R1.EFFECTIVE_COUPLING
   phase: G0.2bis
   designation: Couplage effectif g_eff(t;g)=gq(t), plafond g_eff^∞
@@ -8392,14 +10326,41 @@ objets:
   notation_canonique: ''
   granularite: element
   relations_intra:
-  - type: homonyme_a_instruire
+  - type: correspondance_fonctionnelle_candidate
     cible: I.H.FAST_INTERFACE
-    source: même glyphe χ « variable d'interface » aux annexes H–K ; identité non instruite
+    source: 'même glyphe χ « variable d''interface » aux annexes H–K ; identité non instruite ; G0.5e : requalifiée
+      (S2, D-A3), identité non établie'
   revisions:
   - phase: G0.2bis
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.H.FAST_INTERFACE : correspondance_fonctionnelle_candidate (S2, D-A3)'
+    formulation_anterieure: homonyme_a_instruire — même glyphe χ « variable d'interface » aux annexes H–K ; identité
+      non instruite
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    - S2
+    collisions:
+    - COL-CHI-01
+    elements:
+    - categorie: type_portee
+      contenu: χ composante scalaire, \boldsymbol\chi vecteur (‖\boldsymbol\chi‖ = √2 χ)
+      decisions:
+      - D-A3
+    - categorie: correspondance_candidate
+      contenu: 'χ R2 ↔ χ H–K (I.H.FAST_INTERFACE) : correspondance fonctionnelle candidate ; identité non établie'
+      decisions:
+      - S2
+      - D-A3
+    - categorie: reserve
+      contenu: 'R-G0-19 : raccord formel entre R2 et le cadre observationnel général'
+      decisions:
+      - S2
 - id: I.R2.RELAXATION_RATE
   phase: G0.2bis
   designation: Taux de relaxation λ_χ de l'interface
@@ -8658,6 +10619,20 @@ objets:
     nature: correction_selecteur
     motif: θ_∞ sans exposant (livre II l. 295) relève de I.D.REST_LOAD
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-C
+    - S7
+    collisions:
+    - COL-DELTA-01
+    - COL-E-01
+    elements:
+    - categorie: type_portee
+      contenu: même convention d'écriture du reset que le noyau, retenue seulement sur le cycle au repos (p⁻ = Θ)
+      decisions:
+      - S7
 - id: I.R2.RETURN_MAP
   phase: G0.2bis
   designation: Application de retour \mathcal R_g de la charge d'interface
@@ -8693,6 +10668,20 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A1
+    - D-A1-COMPL
+    collisions:
+    - COL-RESP-02
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X080 DIST (etablie) avec II.OPAC.JOINT_REACHABLE_SET
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A1
+      - D-A1-COMPL
 - id: I.R2.EVENT_THRESHOLD
   phase: G0.2bis
   designation: Seuil d'activité événementielle soutenue g_K
@@ -8896,6 +10885,18 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-D-01
+    elements:
+    - categorie: rapprochement_non_instruit
+      contenu: 'délai D (annexe F), \mathcal D (générateurs d''attente, annexes G–H) et Δ (livre III) : écritures
+        non unifiées, identité sémantique non établie'
+      decisions:
+      - D-B1
 - id: I.F.PHASE_PREDICTOR
   phase: G0.2bis
   designation: 'Prédicteur de phase : pulsation ω de la spirale libre, extrapolation x_lib, temps de recharge t_c,
@@ -9006,9 +11007,10 @@ objets:
   notation_canonique: ''
   granularite: element
   relations_intra:
-  - type: homonyme_a_instruire
+  - type: correspondance_candidate
     cible: I.H.MEMORY_CONTENT
-    source: s / \mathbf s « contenu mnésique » aux annexes H–K ; identité non instruite
+    source: 's / \mathbf s « contenu mnésique » aux annexes H–K ; identité non instruite ; G0.5e : requalifiée (S2,
+      D-A3), identité non établie'
   revisions:
   - phase: G0.2bis
     nature: ajout
@@ -9016,9 +11018,51 @@ objets:
   - phase: G0.2bis
     nature: enrichissement
     motif: occurrences du livre II ; variante \mathbf s / \boldsymbol s
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.H.MEMORY_CONTENT : correspondance_candidate (S2, D-A3)'
+    formulation_anterieure: homonyme_a_instruire — s / \mathbf s « contenu mnésique » aux annexes H–K ; identité
+      non instruite
   remarques: la mémoire vectorielle est notée \mathbf s au livre II (l. 1582) et \boldsymbol s en annexe F (l. 998)
   anomalie: A-G02-13
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    - S2
+    collisions:
+    - COL-S-01
+    - COL-U-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \boldsymbol s\in\mathbb R^2, \langle\boldsymbol s,\widehat{\boldsymbol\chi}\rangle
+      decisions:
+      - D-A3
+    - categorie: notation_cible
+      contenu:
+      - \mathbf s\in\mathbb R^2, \langle\mathbf s,\widehat{\boldsymbol\chi}\rangle
+      regles:
+      - \boldsymbol s → \mathbf s (mémoire vectorielle de R2, annexe F)
+      decisions:
+      - D-A3
+      application: G0.7
+    - categorie: type_portee
+      contenu: mémoire lente (séparation d'échelles ε_s ≪ λ_χ) ; harmonisation \mathbf s locale, non érigée en convention
+        générale d'identification des mémoires vectorielles
+      decisions:
+      - D-A3
+      - S2
+    - categorie: correspondance_etablie
+      contenu: 'synonymie établie \mathbf s (livre II) ≡ \boldsymbol s (annexe F) : même mémoire vectorielle, même
+        règle d''écriture au Kairos'
+      decisions:
+      - D-A3
+    - categorie: correspondance_candidate
+      contenu: 'mémoire R2 ↔ contenu H–K (I.H.MEMORY_CONTENT) : correspondance candidate'
+      decisions:
+      - S2
 - id: I.III.RESPONSE_EQUIVALENCE
   phase: G0.2bis
   designation: Équivalence en réponse X∼_{𝔅,ρ}Y (livre III)
@@ -9058,6 +11102,34 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-A4
+    collisions:
+    - COL-EQ-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - X\sim_{\mathfrak B,\rho}Y\iff\forall\mathcal H\in\mathfrak B,\ \mathcal R_X^\rho(\mathcal H)=\mathcal R_Y^\rho(\mathcal
+        H)
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - X\sim_{\mathfrak B,\mathfrak r}Y\iff\forall\mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal
+        H)=\mathcal R_Y^{\mathfrak r}(\mathcal H)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X029 SPEC (candidate) avec II.OPAC.NERODE_EQUIVALENCE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A4
 - id: I.III.SEPARATING_HISTORY
   phase: G0.2bis
   designation: Histoire séparatrice
@@ -9089,6 +11161,30 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal H\in\mathfrak B,\ \mathcal R_X^\rho(\mathcal H)\neq\mathcal R_Y^\rho(\mathcal H)
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal H)\neq\mathcal R_Y^{\mathfrak r}(\mathcal
+        H)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X030 DER (candidate) avec II.OPAC.SEPARATING_FAMILY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.III.FUNCTIONAL_HISTORY_EQUIVALENCE
   phase: G0.2bis
   designation: Équivalence fonctionnelle entre histoires \mathcal H_1≡\mathcal H_2
@@ -9120,6 +11216,17 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B4
+    collisions:
+    - COL-EQ-02
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X032 ANA (candidate) avec II.HIST.EFFECTIVE_HISTORICITY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.III.SURVIVING_CONTENT
   phase: G0.2bis
   designation: Contenu survivant d'une histoire
@@ -9255,14 +11362,49 @@ objets:
   notation_canonique: ''
   granularite: element
   relations_intra:
-  - type: homonyme_a_instruire
+  - type: correspondance_candidate
     cible: I.F.INTERFACE_MEMORY
-    source: même loi ε_s(χ−s) (annexe F l. 830) ; identité non instruite
+    source: 'même loi ε_s(χ−s) (annexe F l. 830) ; identité non instruite ; G0.5e : requalifiée (S2, D-A3), identité
+      non établie'
+  - type: correspondance_candidate
+    cible: I.H.MEMORY_CONTENT
+    source: 'G0.5e : décision S2'
   revisions:
   - phase: G0.2bis
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.F.INTERFACE_MEMORY : correspondance_candidate (S2, D-A3)'
+    formulation_anterieure: homonyme_a_instruire — même loi ε_s(χ−s) (annexe F l. 830) ; identité non instruite
+  - phase: G0.5e
+    nature: requalification
+    motif: 'relation vers I.H.MEMORY_CONTENT : correspondance_candidate (S2)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    - S2
+    collisions:
+    - COL-CHI-01
+    - COL-S-01
+    - COL-S-02
+    elements:
+    - categorie: type_portee
+      contenu: \vec s et \vec\chi conservés au livre III ; \vec s_1, \vec s_2 séparés de s_i (réservé au volume
+        II) par la flèche
+      decisions:
+      - D-A3
+    - categorie: correspondance_candidate
+      contenu: 'mémoire du livre III ↔ contenu H–K (I.H.MEMORY_CONTENT) et mémoire R2 (I.F.INTERFACE_MEMORY) : correspondance
+        candidate ; aucune identité déduite de lois communes'
+      decisions:
+      - S2
+    - categorie: rapprochement_non_instruit
+      contenu: '\vec\chi (livre III) : aucune correspondance consignée avec χ de R2 ou des annexes H–K'
+      decisions:
+      - D-A3
 - id: I.III.RESIDUAL_CONTRIBUTION
   phase: G0.2bis
   designation: Contribution résiduelle \vec r(e), \vec r(e;\vec s) et poids de récence w_k
@@ -9307,6 +11449,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-R-01
+    elements: []
 - id: I.III.COMPOSITION_EFFECT
   phase: G0.2bis
   designation: Effet de composition ; épisode conditionnel
@@ -9340,6 +11489,14 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B2
+    collisions:
+    - COL-C-01
+    - COL-LOC-02
+    elements: []
 - id: I.III.RELAXATION_PROTOCOL
   phase: G0.2bis
   designation: Protocole de relaxation \mathcal L, \mathcal L_Δ
@@ -9377,6 +11534,15 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    - COL-DELTA-01
+    elements: []
 - id: I.III.ACCESSIBILITY
   phase: G0.2bis
   designation: Ensemble des réponses accessibles Acc_{𝔅,ρ}(X)
@@ -9413,6 +11579,30 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \operatorname{Acc}_{\mathfrak B,\rho}(X)=\{\mathcal R_X^\rho(\mathcal H);\mathcal H\in\mathfrak B\}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \operatorname{Acc}_{\mathfrak B,\mathfrak r}(X)=\{\mathcal R_X^{\mathfrak r}(\mathcal H);\mathcal H\in\mathfrak
+        B\}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_etablie
+      contenu: X035 DIST (etablie) avec II.EFF.MAX_REPERTOIRE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.III.PROBE_FAMILY
   phase: G0.2bis
   designation: Famille paramétrée de sondes u∈Ω⊂R^m, \mathcal H_u, \mathfrak B_Ω
@@ -9459,6 +11649,40 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    collisions:
+    - COL-OME-01
+    - COL-U-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - u\in\Omega\subset\mathbb R^m
+      - \mathcal H_u
+      - \mathfrak B_\Omega
+      decisions:
+      - C8-C10
+      - C8-C10-COMPL
+    - categorie: notation_cible
+      contenu:
+      - \mathfrak u\in\mathfrak U\subset\mathbb R^m
+      - \mathcal H_{\mathfrak u}
+      - \mathfrak B_{\mathfrak U}
+      regles:
+      - u → \mathfrak u (paramètre de sonde)
+      - \Omega → \mathfrak U (domaine des paramètres de sonde)
+      decisions:
+      - C8-C10
+      - C8-C10-COMPL
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X077 ANA (candidate) avec II.OPAC.PARAM_DOMAIN
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C8-C10
 - id: I.III.RESPONSE_REGION
   phase: G0.2bis
   designation: Région de réponse S_A(X) et frontière de réponse ∂_Ω S_A(X)
@@ -9499,6 +11723,41 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    - D-B2
+    collisions:
+    - COL-A-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - S_A(X)=\{u\in\Omega;\mathcal R_X^\rho(\mathcal H_u)=A\}
+      - \partial_\Omega S_A(X)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+    - categorie: notation_cible
+      contenu:
+      - S_A(X)=\{\mathfrak u\in\mathfrak U;\mathcal R_X^{\mathfrak r}(\mathcal H_{\mathfrak u})=A\}
+      - \partial_{\mathfrak U} S_A(X)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - u → \mathfrak u (paramètre de sonde)
+      - \Omega → \mathfrak U (domaine des paramètres de sonde)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X081 ANA (candidate) avec II.OPAC.WORD_PARTITION
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.III.NEIGHBOURHOOD_GRAPH
   phase: G0.2bis
   designation: Graphe des voisinages \mathcal G_{Ω,ρ}(X)
@@ -9533,6 +11792,34 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal G_{\Omega,\rho}(X)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+    - categorie: notation_cible
+      contenu:
+      - \mathcal G_{\mathfrak U,\mathfrak r}(X)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Omega → \mathfrak U (domaine des paramètres de sonde)
+      decisions:
+      - C1
+      - C8-C10
+      - C8-C10-COMPL
+      application: G0.7
 - id: I.III.FOLD_SEAM
   phase: G0.2bis
   designation: Pli et couture d'une frontière de réponse
@@ -9638,6 +11925,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements: []
 - id: I.H.EXTINCTION_REGIME
   phase: G0.2bis
   designation: Régime d'extinction exacte Σ_ext et état réduit X_r(\mathbf s)
@@ -9680,6 +11974,33 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C7
+    - C7-COMPL
+    collisions:
+    - COL-SIG-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \Sigma_{\mathrm{ext}}=\{p=\chi=\theta=0\}
+      decisions:
+      - C7
+      - C7-COMPL
+    - categorie: notation_cible
+      contenu:
+      - (aucun symbole) régime d'extinction exacte ; p = χ = θ = 0
+      remarque: Σ_ext supprimé (6 occurrences) ; Z_ext (annexe I) conservé sans identification
+      decisions:
+      - C7
+      - C7-COMPL
+      application: G0.7
+    - categorie: correspondance_etablie
+      contenu: X076 DIST (etablie) avec II.OPAC.SECTION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C7
 - id: I.H.REDUCTION_HYPOTHESES
   phase: G0.2bis
   designation: Hypothèses de réduction O1, (E1)–(E3), A-H1
@@ -9717,6 +12038,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LAB-01
+    elements: []
 - id: I.H.CONTENT_SPACE
   phase: G0.2bis
   designation: Espace des contenus \mathcal S
@@ -9751,6 +12079,40 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A3
+    collisions:
+    - COL-SSTRUCT-01
+    elements:
+    - categorie: designation_reference
+      contenu: espace des contenus survivants
+      decisions:
+      - D-A3
+    - categorie: notation_historique
+      contenu:
+      - \mathcal S
+      decisions:
+      - D-A3
+    - categorie: notation_cible
+      contenu:
+      - \mathcal C
+      regles:
+      - \mathcal S → \mathcal C (espace des contenus survivants, annexe H)
+      decisions:
+      - D-A3
+      application: G0.7
+    - categorie: type_portee
+      contenu: 'rôles préservés : domaine de la carte de réponse \mathcal Q, ensemble ambiant de l''ensemble d''appropriation
+        ; ni espace ambiant, ni structure vectorielle, ni topologie nouvelle'
+      decisions:
+      - D-A3
+    - categorie: difficulte_documentee
+      contenu: 'hypothèse topologique mobilisée à l''annexe H l. 594 (frontière, complémentaire) : contrôle prévu
+        en G0.7 ; rapprochement de R-G0-19 seulement si sa portée le justifie ; aucune réserve nouvelle'
+      decisions:
+      - D-A3
 - id: I.H.PROBE
   phase: G0.2bis
   designation: Sonde \mathcal P (annexes H–K)
@@ -9786,6 +12148,17 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    elements:
+    - categorie: rapprochement_non_instruit
+      contenu: '\mathcal P sonde (annexes H–K) ↔ \mathcal P protocole de contact : relation non instruite'
+      decisions:
+      - D-B3
 - id: I.H.APPROPRIATION_SET
   phase: G0.2bis
   designation: Ensemble d'appropriation A_{\mathcal P,ρ}⊆\mathcal S et frontière ∂A_{\mathcal P,ρ}
@@ -9830,6 +12203,29 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - D-B2
+    collisions:
+    - COL-A-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - A_{\mathcal P,\rho}
+      - \partial A_{\mathcal P,\rho}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - A_{\mathcal P,\mathfrak r}
+      - \partial A_{\mathcal P,\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.H.PREFIX
   phase: G0.2bis
   designation: Préfixe complet \mathcal A=\mathcal A_act·\mathcal D·\mathcal G
@@ -9867,6 +12263,15 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-B3
+    collisions:
+    - COL-CAL-01
+    - COL-DCAL-01
+    elements: []
 - id: I.H.WRITING_MAP
   phase: G0.2bis
   designation: Carte totale d'écriture S_{\mathcal A} et écriture nette δ_{\mathcal A}
@@ -9950,6 +12355,12 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-S-01
+    elements: []
 - id: I.I.ALIGNED_SLOW_STATE
   phase: G0.2bis
   designation: État lent aligné z=(p,χ,θ,s)∈Z
@@ -9997,6 +12408,14 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    - S2
+    collisions:
+    - COL-LOC-01
+    elements: []
 - id: I.I.ALIGNED_SUBSPACE
   phase: G0.2bis
   designation: Sous-espace aligné \mathcal M_al et direction \mathbf u_1
@@ -10036,6 +12455,19 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B3
+    - D-B4
+    collisions:
+    - COL-CAL-01
+    - COL-Q-01
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X082 ANA (candidate) avec II.SYM.GRAPH_AUTOMORPHISMS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.I.INJECTION
   phase: G0.2bis
   designation: Injection canonique ι(z;ssc) et variable additionnelle ssc
@@ -10104,6 +12536,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LAB-01
+    elements: []
 - id: I.I.SLOW_RESPONSE_MAP
   phase: G0.2bis
   designation: Carte de réponse sur l'état lent aligné \widehat Ω_{\mathcal P,ρ}
@@ -10145,6 +12584,30 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C8-C10
+    collisions:
+    - COL-OME-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \widehat\Omega_{\mathcal P,\rho}:Z\to\mathcal Y_\rho
+      decisions:
+      - C1
+      - C8-C10
+    - categorie: notation_cible
+      contenu:
+      - \widehat{\mathcal Q}_{\mathcal P,\mathfrak r}:Z\to\mathcal Y_{\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Omega → \mathcal Q (cartes de réponse des annexes H–K ; décorations préservées)
+      decisions:
+      - C1
+      - C8-C10
+      application: G0.7
 - id: I.I.SLOW_APPROPRIATION_SET
   phase: G0.2bis
   designation: Ensemble d'appropriation A_{\mathcal P,ρ}⊆Z et frontière Σ_{\mathcal P,ρ}=∂_Z A
@@ -10194,6 +12657,34 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C7
+    - D-B2
+    collisions:
+    - COL-A-01
+    - COL-SIG-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - A_{\mathcal P,\rho}\subseteq Z
+      - \Sigma_{\mathcal P,\rho}=\partial_Z A_{\mathcal P,\rho}
+      decisions:
+      - C1
+      - C7
+    - categorie: notation_cible
+      contenu:
+      - A_{\mathcal P,\mathfrak r}\subseteq Z
+      - \mathcal F_{\mathcal P,\mathfrak r}=\partial_Z A_{\mathcal P,\mathfrak r}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Sigma → \mathcal F (famille des frontières du volume I ; indices et exposants préservés)
+      decisions:
+      - C1
+      - C7
+      application: G0.7
 - id: I.I.DEPOSIT_MAP
   phase: G0.2bis
   designation: Carte de dépôt H:I→Z d'une famille historique
@@ -10308,6 +12799,32 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-B4
+    collisions:
+    - COL-D-01
+    - COL-Q-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - D:=D_{\mathrm r}
+      decisions:
+      - D-B1
+    - categorie: notation_cible
+      contenu:
+      - D_{\mathrm r}\subseteq D_{\mathrm m}\subseteq D_{\mathrm c}\subseteq Q
+      remarque: abréviation D := D_r supprimée ; D_r écrit aux 12 sites (l. 65–253) ; partition D_r = K_κ ⊔ ⨆ C
+        préservée
+      decisions:
+      - D-B1
+      application: G0.7
+    - categorie: distinction
+      contenu: domaine de paramètres D_r ⊆ Q, non assimilé à l'ensemble de saut du système hybride
+      decisions:
+      - D-B1
 - id: I.J.SIGNATURE
   phase: G0.2bis
   designation: Signature combinatoire d'exécution κ(q)∈\mathcal K
@@ -10347,6 +12864,22 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A5
+    collisions:
+    - COL-SYN-05
+    elements:
+    - categorie: type_portee
+      contenu: '\mathcal K : ensemble des signatures (portée locale, annexe J), sans rapport de type avec les opérateurs
+        de saut'
+      decisions:
+      - D-A5
+    - categorie: correspondance_candidate
+      contenu: X038 ANA (candidate) avec II.HIST.STRUCTURAL_WORD
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.J.HYBRID_CELLS
   phase: G0.2bis
   designation: Cellules hybrides C_k et lieu de recomposition K_κ
@@ -10387,6 +12920,33 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    - D-B2
+    collisions:
+    - COL-C-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - C_k=\operatorname{int}_D\{\kappa=k\}
+      - K_\kappa=D\setminus\bigcup_kC_k
+      decisions:
+      - D-B1
+    - categorie: notation_cible
+      contenu:
+      - C_k=\operatorname{int}_{D_{\mathrm r}}\{\kappa=k\}
+      - K_\kappa=D_{\mathrm r}\setminus\bigcup_kC_k
+      regles:
+      - D → D_{\mathrm r} (domaine de paramètres de l'annexe J)
+      decisions:
+      - D-B1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X039 ANA (candidate) avec II.OPAC.CHAMBER
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.J.CELL_RESPONSE
   phase: G0.2bis
   designation: Carte de réponse \widehat Ω_ρ sur D, frontière Σ=Σ_K⊔⨆Σ_C, factorisation L_C∘E_C, observable g_C
@@ -10445,6 +13005,51 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C7
+    - C8-C10
+    - D-B1
+    - D-B2
+    - D-C
+    collisions:
+    - COL-E-01
+    - COL-OME-01
+    - COL-SIG-01
+    - COL-X-02
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \widehat\Omega_\rho:D\to\mathcal Y_\rho
+      - A, \Sigma=\partial_DA
+      - \Sigma_C, \Sigma_K
+      decisions:
+      - C1
+      - C8-C10
+      - C7
+      - D-B1
+    - categorie: notation_cible
+      contenu:
+      - \widehat{\mathcal Q}_{\mathfrak r}:D_{\mathrm r}\to\mathcal Y_{\mathfrak r}
+      - A, \mathcal F=\partial_{D_{\mathrm r}}A
+      - \mathcal F_C, \mathcal F_K
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Omega → \mathcal Q (cartes de réponse des annexes H–K ; décorations préservées)
+      - \Sigma → \mathcal F (famille des frontières du volume I ; indices et exposants préservés)
+      - D → D_{\mathrm r} (domaine de paramètres de l'annexe J)
+      decisions:
+      - C1
+      - C8-C10
+      - C7
+      - D-B1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X040 ANA (candidate) avec II.WALLS.SCORES_WALLS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.J.TRANSITION_TYPES
   phase: G0.2bis
   designation: Types de transition C, K, mixte le long d'un chemin γ
@@ -10540,6 +13145,21 @@ objets:
     nature: correction_selecteur
     motif: γ de l'annexe J désigne un chemin (I.J.TRANSITION_TYPES)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A5
+    - D-B1
+    collisions:
+    - COL-D-01
+    - COL-G-01
+    elements:
+    - categorie: type_portee
+      contenu: 'K_e : composante γ du saut \widetilde J_e, aucune relation déduite avec K ; D ⊆ X × Γ (domaine réalisable)
+        conservé'
+      decisions:
+      - D-A5
+      - D-B1
 - id: I.K.PRESENTATIONS
   phase: G0.2bis
   designation: Présentations plastique (Ψ,\mathcal G_pl) et à loi figée (Ψ⊕γ,\mathcal G_fig) ; lois F_γ, J_{γ,e}
@@ -10587,6 +13207,51 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C4
+    - C4-COMPL
+    - D-B3
+    - S4
+    collisions:
+    - COL-CAL-01
+    - COL-PRES-01
+    elements:
+    - categorie: designation_reference
+      contenu: présentation état–loi (sens général de « présentation » conservé)
+      decisions:
+      - C4
+      - C4-COMPL
+    - categorie: notation_historique
+      contenu:
+      - \mathcal R^\rho_{\mathrm{pl}}, \mathcal R^\rho_{\mathrm{fig}}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal R^{\mathfrak r}_{\mathrm{pl}}, \mathcal R^{\mathfrak r}_{\mathrm{fig}}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: type_portee
+      contenu: trois usages de « présentation » documentés ; non assimilées aux présentations du volume II (X042
+        DIST)
+      decisions:
+      - C4
+      - C4-COMPL
+    - categorie: correspondance_etablie
+      contenu: X042 DIST (etablie) avec II.PRES.PRESENTATION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C4
+    - categorie: reserve
+      contenu: 'R-G0-17 : (P4) et lemme d''identité des exécutions (annexe K)'
+      decisions:
+      - S4
 - id: I.K.EQUIVALENCE_HYPOTHESES
   phase: G0.2bis
   designation: Hypothèses (P1)–(P6) de l'équivalence de présentation
@@ -10619,6 +13284,13 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LAB-01
+    elements: []
 - id: I.K.FIVE_CLOCK_STATE
   phase: G0.2bis
   designation: Extension plastique z_5=(p,χ,θ,s,γ), Z_5, projection π_4
@@ -10706,6 +13378,37 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C7
+    - C8-C10
+    collisions:
+    - COL-OME-01
+    - COL-SIG-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \widehat\Omega^{(5)}_{\mathcal P,\rho}, \widehat\Omega^{(4)}_{\mathcal P,\rho}
+      - A^{(5)}, \Sigma^{(5)}, \Sigma^{\gamma}
+      decisions:
+      - C1
+      - C8-C10
+      - C7
+    - categorie: notation_cible
+      contenu:
+      - \widehat{\mathcal Q}^{(5)}_{\mathcal P,\mathfrak r}, \widehat{\mathcal Q}^{(4)}_{\mathcal P,\mathfrak r}
+      - A^{(5)}, \mathcal F^{(5)}, \mathcal F^{\gamma}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      - \Omega → \mathcal Q (cartes de réponse des annexes H–K ; décorations préservées)
+      - \Sigma → \mathcal F (famille des frontières du volume I ; indices et exposants préservés)
+      decisions:
+      - C1
+      - C8-C10
+      - C7
+      application: G0.7
 - id: I.K.SPECIES_INDIVIDUAL_DECISION
   phase: G0.2bis
   designation: 'Décision D-08 : frontière espèce/individu déclarative'
@@ -10803,6 +13506,30 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions:
+    - COL-LOC-02
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \operatorname{Sep}_{\mathfrak B,\mathfrak r}(X,Y)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_candidate
+      contenu: X031 ANA (candidate) avec II.OPAC.SEPARATING_FAMILY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: I.L.COMPLEXITY
   phase: G0.2bis
   designation: Complexité des histoires c:𝔅→R_+
@@ -10844,6 +13571,17 @@ objets:
     motif: 'site de définition premier : annexe G l. 564 (domaine \mathfrak M), repris en annexe L (domaine \mathfrak
       B)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - S6
+    collisions:
+    - COL-LOC-02
+    elements:
+    - categorie: reserve
+      contenu: 'R-G0-18 : correspondance éventuelle entre la complexité c et la profondeur événementielle'
+      decisions:
+      - S6
 - id: I.L.BUDGET_FILTRATION
   phase: G0.2bis
   designation: Budgets stricts \mathfrak B^c_{<b} et indiscernabilité ≡_b
@@ -10880,6 +13618,21 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C6
+    - D-B4
+    - S6
+    collisions:
+    - COL-EQ-02
+    elements:
+    - categorie: correspondance_candidate
+      contenu: X036 ANA (candidate) avec II.OPAC.WORD_PARTITION
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C6
+      - S6
 - id: I.L.SEPARABILITY_TREE
   phase: G0.2bis
   designation: Arbre (dendrogramme) de séparabilité
@@ -10945,6 +13698,22 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B7
+    - CLOTURE-G05b
+    collisions:
+    - COL-H-01
+    elements:
+    - categorie: type_portee
+      contenu: étiquettes (H1)–(H5) conservées ; avertissement de la l. 1792 suffisant
+      decisions:
+      - B7
+    - categorie: correspondance_etablie
+      contenu: X073 DIST (etablie) avec II.HYB.WELL_POSEDNESS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: C.TRANS.EPISODE_DYNAMICS
   phase: G0.2bis
   designation: Dynamique d'épisode (1)–(2), préconditionneur M_λ et normalisation \tilde A_r=D_r^{-1}(A_r+I)
@@ -10988,6 +13757,13 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-D-01
+    elements: []
 - id: C.TRANS.REGULARITY_NEIGHBOURHOOD
   phase: G0.2bis
   designation: Voisinage de régularité \mathcal N de q_0
@@ -11053,6 +13829,23 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B8
+    - D-B1
+    collisions:
+    - COL-DELTA-01
+    elements:
+    - categorie: type_portee
+      contenu: 'Δτ_h : incrément écrit par une boucle ; schéma cohérent avec Δτ_j sans identification ni relation
+        algébrique'
+      decisions:
+      - B8
+    - categorie: correspondance_etablie
+      contenu: X065 DER (etablie) avec I.CORE.TRACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.KERNEL.HIDDEN_TRACE_DIFFERENCE
   phase: G0.2bis
   designation: Écart de trace Δτ_j(t) entre deux exécutions de même chemin structurel
@@ -11085,6 +13878,22 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B8
+    - D-B1
+    collisions:
+    - COL-DELTA-01
+    elements:
+    - categorie: type_portee
+      contenu: 'Δτ_j : différence entre deux exécutions en un nœud ; schéma cohérent avec Δτ_h sans identification'
+      decisions:
+      - B8
+    - categorie: correspondance_etablie
+      contenu: X066 DER (etablie) avec I.CORE.TRACE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.SYM.GRAPH_AUTOMORPHISMS
   phase: G0.2bis
   designation: Groupe d'automorphismes du graphe Aut(A), Aut_k, permutation σ et action Π_σ
@@ -11224,6 +14033,48 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B5
+    - B5-NOT
+    - B9
+    - CLOTURE-G05b
+    - D-C
+    collisions:
+    - COL-M-01
+    - COL-Q-02
+    - COL-SYN-07
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - q (nœud du bloc du premier franchissement, l. 1262–1286)
+      decisions:
+      - B5
+      - B5-NOT
+    - categorie: notation_cible
+      contenu:
+      - j_0
+      remarque: nœud fixé du bloc du premier franchissement (17 occurrences, l. 1262–1286) ; j reste la variable
+        de parcours ; q, q_0 conservés pour le paramètre de protocole ; rattachement de la forme générique \operatorname{mar}_q^{(r)}
+        (l. 1265) au périmètre des 17 occurrences à vérifier en G0.7
+      decisions:
+      - B5
+      - B5-NOT
+      application: G0.7
+    - categorie: type_portee
+      contenu: i_r^* = i_r documentée (B9.11) ; i_k^* conforme à la convention de la l. 1298 ; « paire miroir A
+        » étiquette de témoin (B9.6)
+      decisions:
+      - B9
+    - categorie: correspondance_etablie
+      contenu: X063 DER (etablie) avec I.CORE.REWIRING
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X072 ID (etablie) avec C.CERT.IMPACT_SEQUENCE
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.OPAC.JOINT_REACHABLE_SET
   phase: G0.2bis
   designation: Angles θ_r(u) de τ_0 et ensemble conjoint atteignable \mathcal R_0^{(1,2)}(\mathcal U_4)
@@ -11267,6 +14118,21 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A1
+    - D-A1-COMPL
+    collisions:
+    - COL-RESP-02
+    - COL-THETA-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X080 DIST (etablie) avec I.R2.RETURN_MAP
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A1
+      - D-A1-COMPL
 - id: II.TRANS.PROTOCOL_PARAMETER
   phase: G0.2bis
   designation: Paramètre de protocole q, point de base q_0=(ϑ,ε)=(0,0), déformation γ_1=εγ̄, λ=ελ̄
@@ -11307,6 +14173,33 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B5
+    - B5-NOT
+    - B8
+    - D-B2
+    collisions:
+    - COL-EPS-01
+    - COL-Q-02
+    elements:
+    - categorie: type_portee
+      contenu: 'ε : paramètre de déformation (compagnons préservés, B5)'
+      decisions:
+      - B8
+    - categorie: correspondance_etablie
+      contenu: X067 DER (etablie) avec I.CORE.FRICTION_COEFFS
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X068 DER (etablie) avec I.CORE.ANISOTROPY
+      source: table (crosswalk_relations.yaml)
+      decisions: []
+    - categorie: correspondance_etablie
+      contenu: X071 ID (etablie) avec C.CERT.SECTION_PARAMETER
+      source: table (crosswalk_relations.yaml)
+      decisions: []
 - id: II.TRANS.EIGHT_KAIROS_NEIGHBOURHOOD
   phase: G0.2bis
   designation: Voisinage de transmission à huit impacts (énoncé conditionnel)
@@ -11402,6 +14295,12 @@ objets:
     nature: ajout
     motif: objet nouveau, examen des énoncés formels du volume II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions: []
+    collisions:
+    - COL-G-01
+    elements: []
 - id: II.EFF.SUPPORT
   phase: G0.2bis
   designation: Support d'un régime \Supp, \Supp^{G_1}_{\mathcal B}(I)
@@ -11440,6 +14339,24 @@ objets:
   familles:
   - II.EFF.SUPPORT_REACH
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B2
+    - S5
+    collisions:
+    - COL-SUPP-01
+    elements:
+    - categorie: statut_definition
+      contenu: 'AMBIGUOUS à requalifier : \Supp^{G_1}_{\mathcal B}(I) ; l. 300 lue comme \Supp^{G_1}_{\M}(C) ; forme
+        abrégée de portée locale fixée (B2)'
+      decisions:
+      - S5
+      - B2
+    - categorie: reserve
+      contenu: 'R-G0-20 : vérification de compatibilité de l''invariance d''admissibilité'
+      decisions:
+      - S5
 - id: II.EFF.REACH
   phase: G0.2bis
   designation: Ensembles atteints \Reach^{G_1}_{\mathcal B}(I) et \Reach^{\mathrm{flow}}_{\mathcal B}(I)
@@ -11478,6 +14395,24 @@ objets:
   familles:
   - II.EFF.SUPPORT_REACH
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B2
+    - S5
+    collisions:
+    - COL-SUPP-01
+    elements:
+    - categorie: statut_definition
+      contenu: 'AMBIGUOUS à requalifier : définition existentielle, quantification sur \mathcal B_x, x ∈ I ; écriture
+        et placement arbitrés (B2) ; sous réserve de R-G0-20'
+      decisions:
+      - S5
+      - B2
+    - categorie: type_portee
+      contenu: trois objets et leurs notations indexées documentés ; forme abrégée de portée locale fixée
+      decisions:
+      - B2
 - id: I.L.SEPARABILITY_DEPTH
   phase: G0.2bis
   designation: Profondeur de séparabilité ℓ_{c,𝔅,ρ}(X,Y)
@@ -11520,6 +14455,41 @@ objets:
     (l. 70) ; formules équivalentes par définition de Sep ; annexe L l. 11 : « déjà introduite dans l''Appendice
     G »'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - C6
+    - C8-C10-COMPL
+    - S6
+    collisions:
+    - COL-DEPTH-01
+    elements:
+    - categorie: designation_reference
+      contenu: profondeur de séparabilité
+      decisions:
+      - S6
+      - C6
+    - categorie: notation_historique
+      contenu:
+      - \ell_{c,\mathfrak B,\rho}(X,Y)=\inf\{c(\mathcal H):\mathcal H\in\operatorname{Sep}_{\mathfrak B,\rho}(X,Y)\}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \ell_{c,\mathfrak B,\mathfrak r}(X,Y)=\inf\{c(\mathcal H):\mathcal H\in\operatorname{Sep}_{\mathfrak B,\mathfrak
+        r}(X,Y)\}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: correspondance_indeterminee
+      contenu: X037 UNK (indeterminee) avec II.DEPTH.DEPTH_RANK
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C6
+      - S6
 - id: I.L.SEPARABILITY_PSEUDOMETRIC
   phase: G0.2bis
   designation: Pseudo-ultramétrique de séparabilité d_{c,𝔅,ρ}
@@ -11561,6 +14531,33 @@ objets:
   familles:
   - I.L.SEPARATION_GEOMETRY
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    - S3
+    collisions:
+    - COL-PHIV-01
+    - COL-RHO-07
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - d_{c,\mathfrak B,\rho}(X,Y)=\exp[-\ell_{c,\mathfrak B,\rho}(X,Y)]
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
+    - categorie: distinction
+      contenu: distincte de la distance locale d_𝔯 (I.I.OBSERVATION_DISTANCE) ; aucune relation créée
+      decisions:
+      - S3
+      - C1
 - id: I.C.SCALAR_DIAGONAL_REDUCTION
   phase: G0.2bis
   designation: Réduction scalaire sur la diagonale interne (x, vitesse, composante de trace)
@@ -11649,6 +14646,57 @@ objets:
     nature: ajout
     motif: 'objet nouveau : réduction utilisée au livre II (lecture intégrale des annexes C–F)'
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C9
+    - C9-COMPL
+    - D-A2
+    - D-C
+    - S2
+    collisions:
+    - COL-LOC-01
+    - COL-SYN-01
+    - COL-THETA-01
+    - COL-V-01
+    - COL-VTH-01
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - h=(x,x), v=(y,y), \theta=(\vartheta,\vartheta) ; \dot\vartheta=\alpha\tanh x+gw-\beta\vartheta
+      decisions:
+      - C9
+      - C9-COMPL
+    - categorie: notation_cible
+      contenu:
+      - h=(x,x), v=(y,y), \theta=(\theta_D,\theta_D) ; \dot{\theta_D}=\alpha\tanh x+gw-\beta\theta_D
+      regles:
+      - \vartheta → \theta_D (composante diagonale, groupe A)
+      decisions:
+      - C9
+      - C9-COMPL
+      application: G0.7
+    - categorie: type_portee
+      contenu: 'conventions de la trace : annexe C, θ vecteur réduit et θ_D composante ; annexes D–F et livre II,
+        τ ou τ_B vecteur et θ composante ; systèmes autonome, forcé continu et événementiel R2 distingués ; triplet
+        (x_d, v_d, θ_d) à l''état de découplage (d = découplage)'
+      decisions:
+      - D-A2
+    - categorie: correspondance_etablie
+      contenu: construction diagonale identique (annexe C ; annexes D–F, livre II)
+      decisions:
+      - D-A2
+    - categorie: correspondance_candidate
+      contenu: 'θ (D–F, livre II) ↔ θ_D (C) : rôle vérifié ; identité exacte conditionnelle à la trivialité de la
+        réduction homogène pour B ; équations identiques pour le seul système forcé continu'
+      decisions:
+      - D-A2
+    - categorie: lean
+      contenu: ϑ en Lean pour la réduction diagonale (Reduction.lean), le système scalaire (ScalarSystem.lean),
+        les points d'axe (PlanarSystem.lean) et le système forcé de l'annexe D (écrit θ au manuscrit)
+      decisions:
+      - C9-COMPL
+      - D-A2
 - id: I.D.FORCED_EQUILIBRIUM
   phase: G0.2bis
   designation: Équilibre forcé (x*,0,θ*) et quantités locales r*, Γ_*, s_*, c_*, κ_*, b_*
@@ -11864,6 +14912,27 @@ objets:
     nature: ajout
     motif: objet nouveau, contrôle de complétude des parties lues en G0.2 (sites de définition non couverts)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal R^\rho_{\Phi_{\mathcal H_0}(X)}(\mathcal H)=\mathcal R_X^{\rho,\mathrm{fin}}(\mathcal H_0\cdot\mathcal
+        H;\cdot)
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathcal R^{\mathfrak r}_{\Phi_{\mathcal H_0}(X)}(\mathcal H)=\mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal
+        H_0\cdot\mathcal H;\cdot)
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.G.RESOLUTION_REFINEMENT
   phase: G0.2bis
   designation: Raffinement des résolutions ρ_1⪯ρ_2 (condition (O3))
@@ -11905,6 +14974,27 @@ objets:
     motif: ordre produit et projections π_{21} (l. 661, 712)
   remarques: les occurrences ρ_1, ρ_2 sont des lectures (I.III.READING) ; la relation ⪯ n'est pas inventoriée lexicalement
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \rho_1\preceq\rho_2
+      - (\mathfrak B_1,\rho_1)\preceq(\mathfrak B_2,\rho_2) ; \pi_{21}
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - \mathfrak r_1\preceq\mathfrak r_2
+      - (\mathfrak B_1,\mathfrak r_1)\preceq(\mathfrak B_2,\mathfrak r_2) ; \pi_{21}
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.G.QUOTIENT_SYSTEM
   phase: G0.2bis
   designation: Quotient d'observation, quotient de Nerode et système inverse des quotients
@@ -11941,6 +15031,18 @@ objets:
     nature: ajout
     motif: objet nouveau, contrôle de complétude des parties lues en G0.2 (sites de définition non couverts)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-A4
+    collisions:
+    - COL-EQ-01
+    elements:
+    - categorie: type_portee
+      contenu: '« quotient de Nerode » : classe complète des continuations admissibles ; congruence sous condition
+        sur la lecture (terminale ou compatible au suffixe) ; à budget fini, « quotient d''observation »'
+      decisions:
+      - D-A4
 - id: I.G.SUFFICIENT_SUMMARY
   phase: G0.2bis
   designation: Résumé suffisant Z_{𝔅,ρ} à un niveau d'observation
@@ -11978,6 +15080,27 @@ objets:
     nature: ajout
     motif: objet nouveau, contrôle de complétude des parties lues en G0.2 (sites de définition non couverts)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C1
+    collisions: []
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - Z_{\mathfrak B,\rho}:\mathfrak X\to\mathcal Z
+      - Z(X)=Z(Y)\Rightarrow X\sim_{\mathfrak B,\rho}Y
+      decisions:
+      - C1
+    - categorie: notation_cible
+      contenu:
+      - Z_{\mathfrak B,\mathfrak r}:\mathfrak X\to\mathcal Z
+      - Z(X)=Z(Y)\Rightarrow X\sim_{\mathfrak B,\mathfrak r}Y
+      regles:
+      - \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+      decisions:
+      - C1
+      application: G0.7
 - id: I.G.OBSERVATIONAL_RELATIVITY
   phase: G0.2bis
   designation: Principe de relativité observationnelle
@@ -12056,6 +15179,52 @@ objets:
     nature: enrichissement
     motif: relation au livre III (l. 333–341) documentée
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    - D-A1
+    - D-A1-COMPL
+    collisions:
+    - COL-RESP-02
+    - COL-RESP-03
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - \mathcal R_{\mathcal H}(u)=(T^\ast_{\mathcal H}(u),g_{\mathrm{app},\mathcal H}(u),\mathcal A_{\infty,\mathcal
+        H}(u))
+      decisions:
+      - C8-C10
+      - C8-C10-COMPL
+    - categorie: notation_cible
+      contenu:
+      - \mathcal R_{\mathcal H}(\mathfrak u)=(T^\ast_{\mathcal H}(\mathfrak u),g_{\mathrm{app},\mathcal H}(\mathfrak
+        u),\mathcal A_{\infty,\mathcal H}(\mathfrak u))
+      regles:
+      - u → \mathfrak u (paramètre de sonde)
+      decisions:
+      - C8-C10
+      - C8-C10-COMPL
+      application: G0.7
+    - categorie: type_portee
+      contenu: triplet (T^*, g_app, \mathcal A_∞) conservé comme écriture particulière historique ; non présumé
+        résolution admissible ; lectures d'exécution et quantités sur familles d'expériences distinguées ; raccord
+        au livre III l. 333–344 sans identité (𝔲 sans identité de rôle)
+      decisions:
+      - D-A1
+      - D-A1-COMPL
+    - categorie: correspondance_candidate
+      contenu: X027 ANA (candidate) avec II.EFF.INTERNAL_RESPONSE
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - D-A1
+      - D-A1-COMPL
+    - categorie: reserve
+      contenu: 'R-G0-23 (ouverte, non bloquante) : typage du triplet, lectures d''exécution contre quantités sur
+        familles d''expériences ; volet sémantique de COL-RESP-03 documenté, non résolu'
+      decisions:
+      - D-A1-COMPL
 - id: I.CORE.STATEMENT_TAXONOMY
   phase: G0.2bis
   designation: Taxonomie des statuts d'énoncé
@@ -12124,6 +15293,30 @@ objets:
     nature: ajout
     motif: objet nouveau, relecture intégrale des livres I et II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-SYN-04
+    elements:
+    - categorie: notation_historique
+      contenu:
+      - P_i(0)\in[0,\Theta]\ \forall i, A(0)\in\mathcal G_N
+      decisions:
+      - D-C
+    - categorie: notation_cible
+      contenu:
+      - P_i(0)\in[0,\Theta]\ \forall i, A(0)\in\mathfrak G_N
+      regles:
+      - \mathcal G_N → \mathfrak G_N (livre I l. 764)
+      decisions:
+      - D-C
+      application: G0.7
+    - categorie: correspondance_etablie
+      contenu: \mathcal G_N (l. 764) désigne l'ensemble \mathfrak G_N défini l. 165–169
+      decisions:
+      - D-C
 - id: I.CORE.STRUCTURAL_HISTORICITY
   phase: G0.2bis
   designation: Historicité structurelle (non-commutativité des opérateurs de Kairos)
@@ -12159,6 +15352,32 @@ objets:
     nature: ajout
     motif: objet nouveau, relecture intégrale des livres I et II (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C5
+    collisions:
+    - COL-HIST-01
+    elements:
+    - categorie: designation_reference
+      contenu: non-commutativité des Kairos
+      decisions:
+      - C5
+    - categorie: type_portee
+      contenu: 'identifiant LaTeX prop:t1-historicite-structurelle conservé ; sites : livre I l. 1380, table des
+        énoncés l. 27'
+      decisions:
+      - C5
+    - categorie: correspondance_etablie
+      contenu: X033 DIST (etablie) avec II.HIST.ORDINAL_HISTORICITY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C5
+    - categorie: correspondance_etablie
+      contenu: X034 DIST (etablie) avec II.HIST.CHRONOLOGICAL_HISTORICITY
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C5
 - id: I.II.INTERACTION_OUTCOMES
   phase: G0.2bis
   designation: Inertie, résistance et appropriation (trois réponses à une influence)
@@ -12384,6 +15603,13 @@ objets:
     nature: ajout
     motif: objet nouveau, relecture intégrale de l'annexe G (G0.2bis)
   provenance_definition: LOCAL
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-C
+    collisions:
+    - COL-LAB-01
+    elements: []
 - id: I.G.COMPLEXITY_BUDGETS
   phase: G0.2bis
   designation: 'Graduations et budgets d''histoires : |\mathcal H|_ep, durées, dose, complexité vectorielle \mathbf
@@ -12507,6 +15733,18 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - C8-C10
+    collisions:
+    - COL-U-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X021 DER (etablie) avec I.CORE.INPUT
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C8-C10
 - id: II.OPAC.REALIZABLE_WORDS
   phase: G0.2bis
   designation: Mots réalisables de profondeur k \mathcal W_k
@@ -12590,6 +15828,25 @@ objets:
     nature: provenance
     motif: 'E5 : provenance_definition = DERIVED'
   provenance_definition: DERIVED
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - B6
+    - C11
+    collisions:
+    - COL-T-01
+    elements:
+    - categorie: type_portee
+      contenu: T = (ℝ^d)^N conservé ; décomposition C ≃ Y_adm × T non généralisée à la classe IWS ; aucune propriété
+        géométrique postulée
+      decisions:
+      - B6
+      - C11
+    - categorie: correspondance_etablie
+      contenu: X061 DER (etablie) avec I.CORE.FLOW_SET
+      source: table (crosswalk_relations.yaml)
+      decisions:
+      - C11
 - id: II.KERNEL.TRACE_METRIC
   phase: G0.3
   designation: Matrice Q(τ) du noyau (reprise par renvoi)
@@ -12757,3 +16014,14 @@ objets:
     source: 'l''ensemble de saut abstrait D du socle (l. 78–477) et l''ensemble D du noyau (l. 626–690) ont des
       rôles distincts : le second est l''instance du premier pour le noyau ; D_{(φ,μ)} (l. 1709) est une différentielle,
       sans rapport'
+  consolidation_G05:
+    phase: G0.5e
+    decisions:
+    - D-B1
+    collisions:
+    - COL-D-01
+    elements:
+    - categorie: correspondance_etablie
+      contenu: X086 ID (etablie) avec I.CORE.JUMP_SET
+      source: table (crosswalk_relations.yaml)
+      decisions: []

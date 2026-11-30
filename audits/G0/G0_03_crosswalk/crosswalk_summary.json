@@ -6,14 +6,14 @@
   "ID": 23,
   "ANA": 17,
   "SPEC": 5,
-  "DIST": 10,
-  "UNK": 3,
+  "DIST": 11,
+  "UNK": 2,
   "PROJ": 3
  },
  "par_statut": {
-  "etablie": 50,
+  "etablie": 51,
   "candidate": 33,
-  "indeterminee": 3
+  "indeterminee": 2
  },
  "intravolume": [
   "R001",
@@ -24,18 +24,17 @@
    "correspondant_etabli": 24,
    "famille_bilan_par_composants": 6,
    "sans_correspondant_identifie": 139,
-   "indetermine": 3,
-   "sans_correspondant_identifie_avec_analogie_ou_distinction": 22,
+   "indetermine": 2,
+   "sans_correspondant_identifie_avec_analogie_ou_distinction": 23,
    "correspondant_candidat": 10,
    "analogie_ou_distinction_seulement": 1
   },
   "II": {
    "correspondant_etabli": 36,
    "correspondant_candidat": 12,
-   "sans_correspondant_identifie_avec_analogie_ou_distinction": 17,
+   "sans_correspondant_identifie_avec_analogie_ou_distinction": 18,
    "sans_correspondant_identifie": 25,
-   "analogie_ou_distinction_seulement": 1,
-   "indetermine": 1
+   "analogie_ou_distinction_seulement": 1
   },
   "C": {
    "famille_bilan_par_composants": 1,

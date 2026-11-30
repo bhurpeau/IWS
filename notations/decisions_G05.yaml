@@ -1270,3 +1270,62 @@ decisions:
     - "Commit et push autorisés sur harmonisation/g0 (dossier G0.5d, journal, catalogue, résumé dérivé, RESERVES.md, STATUS.md) ; pas de fusion dans main."
     - "Ouverture de G0.5e (consolidation) après clôture effective et push : report des décisions dans le registre, la table (décisions explicites seulement) et le catalogue ; aucune nouvelle phase d'arbitrage ; arrêt avant commit et avant G0.6."
   intervention_manuscrits: "aucune"
+- id: D-B4-COMPL
+  date: '2026-11-30'
+  phase: G0.5e
+  dossier: audits/G0/G0_05e_consolidation.md#8
+  option: "extension de Sa-1 au livre II (INC-01)"
+  types: [NOT, EDI]
+  collisions: [COL-SYN-10]
+  objets: [I.D.BRANCH_EXPANSION_COEFFS]
+  anomalies: [A-G02-09]
+  reserves: []
+  enonce:
+    - "Le renommage a_1 → a_g et a_2 → a_x de D-B4 est étendu aux cinq occurrences du même développement au livre II (l. 434–452 : F_g(x) = x[a_1(g − g_c) + a_2x + a_3x² + ⋯], a_1 < 0, a_2 < 0, a_2 ≠ 0) ; périmètre consolidé : douze occurrences (sept dans l'annexe D, cinq au livre II)."
+    - "D-B4 n'est pas réécrite ; cette entrée la complète (incohérence INC-01 relevée en G0.5e)."
+    - "Association exacte préservée : a_1, coefficient de (g − g_c) ou δ, devient a_g ; a_2, coefficient de x, devient a_x ; a_3 du livre II non concerné."
+    - "Jeu de Routh–Hurwitz (a_0, a_1, a_2) et identifiants Lean conservés ; application et contrôle des deux textes dans un même lot de G0.7."
+  consequences:
+    catalogue: {collisions: [COL-SYN-10], effet: "périmètre porté à douze occurrences ; N2 historique"}
+    registre: "notation cible de la forme du livre II de I.D.BRANCH_EXPANSION_COEFFS"
+    lean: "aucun impact"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5e (G0.7 : annexe D l. 661–758 et livre II l. 434–452, même lot)"
+- id: D-C-COMPL
+  date: '2026-11-30'
+  phase: G0.5e
+  dossier: audits/G0/G0_05e_consolidation.md#8
+  option: "actualisation de la relation interne de l'appropriation (INC-02)"
+  types: [SEM, EDI]
+  collisions: [COL-SYN-09]
+  objets: [I.D.APPROPRIATION, I.II.APPROPRIATION]
+  anomalies: [A-G02-03]
+  reserves: []
+  enonce:
+    - "Correction documentaire : la mention « équivalence non affirmée » de la relation interne entre def:D-appropriation et def:t2-appropriation (G0.2bis) est obsolète depuis R001 (ID établie, conditions de E6) et D-C."
+    - "Nouvelle formulation : équivalence des prédicats établie dans leur cadre commun, sous les conditions documentées par R001 et E6 ; énoncé de l'annexe D référence documentaire (D-C) ; aucune identité inconditionnelle."
+    - "Ancienne formulation conservée dans la révision G0.5e de l'objet ; type de relation qualifié ; aucune modification de la table des relations intervolumes."
+  consequences:
+    catalogue: {collisions: [COL-SYN-09], effet: "complément documentaire ; N1 historique"}
+    registre: "relations_intra de I.D.APPROPRIATION et I.II.APPROPRIATION actualisées"
+    lean: "aucun impact"
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: CLOTURE-G05e
+  date: '2026-11-30'
+  phase: G0.5e
+  dossier: audits/G0/G0_05e_consolidation.md#10
+  option: "consolidation validée ; INC-01 et INC-02 résolues ; contrôles de clôture"
+  types: [NOT, SEM, EDI]
+  collisions: []
+  objets: []
+  anomalies: [A-G02-03, A-G02-09]
+  reserves: [R-G0-23]
+  enonce:
+    - "Architecture de consolidation validée : champs historiques du registre conservés ; bloc séparé consolidation_G05 ; états historique, cible arbitré et appliqué distingués."
+    - "Maintien temporaire des statuts AMBIGUOUS et UNDEFINED jusqu'à l'application des interventions correspondantes ; requalifications décidées tracées."
+    - "Corrections de décompte du journal et du dossier de clôture G0.5d validées."
+    - "INC-01 résolue par D-B4-COMPL (12 occurrences, même lot G0.7) ; INC-02 résolue par D-C-COMPL (relation interne actualisée)."
+    - "Table intervolumes : seule X037 modifiée (S6, C6) ; références figées, réserves scientifiques et diagnostics historiques préservés ; R-G0-23 ouverte et non bloquante."
+    - "Commit et push autorisés sur harmonisation/g0 ; pas de fusion dans main ; ouverture de G0.6 (référentiel canonique et macros) après clôture effective, sans application aux manuscrits."
+  intervention_manuscrits: "aucune"

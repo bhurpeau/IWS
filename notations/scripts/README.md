@@ -15,7 +15,8 @@ Outils en lecture seule, à lancer depuis la racine du dépôt. Python 3 standar
 | `classify_unresolved.py` | Classement des clés structurantes non rattachées (table manuelle + règles) | G0.2bis |
 | `registry_diff.py` | Différentiel avec le registre de référence (95 objets) | G0.2bis |
 | `build_crosswalk.py` | Génère `notations/crosswalk.csv` depuis `notations/crosswalk_relations.yaml` et le registre ; contrôles de cohérence et bilan par objet | G0.3 |
-| `tests/` | Tests unitaires (extraction ; registre ; table de correspondance) | G0.1, G0.2bis, G0.3 |
+| `consolidate_G05e.py` | Consolidation des décisions G0.5 (`notations/consolidation_G05e.yaml`) : bloc `consolidation_G05` du registre, requalification de X037 (S6), corrections et états du catalogue ; contrôle de traçabilité (`--check`) | G0.5e |
+| `tests/` | Tests unitaires (extraction ; registre ; table de correspondance ; consolidation) | G0.1, G0.2bis, G0.3, G0.5e |
 
 ```bash
 python3 -I notations/scripts/extract_symbols.py --out audits/G0/G0_01_inventory
@@ -39,3 +40,12 @@ python3 -I notations/scripts/classify_unresolved.py
 Ordre : `link_registry.py` produit les rattachements utilisés par `classify_unresolved.py`, puis `coverage_matrix.py` les combine avec le journal de lecture (`audits/G0/G0_02bis/reading_log.csv`).
 
 Méthode, règles de classification et limites : `audits/G0/G0_01_inventory/extraction_report.md`.
+
+G0.5e (une seule application, depuis l'état de clôture de G0.5d ; le script refuse un registre déjà consolidé) :
+
+```bash
+.venv-g0/bin/python -I notations/scripts/consolidate_G05e.py --apply
+.venv-g0/bin/python -I notations/scripts/build_crosswalk.py
+.venv-g0/bin/python notations/scripts/build_collisions.py
+.venv-g0/bin/python -I notations/scripts/consolidate_G05e.py --check
+```

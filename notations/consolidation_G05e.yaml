@@ -1,0 +1,1379 @@
+# G0.5e — Source de la consolidation des décisions G0.5 (journal notations/decisions_G05.yaml).
+# Appliquée au registre par notations/scripts/consolidate_G05e.py ; aucune décision nouvelle.
+meta:
+  phase: G0.5e
+  date: '2026-11-30'
+  journal: notations/decisions_G05.yaml
+  regle: chaque élément cite au moins une décision du journal ; les champs historiques du registre (designation,
+    notations, statut_definition) ne sont pas modifiés ; la notation canonique reste vide jusqu'à G0.6
+  categories:
+  - designation_reference
+  - notation_historique
+  - notation_cible
+  - statut_definition
+  - type_portee
+  - distinction
+  - correspondance_etablie
+  - correspondance_candidate
+  - correspondance_indeterminee
+  - rapprochement_non_instruit
+  - derogation
+  - lean
+  - reserve
+  - difficulte_documentee
+substitutions:
+- decisions:
+  - C1
+  regle: \rho → \mathfrak r (résolution d'observation du volume I et constructions dépendantes)
+  motif: \\rho(?![a-zA-Z])
+  remplacement: \\mathfrak r
+  objets:
+  - I.III.READING
+  - I.III.RESPONSE
+  - I.G.RESOLUTION
+  - I.G.OBS_SPACE
+  - I.G.TERMINAL_READING
+  - I.G.PATH_READING
+  - I.G.OBS_EQUIVALENCE
+  - I.G.SUFFIX_TRANSPORT
+  - I.G.RESOLUTION_REFINEMENT
+  - I.G.SUFFICIENT_SUMMARY
+  - I.III.RESPONSE_EQUIVALENCE
+  - I.III.SEPARATING_HISTORY
+  - I.III.ACCESSIBILITY
+  - I.III.RESPONSE_REGION
+  - I.III.NEIGHBOURHOOD_GRAPH
+  - I.L.SEPARATORS
+  - I.L.SEPARABILITY_DEPTH
+  - I.L.SEPARABILITY_PSEUDOMETRIC
+  - I.L.SEPARATION_GEOMETRY
+  - I.I.OBSERVATION_DISTANCE
+  - I.H.RESPONSE_MAP
+  - I.H.APPROPRIATION_SET
+  - I.I.SLOW_RESPONSE_MAP
+  - I.I.SLOW_APPROPRIATION_SET
+  - I.J.CELL_RESPONSE
+  - I.K.EXTENDED_RESPONSE
+  - I.K.PRESENTATIONS
+- decisions:
+  - C8-C10
+  - C8-C10-COMPL
+  regle: u → \mathfrak u (paramètre de sonde)
+  motif: (?<![a-zA-Z\\])u(?![a-zA-Z])
+  remplacement: \\mathfrak u
+  objets:
+  - I.III.PROBE_FAMILY
+  - I.III.RESPONSE_REGION
+  - I.II.HISTORY_RESPONSE_FUNCTION
+  formes:
+    I.III.RESPONSE:
+    - 1
+- decisions:
+  - C8-C10
+  - C8-C10-COMPL
+  regle: \Omega → \mathfrak U (domaine des paramètres de sonde)
+  motif: \\Omega(?![a-zA-Z])
+  remplacement: \\mathfrak U
+  objets:
+  - I.III.PROBE_FAMILY
+  - I.III.RESPONSE_REGION
+  - I.III.NEIGHBOURHOOD_GRAPH
+- decisions:
+  - C8-C10
+  regle: \Omega → \mathcal Q (cartes de réponse des annexes H–K ; décorations préservées)
+  motif: \\Omega(?![a-zA-Z])
+  remplacement: \\mathcal Q
+  objets:
+  - I.H.RESPONSE_MAP
+  - I.I.SLOW_RESPONSE_MAP
+  - I.J.CELL_RESPONSE
+  - I.K.EXTENDED_RESPONSE
+- decisions:
+  - C7
+  regle: \Sigma → \mathcal F (famille des frontières du volume I ; indices et exposants préservés)
+  motif: \\Sigma(?![a-zA-Z])
+  remplacement: \\mathcal F
+  objets:
+  - I.I.SLOW_APPROPRIATION_SET
+  - I.J.CELL_RESPONSE
+  - I.K.EXTENDED_RESPONSE
+- decisions:
+  - C9
+  - C9-COMPL
+  regle: \vartheta → \theta_D (composante diagonale, groupe A)
+  motif: \\vartheta(?![a-zA-Z])
+  remplacement: \\theta_D
+  objets:
+  - I.C.INTERNAL_DIAGONAL
+  formes:
+    I.C.SCALAR_DIAGONAL_REDUCTION:
+    - 0
+- decisions:
+  - D-A3
+  regle: \mathcal S → \mathcal C (espace des contenus survivants, annexe H)
+  motif: \\mathcal S(?![a-zA-Z])
+  remplacement: \\mathcal C
+  objets:
+  - I.H.CONTENT_SPACE
+- decisions:
+  - D-A3
+  regle: \boldsymbol s → \mathbf s (mémoire vectorielle de R2, annexe F)
+  motif: \\boldsymbol s(?![a-zA-Z])
+  remplacement: \\mathbf s
+  objets:
+  - I.F.INTERFACE_MEMORY
+- decisions:
+  - D-B1
+  regle: D → D_{\mathrm r} (domaine de paramètres de l'annexe J)
+  motif: (?<=_)D|(?<![a-zA-Z\\{_])D(?![a-zA-Z_{])
+  remplacement: D_{\\mathrm r}
+  objets:
+  - I.J.CELL_RESPONSE
+  - I.J.HYBRID_CELLS
+- decisions:
+  - D-B2
+  regle: C = b/(2a) → R_\infty
+  motif: (?<![a-zA-Z\\_{])C(?![a-zA-Z_{])
+  remplacement: R_\\infty
+  objets:
+  - I.B.JUMP_ENVELOPE
+- decisions:
+  - D-C
+  regle: R_b → \widehat R (enveloppe ; livre I)
+  motif: R_b(?![a-zA-Z])
+  remplacement: \\widehat R
+  objets:
+  - I.B.JUMP_ENVELOPE
+- decisions:
+  - D-B4
+  regle: a_1, a_2 → a_g, a_x (développement de G(x,g), annexe D l. 661–758)
+  motif: a_1, a_2,
+  remplacement: a_g, a_x,
+  objets: []
+  formes:
+    I.D.BRANCH_EXPANSION_COEFFS:
+    - 2
+- decisions:
+  - D-B4
+  - D-B4-COMPL
+  regle: a_1 → a_g (même développement, livre II l. 434–452)
+  motif: a_1(?![0-9])
+  remplacement: a_{g}
+  objets: []
+  formes:
+    I.D.BRANCH_EXPANSION_COEFFS:
+    - 3
+- decisions:
+  - D-B4
+  - D-B4-COMPL
+  regle: a_2 → a_x (même développement, livre II l. 434–452)
+  motif: a_2(?![0-9])
+  remplacement: a_{x}
+  objets: []
+  formes:
+    I.D.BRANCH_EXPANSION_COEFFS:
+    - 3
+- decisions:
+  - D-C
+  regle: \mathcal G_N → \mathfrak G_N (livre I l. 764)
+  motif: \\mathcal G_N
+  remplacement: \\mathfrak G_N
+  objets:
+  - I.CORE.ADMISSIBLE_INITIAL_CONDITION
+cibles:
+- objet: I.K.CLASS_RESPONSE
+  decisions:
+  - S4
+  - C1
+  - D-A1
+  historique: \mathcal R^{\mathfrak B,\rho}
+  forme: \mathcal R^{\mathfrak B,\mathfrak r}:\mathfrak X\to(\mathcal Y_{\mathfrak r})^{\mathfrak B},\ X\mapsto(\mathcal
+    R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}
+  note: application globale de réponse ; codomaine sans symbole ni structure supplémentaire ; définition à introduire
+    dans l'annexe G (G0.7)
+- objet: I.H.EXTINCTION_REGIME
+  decisions:
+  - C7
+  - C7-COMPL
+  historique: \Sigma_{\mathrm{ext}}=\{p=\chi=\theta=0\}
+  forme: (aucun symbole) régime d'extinction exacte ; p = χ = θ = 0
+  note: Σ_ext supprimé (6 occurrences) ; Z_ext (annexe I) conservé sans identification
+- objet: I.J.DOMAINS
+  decisions:
+  - D-B1
+  historique: D:=D_{\mathrm r}
+  forme: D_{\mathrm r}\subseteq D_{\mathrm m}\subseteq D_{\mathrm c}\subseteq Q
+  note: abréviation D := D_r supprimée ; D_r écrit aux 12 sites (l. 65–253) ; partition D_r = K_κ ⊔ ⨆ C préservée
+- objet: II.OPAC.SELECTION_MARGIN
+  decisions:
+  - B5
+  - B5-NOT
+  historique: q (nœud du bloc du premier franchissement, l. 1262–1286)
+  forme: j_0
+  note: nœud fixé du bloc du premier franchissement (17 occurrences, l. 1262–1286) ; j reste la variable de parcours
+    ; q, q_0 conservés pour le paramètre de protocole ; rattachement de la forme générique \operatorname{mar}_q^{(r)}
+    (l. 1265) au périmètre des 17 occurrences à vérifier en G0.7
+- objet: I.II.APPROPRIATION
+  decisions:
+  - D-C
+  historique: \omega_0(y_T)=\mathcal A,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A\neq\mathcal A_0
+  forme: \omega_0(y_T)=\mathcal A_1,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A_1\neq\mathcal A_0
+  note: attracteur final \mathcal A → \mathcal A_1 (l. 644, 648, 651) ; énoncé conservé
+designations:
+- objet: I.G.REALIZATION_SPACE
+  decisions:
+  - S1
+  - C2
+  valeur: domaine déclaré de réalisations soumises à comparaison observationnelle
+- objet: I.III.REALIZATION_SPACE
+  decisions:
+  - S1
+  - C2
+  valeur: domaine déclaré de réalisations soumises à comparaison observationnelle
+- objet: I.K.CLASS_RESPONSE
+  decisions:
+  - S4
+  - D-A1
+  valeur: application globale de réponse sur 𝔅
+- objet: I.I.OBSERVATION_DISTANCE
+  decisions:
+  - S3
+  valeur: distance déclarée sur \mathcal Y_𝔯, locale à l'extinction approchée, non canonique
+- objet: I.L.SEPARABILITY_DEPTH
+  decisions:
+  - S6
+  - C6
+  valeur: profondeur de séparabilité
+- objet: II.DEPTH.DEPTH_RANK
+  decisions:
+  - S6
+  - C6
+  valeur: profondeur événementielle (comptée en nombre de Kairos)
+- objet: II.PRES.OPACITY_FIBRE_READOUT
+  decisions:
+  - B1
+  valeur: fibre d'opacité complète
+- objet: II.OPAC.OPACITY_FIBRE
+  decisions:
+  - B1
+  valeur: fibre d'opacité admissible au flot
+- objet: II.HYB.AMBIENT_CLASS
+  decisions:
+  - B3
+  valeur: classe ambiante
+- objet: II.MOR.AMBIENT_CATEGORY
+  decisions:
+  - B3
+  valeur: catégorie ambiante à granularité G
+- objet: I.III.READING
+  decisions:
+  - C1
+  - C2
+  valeur: résolution d'observation
+- objet: I.K.PRESENTATIONS
+  decisions:
+  - C4
+  - C4-COMPL
+  valeur: présentation état–loi (sens général de « présentation » conservé)
+- objet: I.CORE.STRUCTURAL_HISTORICITY
+  decisions:
+  - C5
+  valeur: non-commutativité des Kairos
+- objet: I.H.CONTENT_SPACE
+  decisions:
+  - D-A3
+  valeur: espace des contenus survivants
+elements:
+- objet: I.G.REALIZATION_SPACE
+  categorie: statut_definition
+  decisions:
+  - S1
+  contenu: 'AMBIGUOUS à requalifier : niveau de généralité fixé par S1 ; libellé de l''annexe G l. 46 à harmoniser
+    (G0.7) ; statut de la source inchangé avant application'
+- objet: I.K.CLASS_RESPONSE
+  categorie: statut_definition
+  decisions:
+  - S4
+  - D-A1
+  contenu: 'AMBIGUOUS à requalifier : lecture L1 arbitrée (S4), écriture fixée (D-A1) ; définition à introduire
+    en G0.7 ; anomalie A-G02-05 levée à l''intégration'
+- objet: I.I.OBSERVATION_DISTANCE
+  categorie: statut_definition
+  decisions:
+  - S3
+  contenu: 'UNDEFINED à requalifier : nature arbitrée (distance déclarée, non canonique) ; formulation locale à
+    introduire à l''application (A-G02-04)'
+- objet: II.EFF.REACH
+  categorie: statut_definition
+  decisions:
+  - S5
+  - B2
+  contenu: 'AMBIGUOUS à requalifier : définition existentielle, quantification sur \mathcal B_x, x ∈ I ; écriture
+    et placement arbitrés (B2) ; sous réserve de R-G0-20'
+- objet: II.EFF.SUPPORT
+  categorie: statut_definition
+  decisions:
+  - S5
+  - B2
+  contenu: 'AMBIGUOUS à requalifier : \Supp^{G_1}_{\mathcal B}(I) ; l. 300 lue comme \Supp^{G_1}_{\M}(C) ; forme
+    abrégée de portée locale fixée (B2)'
+- objet: II.HYB.WELL_POSEDNESS
+  categorie: type_portee
+  decisions:
+  - B0
+  contenu: 'l. 91 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+- objet: II.PRES.PRESENTATION
+  categorie: type_portee
+  decisions:
+  - B0
+  contenu: 'l. 137 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+- objet: II.CLASS.IWS_CANDIDATE
+  categorie: type_portee
+  decisions:
+  - B0
+  contenu: 'l. 330 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+- objet: II.MOR.AMBIENT_CATEGORY
+  categorie: type_portee
+  decisions:
+  - B0
+  contenu: 'l. 504 : statut notationnel cible ; statut sémantique inchangé ; statut scientifique provisoire'
+- objet: II.OPAC.WORD_PARTITION
+  categorie: type_portee
+  decisions:
+  - B0
+  - CLOTURE-G05b
+  contenu: 'l. 873 : statut notationnel provisoire (« on note provisoirement ») ; statut sémantique inchangé ; statut
+    scientifique inchangé (attribution corrigée à la clôture de G0.5b)'
+- objet: II.HIST.MONOID
+  categorie: type_portee
+  decisions:
+  - B8
+  contenu: 'ε : unité du monoïde'
+- objet: II.TRANS.PROTOCOL_PARAMETER
+  categorie: type_portee
+  decisions:
+  - B8
+  contenu: 'ε : paramètre de déformation (compagnons préservés, B5)'
+- objet: II.HYB.JUMP_SET
+  categorie: type_portee
+  decisions:
+  - B8
+  - D-B1
+  contenu: 'D : ensemble de saut ; D_{(φ,μ)} différentielle locale (l. 1709) conservée ; domaines D des annexes
+    J–K du volume I non assimilés'
+- objet: II.KERNEL.ANTISYMMETRIC_TRACE_INCREMENT
+  categorie: type_portee
+  decisions:
+  - B8
+  contenu: 'Δτ_h : incrément écrit par une boucle ; schéma cohérent avec Δτ_j sans identification ni relation algébrique'
+- objet: II.KERNEL.HIDDEN_TRACE_DIFFERENCE
+  categorie: type_portee
+  decisions:
+  - B8
+  contenu: 'Δτ_j : différence entre deux exécutions en un nœud ; schéma cohérent avec Δτ_h sans identification'
+- objet: I.L.SEPARABILITY_PSEUDOMETRIC
+  categorie: distinction
+  decisions:
+  - S3
+  - C1
+  contenu: distincte de la distance locale d_𝔯 (I.I.OBSERVATION_DISTANCE) ; aucune relation créée
+- objet: I.H.SLOW_CLOCK
+  categorie: distinction
+  decisions:
+  - S2
+  - D-A2
+  contenu: horloge intermédiaire θ (H–K, livre III), distincte de la composante de trace (annexes C–F, livre II)
+    ; le parallélisme des triplets (p, χ, θ) n'induit aucune correspondance terme à terme
+- objet: I.CORE.PRESSURE_RESET
+  categorie: type_portee
+  decisions:
+  - S7
+  contenu: 'écriture générale P⁺ = r_P P⁻ ; P⁺ = r_P Θ spécialisation conditionnelle (noyau : équivalence établie,
+    R002 ; R2 : cycle au repos de l''annexe E seulement)'
+- objet: I.R2.EVENT_CYCLE
+  categorie: type_portee
+  decisions:
+  - S7
+  contenu: même convention d'écriture du reset que le noyau, retenue seulement sur le cycle au repos (p⁻ = Θ)
+- objet: II.PRES.OPACITY_FIBRE_READOUT
+  categorie: distinction
+  decisions:
+  - B1
+  contenu: fibre complète ρ_X^{-1}(y) et fibre admissible au flot \mathcal O_y = ρ_X^{-1}(y) ∩ C distinctes ; relation
+    de restriction ; « fibre d'opacité » générique en portée locale non ambiguë
+- objet: II.EFF.REACH
+  categorie: type_portee
+  decisions:
+  - B2
+  contenu: trois objets et leurs notations indexées documentés ; forme abrégée de portée locale fixée
+- objet: II.MOR.AMBIENT_CATEGORY
+  categorie: type_portee
+  decisions:
+  - B3
+  - B0
+  contenu: statut provisoire des constructions préservé (B0) ; inclusion \Hyb_{G_0} ⊆ \Hyb_{G_1} renvoyée à R-G0-22
+- objet: II.PRES.READOUT
+  categorie: type_portee
+  decisions:
+  - B4
+  contenu: 'convention d''abréviation : ρ en indice au volume II abrège ρ_X'
+- objet: II.CONIC.BLOCK
+  categorie: type_portee
+  decisions:
+  - B4
+  - B8
+  - B9
+  contenu: usage polaire local de ρ_j documenté (B4) ; ε et usages locaux documentés (B8) ; portées locales B9 (ℓ,
+    r_s, R, s_i, θ, S, K = B − B′)
+- objet: II.MOR.DYNAMIC_MORPHISM
+  categorie: type_portee
+  decisions:
+  - B6
+  - C11
+  contenu: 'T : système cible d''un morphisme, horizon, ensemble de niveau (proposition orbitale), espace des traces
+    du noyau ; réemplois légitimes'
+- objet: II.KERNEL.ADMISSIBLE_READINGS
+  categorie: type_portee
+  decisions:
+  - B6
+  - C11
+  contenu: T = (ℝ^d)^N conservé ; décomposition C ≃ Y_adm × T non généralisée à la classe IWS ; aucune propriété
+    géométrique postulée
+- objet: I.CORE.TRACE
+  categorie: type_portee
+  decisions:
+  - C11
+  contenu: absence d'espace des traces nommé au volume I documentée
+- objet: II.HYB.WELL_POSEDNESS
+  categorie: type_portee
+  decisions:
+  - B7
+  contenu: étiquettes H1–H4 conservées ; désignation qualifiée hors portée locale (A-G02-06)
+- objet: C.TRANS.HYPOTHESES
+  categorie: type_portee
+  decisions:
+  - B7
+  contenu: étiquettes (H1)–(H5) conservées ; avertissement de la l. 1792 suffisant
+- objet: II.HIST.ORDINAL_HISTORICITY
+  categorie: type_portee
+  decisions:
+  - B9
+  - C5
+  contenu: 'titre de la l. 571 qualifié : « Transport attendu de l''historicité structurelle ordinale » (B9.1) ;
+    désignations du volume II préservées (C5)'
+- objet: II.OPAC.SELECTION_MARGIN
+  categorie: type_portee
+  decisions:
+  - B9
+  contenu: i_r^* = i_r documentée (B9.11) ; i_k^* conforme à la convention de la l. 1298 ; « paire miroir A » étiquette
+    de témoin (B9.6)
+- objet: I.G.ADMISSIBLE_CLASS
+  categorie: type_portee
+  decisions:
+  - C3
+  contenu: \mathfrak B (volume I) et \mathcal B (volume II) conservés ; correspondance candidate X016 documentée,
+    sans harmonisation
+- objet: II.EXP.REGIME
+  categorie: type_portee
+  decisions:
+  - C3
+  contenu: classe \mathcal B du régime expérimental ; correspondance candidate avec \mathfrak B (X016)
+- objet: I.K.PRESENTATIONS
+  categorie: type_portee
+  decisions:
+  - C4
+  - C4-COMPL
+  contenu: trois usages de « présentation » documentés ; non assimilées aux présentations du volume II (X042 DIST)
+- objet: I.III.TRANSITIONS
+  categorie: type_portee
+  decisions:
+  - S1
+  contenu: synonymie Φ_{\mathcal H} / End conditionnelle au cas des états d'un même système ; pas d'harmonisation
+    globale
+- objet: I.III.RESPONSE
+  categorie: type_portee
+  decisions:
+  - S1
+  - D-A1
+  - D-A1-COMPL
+  contenu: réponse individuelle \mathcal R_X^𝔯(\mathcal H) distincte de l'application globale (D-A1) ; synonymie
+    avec R_x^{ρ_int} conditionnelle (X026)
+- objet: I.II.HISTORY_RESPONSE_FUNCTION
+  categorie: type_portee
+  decisions:
+  - D-A1
+  - D-A1-COMPL
+  contenu: triplet (T^*, g_app, \mathcal A_∞) conservé comme écriture particulière historique ; non présumé résolution
+    admissible ; lectures d'exécution et quantités sur familles d'expériences distinguées ; raccord au livre III
+    l. 333–344 sans identité (𝔲 sans identité de rôle)
+- objet: I.C.SCALAR_DIAGONAL_REDUCTION
+  categorie: type_portee
+  decisions:
+  - D-A2
+  contenu: 'conventions de la trace : annexe C, θ vecteur réduit et θ_D composante ; annexes D–F et livre II, τ
+    ou τ_B vecteur et θ composante ; systèmes autonome, forcé continu et événementiel R2 distingués ; triplet (x_d,
+    v_d, θ_d) à l''état de découplage (d = découplage)'
+- objet: I.D.REST_LOAD
+  categorie: type_portee
+  decisions:
+  - D-A2
+  contenu: θ_0 (condition initiale) et θ_∞^± (points fixes de la carte de trace R2) distincts ; égalités conditionnelles
+    (θ^*(x,g) en x = 0 ; √2 θ_∞ = τ_ign ; θ̄ = θ_ign) distinguées de la synonymie ; homonymie θ_0 / θ_0(g) non étendue
+    au livre II
+- objet: I.R2.INTERFACE_VARIABLE
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: χ composante scalaire, \boldsymbol\chi vecteur (‖\boldsymbol\chi‖ = √2 χ)
+- objet: I.H.FAST_INTERFACE
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: interface rapide déclarée sans équation, éteinte avant la sonde ; dynamique de R2 non imposée
+- objet: I.H.MEMORY_CONTENT
+  categorie: type_portee
+  decisions:
+  - D-A3
+  - S2
+  contenu: contenu survivant (persistance après extinction), distinct de la lenteur dynamique de R2 ; mécanisme,
+    contenu et représentation distingués ; typographie \mathbf s des annexes H–I préservée
+- objet: I.F.INTERFACE_MEMORY
+  categorie: type_portee
+  decisions:
+  - D-A3
+  - S2
+  contenu: mémoire lente (séparation d'échelles ε_s ≪ λ_χ) ; harmonisation \mathbf s locale, non érigée en convention
+    générale d'identification des mémoires vectorielles
+- objet: I.III.SLOW_MEMORY
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: \vec s et \vec\chi conservés au livre III ; \vec s_1, \vec s_2 séparés de s_i (réservé au volume II)
+    par la flèche
+- objet: II.PRES.STRUCT_VALUES
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: \Sstruct inchangée ; « s ∈ \mathcal S » du volume II (valeur structurelle) sans rapport avec le contenu
+    de l'annexe H
+- objet: II.SA.SEMIALGEBRAIC_BLOCK
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: χ_{ij} polynôme du bloc semi-algébrique ; s_i réservé (V5.16, B9.7)
+- objet: I.H.CONTENT_SPACE
+  categorie: type_portee
+  decisions:
+  - D-A3
+  contenu: 'rôles préservés : domaine de la carte de réponse \mathcal Q, ensemble ambiant de l''ensemble d''appropriation
+    ; ni espace ambiant, ni structure vectorielle, ni topologie nouvelle'
+- objet: I.G.QUOTIENT_SYSTEM
+  categorie: type_portee
+  decisions:
+  - D-A4
+  contenu: '« quotient de Nerode » : classe complète des continuations admissibles ; congruence sous condition sur
+    la lecture (terminale ou compatible au suffixe) ; à budget fini, « quotient d''observation »'
+- objet: II.OPAC.NERODE_EQUIVALENCE
+  categorie: type_portee
+  decisions:
+  - D-A4
+  contenu: restriction à une fibre d'opacité admissible ; lecture ρ_int ; égalité explicite des domaines \Madm_x
+    = \Madm_{x'} ; équivalence (non quotient ni congruence)
+- objet: I.CORE.KAIROS_OPERATOR
+  categorie: type_portee
+  decisions:
+  - D-A5
+  contenu: \mathcal K_i opérateurs nodaux partiels (domaine \mathcal D_i) ; \mathcal K opérateur sélectionné du
+    noyau ; aucun symbole de cascade au volume I
+- objet: II.HYB.JUMP_OPERATOR
+  categorie: type_portee
+  decisions:
+  - D-A5
+  contenu: 'K : opérateur de saut de la classe ; correspondance avec \mathcal K limitée à l''instanciation du noyau
+    (X007), non universelle'
+- objet: I.J.SIGNATURE
+  categorie: type_portee
+  decisions:
+  - D-A5
+  contenu: '\mathcal K : ensemble des signatures (portée locale, annexe J), sans rapport de type avec les opérateurs
+    de saut'
+- objet: I.K.PLASTIC_VARIABLE
+  categorie: type_portee
+  decisions:
+  - D-A5
+  - D-B1
+  contenu: 'K_e : composante γ du saut \widetilde J_e, aucune relation déduite avec K ; D ⊆ X × Γ (domaine réalisable)
+    conservé'
+- objet: I.J.DOMAINS
+  categorie: distinction
+  decisions:
+  - D-B1
+  contenu: domaine de paramètres D_r ⊆ Q, non assimilé à l'ensemble de saut du système hybride
+- objet: I.B.JUMP_ENVELOPE
+  categorie: distinction
+  decisions:
+  - D-B2
+  - D-C
+  contenu: \widehat R = r_J(R + R_∞) enveloppe autorisée dans les fenêtres ; R_∞ = b/(2a) niveau asymptotique de
+    la borne de \mathcal L, sans statut de limite effective de la dynamique
+- objet: I.II.TWO_SYSTEM_STATES
+  categorie: type_portee
+  decisions:
+  - D-B2
+  contenu: x_A coordonnée scalaire de la source (non X_A) ; indice de système X ∈ {A, B}
+- objet: I.CORE.ADJACENCY
+  categorie: type_portee
+  decisions:
+  - D-B2
+  contenu: le livre II ne désigne pas le graphe par A ; A(t) y est une linéarisation locale
+- objet: I.R1.REOPENING_RATE
+  categorie: type_portee
+  decisions:
+  - D-B4
+  - C1
+  contenu: motif initial de COL-RHO-02 éteint par C1 (lecture ρ retirée du volume I) ; ρ de R1 conservé
+- objet: I.D.BRANCH_EXPANSION_COEFFS
+  categorie: distinction
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  contenu: coefficients du développement (a_g, a_x, a_{xx}, a_{xg}, a_{gg}) distincts du jeu de Routh–Hurwitz (a_0,
+    a_1, a_2) ; a_g coefficient de δ (= m_1B), a_x coefficient de x (= m_1A)
+- objet: I.C.EQUILIBRIUM_JACOBIAN
+  categorie: type_portee
+  decisions:
+  - D-B4
+  contenu: jeu de Routh–Hurwitz (a_0, a_1, a_2) conservé intégralement
+- objet: I.D.APPROPRIATION
+  categorie: type_portee
+  decisions:
+  - D-C
+  contenu: énoncé de référence documentaire de l'appropriation (def:D-appropriation), notamment pour Lean
+- objet: I.II.APPROPRIATION
+  categorie: type_portee
+  decisions:
+  - D-C
+  - D-C-COMPL
+  contenu: définition du livre II conservée (contenu, hypothèses, identifiants) ; équivalence avec l'annexe D non
+    généralisée au-delà du cadre de R001 et E6
+- objet: I.CORE.GRAPH_SPACE
+  categorie: type_portee
+  decisions:
+  - D-C
+  contenu: notation \mathfrak G_N (définition l. 165–169) seule retenue
+- objet: I.CORE.STRUCTURAL_HISTORICITY
+  categorie: type_portee
+  decisions:
+  - C5
+  contenu: 'identifiant LaTeX prop:t1-historicite-structurelle conservé ; sites : livre I l. 1380, table des énoncés
+    l. 27'
+- objet: I.III.READING
+  categorie: distinction
+  decisions:
+  - C1
+  contenu: '𝔯 (résolution du volume I) et ρ_X, ρ_int (volume II) : deux objets distincts ; aucune structure attribuée
+    par le choix de notation'
+- objet: I.R2.INTERFACE_VARIABLE
+  categorie: correspondance_candidate
+  decisions:
+  - S2
+  - D-A3
+  contenu: 'χ R2 ↔ χ H–K (I.H.FAST_INTERFACE) : correspondance fonctionnelle candidate ; identité non établie'
+- objet: I.III.SLOW_MEMORY
+  categorie: correspondance_candidate
+  decisions:
+  - S2
+  contenu: 'mémoire du livre III ↔ contenu H–K (I.H.MEMORY_CONTENT) et mémoire R2 (I.F.INTERFACE_MEMORY) : correspondance
+    candidate ; aucune identité déduite de lois communes'
+- objet: I.F.INTERFACE_MEMORY
+  categorie: correspondance_candidate
+  decisions:
+  - S2
+  contenu: 'mémoire R2 ↔ contenu H–K (I.H.MEMORY_CONTENT) : correspondance candidate'
+- objet: I.F.INTERFACE_MEMORY
+  categorie: correspondance_etablie
+  decisions:
+  - D-A3
+  contenu: 'synonymie établie \mathbf s (livre II) ≡ \boldsymbol s (annexe F) : même mémoire vectorielle, même règle
+    d''écriture au Kairos'
+- objet: I.C.SCALAR_DIAGONAL_REDUCTION
+  categorie: correspondance_etablie
+  decisions:
+  - D-A2
+  contenu: construction diagonale identique (annexe C ; annexes D–F, livre II)
+- objet: I.C.SCALAR_DIAGONAL_REDUCTION
+  categorie: correspondance_candidate
+  decisions:
+  - D-A2
+  contenu: 'θ (D–F, livre II) ↔ θ_D (C) : rôle vérifié ; identité exacte conditionnelle à la trivialité de la réduction
+    homogène pour B ; équations identiques pour le seul système forcé continu'
+- objet: I.D.REST_LOAD
+  categorie: correspondance_etablie
+  decisions:
+  - D-A2
+  contenu: synonymie θ_∞ ≡ θ_0(g) dans le cadre vérifié (B exactement au repos, valeur gw/β)
+- objet: I.B.JUMP_ENVELOPE
+  categorie: correspondance_etablie
+  decisions:
+  - D-C
+  contenu: 'synonymie R_b (livre I) ≡ \widehat R (annexe B) : définitions identiques terme à terme'
+- objet: I.CORE.ADMISSIBLE_INITIAL_CONDITION
+  categorie: correspondance_etablie
+  decisions:
+  - D-C
+  contenu: \mathcal G_N (l. 764) désigne l'ensemble \mathfrak G_N défini l. 165–169
+- objet: I.II.AUTONOMOUS_ATTRACTORS
+  categorie: type_portee
+  decisions:
+  - D-C
+  contenu: \mathcal A → \mathcal A_1 pour l'attracteur final aux seuls sites du livre II l. 644, 648, 651 ; \mathcal
+    A conservé pour l'attracteur autonome générique (annexe C l. 1722) ; \mathcal A_0, \mathcal A_1 inchangés
+- objet: I.II.AUTONOMOUS_ATTRACTORS
+  categorie: correspondance_etablie
+  decisions:
+  - D-C
+  contenu: attracteur final du livre II l. 644–651 (\mathcal A) = \mathcal A_1 du chapitre « Appropriation » (l.
+    1728–1730), de l'annexe D et de Lean
+- objet: I.III.SLOW_MEMORY
+  categorie: rapprochement_non_instruit
+  decisions:
+  - D-A3
+  contenu: '\vec\chi (livre III) : aucune correspondance consignée avec χ de R2 ou des annexes H–K'
+- objet: I.D.CONTACT_PROTOCOL
+  categorie: rapprochement_non_instruit
+  decisions:
+  - D-B3
+  contenu: '\mathcal P protocole de contact (livre II, annexes D–F) ↔ \mathcal P sonde (annexes H–K) : relation
+    non instruite, aucune correspondance candidate'
+- objet: I.H.PROBE
+  categorie: rapprochement_non_instruit
+  decisions:
+  - D-B3
+  contenu: '\mathcal P sonde (annexes H–K) ↔ \mathcal P protocole de contact : relation non instruite'
+- objet: I.F.TWO_EXPOSURE_PROTOCOL
+  categorie: rapprochement_non_instruit
+  decisions:
+  - D-B1
+  contenu: 'délai D (annexe F), \mathcal D (générateurs d''attente, annexes G–H) et Δ (livre III) : écritures non
+    unifiées, identité sémantique non établie'
+- objet: I.G.HISTORY_MONOID
+  categorie: rapprochement_non_instruit
+  decisions:
+  - D-B1
+  contenu: '\mathcal D (épisodes d''attente) ↔ délais D (annexe F) et Δ (livre III) : non instruit'
+- objet: I.III.TRANSITIONS
+  categorie: derogation
+  decisions:
+  - D-B2
+  contenu: 'Φ-1 : Φ_e, Φ_{\mathcal H} conservés malgré la réservation V5.16 de Φ (paramétrisation locale du volume
+    II, l. 875) ; objet central du cadre des histoires'
+- objet: I.C.AMPLITUDE_FACTOR
+  categorie: derogation
+  decisions:
+  - D-B2
+  contenu: k = α/β conservé malgré la réservation de k (profondeur) ; portée locale des annexes C–D
+- objet: I.C.PARALLEL_STIFFNESS
+  categorie: derogation
+  decisions:
+  - D-B2
+  contenu: r = ‖τ‖ dans m(r) conservé malgré la réservation de r (rang local) ; central aux annexes C–D
+- objet: I.C.INTERNAL_DIAGONAL
+  categorie: lean
+  decisions:
+  - C9
+  - C9-COMPL
+  contenu: θ_D (manuscrit) ↔ ϑ (Reduction.lean, ιD) ; identifiants Lean conservés ; correspondance fichier par fichier,
+    pas de correspondance globale θ_D ↔ ϑ
+- objet: I.C.SCALAR_DIAGONAL_REDUCTION
+  categorie: lean
+  decisions:
+  - C9-COMPL
+  - D-A2
+  contenu: ϑ en Lean pour la réduction diagonale (Reduction.lean), le système scalaire (ScalarSystem.lean), les
+    points d'axe (PlanarSystem.lean) et le système forcé de l'annexe D (écrit θ au manuscrit)
+- objet: I.CORE.KAIROS_OPERATOR
+  categorie: lean
+  decisions:
+  - D-A5
+  contenu: 'jumpNode, jumpStep, fullJumpStep : saut sélectionné \mathcal K (sélection P_i = Θ en Lean, P_i ≥ Θ au
+    livre I : différence de présentation) ; aucune définition Lean dédiée aux opérateurs nodaux'
+- objet: II.HYB.CASCADE_MAP
+  categorie: lean
+  decisions:
+  - D-A5
+  contenu: 'cascadeState : réalisation de la cascade K^* dans le noyau ; conditions et statut candidat de X008 préservés'
+- objet: I.C.AMPLITUDE_FACTOR
+  categorie: lean
+  decisions:
+  - D-B2
+  contenu: LambdaQ lam k (AnnexC/FrozenTrace.lean), appelé avec α/β
+- objet: I.C.PARALLEL_STIFFNESS
+  categorie: lean
+  decisions:
+  - D-B2
+  contenu: 'r = ‖τ‖ : paramètre de AnnexC/ScalarSystem.lean'
+- objet: I.CORE.PRESSURE_RESET
+  categorie: lean
+  decisions:
+  - D-B2
+  contenu: rP désigne r_P (coefficient de réinitialisation), non la norme de trace
+- objet: I.C.EQUILIBRIUM_JACOBIAN
+  categorie: lean
+  decisions:
+  - D-B4
+  contenu: 'jeu de Routh–Hurwitz de l''annexe D : AnnexD/ForcedBranch.lean (a₂, a₁, a₀), charCoeffs, routhHurwitz_gap_eq'
+- objet: I.D.APPROPRIATION
+  categorie: lean
+  decisions:
+  - D-C
+  contenu: IsAppropriated (AnnexD/Appropriation.lean) suit def:D-appropriation (A₀, A₁) ; Lean non modifié
+- objet: I.II.HISTORY_RESPONSE_FUNCTION
+  categorie: reserve
+  decisions:
+  - D-A1-COMPL
+  contenu: 'R-G0-23 (ouverte, non bloquante) : typage du triplet, lectures d''exécution contre quantités sur familles
+    d''expériences ; volet sémantique de COL-RESP-03 documenté, non résolu'
+- objet: I.III.RESPONSE
+  categorie: reserve
+  decisions:
+  - D-A1-COMPL
+  contenu: R-G0-23 (ouverte, non bloquante)
+- objet: I.K.PRESENTATIONS
+  categorie: reserve
+  decisions:
+  - S4
+  contenu: 'R-G0-17 : (P4) et lemme d''identité des exécutions (annexe K)'
+- objet: I.L.COMPLEXITY
+  categorie: reserve
+  decisions:
+  - S6
+  contenu: 'R-G0-18 : correspondance éventuelle entre la complexité c et la profondeur événementielle'
+- objet: I.R2.INTERFACE_VARIABLE
+  categorie: reserve
+  decisions:
+  - S2
+  contenu: 'R-G0-19 : raccord formel entre R2 et le cadre observationnel général'
+- objet: II.EFF.SUPPORT
+  categorie: reserve
+  decisions:
+  - S5
+  contenu: 'R-G0-20 : vérification de compatibilité de l''invariance d''admissibilité'
+- objet: II.MOR.AMBIENT_CATEGORY
+  categorie: reserve
+  decisions:
+  - B3
+  contenu: 'R-G0-22 : nature de la relation \Hyb_{G_0} ⊆ \Hyb_{G_1}'
+- objet: I.CORE.PRESSURE_RESET
+  categorie: reserve
+  decisions:
+  - S7
+  contenu: 'R-G0-16 : équivalence des deux écritures du reset non établie hors du noyau'
+- objet: I.H.CONTENT_SPACE
+  categorie: difficulte_documentee
+  decisions:
+  - D-A3
+  contenu: 'hypothèse topologique mobilisée à l''annexe H l. 594 (frontière, complémentaire) : contrôle prévu en
+    G0.7 ; rapprochement de R-G0-19 seulement si sa portée le justifie ; aucune réserve nouvelle'
+- objet: II.OPAC.NERODE_EQUIVALENCE
+  categorie: difficulte_documentee
+  decisions:
+  - D-A4
+  contenu: rapport entre H-EXEC (volume I) et égalité des domaines admissibles non établi ; X028, X029 SPEC candidates
+relations_intra:
+- objet: I.R2.INTERFACE_VARIABLE
+  cible: I.H.FAST_INTERFACE
+  avant: homonyme_a_instruire
+  apres: correspondance_fonctionnelle_candidate
+  decisions:
+  - S2
+  - D-A3
+  ajout: false
+- objet: I.F.INTERFACE_MEMORY
+  cible: I.H.MEMORY_CONTENT
+  avant: homonyme_a_instruire
+  apres: correspondance_candidate
+  decisions:
+  - S2
+  - D-A3
+  ajout: false
+- objet: I.III.SLOW_MEMORY
+  cible: I.F.INTERFACE_MEMORY
+  avant: homonyme_a_instruire
+  apres: correspondance_candidate
+  decisions:
+  - S2
+  - D-A3
+  ajout: false
+- objet: I.III.SLOW_MEMORY
+  cible: I.H.MEMORY_CONTENT
+  avant: null
+  apres: correspondance_candidate
+  decisions:
+  - S2
+  ajout: true
+- objet: I.D.APPROPRIATION
+  cible: I.II.APPROPRIATION
+  avant: meme_terme_definition_distincte
+  apres: equivalence_conditionnelle_etablie
+  decisions:
+  - D-C
+  - D-C-COMPL
+  ajout: false
+  nouvelle_source: équivalence des prédicats établie dans leur cadre commun, sous les conditions documentées par
+    R001 et E6 ; énoncé de l'annexe D référence documentaire (D-C) ; aucune identité inconditionnelle
+- objet: I.II.APPROPRIATION
+  cible: I.D.APPROPRIATION
+  avant: meme_terme_definition_distincte
+  apres: equivalence_conditionnelle_etablie
+  decisions:
+  - D-C
+  - D-C-COMPL
+  ajout: false
+  nouvelle_source: équivalence des prédicats établie dans leur cadre commun, sous les conditions documentées par
+    R001 et E6 ; différences d'écriture (y_T nommé ; attracteur final \mathcal A_1 après G0.7 ; extension aux régimes
+    hybrides en annexe D) ; énoncé de l'annexe D référence documentaire (D-C) ; aucune identité inconditionnelle
+conjoints:
+- sites: livre I l. 1063, 1133
+  decisions:
+  - D-B2
+  - D-C
+  contenu: 'R_b = r_J(R + C) devient \widehat R = r_J(R + R_∞) : les deux remplacements portent sur les mêmes expressions
+    et doivent être appliqués et contrôlés dans le même lot'
+- sites: annexe D l. 661–758 ; livre II l. 434–452
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  contenu: 'même développement dans deux textes : a_1, a_2 → a_g, a_x appliqués et contrôlés dans un même lot'
+table:
+- relation: X037
+  decisions:
+  - S6
+  - C6
+  avant: UNK, indeterminee, faible
+  apres: DIST, etablie, haute
+catalogue:
+- collision: COL-X-02
+  decisions:
+  - D-B2
+  - CLOTURE-G05d
+  champ: justification
+  remplace:
+  - X_A en particulier existe dans les deux volumes avec des sens différents (état x_A de la source, livre II, contre
+    fibre de structure A, volume II)
+  - X_A n'existe qu'au volume II (fibre de structure A) ; le volume I emploie x_A, coordonnée scalaire de la source
+    (livre II, annexes D–F), séparée par la casse et le type (correction G0.5e, D-B2)
+  contenu: le volume I emploie x_A (coordonnée scalaire de la source, livre II l. 167 ; annexes D l. 45, E l. 40,
+    F l. 119–122), non X_A ; X_A n'existe qu'au volume II (fibre d'organisation)
+- collision: COL-SYN-04
+  decisions:
+  - D-C
+  champ: symboles
+  contenu: 'lignes du livre I corrigées : \mathfrak G_N l. 165, 168 ; \mathcal G_N l. 764 (au lieu de 154, 168,
+    761)'
+- collision: COL-D-01
+  decisions:
+  - D-B1
+  champ: justification
+  contenu: les domaines D des annexes J (D := D_r ⊆ Q, domaine de paramètres) et K (D ⊆ X × Γ) ne sont pas lus dans
+    le cadre des exécutions hybrides ; aucun n'est un ensemble de saut
+- collision: COL-R-01
+  decisions:
+  - D-B2
+  champ: impact_lean
+  contenu: rP désigne en Lean le coefficient de réinitialisation r_P (9 fichiers), non la norme de trace ; la norme
+    r = ‖τ‖ apparaît comme paramètre de AnnexC/ScalarSystem.lean
+reports:
+- phase: G0.6
+  decisions:
+  - C1
+  contenu: macro sémantique de la résolution d'observation \mathfrak r, dissociant identification et rendu
+  objets:
+  - I.III.READING
+- phase: G0.6
+  decisions:
+  - C2
+  contenu: macro sémantique de \mathfrak X, distincte de celle de l'espace des états complets
+  objets:
+  - I.G.REALIZATION_SPACE
+  - I.III.REALIZATION_SPACE
+- phase: G0.6
+  decisions:
+  - C8-C10
+  contenu: macros distinctes pour le paramètre de sonde \mathfrak u, le domaine \mathfrak U et la carte de réponse
+    \mathcal Q
+  objets:
+  - I.III.PROBE_FAMILY
+  - I.H.RESPONSE_MAP
+- phase: G0.6
+  decisions:
+  - C9
+  contenu: macro de la composante diagonale θ_D
+  objets:
+  - I.C.INTERNAL_DIAGONAL
+- phase: G0.6
+  decisions:
+  - D-A1
+  contenu: macros éventuelles de l'application globale de réponse et de la réponse individuelle
+  objets:
+  - I.K.CLASS_RESPONSE
+  - I.III.RESPONSE
+- phase: G0.6
+  decisions:
+  - D-A3
+  contenu: macros éventuelles de la mémoire vectorielle \mathbf s et de l'espace des contenus \mathcal C ; \Sstruct
+    inchangée
+  objets:
+  - I.F.INTERFACE_MEMORY
+  - I.H.CONTENT_SPACE
+- phase: G0.6
+  decisions:
+  - C7
+  contenu: symbole \mathcal F de la famille des frontières (macro éventuelle, à décider en G0.6)
+  objets:
+  - I.I.SLOW_APPROPRIATION_SET
+- phase: G0.7
+  decisions:
+  - C1
+  contenu: 'ρ → 𝔯 au volume I : 395 occurrences (81 hors indice, 313 en indice, 1 imbriquée) ; autres ρ préservés'
+  objets:
+  - I.III.READING
+- phase: G0.7
+  decisions:
+  - C2
+  contenu: déclarations doubles de \mathfrak X alignées sur S1 ; libellé de l'annexe G l. 46
+  objets:
+  - I.G.REALIZATION_SPACE
+- phase: G0.7
+  decisions:
+  - C4
+  - C4-COMPL
+  contenu: '« présentation état–loi » : périmètre de contrôle de ≈ 40 occurrences techniques (48 emplois)'
+  objets:
+  - I.K.PRESENTATIONS
+- phase: G0.7
+  decisions:
+  - C5
+  contenu: '« non-commutativité des Kairos » : livre I l. 1380 ; table des énoncés l. 27'
+  objets:
+  - I.CORE.STRUCTURAL_HISTORICITY
+- phase: G0.7
+  decisions:
+  - C6
+  - C8-C10-COMPL
+  contenu: désignations complètes de la profondeur (≈ 10 sites du volume I, périmètre de contrôle ; main.tex l.
+    176) ; volume II l. 318–320
+  objets:
+  - I.L.SEPARABILITY_DEPTH
+  - II.DEPTH.DEPTH_RANK
+- phase: G0.7
+  decisions:
+  - C7
+  - C7-COMPL
+  contenu: Σ → \mathcal F (frontières) ; suppression des 6 occurrences de Σ_ext et de l'entrée de la table de notation
+    de l'annexe H
+  objets:
+  - I.I.SLOW_APPROPRIATION_SET
+  - I.H.EXTINCTION_REGIME
+- phase: G0.7
+  decisions:
+  - C8-C10
+  - C8-C10-COMPL
+  contenu: 'u → 𝔲 (57 occurrences : 53 livre III, 4 livre II l. 1822–1827) ; Ω → 𝔘 (28, livre III) ; Ω → \mathcal
+    Q (72, annexes H–K) ; renvoi anticipé du livre II'
+  objets:
+  - I.III.PROBE_FAMILY
+  - I.H.RESPONSE_MAP
+- phase: G0.7
+  decisions:
+  - C9
+  - C9-COMPL
+  contenu: 'annexe C : ϑ → θ_D (groupe A, 18) ; θ direct (groupe B, 17) ; θ^* = (θ_1^*, 0) (groupe C, 5)'
+  objets:
+  - I.C.INTERNAL_DIAGONAL
+- phase: G0.7
+  decisions:
+  - B1
+  contenu: classement des 10 emplois de « fibre d'opacité » (dossier G0.5b § 11.2)
+  objets:
+  - II.OPAC.OPACITY_FIBRE
+- phase: G0.7
+  decisions:
+  - B5-NOT
+  contenu: q → j_0 pour le nœud du bloc du premier franchissement (17 occurrences, l. 1262–1286) ; contenu de la
+    figure margin_first_crossing_N9 à vérifier (R-G0-04)
+  objets:
+  - II.OPAC.SELECTION_MARGIN
+- phase: G0.7
+  decisions:
+  - B9
+  contenu: titre l. 571 qualifié (B9.1) ; K = 7 → « jusqu'au septième Kairos » (l. 1286 deux fois, l. 1291) (B9.9)
+  objets:
+  - II.HIST.ORDINAL_HISTORICITY
+- phase: G0.7
+  decisions:
+  - S4
+  - D-A1
+  contenu: définition de l'application globale de réponse dans l'annexe G ; annexe K l. 101 et 348 ; renvoi du livre
+    II
+  objets:
+  - I.K.CLASS_RESPONSE
+- phase: G0.7
+  decisions:
+  - D-A1-COMPL
+  contenu: reformulation du raccord du livre III l. 333–344 ; présentation de la résolution binaire (annexe G l.
+    293–297)
+  objets:
+  - I.II.HISTORY_RESPONSE_FUNCTION
+- phase: G0.7
+  decisions:
+  - D-A2
+  contenu: θ qualifié comme composante de trace (annexe F l. 740–744, 862) et comme horloge intermédiaire (près
+    de l'annexe H l. 63)
+  objets:
+  - I.H.SLOW_CLOCK
+- phase: G0.7
+  decisions:
+  - D-A3
+  contenu: \boldsymbol s → \mathbf s (annexe F, 6) ; \mathcal S → \mathcal C (annexe H l. 203, 293, 594) avec désignation
+    en toutes lettres ; contrôle de l'hypothèse topologique de la l. 594
+  objets:
+  - I.F.INTERFACE_MEMORY
+  - I.H.CONTENT_SPACE
+- phase: G0.7
+  decisions:
+  - D-A4
+  contenu: « dans une fibre » au volume II l. 1150 ; renvoi dans l'annexe G rendant visible la clause de domaine
+    ; vérification de l'encadré « Vocabulaire »
+  objets:
+  - II.OPAC.NERODE_EQUIVALENCE
+  - I.G.QUOTIENT_SYSTEM
+- phase: G0.7
+  decisions:
+  - D-B1
+  contenu: D → D_r dans l'annexe J (12 sites, l. 65–253)
+  objets:
+  - I.J.DOMAINS
+- phase: G0.7
+  decisions:
+  - D-B2
+  contenu: C = b/(2a) → R_∞ (livre I l. 1057, 1063, 1117, 1133 ; annexe B l. 815, 824, 841, 857, 861)
+  objets:
+  - I.B.JUMP_ENVELOPE
+- phase: G0.7
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  contenu: 'a_1, a_2 → a_g, a_x : 12 occurrences (annexe D l. 661–758, 7 ; livre II l. 434–452, 5), même lot ; a_3
+    du livre II et jeu de Routh–Hurwitz inchangés ; écrire a_{x}x (ou a_x\,x) et non a_xx, qui se confondrait avec
+    a_{xx}'
+  objets:
+  - I.D.BRANCH_EXPANSION_COEFFS
+- phase: G0.7
+  decisions:
+  - D-C
+  contenu: R_b → \widehat R (livre I, 14 sites, l. 1049–1177) ; \mathcal G_N → \mathfrak G_N (livre I l. 764) ;
+    \mathcal A → \mathcal A_1 (livre II l. 644, 648, 651)
+  objets:
+  - I.B.JUMP_ENVELOPE
+  - I.CORE.ADMISSIBLE_INITIAL_CONDITION
+  - I.II.APPROPRIATION
+- phase: G0.7
+  decisions:
+  - S7
+  contenu: convention d'écriture du reset appliquée site par site, sans modification des gardes (A-G02-08)
+  objets:
+  - I.CORE.PRESSURE_RESET
+- phase: G0.8
+  decisions:
+  - C9
+  - C9-COMPL
+  - D-A2
+  contenu: correspondances ϑ (Lean) ↔ θ_D, θ, θ_1^* et système forcé, fichier par fichier ; complément du README
+    de iws-lean à la phase prévue
+  objets:
+  - I.C.INTERNAL_DIAGONAL
+  - I.C.SCALAR_DIAGONAL_REDUCTION
+- phase: G0.8
+  decisions:
+  - D-A5
+  contenu: jumpNode, jumpStep, fullJumpStep ↔ \mathcal K ; cascadeState ↔ K^* ; pas de définition nodale
+  objets:
+  - I.CORE.KAIROS_OPERATOR
+  - II.HYB.CASCADE_MAP
+- phase: G0.8
+  decisions:
+  - D-B2
+  contenu: LambdaQ (k = α/β) ; ScalarSystem (r = ‖τ‖) ; rP = r_P
+  objets:
+  - I.C.AMPLITUDE_FACTOR
+  - I.C.PARALLEL_STIFFNESS
+- phase: G0.8
+  decisions:
+  - D-B4
+  contenu: ForcedBranch (a₂, a₁, a₀), charCoeffs, routhHurwitz_gap_eq
+  objets:
+  - I.C.EQUILIBRIUM_JACOBIAN
+- phase: G0.8
+  decisions:
+  - D-C
+  contenu: IsAppropriated ↔ def:D-appropriation
+  objets:
+  - I.D.APPROPRIATION
+incoherences:
+- id: INC-01
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  objet: I.D.BRANCH_EXPANSION_COEFFS
+  contenu: 'Le livre II (l. 434–452) écrit le même développement F_g(x) = x[a_1(g − g_c) + a_2x + a_3x² + …] (5
+    occurrences de a_1, a_2 ; a_3 pour le terme quadratique). D-B4 ne renomme que les 7 sites de l''annexe D. Après
+    G0.7, le livre II garderait a_1, a_2 pour les coefficients notés a_g, a_x dans l''annexe D. A-G02-09 citait
+    pourtant le livre II l. 430–446. Décision de l''auteur requise : étendre ou non le renommage au livre II (et
+    le sort de a_3 face à a_{xx}).'
+  bloquant: false
+  resolution: 'résolue par D-B4-COMPL : extension aux cinq occurrences du livre II ; a_3 non concerné'
+- id: INC-02
+  decisions:
+  - D-C
+  - D-C-COMPL
+  objet: I.D.APPROPRIATION
+  contenu: 'relations_intra « meme_terme_definition_distincte … équivalence non affirmée » (G0.2bis) entre I.D.APPROPRIATION
+    et I.II.APPROPRIATION, alors que R001 (table intravolume) est ID établie sous les conditions de E6 et que D-C
+    fait de l''annexe D la référence documentaire. Le registre n''est pas modifié sur ce point : aucune décision
+    n''a explicitement requalifié cette relation intra.'
+  bloquant: false
+  resolution: 'résolue par D-C-COMPL : relation actualisée (équivalence conditionnelle établie, R001 et E6), ancienne
+    formulation conservée en révision'
+sans_objet:
+- decisions:
+  - CLOTURE-G05b
+  - B9
+  contenu: 'volume II : portée locale de X, G, T et de la sélection S (proposition orbitale, l. 769–790) et de ρ,
+    r (contre-exemple, l. 440) ; réemplois N0 sans objet au registre'
+- decisions:
+  - B0
+  contenu: 'volume II l. 448 : distinction « historicité observable ⇒ défaut de factorisation ou de détermination
+    du quotient » : statut notationnel cible, sémantique inchangé, scientifique provisoire (programme de théorème)
+    ; sans objet dédié au registre'
+etats_catalogue:
+  g07:
+  - collision: COL-RHO-01
+    decisions:
+    - C1
+  - collision: COL-RHO-07
+    decisions:
+    - S3
+    - C1
+  - collision: COL-RHO-08
+    decisions:
+    - S4
+    - D-A1
+  - collision: COL-X-01
+    decisions:
+    - C2
+  - collision: COL-PRES-01
+    decisions:
+    - C4
+    - C4-COMPL
+  - collision: COL-HIST-01
+    decisions:
+    - C5
+    - B9
+  - collision: COL-DEPTH-01
+    decisions:
+    - C6
+  - collision: COL-SIG-01
+    decisions:
+    - C7
+    - C7-COMPL
+  - collision: COL-OME-01
+    decisions:
+    - C8-C10
+  - collision: COL-U-01
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+  - collision: COL-VTH-01
+    decisions:
+    - C9
+    - C9-COMPL
+  - collision: COL-FIB-01
+    decisions:
+    - B1
+  - collision: COL-SUPP-01
+    decisions:
+    - S5
+    - B2
+  - collision: COL-HYB-01
+    decisions:
+    - B3
+  - collision: COL-Q-02
+    decisions:
+    - B5
+    - B5-NOT
+  - collision: COL-SYN-05
+    decisions:
+    - B9
+  - collision: COL-SYN-08
+    decisions:
+    - S7
+  - collision: COL-RESP-02
+    decisions:
+    - D-A1
+  - collision: COL-RESP-03
+    decisions:
+    - D-A1-COMPL
+  - collision: COL-THETA-01
+    decisions:
+    - D-A2
+  - collision: COL-S-01
+    decisions:
+    - D-A3
+  - collision: COL-SSTRUCT-01
+    decisions:
+    - D-A3
+  - collision: COL-EQ-01
+    decisions:
+    - D-A4
+  - collision: COL-D-01
+    decisions:
+    - D-B1
+  - collision: COL-C-01
+    decisions:
+    - D-B2
+  - collision: COL-SYN-10
+    decisions:
+    - D-B4
+    - D-B4-COMPL
+  - collision: COL-SYN-03
+    decisions:
+    - D-C
+  - collision: COL-SYN-04
+    decisions:
+    - D-C
+  - collision: COL-SYN-09
+    decisions:
+    - D-C
+  difficultes:
+  - collision: COL-SSTRUCT-01
+    decisions:
+    - D-A3
+    contenu: hypothèse topologique de l'annexe H l. 594, contrôle en G0.7
+  - collision: COL-EQ-01
+    decisions:
+    - D-A4
+    contenu: rapport entre H-EXEC et égalité des domaines admissibles non établi ; X028, X029 candidates
+  - collision: COL-CHI-01
+    decisions:
+    - S2
+    - D-A3
+    contenu: correspondance χ R2 ↔ χ H–K candidate ; R-G0-19
+  - collision: COL-S-01
+    decisions:
+    - S2
+    - D-A3
+    contenu: correspondance des mémoires candidate ; R-G0-19
+  - collision: COL-THETA-01
+    decisions:
+    - D-A2
+    contenu: identité exacte θ (D–F) ↔ θ_D (C) conditionnelle
