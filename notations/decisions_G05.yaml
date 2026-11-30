@@ -292,3 +292,354 @@ decisions:
     contenu: "références LaTeX non résolues signalées dans le volume I (compilation locale) ; compilation propre et comparaison avec G0.0 en G0.7 ; aucune intervention sur les fichiers auxiliaires locaux"
   commit: "autorisé sur harmonisation/g0, après contrôles, sorties locales de compilation exclues ; pas de fusion dans main"
   suite: "préparer les dossiers G0.5b (conventions internes du volume II) ; arrêt avant G0.5c"
+
+- id: B0
+  date: '2026-11-28'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b0
+  option: A (adoption comme référentiel notationnel cible, sous réserve des arbitrages internes de G0.5b)
+  types: [SEM, NOT]
+  collisions: []
+  enonce:
+    - "Les notations et conventions du volume II, y compris celles explicitement déclarées provisoires, constituent le référentiel cible de l'harmonisation du corpus IWS."
+    - "Le caractère provisoire des définitions, hypothèses et constructions scientifiques est préservé et documenté."
+    - "Distinguer systématiquement : (i) la stabilisation notationnelle ; (ii) la détermination sémantique des objets ; (iii) leur statut scientifique."
+    - "La stabilisation d'une notation n'est ni une validation scientifique de l'objet, ni une démonstration de ses propriétés, ni une levée de son caractère provisoire."
+    - "La priorité accordée au volume II est méthodologique et notationnelle, non scientifique."
+    - "G0.5b peut modifier certaines conventions internes du volume II avant leur propagation au reste du corpus."
+    - "Aucune identification entre objets distincts ne résulte de la seule adoption d'une notation commune."
+    - "Les réserves scientifiques et les correspondances candidates restent inchangées."
+    - "À l'issue de G0.5b, les conventions validées constituent le référentiel de travail pour G0.5c et G0.5d ; ce référentiel demeure révisable dans le cadre de futurs développements scientifiques, indépendamment du chantier G0."
+  perimetre:
+    macros: "préambule l. 36–45 (\\Hyb, \\X, \\Sstruct, \\M, \\Madm, \\Supp, \\Reach, \\End, \\Word, \\Rep)"
+    reservations_V5_16: "18 entrées (catalogue, reservations_V5_16)"
+    sites_provisoires:
+      - {ligne: 91, objet: "H1–H4 (regroupement des exigences du socle)", statut_scientifique: provisoire}
+      - {ligne: 137, objet: "présentation (triplet)", statut_scientifique: provisoire}
+      - {ligne: 330, objet: "candidat IWS (C0, C1, C23^{pot}, C4)", statut_scientifique: provisoire}
+      - {ligne: 448, objet: "distinction historicité observable / défaut de factorisation ou de détermination", statut_scientifique: provisoire}
+      - {ligne: 504, objet: "inclusion \\Hyb_{G_0} ⊆ \\Hyb_{G_1}", statut_scientifique: provisoire}
+      - {ligne: 873, objet: "partition \\mathcal P_k(Σ)", statut_notationnel: "notation provisoire (« on note provisoirement »)", statut_scientifique: "inchangé", correction_cloture_G05b: "attribution corrigée le 30/11/2026 : la qualification « provisoire » relève du statut notationnel, non du statut scientifique ; attribution initiale : statut_scientifique « notation provisoire »"}
+  consequences:
+    registre: "à reporter en G0.5e : pour les objets des six sites, trois attributs distincts (statut notationnel : cible ; statut sémantique : inchangé ; statut scientifique : provisoire, selon le texte)"
+    catalogue: "aucune modification"
+    table: "aucune modification ; correspondances candidates inchangées"
+    reserves: "inchangées"
+    G0_5c_5d: "référentiel de travail = conventions du volume II validées à l'issue de G0.5b"
+  intervention_manuscrits: "aucune"
+
+- id: B1
+  date: '2026-11-28'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b1
+  option: "A modulée : désignations de C2 conservées, terme générique non réservé"
+  types: [SEM, NOT, EDI]
+  collisions: [COL-FIB-01]
+  objets: [II.PRES.OPACITY_FIBRE_READOUT, II.OPAC.OPACITY_FIBRE]
+  anomalies: [A-G02-01]
+  enonce:
+    - "Fibre d'opacité complète : ρ_X^{-1}(y) (écrite ρ_X^{-1}(s,y_int) à la l. 185, avec y = (s,y_int))."
+    - "Fibre d'opacité admissible au flot : \\mathcal O_y = ρ_X^{-1}(y) ∩ C, fibre de la restriction ρ_X|_C."
+    - "Les deux objets restent distincts au registre ; aucune égalité générale n'est postulée."
+    - "« Fibre d'opacité » demeure une désignation générique ; son emploi sans qualificatif est autorisé dans une portée locale où l'objet est explicitement identifié et où aucune ambiguïté ne subsiste."
+    - "Dans les définitions, les énoncés et les passages mobilisant les deux objets, privilégier les désignations complètes."
+    - "Notations existantes conservées, notamment \\mathcal O_y."
+    - "Aucune propriété topologique ou géométrique supplémentaire des fibres n'est postulée."
+    - "L'admissibilité au flot (appartenance à C) n'est pas l'accessibilité effective sous une classe d'histoires (Reach, Supp : S5)."
+  consequences:
+    editoriales: "classement des 10 emplois : dossier G0.5b § 11.2 ; application en G0.7"
+    registre: "à reporter en G0.5e : désignations « fibre d'opacité complète » (II.PRES.OPACITY_FIBRE_READOUT) et « fibre d'opacité admissible au flot » (II.OPAC.OPACITY_FIBRE) ; relation de restriction ; terme générique documenté"
+    catalogue: {collision: COL-FIB-01, effet: "arbitrage terminologique rendu ; N2 conservé comme diagnostic"}
+    anomalie: {id: A-G02-01, effet: "arbitrée (B1) ; levée à l'intégration"}
+    table: "aucune (pas d'objet correspondant au volume I)"
+  intervention_manuscrits: "aucune"
+
+- id: B2
+  date: '2026-11-28'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b2
+  option: "P1, I1, R1 : notations conservées, renvoi anticipé, indexation explicite et condition rappelée à la l. 300"
+  types: [NOT, EDI, SCI]
+  collisions: [COL-SUPP-01]
+  objets: [II.EFF.REACH, II.EFF.SUPPORT]
+  anomalies: [A-G02-02]
+  reserves: [R-G0-20, R-G0-21]
+  enonce:
+    - "Trois objets conservés (S5) : Reach^{flow}_{\\mathcal B}(I) (accessible pendant le flot), Reach^{G_1}_{\\mathcal B}(I) (accessible à granularité G_1), Supp^{G_1}_{\\mathcal B}(I) (support à granularité G_1)."
+    - "Macros existantes du volume II préservées (\\Reach, \\Supp)."
+    - "Définition détaillée du support maintenue après l'introduction des granularités G_0 et G_1."
+    - "L. 300 : « Supp = C » remplacé par « Supp^{G_1}_{\\M}(C) = C », avec renvoi vers la définition ultérieure et rappel de la condition d'admissibilité des états retenus, notamment des bords gauches des cascades."
+    - "Les constructions relatives aux granularités ne sont pas déplacées pour supprimer ce seul renvoi anticipé."
+  portee_scientifique:
+    - "R-G0-20 maintenue ouverte."
+    - "Fermeture de C non imposée au socle général."
+    - "Aucun support à granularité G_0 introduit en l'absence d'un besoin mathématique établi."
+    - "La définition de Rep^{max} sur X_s ∩ C est distinguée de l'égalité conditionnelle entre le support maximal et C ; elle n'en dépend pas."
+  editorial:
+    - "Notations indexées dans les définitions et les énoncés."
+    - "Formes abrégées admises lorsque le domaine initial, la classe d'histoires et la granularité sont explicitement fixés dans la portée locale."
+    - "Contrôle de cohérence des nouveaux renvois LaTeX en G0.7, dans le cadre de R-G0-21."
+  consequences:
+    registre: "à reporter en G0.5e : trois objets et leurs notations indexées ; forme abrégée documentée (portée locale fixée)"
+    catalogue: {collision: COL-SUPP-01, effet: "convention d'écriture arbitrée ; N4 conservé comme diagnostic historique"}
+    anomalie: {id: A-G02-02, effet: "écriture et placement arbitrés ; levée à l'intégration"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B3
+  date: '2026-11-29'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b3
+  option: "notations conservées ; clarification des niveaux d'abstraction ; reformulation des l. 504–506 en termes de granularités et d'exécutions, avec renvoi si nécessaire vers la construction catégorique"
+  types: [NOT, EDI, SCI]
+  collisions: [COL-HYB-01]
+  objets: [II.HYB.AMBIENT_CLASS, II.MOR.AMBIENT_CATEGORY]
+  anomalies: [A-G02-07]
+  reserves: [R-G0-15, R-G0-22]
+  enonce:
+    - "Distinctions conservées : \\Hyb, classe des systèmes hybrides satisfaisant les conditions déclarées du socle ; \\Hyb_G, catégorie associée à une granularité G ; \\Hyb_{G_0} et \\Hyb_{G_1}, catégories associées aux granularités correspondantes ; \\Hyb_G^{obs}, catégorie observationnelle."
+    - "Ces notations ne constituent pas une collision à supprimer."
+    - "Statut provisoire des constructions préservé (B0)."
+  editorial:
+    - "Examiner le passage des l. 504–506, où les catégories indexées sont employées avant leur introduction (l. 569)."
+    - "Privilégier une reformulation portant sur les granularités et les exécutions, accompagnée si nécessaire d'un renvoi vers la construction catégorique ultérieure."
+    - "Ne pas déplacer inutilement les développements mathématiques."
+  portee_scientifique:
+    - "L'inclusion \\Hyb_{G_0} ⊆ \\Hyb_{G_1} n'est pas remplacée automatiquement par une inclusion de catégories, un foncteur, une projection ou une construction quotient."
+    - "La nature exacte de la relation entre ces catégories reste à établir ; question préservée dans la réserve de recherche R-G0-22."
+    - "Vérifier que la reformulation éditoriale ne supprime pas une hypothèse nécessaire à un résultat ultérieur."
+    - "R-G0-15 (appartenance du noyau à \\Hyb) maintenue."
+    - "Aucune nouvelle démonstration engagée dans G0."
+  reserve_scientifique:
+    id: R-G0-22
+    objet: "nature de la relation entre \\Hyb_{G_0} et \\Hyb_{G_1} (vol. II l. 504–506, 545–569)"
+    contenu: "établir si la relation écrite « provisoirement » \\Hyb_{G_0} ⊆ \\Hyb_{G_1} est une inclusion de catégories sur les mêmes objets, un foncteur (fidèle ou non), une projection ou une construction quotient ; l'argument des l. 504 porte sur l'application d'états, alors que les morphismes des l. 545–567 portent aussi un transport d'histoires η et une condition de préservation des exécutions « avec les conventions propres à G_0 ou G_1 »"
+    statut: "consignée ; aucune démonstration engagée"
+  consequences:
+    registre: "à reporter en G0.5e : désignations « classe ambiante » (\\Hyb) et « catégorie ambiante à granularité G » (\\Hyb_G) ; statut provisoire documenté"
+    catalogue: {collision: COL-HYB-01, effet: "notations conservées ; pas de collision à supprimer ; N1 maintenu"}
+    anomalie: {id: A-G02-07, effet: "volet éditorial (usage avant définition) arbitré, levée à l'intégration ; volet catégorique renvoyé à R-G0-22"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B4
+  date: '2026-11-29'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b4
+  option: "A1, P1 : notations conservées ; convention d'abréviation déclarée ; réemploi polaire local reconnu"
+  types: [NOT, EDI]
+  collisions: [COL-RHO-05, COL-RHO-06]
+  objets: [II.PRES.READOUT, II.HIST.EFFECTIVE_HISTORICITY, II.TAX.MECHANISM_WITNESSES, II.CONIC.BLOCK]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Application de lecture : ρ_X et ρ_int conservés, conformément au référentiel du volume II (B0)."
+    - "Déclarer, à proximité de la première utilisation dans les propriétés indexées, que ρ employé comme indice de lecture abrège ρ_X."
+    - "La convention n'identifie pas ρ_X à sa seule composante interne ρ_int."
+    - "Vérifier, avant application, que les occurrences concernées relèvent effectivement de la convention."
+    - "Formes indexées existantes conservées (notamment H_ρ et I1_ρ) lorsqu'elles respectent la convention."
+    - "Coordonnées polaires : ρ et ρ_j conservés dans le bloc conique ; réemploi local légitime, de type et de portée distincts de ceux de l'application de lecture."
+    - "La coordonnée radiale n'est pas renommée r ; aucune nouvelle notation en l'absence d'ambiguïté effective."
+  perimetre:
+    - "COL-RHO-01 non arbitrée dans B4 ; reportée à G0.5c (arbitrage intervolumes)."
+    - "Aucun préjugé sur le symbole de la résolution d'observation du volume I ni sur ceux de ses objets dérivés."
+  consequences:
+    registre: "à reporter en G0.5e : convention d'abréviation documentée sur II.PRES.READOUT ; usage polaire local documenté sur II.CONIC.BLOCK"
+    catalogue:
+      - {collision: COL-RHO-05, effet: "notations conservées ; convention d'abréviation documentée ; N1 conservé comme diagnostic historique, résolution documentaire distincte"}
+      - {collision: COL-RHO-06, effet: "usages polaires locaux conservés ; N1 conservé comme diagnostic historique, résolution documentaire distincte"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B5
+  date: '2026-11-29'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b5
+  option: "B (décision de principe) : paramètre de protocole q, q_0 conservé ; nœud du bloc du premier franchissement renommé localement ; symbole non encore validé"
+  types: [NOT, EDI]
+  collisions: [COL-Q-02]
+  objets: [II.OPAC.SELECTION_MARGIN, II.TRANS.PROTOCOL_PARAMETER, C.CERT.SECTION_PARAMETER]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Notations q et q_0 conservées pour le paramètre de protocole du volume II."
+    - "Notations des preuves compagnons préservées, notamment la paramétrisation q = (ϑ, ε)."
+    - "Le nœud désigné par q dans le bloc du premier franchissement reçoit un indice local distinct."
+    - "Choix du symbole : examiner prioritairement j (indices des autres nœuds, variables libres et liées, quantificateurs, indices des pressions, nœuds sélectionnés ou concurrents) ; le retenir s'il est disponible et sans ambiguïté ; sinon présenter des alternatives argumentées avant validation définitive."
+  perimetre:
+    - "Renommage limité aux occurrences sémantiquement rattachées au nœud (estimées à 14 dans le dossier ; [CTRL] 17 relevées en lecture seule, § 15.2)."
+    - "Aucun remplacement global de q."
+    - "Ni la signification des énoncés, ni les hypothèses, ni les démonstrations ne sont modifiées."
+    - "Aucune intervention dans les preuves compagnons ni dans les dépôts connexes."
+    - "COL-Q-01 (usages de q au volume I) non préjugée."
+  examen_symbole:
+    j: "indisponible : j est la variable liée des autres nœuds dans le bloc même (« τ_j, j ≠ q », l. 1262 ; « tous les candidats j ≠ q », l. 1279) et dans le lemme invoqué (« pour tout nœud j », l. 1218)"
+    statut: "alternatives présentées (dossier § 15.3) ; symbole à valider par l'auteur"
+  consequences:
+    registre: "à reporter en G0.5e après validation du symbole : désignation locale du nœud de II.OPAC.SELECTION_MARGIN"
+    catalogue: {collision: COL-Q-02, effet: "N2 conservé comme diagnostic ; résolution notationnelle à documenter après validation du nouvel indice"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B5-NOT
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b5
+  option: "J0 : nœud du bloc du premier franchissement noté j_0"
+  types: [NOT]
+  collisions: [COL-Q-02]
+  objets: [II.OPAC.SELECTION_MARGIN, II.TRANS.PROTOCOL_PARAMETER]
+  anomalies: []
+  reserves: [R-G0-04]
+  complete: B5
+  enonce:
+    - "q et q_0 conservés pour le paramètre de protocole."
+    - "j_0 désigne le nœud particulier du bloc du premier franchissement ; j reste la variable de parcours des autres nœuds."
+    - "À la première déclaration (l. 1262), préciser que j_0 désigne un nœud fixé et que son indice ne présume pas sa numérotation dans le réseau."
+    - "Écritures conservées notamment : j ≠ j_0, τ_{j_0}, mar_{j_0}^{(r)}."
+  perimetre:
+    - "Renommage limité aux 17 occurrences recensées aux l. 1262–1286."
+    - "Quantificateurs, hypothèses, indices et contenu des démonstrations préservés."
+    - "Vérification du contenu de la figure PNG margin_first_crossing_N9 reportée à G0.7 (R-G0-04)."
+    - "Manuscrits et preuves compagnons non modifiés à ce stade."
+  consequences:
+    registre: "à reporter en G0.5e : notation j_0 du nœud fixé (II.OPAC.SELECTION_MARGIN)"
+    catalogue: {collision: COL-Q-02, effet: "résolution notationnelle documentée (j_0) ; N2 conservé comme diagnostic historique"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B6
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b6
+  option: "A, complétée par un réexamen intervolumes en G0.5c"
+  types: [NOT, EDI]
+  collisions: [COL-T-01]
+  objets: [II.MOR.DYNAMIC_MORPHISM, II.KERNEL.ADMISSIBLE_READINGS]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Quatre usages de T conservés au volume II : système cible d'un morphisme ; horizon ou durée ; ensemble de niveau de la proposition orbitale ; espace des traces du noyau."
+    - "Les trois premiers sont des réemplois légitimes, dont le type et le contexte suffisent à déterminer le sens."
+    - "L'espace des traces T = (ℝ^d)^N est conservé comme notation cible actuelle (B0) ; son caractère structurant justifie un réexamen en G0.5c, après instruction de sa correspondance avec les objets du volume I."
+    - "Aucune identité présumée entre les espaces de traces des deux volumes avant vérification de leurs définitions et domaines."
+  catalogue_registre:
+    - "COL-T-01 maintenue en N1, intervention documentaire."
+    - "Catalogue courant complété par le quatrième rôle (ensemble de niveau, l. 773) ; découverte postérieure à G0.4 documentée sans modifier la référence figée."
+    - "Vérifier si cet usage relève d'une entrée locale existante ou nécessite un complément documentaire au registre ([CTRL] aucune entrée existante : dossier § 16.2)."
+  perimetre:
+    - "Aucun renommage."
+    - "Aucune propriété géométrique nouvelle de l'espace des traces postulée."
+    - "Aucune généralisation de la décomposition particulière du noyau (C ≃ Y_adm × T) à la classe IWS."
+    - "Identifiants Lean existants préservés."
+  consequences:
+    registre: "à reporter en G0.5e : complément documentaire pour T (ensemble de niveau), portée locale à la proposition orbitale, sans nouvel objet structurant"
+    catalogue: {collision: COL-T-01, effet: "quatrième rôle ajouté au catalogue courant ; N1 et DOCUMENTER maintenus ; référence figée inchangée"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B7
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#b7
+  option: "E1, K1"
+  types: [EDI, NOT]
+  collisions: [COL-G-01, COL-M-01, COL-PHIV-01]
+  objets: [II.HYB.WELL_POSEDNESS, C.TRANS.HYPOTHESES]
+  anomalies: [A-G02-06]
+  reserves: []
+  enonce:
+    - "Étiquettes H1–H4 (socle hybride) et (H1)–(H5) (note compagnon de transmission) conservées."
+    - "Avertissement explicite de la l. 1792, qui distingue les deux familles, préservé."
+    - "Dans les renvois extérieurs à leur portée locale, privilégier une désignation qualifiée de la famille d'hypothèses concernée."
+    - "Les hypothèses de la transmission ne sont pas assimilées à celles du socle ; statuts scientifiques respectifs préservés (B0)."
+    - "Aucune renumérotation ni modification des preuves compagnons."
+    - "Conservation explicitement confirmée de COL-G-01, COL-M-01 et COL-PHIV-01 ; niveaux historiques N0–N1 maintenus ; aucun renommage."
+  consequences:
+    registre: "aucune"
+    catalogue:
+      - {collision: COL-G-01, effet: "conservation confirmée ; N1"}
+      - {collision: COL-M-01, effet: "conservation confirmée ; N1"}
+      - {collision: COL-PHIV-01, effet: "conservation confirmée ; N0"}
+    anomalie: {id: A-G02-06, effet: "résolution documentaire : étiquettes conservées, avertissement de la l. 1792 suffisant, désignation qualifiée hors portée locale"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: CLOTURE-G05b
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#18
+  option: "B0 à B7 définitivement validés ; compléments documentaires ; clôture effective subordonnée aux contrôles"
+  types: [NOT, SEM, EDI]
+  collisions: [COL-H-01, COL-RHO-06, COL-T-01, COL-G-01, COL-Q-02]
+  objets: [II.OPAC.WORD_PARTITION, II.OPAC.OPACITY_FIBRE, II.CONIC.BLOCK, II.OPAC.SELECTION_MARGIN, II.HYB.WELL_POSEDNESS, C.TRANS.HYPOTHESES]
+  anomalies: [A-G02-01, A-G02-06]
+  reserves: [R-G0-04, R-G0-15, R-G0-20, R-G0-22]
+  enonce:
+    - "Les huit arbitrages B0 à B7 sont définitivement validés."
+    - "B0 : la qualification « notation provisoire » de la partition \\mathcal P_k(Σ) (l. 873) relève du statut notationnel et non du statut scientifique ; attribution corrigée dans l'entrée B0."
+    - "B1 : lecture de la l. 320 confirmée comme fibre d'opacité admissible au flot (\\mathcal O_y) ; contrôle d'identification de l'objet de la l. 1831 maintenu."
+    - "B4 : validation consignée des usages locaux de ρ et r à la l. 440 (contre-exemple de la taxonomie) : conservation, niveau N0, sans renommage."
+    - "B5 : j_0 et les 17 occurrences des l. 1262–1286 définitivement confirmés."
+    - "B6 : X, G et T conservés dans la portée locale de la proposition orbitale et de son commentaire immédiat (l. 769–790) ; portée documentée en G0.5e sans création d'objets structurants ; X local de niveau N0."
+    - "B7 : NOTES_V5_17.md inclus dans le périmètre documentaire de la convention de qualification des familles d'hypothèses ; application différée à G0.7 ; COL-H-01, collision portant sur ces étiquettes (A-G02-06), annotée de la décision B7."
+    - "Découvertes postérieures à G0.4 documentées dans le catalogue courant (decouvertes_post_G04), références figées inchangées."
+    - "Réserves scientifiques maintenues ouvertes, notamment R-G0-15, R-G0-20 et R-G0-22."
+  controle_cloture:
+    completude_intra_II: "[CTRL] non satisfaite : trois collisions comportent une composante interne au volume II sans arbitrage explicite (COL-EPS-01, COL-D-01, COL-DELTA-01) ; dossier complémentaire B8 (dossier § 19) soumis à l'auteur"
+    statut: "clôture effective de G0.5b suspendue à la décision de l'auteur sur B8 ; aucun commit ; G0.5c non entamée"
+  consequences:
+    registre: "à reporter en G0.5e : portée locale de X, G, T (l. 769–790) et de ρ, r (l. 440)"
+    catalogue: "decouvertes_post_G04 ajouté ; COL-H-01 annotée (B7) ; niveaux inchangés"
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B8
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#19
+  option: "EA, DA, ΔA"
+  types: [NOT, EDI]
+  collisions: [COL-EPS-01, COL-D-01, COL-DELTA-01]
+  objets: [I.G.HISTORY_MONOID, II.HIST.MONOID, II.TRANS.PROTOCOL_PARAMETER, II.CONIC.BLOCK]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "COL-EPS-01 (EA) : quatre usages internes conservés : ε unité du monoïde des histoires ; ε paramètre de déformation ; ε indice de côté dans {−,+} ; \\epsilon écart local de la preuve du bloc conique."
+    - "Types, portées et contextes documentés ; la distinction sémantique ne repose pas sur la seule différence typographique entre \\epsilon et \\varepsilon."
+    - "Indice de côté conservé, notamment sa capacité à porter une quantification commune aux deux côtés ; 19 occurrences découvertes après G0.4 documentées (DEC-05) sans modifier la référence figée."
+    - "Notations des compagnons préservées (B5)."
+    - "COL-D-01 (DA) : D ensemble de saut et D_{(φ,μ)} différentielle locale conservés ; type et contexte syntaxique suffisants ; aucun renommage."
+    - "COL-DELTA-01 (ΔA) : Δτ_h (incrément de trace écrit par une boucle) et Δτ_j (différence de trace entre deux exécutions en un nœud) conservés ; cohérence du schéma reconnue sans identification des objets ; aucune relation algébrique supplémentaire postulée."
+  perimetre:
+    - "Arbitrages limités aux composantes internes au volume II ; volets intervolumes à instruire en G0.5c."
+    - "Niveaux historiques des collisions conservés."
+  consequences:
+    registre: "à reporter en G0.5e : documentation des usages de ε, D et Δτ au volume II"
+    catalogue:
+      - {collision: COL-EPS-01, effet: "composante interne arbitrée (EA) ; N2 conservé ; volet intervolumes ouvert"}
+      - {collision: COL-D-01, effet: "composante interne arbitrée (DA) ; N2 conservé ; volet intervolumes ouvert"}
+      - {collision: COL-DELTA-01, effet: "composante interne arbitrée (ΔA) ; N2 conservé ; volet intervolumes ouvert"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: B9
+  date: '2026-11-30'
+  phase: G0.5b
+  dossier: audits/G0/G0_05b_volume_II_dossiers.md#22
+  option: "recommandations de conservation validées ; B9.1 qualification ; B9.6 conservation (contre la recommandation) ; B9.9 formulation textuelle ; B9.11 conservations confirmées"
+  types: [NOT, EDI]
+  collisions: [COL-HIST-01, COL-DEPTH-01, COL-K-01, COL-R-01, COL-RESP-01, COL-A-01, COL-S-02, COL-THETA-01, COL-SYN-05, COL-O-01, COL-SYN-07, COL-LOC-02, COL-C-01]
+  objets: [II.HIST.ORDINAL_HISTORICITY, II.CONIC.BLOCK, II.OPAC.SELECTION_MARGIN]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "B9.1 : titre de la l. 571 qualifié selon la désignation exacte de la définition (l. 259, « Historicité structurelle ordinale ») : « Transport attendu de l'historicité structurelle ordinale » ; désignation du concept général d'historicité structurelle non modifiée."
+    - "B9.6 : étiquette « paire miroir A » conservée ; [CTRL] condition satisfaite : A n'apparaît qu'en étiquette de témoin (tableau l. 1206, texte l. 1211), les expressions algébriques portent sur a, b et R_y ; la qualification textuelle « paire miroir A » suffit."
+    - "B9.9 : écriture locale K = 7 remplacée par une formulation textuelle préservant exactement le sens : borne de l'exploration numérique comptée en Kairos (« poussés jusqu'au septième Kairos », « restent non séparés jusqu'au septième Kairos », légende l. 1291), et non nombre de Kairos effectivement traversés."
+    - "Autres composantes internes du dossier B9 conservées, avec documentation de leurs types et portées : ℓ (B9.2), r_s (B9.4), R_x^{ρ_int}, R_j, R_y (B9.5), s, s_i (B9.7), θ (B9.8), K = B − B′ (B9.9)."
+    - "Sélection S de la proposition orbitale conservée en N0, comme X, G et T (l. 769–790)."
+    - "i_k^* conservé conformément à la convention déclarée l. 1298 ; instanciation d'indice, distinguée d'une collision."
+    - "B9.11 : conservation explicitement confirmée de COL-O-01, COL-SYN-07 et COL-LOC-02 ; niveaux historiques préservés."
+  application_par_analogie:
+    - "Étiquettes B (« coin », l. 1207) et C (« {2,4,6} », l. 1208) du même tableau : [CTRL] étiquettes de témoin seulement, sans emploi dans des expressions ; condition de B9.6 satisfaite ; conservées par application de B9.6 (DEC-11), signalé à l'auteur."
+  perimetre:
+    - "Composantes internes au volume II seulement ; volets intervolumes ouverts (G0.5c)."
+    - "Niveaux historiques conservés ; référence figée inchangée."
+  consequences:
+    registre: "à reporter en G0.5e : documentation des portées locales (ℓ, r_s, R, s_i, θ, S, K = B − B′) ; titre qualifié de la proposition de transport"
+    catalogue: "decision_G05 sur les 13 collisions citées ; DEC-06 à DEC-11 arbitrées ; niveaux inchangés"
+    table: "aucune"
+  intervention_manuscrits: "aucune (application en G0.7 : l. 571, l. 1286, l. 1291)"
+
