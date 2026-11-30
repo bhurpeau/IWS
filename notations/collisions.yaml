@@ -36,7 +36,7 @@ collisions:
   objets: [I.III.READING, I.G.TERMINAL_READING, I.G.PATH_READING, II.PRES.READOUT, II.PRES.INTERNAL_READOUT]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
-  decision_G05: "S3 : d_ρ (distance déclarée sur \\mathcal Y_ρ) à intégrer à l'arbitrage de l'indice ρ"
+  decision_G05: "S3 : d_ρ (distance déclarée sur \\mathcal Y_ρ) à intégrer à l'arbitrage de l'indice ρ ; C1 (30/11/2026, option B, notations/decisions_G05.yaml) : résolution d'observation du volume I notée \\mathfrak r ; ρ_X, ρ_int et l'abréviation B4 conservés au volume II ; objets distincts ; propagation aux 395 occurrences rattachées à la résolution (81 hors indice, 313 en indice, 1 imbriquée ; réconciliées avec les sélecteurs G0.4), raffinements \\mathfrak r_1 ⪯ \\mathfrak r_2 préservés ; aucun remplacement global de ρ ; X022, X023, X024, X026 inchangées ; macro sémantique en G0.6 ; N3 conservé comme diagnostic historique ; complément C1 (30/11/2026, avec C2) : désignation de référence « résolution d'observation » ; harmonisation des déclarations formelles et des tables de notation, sans remplacement lexical systématique ; résolution distinguée des applications de lecture"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : objets distincts (paramètre de protocole contre application des états) dans le même champ (lectures, réponses, équivalences) ; proximité de rôle suffisante pour compromettre l'interprétation"
@@ -161,7 +161,7 @@ collisions:
   objets: [I.I.OBSERVATION_DISTANCE, I.L.SEPARABILITY_PSEUDOMETRIC]
   nature: [AMBIGUITE]
   niveau: N4
-  decision_G05: "S3 rendue le 28/11/2026 (option A avec précision de portée, notations/decisions_G05.yaml) : d_ρ distance déclarée sur \\mathcal Y_ρ, locale à l'extinction approchée, non canonique, non hypothèse générale ; borne conditionnelle ; distance discrète pour la lecture binaire ; distincte de d_{c,𝔅,ρ}, aucune relation postulée ; niveau N4 conservé comme diagnostic ; notation avec la famille ρ"
+  decision_G05: "S3 rendue le 28/11/2026 (option A avec précision de portée, notations/decisions_G05.yaml) : d_ρ distance déclarée sur \\mathcal Y_ρ, locale à l'extinction approchée, non canonique, non hypothèse générale ; borne conditionnelle ; distance discrète pour la lecture binaire ; distincte de d_{c,𝔅,ρ}, aucune relation postulée ; niveau N4 conservé comme diagnostic ; notation avec la famille ρ ; C1 (30/11/2026) : notation d_{\\mathfrak r} retenue pour la distance locale déclarée (S3), distincte de d_{c,\\mathfrak B,\\mathfrak r}"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-04]
@@ -181,7 +181,7 @@ collisions:
   objets: [I.K.CLASS_RESPONSE, I.III.RESPONSE]
   nature: [AMBIGUITE]
   niveau: N4
-  decision_G05: "S4 rendue le 28/11/2026 (option A, lecture L1, notations/decisions_G05.yaml) : application globale de réponse X ↦ (\\mathcal R_X^ρ(\\mathcal H))_{\\mathcal H∈𝔅}, à définir en annexe G ; ∼_{𝔅,ρ} est l'égalité des images ; niveau N4 conservé comme diagnostic ; notation en G0.5d"
+  decision_G05: "S4 rendue le 28/11/2026 (option A, lecture L1, notations/decisions_G05.yaml) : application globale de réponse X ↦ (\\mathcal R_X^ρ(\\mathcal H))_{\\mathcal H∈𝔅}, à définir en annexe G ; ∼_{𝔅,ρ} est l'égalité des images ; niveau N4 conservé comme diagnostic ; notation en G0.5d ; C1 (30/11/2026) : indice de résolution \\mathfrak r retenu pour l'application globale de réponse ; symbole principal et codomaine reportés à G0.5d"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-05]
@@ -203,7 +203,7 @@ collisions:
   objets: [I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE, II.HYB.STATE_SPACE, I.CORE.STATE_SPACE]
   nature: [AMBIGUITE, QUASI_COLLISION]
   niveau: N4
-  decision_G05: "S1 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : 𝔛 domaine déclaré de réalisations soumises à comparaison observationnelle, non restreint aux états d'un système fixé ; aucune identification à \\mathcal X ; niveau N4 conservé comme diagnostic ; volet notationnel et éditorial en G0.5c–d"
+  decision_G05: "S1 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : 𝔛 domaine déclaré de réalisations soumises à comparaison observationnelle, non restreint aux états d'un système fixé ; aucune identification à \\mathcal X ; niveau N4 conservé comme diagnostic ; volet notationnel et éditorial en G0.5c–d ; C2 (30/11/2026, option A) : résolution notationnelle et éditoriale, distincte de S1 : \\mathfrak X conservé (domaine déclaré de réalisations soumises à comparaison observationnelle), \\mathcal X conservé (états complets) ; déclarations doubles (annexe G l. 46, 868 ; annexe L l. 22, 500) alignées sur une définition de référence en annexe G ; livre III l. 132 conforme, non modifié ; X043, X044 UNK ; macro sémantique en G0.6 ; N4 conservé comme diagnostic historique"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -247,7 +247,7 @@ collisions:
   objets: [I.K.PRESENTATIONS, II.PRES.PRESENTATION, I.G.REALIZATION_SPACE]
   nature: [HOMONYMIE]
   niveau: N3
-  decision_G05: "S1 : présentations du volume I non assimilées à celles du volume II ; homonymie confirmée ; arbitrage terminologique en G0.5c"
+  decision_G05: "S1 : présentations du volume I non assimilées à celles du volume II ; homonymie confirmée ; arbitrage terminologique en G0.5c ; C4 (30/11/2026, option A) : « présentation état–loi » désignation technique de référence au volume I, qualification selon la règle B1 (définitions, énoncés, titres, tables, passages à deux notions), terme seul en portée locale identifiée ; « équivalence de présentations état–loi » hors de la portée de l'annexe K ; notion et notation du volume II conservées ; X042 DIST ; N3 conservé comme diagnostic historique ; sens général de l'annexe L (l. 345–361, 518) soumis à l'auteur ; complément C4 (30/11/2026) : sens général de « présentation » conservé (annexe L l. 345, 348, 361, 518 ; livre III l. 50), sans restriction à l'état–loi ; trois usages distingués (général, état–loi, formel du volume II) ; déclarations de \\mathfrak X (annexe G l. 47, 869) sans mention spécifique des présentations, sans exclusion du domaine"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : même terme, objets distincts, contextes proches (présentation d'un système, invariance des réponses)"
@@ -313,6 +313,7 @@ collisions:
   objets: [II.OPAC.SECTION, I.H.EXTINCTION_REGIME, I.I.SLOW_APPROPRIATION_SET, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
   nature: [HOMONYMIE]
   niveau: N3
+  decision_G05: "C7 (30/11/2026, option C) : famille des frontières du volume I notée \\mathcal F (34 occurrences : \\mathcal F_{\\mathcal P,\\mathfrak r}, \\mathcal F = ∂_D A, \\mathcal F_C, \\mathcal F_K, \\mathcal F^{(5)}, \\mathcal F^γ ; définitions par l'opérateur frontière conservées) ; symbole Σ_ext supprimé sans nouveau symbole (6 occurrences, annexe H : régime d'extinction exacte, conditions p = χ = θ = 0 ou expression ensembliste) ; Σ conservé pour les coupes du volume II ; X076 DIST ; figures F-III.9, F-III.10 en G0.7 (R-G0-04) ; N3 conservé comme diagnostic historique ; complément C7 (30/11/2026) : suppression de Σ_ext validée définitivement ; entrée de la table de l'annexe H retirée en G0.7 ; Z_ext (annexe I) conservé sans identification"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1), cas limite : dans les deux volumes, Σ est le lieu où l'on localise les changements d'issue (frontière ∂_D A et frontière relative de l'ensemble d'appropriation au volume I ; coupe portant la partition expérimentale \\mathcal P_k(Σ) au volume II) ; proximité de rôle, indépendamment de la réservation"
@@ -335,7 +336,7 @@ collisions:
   objets: [II.OPAC.PARAM_DOMAIN, I.III.PROBE_FAMILY, I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
-  decision_G05: "S4 : le terme « carte de réponse » désigne déjà Ω_{\\mathcal P,ρ} et \\widehat Ω (annexes H, K) ; distinguer l'application globale de réponse en G0.5d"
+  decision_G05: "S4 : le terme « carte de réponse » désigne déjà Ω_{\\mathcal P,ρ} et \\widehat Ω (annexes H, K) ; distinguer l'application globale de réponse en G0.5d ; C8 (30/11/2026, S-B et R-B) : domaine des paramètres de sonde du livre III noté \\mathfrak U (28 occurrences, dont ∂_Ω → ∂_{\\mathfrak U}, \\mathcal G_{Ω,ρ} → \\mathcal G_{\\mathfrak U,\\mathfrak r}, \\mathfrak B_Ω → \\mathfrak B_{\\mathfrak U}) ; cartes de réponse des annexes H–K notées \\mathcal Q (72 occurrences, décorations et indices préservés, indice \\mathfrak r) ; Ω conservé pour le domaine paramétrique des coupes (volume II) ; X077 inchangée ; macros en G0.6 ; N3 conservé comme diagnostic historique"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : espace des paramètres de sonde contre domaine du paramètre caché (X077, ANA) : proximité de rôle"
@@ -381,6 +382,7 @@ collisions:
   objets: [II.OPAC.HIDDEN_PARAMETER, C.CERT.SECTION_PARAMETER, I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
+  decision_G05: "C9 (30/11/2026, option B) : composante scalaire commune de la trace dans la réduction diagonale de l'annexe C notée θ_D (18 occurrences ; θ = (θ_D,θ_D)) ; ϑ conservé au volume II et dans les compagnons ; Lean inchangé (ϑ, 456 occurrences), correspondance θ_D ↔ ϑ documentée ; ϑ de la dimension un (17) et des points d'axe (5) hors décision, soumis à l'auteur ; annexe D (θ) relevant de COL-THETA-01 ; X075 DIST ; N3 conservé comme diagnostic historique ; complément C9 (30/11/2026, BC-1) : dimension un (17) → θ directement, renommage ϑ = θ (l. 976) supprimé ; points d'axe (5) → θ^* = (θ_1^*,0), θ_1^* = k tanh x^* ; aucune réservation de θ_1 ; correspondances Lean fichier par fichier ; annexe D reportée à COL-THETA-01"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : deux coordonnées de traces (composante diagonale contre paramètre caché des directions de traces)"
@@ -468,7 +470,7 @@ collisions:
   objets: [I.II.HISTORY_RESPONSE_FUNCTION, I.III.RESPONSE]
   nature: [AMBIGUITE, SYNONYMIE]
   niveau: N2
-  decision_G05: "S4 : distinguer réponse individuelle, application globale et quotient d'observation ; examen en G0.5d"
+  decision_G05: "S4 : distinguer réponse individuelle, application globale et quotient d'observation ; examen en G0.5d ; complément C8–C10 (30/11/2026) : u de \\mathcal R_{\\mathcal H}(u) (livre II l. 1822–1827, livre III) renommé \\mathfrak u, avec renvoi anticipé du livre II vers le livre III ; résolution de la collision (lecture associée au triplet) non acquise, examen en G0.5d (S4)"
   intervention: A_ARBITRER
   portee: intra_I
   justification: "le livre III (l. 333–341) « précise » l'écriture du livre II comme \\mathcal R^ρ_{Φ_{\\mathcal H_0}(X_0)}(\\mathcal H_u) ; au livre II, la réponse est un triplet (T^*, g_app, \\mathcal A_∞) : la lecture ρ correspondante n'est pas explicitée"
@@ -536,7 +538,7 @@ collisions:
   objets: [I.CORE.STRUCTURAL_HISTORICITY, II.HIST.ORDINAL_HISTORICITY, II.HIST.CHRONOLOGICAL_HISTORICITY]
   nature: [HOMONYMIE]
   niveau: N3
-  decision_G05: "B9.1 (30/11/2026), composante interne seulement : titre de la l. 571 qualifié « Transport attendu de l'historicité structurelle ordinale » (désignation de la définition, l. 259) ; concept général non modifié ; terme intervolumes à instruire en G0.5c"
+  decision_G05: "B9.1 (30/11/2026), composante interne seulement : titre de la l. 571 qualifié « Transport attendu de l'historicité structurelle ordinale » (désignation de la définition, l. 259) ; concept général non modifié ; terme intervolumes à instruire en G0.5c ; C5 (30/11/2026, option B) : propriété du livre I désignée « non-commutativité des Kairos » (livre I l. 1380, table des énoncés l. 27) ; identifiant prop:t1-historicite-structurelle conservé ; désignations du volume II (ordinale, chronologique) préservées ; X033, X034 DIST ; aucune implication, équivalence ni spécialisation postulée ; N3 conservé comme diagnostic historique"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : même terme, propriétés distinctes (X033, X034 DIST), la seconde constitutive de la classe IWS"
@@ -566,7 +568,7 @@ collisions:
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N2 maintenu (F1) ; reclassement N3 à examiner si S6 (G0.5a) établit la distinction des deux profondeurs : toutes deux mesurent la profondeur de séparation par des histoires, mais X037 est UNK et la distinction des objets n'est pas établie ; réexamen S6 : distinction établie et proximité de rôle constatée, N3 retenu (voir reclassement_F1)"
-  decision_G05: "S6 rendue le 28/11/2026 (option A, notations/decisions_G05.yaml) : profondeur de séparabilité ℓ_{c,𝔅,ρ} (volume I) et profondeur événementielle k (volume II) sont deux objets distincts ; X037 UNK → DIST (report en G0.5e) ; X036 conservée (ANA) ; aucune identité, spécialisation, monotonie commune ni relation quantitative postulée ; désignations explicites à privilégier, choix définitif en G0.5c ; réserve de recherche R-G0-18 ; B9.2 (30/11/2026), composante interne : ℓ indice de coordonnées (z_ℓ, l. 1531–1533) et ℓ(θ), ℓ_± (l. 1716–1748) conservés, réemploi local"
+  decision_G05: "S6 rendue le 28/11/2026 (option A, notations/decisions_G05.yaml) : profondeur de séparabilité ℓ_{c,𝔅,ρ} (volume I) et profondeur événementielle k (volume II) sont deux objets distincts ; X037 UNK → DIST (report en G0.5e) ; X036 conservée (ANA) ; aucune identité, spécialisation, monotonie commune ni relation quantitative postulée ; désignations explicites à privilégier, choix définitif en G0.5c ; réserve de recherche R-G0-18 ; B9.2 (30/11/2026), composante interne : ℓ indice de coordonnées (z_ℓ, l. 1531–1533) et ℓ(θ), ℓ_± (l. 1716–1748) conservés, réemploi local ; C6 (30/11/2026, T1, V1, E1, L1) : « profondeur événementielle » pour k au volume II (titre l. 318 ; définition l. 320 explicitée en nombre de Kairos, sans élargissement), « profondeur de séparabilité » conservée au volume I ; règle B1 ; k, r et ℓ_{c,\\mathfrak B,\\mathfrak r} conservés ; S6, X036, X037, R-G0-18 préservées ; N3 conservé comme diagnostic historique"
   portee: inter
   relations: [X037]
   justification: "même terme pour deux profondeurs de natures différentes (complexité de séparateurs contre nombre de Kairos) ; relation UNK ; de plus ℓ est réservé au volume II à un indice de coordonnées (V5.16) et y désigne ℓ_± dans le bloc conique"
@@ -851,6 +853,7 @@ collisions:
   objets: [II.KERNEL.INPUT_BOUND, I.CORE.INPUT, I.III.PROBE_FAMILY, I.F.INTERFACE_MEMORY]
   nature: [HOMONYMIE]
   niveau: N3
+  decision_G05: "C10 (30/11/2026, S-B) : paramètre de sonde noté \\mathfrak u (53 occurrences au livre III, dont \\mathcal H_u et u^*, et 4 au livre II l. 1822–1827, rattachement établi par le livre III l. 333–339, signalé à l'auteur) ; u (entrée du noyau), u_max, u_1, u_⊥ conservés ; X020, X021, X026 inchangées ; paramètre de sonde non assimilé à une entrée ; N3 conservé comme diagnostic historique ; complément (30/11/2026) : 4 occurrences du livre II l. 1822–1827 incluses (périmètre définitif 57/105), renvoi anticipé vers le livre III"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : paramètre de sonde contre entrée du noyau, alors que les sondes sont réalisées par des entrées (X020)"
@@ -1306,7 +1309,7 @@ collisions:
   objets: [II.MOR.DYNAMIC_MORPHISM, II.KERNEL.ADMISSIBLE_READINGS, I.D.MIN_EXPOSURE_TIME, I.A.FINITE_HORIZON_BOUNDS]
   nature: [HOMONYMIE]
   niveau: N1
-  decision_G05: "B6 rendue le 30/11/2026 (option A, notations/decisions_G05.yaml) : quatre usages conservés (système cible ; horizon ou durée ; ensemble de niveau de la proposition orbitale ; espace des traces du noyau) ; les trois premiers sont des réemplois légitimes ; T = (ℝ^d)^N notation cible actuelle, réexaminée en G0.5c avec le volume I, sans identité présumée ; N1 et DOCUMENTER maintenus ; aucun renommage ; identifiants Lean préservés"
+  decision_G05: "B6 rendue le 30/11/2026 (option A, notations/decisions_G05.yaml) : quatre usages conservés (système cible ; horizon ou durée ; ensemble de niveau de la proposition orbitale ; espace des traces du noyau) ; les trois premiers sont des réemplois légitimes ; T = (ℝ^d)^N notation cible actuelle, réexaminée en G0.5c avec le volume I, sans identité présumée ; N1 et DOCUMENTER maintenus ; aucun renommage ; identifiants Lean préservés ; C11 (30/11/2026, option A) : T = (ℝ^d)^N conservé pour l'espace des traces du volume II ; absence d'espace des traces nommé au volume I documentée ; X049, X061 inchangées ; décomposition non généralisée ; N1 maintenu"
   intervention: DOCUMENTER
   portee: inter
   cles_ambigues: ['volII|T', 'volI|T']

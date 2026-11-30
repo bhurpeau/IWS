@@ -642,4 +642,370 @@ decisions:
     catalogue: "decision_G05 sur les 13 collisions citées ; DEC-06 à DEC-11 arbitrées ; niveaux inchangés"
     table: "aucune"
   intervention_manuscrits: "aucune (application en G0.7 : l. 571, l. 1286, l. 1291)"
+- id: C1
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c1
+  option: "B : résolution d'observation du volume I notée \\mathfrak r"
+  types: [NOT]
+  collisions: [COL-RHO-01, COL-RHO-07, COL-RHO-08]
+  objets: [I.III.READING, I.G.TERMINAL_READING, I.G.PATH_READING, II.PRES.READOUT, II.PRES.INTERNAL_READOUT]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "\\mathfrak r : résolution d'observation du volume I ; ρ_X : application de lecture complète du volume II ; ρ_int : composante interne ; ρ en indice au volume II : abréviation de ρ_X (B4). Deux objets distincts."
+    - "Le renommage ne modifie ni la définition ni la portée de la résolution ; aucune structure numérique, métrique, topologique ou ordonnée n'est attribuée par le choix de notation."
+    - "Relations de raffinement déclarées au volume I préservées (ρ_1 ⪯ ρ_2, (O3), annexe G l. 281–287, 633–721 ; annexe L l. 313, 332), réécrites \\mathfrak r_1 ⪯ \\mathfrak r_2."
+    - "Propagation de l'indice à toutes les constructions qui dépendent effectivement de la résolution : espaces de lecture, lectures terminales et de chemin, réponses individuelles, équivalences et quotients observationnels, ensembles séparateurs, filtrations par budget, profondeurs de séparabilité, résumés observationnels, distances et pseudo-ultramétriques, cartes et frontières de réponse."
+    - "S3 : d_{\\mathfrak r} pour la distance locale déclarée sur l'espace des lectures, distincte de d_{c,\\mathfrak B,\\mathfrak r}."
+    - "S4 : l'application globale de réponse porte le nouvel indice de résolution ; symbole principal et codomaine reportés à G0.5d."
+  perimetre:
+    - "Renommage limité aux occurrences sémantiquement rattachées à la résolution : [CTRL] 395 occurrences, réconciliées avec l'inventaire G0.1 et les trois sélecteurs de COL-RHO-01 (G0.4) : 81 hors indice, 313 en indice, 1 en indice imbriqué."
+    - "Aucun remplacement global de ρ ; autres rôles de ρ au volume I préservés (R1 : livre II l. 889–983, annexes E, F ; mode modal : annexe C ; rayon spectral ρ_sp : annexes E, F) ; conventions du volume II, compagnons et identifiants Lean préservés."
+  relations: "X022 ANA établie ; X023, X024 ANA candidates ; X026 SPEC candidate ; aucune relation renforcée ou requalifiée"
+  dependances: "C6, C7, C8, C10 héritent de l'indice \\mathfrak r ; leurs autres symboles restent soumis à leurs arbitrages propres ; aucune proposition relative aux sondes, cartes de réponse ou frontières n'est validée par C1"
+  integration: "G0.6 : macro sémantique dédiée à la résolution d'observation, dissociant identification et rendu"
+  consequences:
+    registre: "à reporter en G0.5e : notation \\mathfrak r pour I.III.READING et notations dérivées ; désignation inchangée"
+    catalogue:
+      - {collision: COL-RHO-01, effet: "arbitrée (B, \\mathfrak r) ; N3 conservé comme diagnostic historique"}
+      - {collision: COL-RHO-07, effet: "notation d_{\\mathfrak r} retenue (S3) ; N4 historique conservé"}
+      - {collision: COL-RHO-08, effet: "indice \\mathfrak r retenu ; symbole principal et codomaine en G0.5d"}
+    table: "aucune ; relations inchangées"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C2
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c2
+  option: "A : \\mathfrak X conservé ; déclarations doubles alignées sur S1"
+  types: [NOT, EDI]
+  collisions: [COL-X-01]
+  objets: [I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE, II.HYB.STATE_SPACE, I.CORE.STATE_SPACE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "\\mathfrak X conservé : domaine déclaré de réalisations soumises à comparaison observationnelle (désignation de référence)."
+    - "\\mathcal X conservé pour l'espace des états complets du système considéré."
+    - "Généralité arbitrée en S1 intégralement préservée ; la comparaison des états d'un système fixé est un cas particulier du cadre général, sous les conditions d'exécutabilité et de comparabilité applicables."
+  editorial:
+    - "Aligner les quatre déclarations doubles (annexe G l. 46 et 868 ; annexe L l. 22 et 500) : définition de référence dans l'annexe G (l. 46), rappels ou renvois cohérents ailleurs."
+    - "Livre III l. 132 : [CTRL] formulation descriptive (« l'espace dans lequel est représentée la réalisation du système »), sans restriction générale incompatible avec S1 ; non modifiée. Le typage Φ_e : \\mathfrak X → \\mathfrak X (l. 130) porte des hypothèses locales (H-EXEC, H-STAB), qui ne deviennent pas des propriétés du domaine."
+    - "Spécialisations locales légitimes préservées (occurrences de type état, annexe G l. 228, livre III l. 1001 ; revue S1)."
+  portee_scientifique:
+    - "Pas d'identification globale de \\mathfrak X et \\mathcal X ; X043 et X044 maintenues UNK ; X010, X011, X026 conditionnelles."
+    - "Ni structure fibrée, ni projection canonique, ni partition, ni union disjointe d'espaces d'états."
+    - "Hypothèses locales d'exécutabilité, de comparabilité et de stabilité non transformées en propriétés générales du domaine."
+    - "Arbitrage terminologique C4 (présentations) non anticipé : la désignation de référence ne mentionne pas les présentations."
+    - "Structure mathématique générale du domaine : question de recherche ouverte (déjà documentée par X043, X044 UNK et S1 ; aucune réserve nouvelle)."
+  integration: "G0.6 : macro sémantique dédiée à \\mathfrak X, distincte de celle de l'espace des états complets"
+  complement_C1:
+    - "« Résolution d'observation » retenue comme désignation de référence de \\mathfrak r."
+    - "Harmoniser les déclarations formelles et les tables de notation, sans remplacement lexical systématique ; distinguer explicitement la résolution des applications de lecture (τ, ω, lectures terminales et de chemin)."
+  consequences:
+    registre: "à reporter en G0.5e : désignation de référence pour I.G.REALIZATION_SPACE et I.III.REALIZATION_SPACE (S1) ; désignation « résolution d'observation » pour I.III.READING"
+    catalogue: {collision: COL-X-01, effet: "résolution notationnelle et éditoriale (C2), distincte de l'arbitrage scientifique et sémantique S1 ; N4 conservé comme diagnostic historique"}
+    table: "aucune ; X043, X044 UNK ; X010, X011, X026 inchangées"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C3
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c3
+  option: "A : \\mathfrak B (volume I) et \\mathcal B (volume II) conservés ; correspondance candidate documentée"
+  types: [NOT]
+  collisions: []
+  objets: [I.G.ADMISSIBLE_CLASS, II.EXP.REGIME, I.G.HISTORY_MONOID, II.HIST.MONOID]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "\\mathfrak B : classe d'histoires du cadre observationnel du volume I ; \\mathcal B : classe d'histoires du régime expérimental du volume II ; notations conservées, correspondance candidate documentée sans harmonisation des symboles."
+    - "X016 maintenue ID candidate avec toutes ses conditions ; la conservation de deux symboles n'est ni une déclaration de non-identité, ni un préjugé sur une identité ultérieure, et ne modifie pas les domaines d'exécutabilité."
+    - "Notations des monoïdes d'histoires conservées dans les deux volumes ; correspondance documentée selon son statut propre (X013 ID établie ; X014 ID candidate ; X015 DER candidate), indépendamment de X016 ; l'identité des classes n'est pas déduite de celle des monoïdes ; aucune relation créée ni requalifiée."
+    - "S1, S5 et C2 préservées ; notations indexées du volume II (Reach, Supp) préservées ; changements d'indice de C1 applicables aux constructions observationnelles du volume I ; aucun renommage supplémentaire."
+  verifications:
+    - "[CTRL] \\M (volume II, macro l. 39) produit \\mathfrak M : le monoïde est déjà noté \\mathfrak M dans les deux volumes (26 occurrences au volume I, 49 au volume II), conformément à X013 (ID établie) et à la règle « même objet » ; \\Madm = \\mathfrak M^{adm}. Le dossier C3 présentait à tort « \\mathfrak M / \\M » comme deux écritures."
+    - "[CTRL] \\mathfrak B : 195 occurrences au volume I (aucune au volume II) et figure F-III.3 (\\mathfrak B_1–\\mathfrak B_3) ; \\mathcal B : 25 occurrences au volume II, aucune au volume I."
+  complements:
+    C2: "conservation de la l. 132 du livre III et des spécialisations locales recensées (annexe G l. 228, livre III l. 1001) validée"
+    C1: "définitions du livre III l. 356 (équivalence en réponse) et l. 1385 (Acc) incluses dans le contrôle éditorial de G0.7 ; distinction de la résolution et des applications de lecture lorsque la formulation le nécessite"
+  consequences:
+    registre: "à reporter en G0.5e : précisions documentaires sur \\mathfrak B, \\mathcal B et la correspondance X016 (candidate)"
+    catalogue: "aucune collision concernée ; aucune modification"
+    table: "aucune ; X013, X014, X015, X016 inchangées"
+  intervention_manuscrits: "aucune"
+- id: C4
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c4
+  option: "A : « présentation état–loi », avec règle de qualification locale de B1"
+  types: [TERM, EDI]
+  collisions: [COL-PRES-01]
+  objets: [I.K.PRESENTATIONS, II.PRES.PRESENTATION, I.G.REALIZATION_SPACE]
+  anomalies: []
+  reserves: [R-G0-17]
+  enonce:
+    - "« Présentation état–loi » : désignation technique de référence de la notion du volume I (annexe K notamment)."
+    - "Notion formelle de présentation du volume II et sa notation conservées ; « présentation plastique » et « présentation à loi figée » préservées."
+    - "Désignation qualifiée dans les définitions, les énoncés, les titres des résultats concernés, les tables de notation et des énoncés, et les passages susceptibles de mobiliser les deux notions ; « présentation » seul admis en portée locale où l'objet est explicitement identifié ; pas d'alourdissement des désignations déjà discriminantes."
+    - "« Équivalence de présentations état–loi » pour désigner le résultat du théorème K hors de sa portée locale."
+  portee_scientifique:
+    - "X042 maintenue DIST établie ; factorisation état–loi du volume I non assimilée au triplet constitutif du volume II ; aucune propriété des présentations du volume II déduite du seul théorème K."
+    - "S1, S4, C2 et R-G0-17 préservées ; la distinction terminologique ne préjuge pas de correspondances mathématiques ultérieures."
+  perimetre:
+    - "[CTRL] 55 occurrences recensées, dont 7 de « représentation » (faux positifs) : 48 emplois du terme ; classement au dossier (§ 17.2) ; les ≈ 40 occurrences techniques forment un périmètre de contrôle, non un nombre prescrit de modifications."
+    - "Identifiants LaTeX et contenu des démonstrations préservés."
+  point_ouvert: "[CONSTAT] annexe L l. 345–361, 518 et livre III l. 50 emploient « présentation » dans un sens général (tout changement de présentation conservant les exécutions ou les réponses, l'équivalence de l'annexe K n'en étant qu'un cas) ; annexe G l. 47, 869 (« présentations de systèmes », déclarations de \\mathfrak X) : sens non déterminé. La désignation « état–loi » y restreindrait la portée ; soumis à l'auteur, non tranché."
+  consequences:
+    registre: "à reporter en G0.5e : désignation de référence « présentation état–loi » pour I.K.PRESENTATIONS"
+    catalogue: {collision: COL-PRES-01, effet: "arbitrée (A) ; N3 conservé comme diagnostic historique"}
+    table: "aucune ; X042 DIST inchangée"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C4-COMPL
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#18
+  option: "sens général de « présentation » conservé, sans restriction à la présentation état–loi"
+  types: [TERM, EDI]
+  collisions: [COL-PRES-01]
+  objets: [I.K.PRESENTATIONS, II.PRES.PRESENTATION, I.G.REALIZATION_SPACE]
+  anomalies: []
+  reserves: []
+  complete: C4
+  enonce:
+    - "Trois usages distingués : présentation d'un système au sens général (annexe L notamment) ; présentation état–loi (construction particulière, annexe K) ; présentation formelle du volume II."
+    - "Cinq emplois généraux conservés (annexe L l. 345, 348, 361, 518 ; livre III l. 50) ; sens précisé localement si nécessaire, sans nouvelle définition constitutive."
+    - "Généralité des énoncés d'invariance sous conservation des réponses ou des exécutions préservée ; pas d'assimilation au seul cas de l'annexe K."
+    - "Déclarations de \\mathfrak X (annexe G l. 47, 869) : formulation générale de C2, sans mention spécifique des présentations ; cette reformulation n'exclut pas les présentations du domaine des réalisations."
+    - "Classement des 48 occurrences réelles validé ; 7 faux positifs documentés ; périmètre des 13 sites à qualifier et conservation des identifiants LaTeX confirmés."
+  verification: "[CTRL] catégorie effectivement mobilisée : annexe L l. 348–363 (deux présentations P, P′ à réponses \\mathcal R_P^ρ, comparées relativement à un troisième système ; « les deux présentations du Théorème K induisent la même ultramétrique sur leurs classes ») ; la formulation générale de C2 les couvre au titre de réalisations déclarées ; précision locale indicative proposée à l'annexe L l. 348 (dossier § 18.2)"
+  consequences:
+    registre: "à reporter en G0.5e : trois usages documentés"
+    catalogue: {collision: COL-PRES-01, effet: "complément consigné ; N3 historique"}
+    table: "aucune"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C5
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c5
+  option: "B : « non-commutativité des Kairos »"
+  types: [TERM]
+  collisions: [COL-HIST-01]
+  objets: [I.CORE.STRUCTURAL_HISTORICITY, II.HIST.ORDINAL_HISTORICITY, II.HIST.CHRONOLOGICAL_HISTORICITY]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "« Non-commutativité des Kairos » : désignation de la propriété du livre I (non-commutativité des opérateurs nodaux de Kairos)."
+    - "Désignation appliquée aux deux sites recensés : livre I l. 1380 ; table des énoncés l. 27."
+    - "Hypothèses, quantificateurs, domaines de définition et démonstrations préservés ; identifiant LaTeX prop:t1-historicite-structurelle conservé."
+    - "Désignations et définitions du volume II préservées (historicité structurelle ordinale ; historicité structurelle chronologique)."
+  portee_scientifique:
+    - "X033 et X034 maintenues DIST établies ; la non-commutativité des Kairos n'est pas assimilée à une propriété constitutive du volume II ; aucune implication, équivalence ou spécialisation postulée."
+    - "La filiation conceptuelle peut être préservée dans les commentaires existants (livre I l. 1382–1386), sans statut de relation démontrée."
+    - "Aucune nouvelle démonstration ni réserve scientifique."
+  consequences:
+    registre: "à reporter en G0.5e : désignation « non-commutativité des Kairos » pour I.CORE.STRUCTURAL_HISTORICITY"
+    catalogue: {collision: COL-HIST-01, effet: "volet intervolumes arbitré (B) ; N3 conservé comme diagnostic historique"}
+    table: "aucune ; X033, X034 DIST inchangées"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C6
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c6
+  option: "T1, V1, E1, L1"
+  types: [TERM, NOT, EDI]
+  collisions: [COL-DEPTH-01]
+  objets: [I.L.SEPARABILITY_DEPTH, II.DEPTH.DEPTH_RANK, II.CONIC.BLOCK]
+  anomalies: []
+  reserves: [R-G0-18]
+  enonce:
+    - "Volume II : « profondeur événementielle » désignation technique de référence de k ; à la première définition (l. 318–320), préciser qu'elle est comptée en nombre de Kairos ; décompte non élargi à d'autres événements hybrides ; « profondeur comportementale » remplacée sans modifier la définition mathématique ; terminologie de l'équivalence comportementale préservée."
+    - "Volume I : « profondeur de séparabilité » conservée, définie par l'infimum des complexités des histoires séparatrices."
+    - "Règle B1 : désignations complètes dans les définitions, énoncés, tables et passages mobilisant les deux notions ; « profondeur » seul en portée locale non ambiguë ; les ≈ 10 sites du volume I forment un périmètre de contrôle, non un nombre prescrit de modifications."
+    - "Notations conservées : k (profondeur événementielle), r (rang local d'un Kairos), ℓ_{c,\\mathfrak B,\\mathfrak r} (profondeur de séparabilité, indexée selon C1 et C3) ; conservation de ℓ indicé motivée par sa distinction de type, de portée et d'écriture avec les usages locaux du volume II ; conventions B9 préservées."
+  portee_scientifique:
+    - "S6 maintenue : X037 DIST (report en G0.5e) ; X036 ANA candidate ; COL-DEPTH-01 N3 historique ; COL-EQ-02 N2 ; R-G0-18 préservée."
+    - "Aucune identité, implication, monotonie commune ni relation quantitative entre les deux profondeurs ; la complexité d'une histoire n'est pas assimilée au nombre de Kairos qu'elle produit ; aucune démonstration."
+  complement_C4: "rédaction indicative de l'annexe L l. 348 validée : P et P′ comparées comme réalisations du domaine \\mathfrak X (application en G0.7)"
+  consequences:
+    registre: "à reporter en G0.5e : désignations « profondeur événementielle » (II.DEPTH.DEPTH_RANK) et « profondeur de séparabilité » (I.L.SEPARABILITY_DEPTH) ; X037 DIST"
+    catalogue: {collision: COL-DEPTH-01, effet: "volet terminologique et notationnel arbitré ; N3 conservé comme diagnostic historique"}
+    table: "aucune à ce stade ; X037 UNK → DIST reporté en G0.5e (S6)"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C8-C10
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c8-et-c10
+  option: "S-B (\\mathfrak u, \\mathfrak U) ; R-B (\\mathcal Q)"
+  types: [NOT]
+  collisions: [COL-OME-01, COL-U-01]
+  objets: [II.OPAC.PARAM_DOMAIN, I.III.PROBE_FAMILY, I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE, II.KERNEL.INPUT_BOUND, I.CORE.INPUT]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "\\mathfrak u : paramètre de sonde ; \\mathfrak U : domaine des paramètres de sonde ; la famille d'écritures u ∈ Ω ⊆ ℝ^m du livre III est remplacée par la famille correspondante en \\mathfrak u, \\mathfrak U, avec propagation aux constructions qui en dépendent effectivement (histoires paramétrées, classes d'histoires, expressions de réponse)."
+    - "Dimensions, domaines, quantificateurs et hypothèses préservés ; paramètre de sonde non assimilé à une entrée du système dynamique ; aucune structure supplémentaire sur le domaine des paramètres."
+    - "\\mathcal Q : symbole principal de la famille des cartes de réponse des annexes H–K ; indice de résolution \\mathfrak r (C1) ; indices, exposants, chapeaux et décorations préservés ; indices indirects modifiés seulement si leur rattachement à la carte de réponse est établi."
+  portee_scientifique:
+    - "Trois niveaux de S4 préservés : réponse individuelle, application globale de réponse, cartes de réponse des annexes H–K ; symbole principal de l'application globale non anticipé (G0.5d)."
+    - "X020, X021, X026, X077 inchangées ; aucune identification entre sonde, entrée dynamique, paramètre caché et domaine paramétrique d'une coupe."
+  perimetre:
+    - "Conservés : u (entrée du noyau) et u_max ; directions u_1, u_⊥ ; Ω (domaine paramétrique des coupes, volume II) ; usages locaux étrangers ; aucun remplacement lexical global de u ou de Ω."
+    - "[CTRL] Réconciliation (dossier § 21.2) : u, 53 occurrences au livre III (toutes rattachées au paramètre de sonde) et 4 au livre II l. 1822–1827 (rattachement établi par le livre III l. 333–339, signalé à l'auteur) ; Ω, 28 au livre III (domaine des sondes, dont ∂_Ω, \\mathcal G_{Ω,ρ}, \\mathfrak B_Ω) et 72 aux annexes H–K (cartes de réponse) ; total Ω du volume I : 100."
+    - "Figure F-III.3, compagnons et identifiants Lean préservés ; identifiants LaTeX contenant « omega » conservés."
+  integration: "G0.6 : macros sémantiques distinctes pour le paramètre de sonde, le domaine des paramètres de sonde et la carte de réponse"
+  complement_C6: "main.tex l. 176 : « profondeur de séparabilité » à la place de « profondeur expérimentale » ; [CTRL] le passage désigne l'objet de l'annexe L (hauteur du dendrogramme de la filtration par complexité des histoires) ; aucune troisième notion de profondeur"
+  consequences:
+    registre: "à reporter en G0.5e : notations \\mathfrak u, \\mathfrak U (I.III.PROBE_FAMILY) et \\mathcal Q (cartes de réponse H–K)"
+    catalogue:
+      - {collision: COL-OME-01, effet: "arbitrée (R-B, \\mathcal Q ; S-B, \\mathfrak U) ; N3 conservé comme diagnostic historique"}
+      - {collision: COL-U-01, effet: "arbitrée (S-B, \\mathfrak u) ; N3 conservé comme diagnostic historique"}
+    table: "aucune ; X020, X021, X026, X077 inchangées"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C8-C10-COMPL
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#22
+  option: "compléments validés"
+  types: [NOT, EDI]
+  collisions: [COL-U-01, COL-OME-01, COL-RESP-03, COL-DEPTH-01]
+  objets: [I.III.PROBE_FAMILY, I.II.HISTORY_RESPONSE_FUNCTION, I.L.SEPARABILITY_DEPTH]
+  anomalies: []
+  reserves: []
+  complete: C8-C10
+  enonce:
+    - "Les quatre occurrences du paramètre de sonde u au livre II (l. 1822–1827) sont renommées en \\mathfrak u : le raccord explicite du livre III (l. 333–344) justifie leur rattachement ; périmètre définitif : 57 occurrences sur 105."
+    - "Renvoi anticipé du livre II vers la définition du paramètre de sonde au livre III, sans duplication de la définition."
+    - "Ce renommage ne constitue pas une résolution complète de COL-RESP-03 (lecture associée au triplet du livre II, S4, G0.5d)."
+    - "Graphe des voisinages : \\mathcal G_{Ω,ρ} → \\mathcal G_{\\mathfrak U,\\mathfrak r} ; son indice désigne le domaine des sondes, non une carte de réponse."
+    - "Identifiants LaTeX et autres usages de u et Ω conservés."
+    - "Complément C6 validé définitivement : « profondeur de séparabilité » dans main.tex l. 176."
+  consequences:
+    catalogue: {collision: COL-RESP-03, effet: "renommage de u sans résolution ; examen en G0.5d (S4)"}
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C7
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c7
+  option: "C avec \\mathcal F pour la famille des frontières ; suppression minimale du symbole Σ_ext"
+  types: [NOT, EDI]
+  collisions: [COL-SIG-01]
+  objets: [II.OPAC.SECTION, I.H.EXTINCTION_REGIME, I.I.SLOW_APPROPRIATION_SET, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
+  anomalies: []
+  reserves: [R-G0-04]
+  enonce:
+    - "\\mathcal F : symbole principal de la famille des frontières du volume I ; indices, exposants et décorations préservés ; indice de résolution \\mathfrak r (C1) ; définitions par l'opérateur frontière, domaines ambiants et caractère relatif conservés."
+    - "Frontières du volume I non identifiées aux coupes du volume II ; Σ conservé pour les coupes du volume II."
+    - "Régime d'extinction exacte : suppression du symbole Σ_ext sans nouveau symbole ; selon le contexte, « régime d'extinction exacte », conditions p = χ = θ = 0, ou expression ensembliste explicite dans le domaine ambiant original."
+  examen_Sigma_ext: "[CTRL] six occurrences (annexe H l. 118, 200, 223, 323, 628, 832) : définition, énoncé du théorème de réduction, démonstration, application induite, portée de l'extinction approchée, table de notation ; aucune manipulation ensembliste (union, intersection, image, fermeture) : toutes expriment l'appartenance de l'état au régime ; suppression compatible avec les types, les domaines, la lisibilité et le contenu ; aucune dérogation nécessaire (dossier § 22.2)"
+  controles:
+    - "[CTRL] 40 occurrences de Σ au volume I : 34 dans la famille des frontières (annexe I 9, J 21, K 4) et 6 de Σ_ext (annexe H) ; aucun remplacement global de Σ."
+    - "Macro sémantique de la famille des frontières en G0.6."
+  figures: "R-G0-04 maintenue ; F-III.9 et F-III.10 (Σ_P) en G0.7 : 1) régénération depuis les sources originales ; 2) à défaut, correction strictement graphique des inscriptions ; 3) sinon, conservation provisoire avec légende explicitant le raccord Σ_P / \\mathcal F_P ; aucune reconstruction approximative ; réserve non levée avant résolution effective"
+  portee_scientifique:
+    - "X076 DIST établie maintenue ; COL-SIG-01 N3 historique ; aucune propriété topologique ou géométrique supplémentaire ; aucune démonstration."
+  consequences:
+    registre: "à reporter en G0.5e : notation \\mathcal F des frontières (I.I.SLOW_APPROPRIATION_SET, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE) ; I.H.EXTINCTION_REGIME sans symbole"
+    catalogue: {collision: COL-SIG-01, effet: "arbitrée (C, \\mathcal F ; Σ_ext supprimé) ; N3 conservé comme diagnostic historique"}
+    table: "aucune ; X076 DIST inchangée"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C7-COMPL
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#23
+  option: "suppression définitive de Σ_ext"
+  types: [NOT, EDI]
+  collisions: [COL-SIG-01]
+  objets: [I.H.EXTINCTION_REGIME]
+  anomalies: []
+  reserves: [R-G0-04]
+  complete: C7
+  enonce:
+    - "Suppression des six occurrences de Σ_ext validée définitivement, selon les rédactions indicatives du dossier (§ 22.2) ; aucune dérogation, aucun nouveau symbole."
+    - "Entrée correspondante retirée de la table de notation de l'annexe H en G0.7."
+    - "Définition mathématique du régime, domaine ambiant et hypothèses des résultats concernés préservés."
+    - "Z_ext (annexe I) conservé, sans identification avec l'ancien Σ_ext ; R-G0-04 maintenue (F-III.9, F-III.10)."
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C9
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c9
+  option: "B : θ_D pour la composante scalaire commune de la trace dans la réduction diagonale de l'annexe C"
+  types: [NOT]
+  collisions: [COL-VTH-01]
+  objets: [I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION, II.OPAC.HIDDEN_PARAMETER, C.CERT.SECTION_PARAMETER]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "θ_D : composante scalaire commune de la trace dans la réduction diagonale de l'annexe C ; θ = (ϑ,ϑ) devient θ = (θ_D,θ_D) ; rôle de l'indice D documenté par référence à la diagonale \\mathcal D déjà définie."
+    - "Définition, dimensions, hypothèses et propriétés de la composante préservées ; ϑ conservé pour le paramètre caché du volume II et dans les preuves compagnons."
+    - "Lean : identifiants et notations conservés intégralement (456 occurrences, 11 fichiers) ; correspondance θ_D (manuscrit) ↔ ϑ (formalisation) documentée ; inscription au registre et au tableau de correspondance manuscrit–Lean ; complément du README de iws-lean à la phase d'intégration prévue ; aucun dépôt connexe modifié."
+  controle_propagation:
+    - "[CTRL] 40 occurrences de ϑ dans l'annexe C, réconciliées (dossier § 23.2) : 18 désignent la composante diagonale (→ θ_D) ; 17 la trace scalaire du système en dimension un, introduite indépendamment (« x = h, ϑ = θ », l. 976), et une référence à cette quantité (l. 1398) ; 5 la première composante d'un point d'axe en dimension deux, θ^* = (ϑ^*,0) (l. 1241–1273). Les deux derniers groupes ne relèvent pas de la décision : soumis à l'auteur."
+    - "[CTRL] Annexe D : la même construction diagonale est écrite pour le système B avec θ, non ϑ (τ_B = (θ,θ), r = √2|θ|, l. 59–72) ; aucune occurrence de ϑ ; harmonisation éventuelle avec θ_D relevant de COL-THETA-01 (G0.5d), non anticipée."
+    - "[CONSTAT] Lean emploie ϑ pour plusieurs objets du manuscrit (diagonale, Reduction.lean ; système scalaire, ScalarSystem.lean ; points d'axe, PlanarSystem.lean ; système forcé de l'annexe D, écrit θ dans le manuscrit) : aucune identité d'objets n'est déduite de cet emploi ; correspondance à établir fichier par fichier."
+    - "Aucun remplacement lexical global."
+  portee_scientifique:
+    - "X075 DIST établie maintenue ; COL-VTH-01 N3 historique ; résultats formalisés et leur portée préservés ; COL-THETA-01 (G0.5d) non anticipée ; aucune démonstration."
+  integration: "G0.6 : macro sémantique dédiée à la composante diagonale"
+  consequences:
+    registre: "à reporter en G0.5e : notation θ_D (I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION) ; correspondance manuscrit–Lean"
+    catalogue: {collision: COL-VTH-01, effet: "arbitrée pour la composante diagonale (θ_D) ; dimension un et points d'axe soumis à l'auteur ; N3 conservé comme diagnostic historique"}
+    table: "aucune ; X075 DIST inchangée"
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C9-COMPL
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#24
+  option: "BC-1"
+  types: [NOT]
+  collisions: [COL-VTH-01]
+  objets: [I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION]
+  anomalies: []
+  reserves: []
+  complete: C9
+  enonce:
+    - "Répartition sémantique des 40 occurrences de ϑ de l'annexe C validée."
+    - "Groupe A (réduction diagonale, 18) : θ_D confirmé."
+    - "Groupe B (dimension un, 17) : θ écrit directement ; renommage ϑ = θ de la l. 976 et renvois concernés (l. 1398) supprimés ou reformulés sans tautologie notationnelle ; hypothèses, dimensions, équations et démonstrations préservées."
+    - "Groupe C (points d'axe, 5) : θ^* = (θ_1^*, 0), θ_1^* = k tanh x^* ; l'indice 1 désigne la première composante ; autres usages de θ_1 conservés (types et portées distincts) ; aucune réservation générale de θ_1."
+    - "Lean intégralement conservé ; correspondances manuscrit–Lean documentées fichier par fichier (réduction diagonale, système scalaire, points d'axe, système forcé) ; pas de correspondance globale θ_D ↔ ϑ sur les 456 occurrences."
+    - "32 occurrences de θ de l'annexe D reportées à COL-THETA-01 (G0.5d) ; identification des constructions autonome et forcée non anticipée."
+    - "X075 DIST maintenue ; COL-VTH-01 N3 historique."
+  consequences:
+    catalogue: {collision: COL-VTH-01, effet: "collision résolue pour les trois groupes de l'annexe C ; N3 historique"}
+  intervention_manuscrits: "aucune (application en G0.7)"
+- id: C11
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#c11
+  option: "A : T conservé"
+  types: [NOT]
+  collisions: [COL-T-01]
+  objets: [II.KERNEL.ADMISSIBLE_READINGS, I.CORE.TRACE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "T = (ℝ^d)^N conservé pour l'espace des traces du noyau étudié au volume II ; absence d'espace des traces nommé au volume I documentée."
+    - "Usages locaux de T (horizon, durée, système cible, ensemble de niveau) conservés (B6)."
+    - "X049 et X061 à leurs statuts existants ; aucun objet nouveau au volume I ; décomposition C ≃ Y_adm × T non généralisée à la classe IWS ; aucune propriété géométrique ou topologique postulée ; COL-T-01 N1."
+  consequences:
+    registre: "à reporter en G0.5e : absence d'espace des traces nommé au volume I documentée"
+    catalogue: {collision: COL-T-01, effet: "volet intervolumes arbitré (A) ; N1"}
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: CLOTURE-G05c
+  date: '2026-11-30'
+  phase: G0.5c
+  dossier: audits/G0/G0_05c_intervolume_dossiers.md#25
+  option: "C1 à C11 et compléments définitivement validés ; contrôles du § 25 acceptés"
+  types: [NOT, SEM, EDI]
+  collisions: []
+  objets: []
+  anomalies: []
+  reserves: [R-G0-04]
+  enonce:
+    - "Arbitrages C1 à C11 et compléments définitivement validés ; contrôles de clôture (§ 25) acceptés ; points résiduels non bloquants."
+    - "Maintenus : niveaux historiques des collisions, références figées, relations candidates et indéterminées, réserves ouvertes, distinction entre décision rendue et intervention appliquée."
+    - "Commit et push autorisés sur harmonisation/g0 (dossier G0.5c, journal, catalogue, résumé généré, STATUS.md) ; pas de fusion dans main."
+    - "Ouverture de G0.5d après clôture effective et push : dossiers D-A (ambiguïtés résiduelles), D-B (N2), D-C (N0–N1) ; référentiel S1–S7, B0–B9, C1–C11 ; arrêt avant l'application et avant G0.5e."
+  intervention_manuscrits: "aucune"
 

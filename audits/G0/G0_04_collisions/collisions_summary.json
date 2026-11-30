@@ -110,6 +110,7 @@
   "COL-RHO-08",
   "COL-S-01",
   "COL-S-02",
+  "COL-SIG-01",
   "COL-SUPP-01",
   "COL-SYN-01",
   "COL-SYN-02",
@@ -119,6 +120,8 @@
   "COL-SYN-08",
   "COL-T-01",
   "COL-THETA-01",
+  "COL-U-01",
+  "COL-VTH-01",
   "COL-X-01"
  ],
  "facteur_aggravant_reservation": 17,
