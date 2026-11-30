@@ -1,0 +1,163 @@
+# GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer ; modifier les sources.
+meta:
+  phase: G0.6
+  source: notations/policy_G06.yaml
+conventions:
+- id: CONV-01
+  decisions:
+  - B0
+  regle: 'Primauté notationnelle du volume II (V5.17) : ses conventions validées en G0.5b forment le référentiel
+    cible ; ses macros existantes sont conservées telles quelles.'
+- id: CONV-02
+  decisions:
+  - C1
+  - B4
+  regle: 'Résolution : \mathfrak r au volume I ; \rho_X et \rho_{\mathrm{int}} au volume II ; ρ en indice au volume
+    II abrège ρ_X. Les autres ρ du volume I (R1, mode, rayon spectral) sont conservés.'
+- id: CONV-03
+  decisions:
+  - C1
+  regle: Toute construction du volume I qui dépend de la résolution porte l'indice \mathfrak r (espaces de lecture,
+    réponses, équivalences, séparateurs, profondeurs, distances, cartes et frontières).
+- id: CONV-04
+  decisions:
+  - B1
+  - C6
+  regle: Désignations complètes dans les définitions, énoncés, tables et passages mobilisant deux notions voisines
+    ; terme générique admis en portée locale non ambiguë.
+- id: CONV-05
+  decisions:
+  - D-A2
+  - C9
+  regle: 'Trace : τ (ou τ_B) vecteur et θ composante scalaire (annexes D–F, livre II) ; dans l''annexe C, θ vecteur
+    réduit et θ_D composante diagonale. θ des annexes H–K et du livre III : horloge intermédiaire, distincte.'
+- id: CONV-06
+  decisions:
+  - S7
+  regle: 'Reset de pression : P⁺ = r_P P⁻ écriture générale ; P⁺ = r_P Θ spécialisation conditionnelle (noyau ;
+    R2 : cycle au repos seulement).'
+- id: CONV-07
+  decisions:
+  - D-A3
+  regle: Mémoire vectorielle de R2 notée \mathbf s ; \vec s et \vec\chi conservés au livre III ; la typographie
+    commune ne vaut pas identité.
+- id: CONV-08
+  decisions:
+  - B7
+  regle: Étiquettes d'hypothèses ((H1)–(H5), (A1)–(A4), (P1)–(P6)…) qualifiées par leur source hors de leur portée
+    locale.
+- id: CONV-09
+  decisions:
+  - D-B2
+  regle: 'Dérogations motivées à la réservation V5.16 : Φ_e, Φ_{\mathcal H} (transitions), k = α/β, r = ‖τ‖ ; aucune
+    autre lettre réservée n''est employée au volume I dans une portée partagée.'
+- id: CONV-10
+  decisions:
+  - C9
+  - D-A5
+  - D-B2
+  - D-B4
+  - D-C
+  regle: Aucun identifiant Lean n'est renommé ; les correspondances manuscrit–Lean sont documentées (G0.8).
+- id: CONV-11
+  decisions:
+  - CLOTURE-G05e
+  regle: 'Trois états distincts : historique (champs du registre), cible arbitrée (bloc consolidation_G05 et référentiel
+    canonique), appliqué (G0.7). Une notation cible n''est pas encore appliquée aux manuscrits.'
+- id: CONV-12
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  regle: Une notation cible indicée suivie d'une variable s'écrit avec accolades (a_{x}x), pour éviter toute confusion
+    avec un indice double (a_{xx}).
+regles_macros:
+- Une macro n'est créée que pour un objet structurant, récurrent et porteur d'une notation arbitrée ; les notations
+  locales n'en reçoivent pas.
+- Préfixe \IWS suivi d'un nom en casse mixte ; aucune redéfinition des macros existantes des volumes (\IWS, \Hyb,
+  \X, \Sstruct, \M, \Madm, \Supp, \Reach, \End, \Word, \Rep, \Exec, \Id) ni des compagnons (\vth, \eps, \D, \R,
+  \Pt, \norm…).
+- Toute macro se développe en un groupe entre accolades. Sans argument, elle s'emploie telle quelle en indice, en
+  exposant et sous un accent (x_\IWSRes). Avec arguments, elle s'emploie entre accolades en indice et en exposant
+  (x_{\IWSObs}), comme toute commande à arguments.
+- Une famille paramétrée prend ses paramètres en arguments optionnels, avec pour défaut la notation arbitrée (résolution
+  \IWSRes, classe \IWSClass).
+- Une macro de relation est définie par \mathrel{…} (et non par un groupe), afin de conserver l'espacement de relation.
+- Les macros sont définies pour le mode mathématique ; le rendu de chaque macro est contrôlé contre sa notation
+  cible.
+- Aucune macro n'est appliquée aux manuscrits avant G0.7.
+- 'Rôle strictement notationnel : une macro abrège une notation arbitrée et n''introduit aucune hypothèse, identification
+  ni relation scientifique nouvelle. Deux objets rendus par la même macro ou par des macros voisines ne sont pas
+  identifiés pour autant ; les relations entre objets sont celles de la table (crosswalk_relations.yaml) et du journal.'
+reservations_V5_16:
+- symbole: C
+  role_reserve: ensemble de flot
+  usage_vol_I: même objet (X004) ; réemplois C=b/(2a), épisode C, cellules C_k
+  collision: COL-C-01
+- symbole: E
+  role_reserve: énergie
+  usage_vol_I: énergie (annexe B), conforme ; E_C, E_χ indexés
+  collision: COL-E-01
+- symbole: \Xi
+  role_reserve: chambre
+  usage_vol_I: aucune occurrence
+  collision: null
+- symbole: \Sigma
+  role_reserve: coupe de fibre d'opacité
+  usage_vol_I: régime d'extinction, frontières (annexes H–K)
+  collision: COL-SIG-01
+- symbole: \Omega
+  role_reserve: domaine paramétrique
+  usage_vol_I: espace des sondes (livre III), cartes de réponse (H–K)
+  collision: COL-OME-01
+- symbole: \Phi
+  role_reserve: homéomorphisme de paramétrisation
+  usage_vol_I: transitions, matrice fondamentale, interaction
+  collision: COL-PHI-01
+- symbole: \vartheta
+  role_reserve: paramètre caché
+  usage_vol_I: composante diagonale de la trace (annexe C)
+  collision: COL-VTH-01
+- symbole: \operatorname{Dep}
+  role_reserve: support nodal de dépendance
+  usage_vol_I: aucune occurrence
+  collision: null
+- symbole: k
+  role_reserve: profondeur
+  usage_vol_I: rapport α/β, indices
+  collision: COL-K-01
+- symbole: r
+  role_reserve: rang local d'un Kairos
+  usage_vol_I: norme de trace, coefficients indexés
+  collision: COL-R-01
+- symbole: u
+  role_reserve: entrée du noyau
+  usage_vol_I: entrée (conforme) ; paramètre de sonde (livre III)
+  collision: COL-U-01
+- symbole: v
+  role_reserve: fonction-score du lemme orbital
+  usage_vol_I: vitesse réduite
+  collision: COL-V-01
+- symbole: s_i
+  role_reserve: norme carrée locale (bloc semi-algébrique)
+  usage_vol_I: s_1, s_2 mémoires (livre III)
+  collision: COL-S-02
+- symbole: \mathscr F_w, \Omega_w, b_{i,w}, \lambda_{r,w}, \tau_\star
+  role_reserve: bloc semi-algébrique
+  usage_vol_I: aucune occurrence de ces formes
+  collision: null
+- symbole: \ell
+  role_reserve: indice de coordonnées
+  usage_vol_I: profondeur de séparabilité ℓ_{c,𝔅,ρ}
+  collision: COL-DEPTH-01
+- symbole: \mathcal X (macro \X)
+  role_reserve: états complets (E3)
+  usage_vol_I: espace des états du noyau (conforme) ; 𝔛 voisin
+  collision: COL-X-01
+- symbole: \mathcal S (macro \Sstruct)
+  role_reserve: valeurs structurelles
+  usage_vol_I: espace des contenus (annexe H)
+  collision: COL-SSTRUCT-01
+- symbole: \mathfrak M (macro \M)
+  role_reserve: monoïde des histoires
+  usage_vol_I: même objet et même glyphe (X013)
+  collision: null

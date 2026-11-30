@@ -16,7 +16,10 @@ Outils en lecture seule, à lancer depuis la racine du dépôt. Python 3 standar
 | `registry_diff.py` | Différentiel avec le registre de référence (95 objets) | G0.2bis |
 | `build_crosswalk.py` | Génère `notations/crosswalk.csv` depuis `notations/crosswalk_relations.yaml` et le registre ; contrôles de cohérence et bilan par objet | G0.3 |
 | `consolidate_G05e.py` | Consolidation des décisions G0.5 (`notations/consolidation_G05e.yaml`) : bloc `consolidation_G05` du registre, requalification de X037 (S6), corrections et états du catalogue ; contrôle de traçabilité (`--check`) | G0.5e |
-| `tests/` | Tests unitaires (extraction ; registre ; table de correspondance ; consolidation) | G0.1, G0.2bis, G0.3, G0.5e |
+| `render_registry.py` | Génère le référentiel canonique (`canonical.yaml`, `conventions.yaml`, `forbidden_patterns.yaml`, `NOTATIONS.md`, `latex/iws-notations.sty`, `latex/test_iws_notations.tex`) depuis le registre consolidé et `policy_G06.yaml` ; `--check` : reproductibilité | G0.6 |
+| `check_notations.py` | Contrôle lexical des notations remplacées dans les manuscrits ; `--inventaire` : comparaison aux inventaires ; codes 0 / 1 / 2 | G0.6 |
+| `check_macros_latex.py` | Compilation isolée du test des macros (rendu contre la cible, témoins négatifs, compatibilité volume II) ; codes 0 / 1 / 2 | G0.6 |
+| `tests/` | Tests unitaires (extraction ; registre ; table de correspondance ; consolidation ; référentiel canonique) | G0.1, G0.2bis, G0.3, G0.5e, G0.6 |
 
 ```bash
 python3 -I notations/scripts/extract_symbols.py --out audits/G0/G0_01_inventory
@@ -48,4 +51,13 @@ G0.5e (une seule application, depuis l'état de clôture de G0.5d ; le script re
 .venv-g0/bin/python -I notations/scripts/build_crosswalk.py
 .venv-g0/bin/python notations/scripts/build_collisions.py
 .venv-g0/bin/python -I notations/scripts/consolidate_G05e.py --check
+```
+
+G0.6 :
+
+```bash
+.venv-g0/bin/python -I notations/scripts/render_registry.py
+.venv-g0/bin/python -I notations/scripts/render_registry.py --check
+.venv-g0/bin/python -I notations/scripts/check_notations.py --inventaire
+.venv-g0/bin/python -I notations/scripts/check_macros_latex.py
 ```

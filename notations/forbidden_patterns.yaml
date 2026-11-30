@@ -1,0 +1,327 @@
+# GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer ; modifier les sources.
+meta:
+  phase: G0.6
+  source: notations/policy_G06.yaml
+  regle: motifs lexicaux de l'état historique ; un motif borne une portée, il ne prouve pas l'identité de chaque
+    occurrence ; « attendu » = inventaire avant G0.7, à ramener à 0
+motifs:
+- id: P-C1-RHO
+  decisions:
+  - C1
+  fichiers:
+  - Volume_I/main.tex
+  - Volume_I/IWS_PART_III.tex
+  - Volume_I/Annexes/IWS_ANNEXE_[G-L].tex
+  motif: \\rho(?![a-zA-Z])
+  cible: \mathfrak r
+  attendu: 395
+  exemples_interdits:
+  - \mathcal R_X^\rho
+  - d_\rho
+  exemples_autorises:
+  - \mathcal R_X^{\mathfrak r}
+  - \varrho
+- id: P-C8-OMEGA-III
+  decisions:
+  - C8-C10
+  fichiers:
+  - Volume_I/IWS_PART_III.tex
+  motif: \\Omega(?![a-zA-Z])
+  cible: \mathfrak U
+  attendu: 28
+  exemples_interdits:
+  - u\in\Omega
+  exemples_autorises:
+  - \mathfrak u\in\mathfrak U
+- id: P-C8-OMEGA-HK
+  decisions:
+  - C8-C10
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_[H-K].tex
+  motif: \\Omega(?![a-zA-Z])
+  cible: \mathcal Q
+  attendu: 72
+  exemples_interdits:
+  - \widehat\Omega_{\mathcal P,\rho}
+  exemples_autorises:
+  - \widehat{\mathcal Q}_{\mathcal P,\mathfrak r}
+- id: P-C8-U-III
+  decisions:
+  - C8-C10
+  fichiers:
+  - Volume_I/IWS_PART_III.tex
+  motif: (?<![^\W\d_])(?<!\\)(?<!\\mathfrak )(?<!\\mathfrak\{)(?<!\\mathbf )u(?![^\W\d_]|['’])
+  cible: \mathfrak u
+  attendu: 53
+  exemples_interdits:
+  - \mathcal H_u
+  - $u$
+  exemples_autorises:
+  - reçu
+  - qu'il
+  - \mathfrak u
+  - \mathfrak{u}
+  - un
+- id: P-C8-U-II
+  decisions:
+  - C8-C10-COMPL
+  fichiers:
+  - Volume_I/IWS_PART_II.tex
+  entre:
+  - \label{t2-passage-vers-le-tome-iii}
+  - null
+  motif: (?<![^\W\d_])(?<!\\)(?<!\\mathfrak )(?<!\\mathfrak\{)(?<!\\mathbf )u(?![^\W\d_]|['’_])
+  cible: \mathfrak u
+  attendu: 4
+  exemples_interdits:
+  - (u)
+  exemples_autorises:
+  - u_i
+  - reçu
+- id: P-C9-VTH
+  decisions:
+  - C9
+  - C9-COMPL
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_C.tex
+  motif: \\vartheta(?![a-zA-Z])
+  cible: \theta_D (groupe A), \theta (groupe B), \theta_1^* (groupe C)
+  attendu: 40
+  exemples_interdits:
+  - \theta=(\vartheta,\vartheta)
+  exemples_autorises:
+  - \theta=(\theta_D,\theta_D)
+- id: P-C7-SIGMA-EXT
+  decisions:
+  - C7
+  - C7-COMPL
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_*.tex
+  - Volume_I/IWS_PART_*.tex
+  motif: \\Sigma_\{?\\mathrm\{ext\}
+  cible: (aucun symbole) régime d'extinction exacte
+  attendu: 6
+  exemples_interdits:
+  - \Sigma_{\mathrm{ext}}
+  exemples_autorises:
+  - Z_{\mathrm{ext}}
+- id: P-C7-SIGMA
+  decisions:
+  - C7
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_[IJK].tex
+  motif: \\Sigma(?![a-zA-Z])
+  cible: \mathcal F
+  attendu: 34
+  exemples_interdits:
+  - \Sigma_{\mathcal P,\rho}
+  exemples_autorises:
+  - \mathcal F_{\mathcal P,\mathfrak r}
+  - \sum
+- id: P-DA3-BOLDS
+  decisions:
+  - D-A3
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_F.tex
+  motif: \\boldsymbol\s*\{?s(?![a-zA-Z])
+  cible: \mathbf s
+  attendu: 6
+  exemples_interdits:
+  - \boldsymbol s
+  exemples_autorises:
+  - \mathbf s
+  - \boldsymbol\chi
+- id: P-DA3-CALS
+  decisions:
+  - D-A3
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_H.tex
+  motif: \\mathcal\s*\{?S(?![a-zA-Z])
+  cible: \mathcal C
+  attendu: 3
+  exemples_interdits:
+  - \mathcal S
+  exemples_autorises:
+  - \mathcal C
+  - \Sstruct
+- id: P-DB1-D
+  decisions:
+  - D-B1
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_J.tex
+  motif: (?<=_)D(?![a-z])|(?<![^\W\d_])(?<![\\{_-])D(?![^\W\d_]|[_{-])
+  cible: D_{\mathrm r}
+  attendu: 12
+  exemples_interdits:
+  - q\in D
+  - \partial_DA
+  exemples_autorises:
+  - D_{\mathrm r}
+  - Définissons
+  - D-08
+- id: P-DB2-C-I
+  decisions:
+  - D-B2
+  fichiers:
+  - Volume_I/IWS_PART_I.tex
+  entre:
+  - \label{t1-combinaison-du-flot-et-des-sauts}
+  - \section{Limite de la preuve}
+  motif: (?<![^\W\d_])(?<![\\_{])C(?![^\W\d_]|[_{])
+  cible: R_\infty
+  attendu: 4
+  exemples_interdits:
+  - r_J(R+C)
+  exemples_autorises:
+  - R_\infty
+  - C_k
+- id: P-DB2-C-B
+  decisions:
+  - D-B2
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_B.tex
+  entre:
+  - \label{annexe-energie-combinaison}
+  - \section{Résultat final}
+  motif: (?<![^\W\d_])(?<![\\_{])C(?![^\W\d_]|[_{])
+  cible: R_\infty
+  attendu: 5
+  exemples_interdits:
+  - C=\frac{b}{2a}
+  exemples_autorises:
+  - R_\infty=\frac{b}{2a}
+- id: P-DB4-A12-D
+  decisions:
+  - D-B4
+  fichiers:
+  - Volume_I/Annexes/IWS_ANNEXE_D.tex
+  entre:
+  - \label{annexe-resistance-second-ordre}
+  - \section{La trace n
+  motif: a_[12](?![0-9])
+  cible: a_g, a_x
+  attendu: 8
+  exemples_interdits:
+  - a_1\delta
+  - a_2x
+  exemples_autorises:
+  - a_{g}\delta
+  - a_{x}x
+  - a_{xx}
+- id: P-DB4-A12-II
+  decisions:
+  - D-B4-COMPL
+  fichiers:
+  - Volume_I/IWS_PART_II.tex
+  entre:
+  - \label{t2-naissance-par-bifurcation-transcritique}
+  - \section{Développement local}
+  motif: a_[12](?![0-9])
+  cible: a_g, a_x
+  attendu: 5
+  exemples_interdits:
+  - a_1(g-g_c)
+  exemples_autorises:
+  - a_{g}(g-g_c)
+  - a_3x^2
+- id: P-DC-RB
+  decisions:
+  - D-C
+  fichiers:
+  - Volume_I/IWS_PART_I.tex
+  motif: R_b(?![a-zA-Z])
+  cible: \widehat R
+  attendu: 14
+  exemples_interdits:
+  - \delta(R_b)
+  exemples_autorises:
+  - \delta(\widehat R)
+  - R_\infty
+- id: P-DC-GN
+  decisions:
+  - D-C
+  fichiers:
+  - Volume_I/IWS_PART_I.tex
+  motif: \\mathcal\s*\{?G\}?_N
+  cible: \mathfrak G_N
+  attendu: 1
+  exemples_interdits:
+  - A(0)\in\mathcal G_N
+  exemples_autorises:
+  - \mathfrak G_N
+- id: P-DC-A
+  decisions:
+  - D-C
+  fichiers:
+  - Volume_I/IWS_PART_II.tex
+  entre:
+  - \label{t2-definition-par-les-bassins-def}
+  - \section{Durée minimale
+  motif: \\mathcal\s*A(?![_a-zA-Z{])
+  cible: \mathcal A_1
+  attendu: 3
+  exemples_interdits:
+  - \omega_0(y_T)=\mathcal A,
+  exemples_autorises:
+  - \mathcal A_1
+  - \mathcal A_0
+- id: P-C6-PROF
+  decisions:
+  - C6
+  fichiers:
+  - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  motif: (?i)profondeur comportementale
+  cible: profondeur événementielle
+  attendu: 1
+  exemples_interdits:
+  - Profondeur comportementale et raffinement
+  exemples_autorises:
+  - profondeur événementielle
+  - équivalence comportementale
+- id: P-B9-K7
+  decisions:
+  - B9
+  fichiers:
+  - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  motif: K\s*=\s*7(?![0-9])
+  cible: « jusqu'au septième Kairos »
+  attendu: 3
+  exemples_interdits:
+  - K=7
+  - K = 7
+  exemples_autorises:
+  - K=70
+  - k=7
+controles_manuels:
+- decisions:
+  - C2
+  contenu: déclarations doubles de \mathfrak X alignées sur S1 ; libellé de l'annexe G l. 46
+- decisions:
+  - C4
+  - C4-COMPL
+  contenu: '« présentation état–loi » : périmètre de contrôle de ≈ 40 occurrences techniques'
+- decisions:
+  - C5
+  contenu: '« non-commutativité des Kairos » : livre I l. 1380 ; table des énoncés l. 27'
+- decisions:
+  - B1
+  contenu: '« fibre d''opacité » : classement des 10 emplois'
+- decisions:
+  - B5-NOT
+  contenu: 'q → j_0 (17 occurrences, l. 1262–1286) : q reste le paramètre de protocole ; aucun motif lexical sûr'
+- decisions:
+  - D-A1
+  - D-A1-COMPL
+  contenu: définition de l'application globale (annexe G), raccord du livre III l. 333–344
+- decisions:
+  - D-A2
+  contenu: qualifications de θ (annexe F l. 740–744, 862 ; annexe H l. 63)
+- decisions:
+  - D-A4
+  contenu: « dans une fibre » (volume II l. 1150) ; renvoi et encadré de l'annexe G
+- decisions:
+  - S7
+  contenu: écriture du reset site par site, sans modification des gardes
+- decisions:
+  - B9
+  contenu: titre de la l. 571 qualifié (B9.1)

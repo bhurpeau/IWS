@@ -1,7 +1,7 @@
 # G0 — État d'avancement
 
 **Dernière mise à jour :** 30 novembre 2026
-**Phase courante :** G0.5 **ouverte** (F4) ; **G0.5a clôturée le 28/11/2026** (S1 à S7) ; **G0.5b clôturée le 30/11/2026** (B0 à B9 ; `f96f8f6`) ; **G0.5c clôturée le 30/11/2026** (C1 à C11 ; `994b9fa`) ; **G0.5d clôturée le 30/11/2026** (D-A1 à D-A5, D-B1 à D-B4, D-C ; `G0_05d_residual_dossiers.md` ; 65 collisions sur 65 décidées) ; **G0.5d clôturée** (`a91de65`, poussé) ; **G0.5e clôturée le 30/11/2026** (consolidation ; `G0_05e_consolidation.md`) ; G0.6 ouverte après push
+**Phase courante :** **G0.6 clôturée le 30/11/2026** ; **G0.7 en préparation** (plan et lot technique initial remis pour validation ; aucune transformation engagée) ; G0.5 clôturée (sous-phases a à e) : **G0.5a clôturée le 28/11/2026** (S1 à S7) ; **G0.5b clôturée le 30/11/2026** (B0 à B9 ; `f96f8f6`) ; **G0.5c clôturée le 30/11/2026** (C1 à C11 ; `994b9fa`) ; **G0.5d clôturée le 30/11/2026** (D-A1 à D-A5, D-B1 à D-B4, D-C ; `G0_05d_residual_dossiers.md` ; 65 collisions sur 65 décidées) ; **G0.5d clôturée** (`a91de65`, poussé) ; **G0.5e clôturée le 30/11/2026** (consolidation ; `7765739`) ; **G0.6 clôturée le 30/11/2026** (référentiel canonique et macros ; `G0_06_referential.md` § 8)
 **Commit de base :** `c74fa047171ff51e308f1855d8f636add2ac33ca` (IWS, tag `g0-baseline`)
 **Branche de travail :** `harmonisation/g0` (poussée sur `origin`, non fusionnée dans `main`)
 **Dernier commit de travail :** `fcf132a` (G0.3, registre 305 entrées, table figée ; poussé) ; `2703b44` (G0.4, catalogue figé `G0_04_collisions/reference_F/` ; poussé) ; `20ccda3` (clôture de G0.5a ; poussé) ; `f96f8f6` (clôture de G0.5b ; poussé)
@@ -28,8 +28,10 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | G0.2bis | **Validée, clôturée (D1)** | registre candidat intermédiaire, itération 2 (301 objets, YAML style bloc) ; `G0_02bis_completeness_report.md` ; `G0_02bis/` (journal de lecture, matrice de couverture, énoncés formels, classement des non-rattachés, revue des sites de définition, différentiel, échantillon) ; `RESERVES.md` ; scripts `registry_io.py`, `formal_environments.py`, `coverage_matrix.py`, `classify_unresolved.py`, `registry_diff.py`, tests |
 | G0.3 | **Validée, clôturée (E1)** | `notations/crosswalk.csv` (généré), `notations/crosswalk_relations.yaml` (source), `G0_03_crosswalk_report.md`, `G0_03_crosswalk/` (bilan par objet, décomptes, recalcul D2), script `build_crosswalk.py`, tests |
 | G0.4 | **Validée, clôturée (F2)** | `G0_04_collision_report.md`, `notations/collisions.yaml` (catalogue source), `G0_04_collisions/` (collisions, propagation, bilan des 50 clés, résumé, occurrences de 𝔛), script `build_collisions.py`, tests |
-| G0.5 | **Ouverte (F4)** ; **G0.5a clôturée le 28/11/2026** (S1 à S7 validées ; `G0_05a_scientific_dossiers.md` §§ 12–19, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`) ; **G0.5b clôturée le 30/11/2026** (B0 à B9 ; `G0_05b_volume_II_dossiers.md`) ; **G0.5c clôturée le 30/11/2026** (C1 à C11 ; `G0_05c_intervolume_dossiers.md`) ; **G0.5d clôturée le 30/11/2026** (D-A1 à D-A5, D-B1 à D-B4, D-C ; `G0_05d_residual_dossiers.md` ; `a91de65`) ; **G0.5e clôturée le 30/11/2026** (consolidation ; `G0_05e_consolidation.md`) | `G0_05a_scientific_dossiers.md`, `G0_05b_volume_II_dossiers.md`, `G0_05c_intervolume_dossiers.md`, `G0_05d_residual_dossiers.md`, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`, catalogue annoté (`decision_G05`) |
-| G0.6 – G0.9 | Non entamées | — |
+| G0.5 | **Clôturée le 30/11/2026** (sous-phases a à e) ; **G0.5a clôturée le 28/11/2026** (S1 à S7 validées ; `G0_05a_scientific_dossiers.md` §§ 12–19, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`) ; **G0.5b clôturée le 30/11/2026** (B0 à B9 ; `G0_05b_volume_II_dossiers.md`) ; **G0.5c clôturée le 30/11/2026** (C1 à C11 ; `G0_05c_intervolume_dossiers.md`) ; **G0.5d clôturée le 30/11/2026** (D-A1 à D-A5, D-B1 à D-B4, D-C ; `G0_05d_residual_dossiers.md` ; `a91de65`) ; **G0.5e clôturée le 30/11/2026** (consolidation ; `G0_05e_consolidation.md`) | `G0_05a_scientific_dossiers.md`, `G0_05b_volume_II_dossiers.md`, `G0_05c_intervolume_dossiers.md`, `G0_05d_residual_dossiers.md`, `notations/decisions_G05.yaml`, `G0_05_arbitrages/`, catalogue annoté (`decision_G05`) |
+| G0.6 | **Validée, clôturée le 30/11/2026** (`G0_06_referential.md` § 8) | `G0_06_referential.md`, `notations/policy_G06.yaml`, `canonical.yaml`, `conventions.yaml`, `forbidden_patterns.yaml`, `NOTATIONS.md`, `latex/` |
+| G0.7 | **En préparation** : plan des lots et lot technique initial remis pour validation ; aucune transformation des manuscrits | `G0_07_application_plan.md` |
+| G0.8 – G0.9 | Non entamées | — |
 
 ## Résultats des contrôles G0.0
 
@@ -145,6 +147,16 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | Typage du triplet | T^* et g_app : fonctionnelles sur des familles de sondes, ni lecture terminale ni lecture de chemin au sens de l'annexe G ; \mathcal A_∞ et g_app général non définis au volume I ; \mathcal A_∞ compatible avec une lecture terminale [hypothèse] ; P1–P4 validés ; R-G0-23 ouverte ; COL-RESP-03 : notationnel arbitré, sémantique documenté non résolu |
 | Non-régression | build exit 0 ; 37 tests OK ; `check_regression.py` exit 0 ; registre identique à reference_305 ; table identique à reference_E ; manuscrits, figures, compagnons et dépôts connexes inchangés (iws-lean e9fb1a6, IWS_minimality_package b1a9738, IWS_1 4240233) |
 
+## Résultats des contrôles G0.6
+
+| Contrôle | Résultat |
+|---|---|
+| Référentiel | 305 objets : 42 cible arbitrée (61 alias), 135 conservés après arbitrage, 128 conservés sans arbitrage ; 16 macros (21 objets) ; 3 dérogations ; 9 correspondances Lean |
+| Reproductibilité | `render_registry.py --check` conforme |
+| LaTeX | 89 comparaisons de rendu et 3 témoins négatifs conformes sous pdflatex, lualatex, xelatex ; compatibilité avec les macros du volume II |
+| Contrôle lexical | 20 motifs ; inventaires avant G0.7 retrouvés exactement (20 / 20) |
+| Tests | 59 OK (12 nouveaux) ; non-régression conforme ; manuscrits et dépôts connexes inchangés |
+
 ## Résultats des contrôles G0.5e (consolidation)
 
 | Contrôle | Résultat |
@@ -248,6 +260,7 @@ Détail : [G0_00_manifest.md](G0_00_manifest.md), § 1.
 | D-C | 30/11/2026 | Conservations groupées COL-RHO-03, COL-RHO-04, COL-V-01, COL-E-01, COL-SYN-07, COL-LAB-01, COL-LOC-01, COL-LOC-03 ; Rb-1 : \widehat R référence de l'enveloppe, R_b → \widehat R au livre I (14 sites, G0.7), distinguée de R_∞ ; COL-SYN-04 : \mathcal G_N → \mathfrak G_N (livre I l. 764), correction typographique ; Ap-1 : def:D-appropriation référence documentaire (Lean), \mathcal A → \mathcal A_1 au livre II (3 sites), définition du livre II conservée, R001 et E6 non généralisées ; niveaux N0–N1 maintenus |
 | Clôture G0.5d | 30/11/2026 | D-A, D-B, D-C définitivement validés ; contrôles des §§ 18–20 acceptés ; renvoi COL-OME-01 → D-A1 (sans décision nouvelle, N3 inchangé) ; dix ajouts dérivés acceptés ; anomalies A-G02-03, -09 à -13 « arbitrée, à appliquer ; non corrigée » ; R-G0-23 ouverte et non bloquante ; commit et push sur harmonisation/g0 |
 | Clôture G0.5e | 30/11/2026 | Architecture de consolidation validée (champs historiques conservés, bloc consolidation_G05, états historique / cible / appliqué) ; statuts AMBIGUOUS et UNDEFINED maintenus jusqu'à G0.7 ; D-B4-COMPL (a_1, a_2 → a_g, a_x étendu au livre II, 12 occurrences) ; D-C-COMPL (relation interne de l'appropriation actualisée) ; X037 seule relation modifiée ; commit et push sur harmonisation/g0 ; G0.6 ouverte |
+| Clôture G0.6 | 30/11/2026 | Architecture de génération validée (policy_G06.yaml + registre consolidé) ; canonical.yaml référentiel canonique ; notation_canonique du registre laissé vide (champ vide ≠ absence de notation canonique) ; cinq macros supplémentaires validées, rôle strictement notationnel ; conventions de nommage, de groupement et de classe des relations ; statut conservee_sans_arbitrage (128 objets, non présentés comme arbitrés) ; contrôles LaTeX validés (89 + 3, trois moteurs) ; commit et push autorisés ; préparation de G0.7 (plan, lot technique initial) sans transformation avant validation |
 
 ## Réserves
 
@@ -282,4 +295,4 @@ Aucune réserve n'est bloquante en l'état. A-G02-03 (appropriation), A-G02-10 e
 
 ## Prochaine action
 
-G0.6 (référentiel canonique, macros sémantiques, contrôles LaTeX sur document de test isolé) : à présenter pour validation avant commit et avant G0.7 ; aucune application aux manuscrits.
+G0.7 : validation du plan des lots (`audits/G0/G0_07_application_plan.md`) et du lot technique initial (chargement de `iws-notations.sty`). Aucune transformation notationnelle ou scientifique avant validation ; G0.8 non ouverte.

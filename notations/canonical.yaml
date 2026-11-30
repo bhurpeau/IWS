@@ -1,0 +1,4449 @@
+# GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer ; modifier les sources.
+meta:
+  phase: G0.6
+  sources:
+  - notations/registry.yaml
+  - notations/policy_G06.yaml
+  objets: 305
+  statuts:
+    cible_arbitree: 42
+    conservee_arbitree: 135
+    conservee_sans_arbitrage: 128
+  regle: 'statut : cible_arbitree (notation remplacée par une décision, à appliquer en G0.7) ; conservee_arbitree
+    (objet examiné, notation conservée) ; conservee_sans_arbitrage (aucune décision ; notation historique, non présentée
+    comme arbitrée)'
+  notation_canonique_registre: 'Le champ notation_canonique du registre reste vide par décision de validation de
+    G0.6 (30/11/2026), afin de ne pas dédoubler l''information. Ce champ vide ne signifie pas l''absence de notation
+    canonique : le référentiel canonique est notations/canonical.yaml, généré à partir du registre consolidé et
+    de la présente politique.'
+  validation: 'G0.6 validée le 30/11/2026 : architecture de génération, canonical.yaml comme référentiel canonique,
+    champ notation_canonique du registre laissé vide, cinq macros supplémentaires (IWSClass, IWSObs, IWSEquiv, IWSSepDepth,
+    IWSSepDist) à rôle strictement notationnel, conventions de nommage, de groupement et de classe des relations,
+    statut conservee_sans_arbitrage des objets non touchés par une décision.'
+objets:
+- id: II.HYB.BASE_SYSTEM
+  volume: II
+  designation: Système hybride de base
+  notations_canoniques:
+  - S=(\X,C,F,D,K;\Exec)
+  statut: conservee_sans_arbitrage
+  portee: globale (volume II)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HYB.STATE_SPACE
+  volume: II
+  designation: Ensemble des états complets
+  notations_canoniques:
+  - \X (macro → \mathcal X)
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C2
+  - S1
+- id: II.HYB.FLOW_SET
+  volume: II
+  designation: Ensemble de flot
+  notations_canoniques:
+  - C
+  - C_S, C_T
+  statut: conservee_arbitree
+  portee: globale ; réservé selon l'audit V5.16
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: II.HYB.FLOW_GENERATOR
+  volume: II
+  designation: Générateur continu
+  notations_canoniques:
+  - F
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HYB.JUMP_SET
+  volume: II
+  designation: Ensemble de saut
+  notations_canoniques:
+  - D
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B8
+  - D-B1
+- id: II.HYB.JUMP_OPERATOR
+  volume: II
+  designation: Opérateur de saut (élémentaire, granularité G0)
+  notations_canoniques:
+  - K
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A5
+- id: II.HYB.CASCADE_MAP
+  volume: II
+  designation: Application de cascade (saut agrégé à granularité G1)
+  notations_canoniques:
+  - K^*
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  lean:
+  - contenu: 'cascadeState : réalisation de la cascade K^* dans le noyau ; conditions et statut candidat de X008
+      préservés'
+    decisions:
+    - D-A5
+  decisions:
+  - D-A5
+- id: II.HYB.EXEC_SEMANTICS
+  volume: II
+  designation: Sémantique d'exécution
+  notations_canoniques:
+  - \Exec (macro → \operatorname{Exec})
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HYB.EXECUTION
+  volume: II
+  designation: Exécution hybride issue de x sous l'histoire H
+  notations_canoniques:
+  - \gamma_{x,\mathcal H}
+  - \gamma
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C2
+  - S1
+- id: II.HYB.WELL_POSEDNESS
+  volume: II
+  designation: Socle de bonne position H1–H4
+  notations_canoniques:
+  - H1--H4
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  statut_scientifique_provisoire: true
+  decisions:
+  - B0
+  - B7
+  - CLOTURE-G05b
+- id: II.HYB.ADMISSIBILITY_INVARIANCE
+  volume: II
+  designation: Invariance d'admissibilité
+  notations_canoniques:
+  - (propriété encadrée)
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HYB.AMBIENT_CLASS
+  volume: II
+  designation: Classe ambiante des systèmes hybrides bien posés
+  designation_reference:
+    valeur: classe ambiante
+    decisions:
+    - B3
+  notations_canoniques:
+  - \Hyb (macro → \mathfrak H)
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B3
+- id: II.MOR.AMBIENT_CATEGORY
+  volume: II
+  designation: Catégorie ambiante à granularité G et couche observationnelle
+  designation_reference:
+    valeur: catégorie ambiante à granularité G
+    decisions:
+    - B3
+  notations_canoniques:
+  - \Hyb_G, \Hyb_{G_0}, \Hyb_{G_1}, \Hyb_G^{\mathrm{obs}}
+  statut: conservee_arbitree
+  portee: sections Granularités et Morphismes
+  categorie:
+  - notation_locale
+  macros: []
+  statut_scientifique_provisoire: true
+  decisions:
+  - B0
+  - B3
+- id: II.HIST.MONOID
+  volume: II
+  designation: Monoïde des histoires (épisodes)
+  notations_canoniques:
+  - (\M,\cdot,\varepsilon)
+  - \M_S, \M_T
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B8
+  - C3
+  - D-B2
+- id: II.HIST.ADMISSIBLE_FAMILY
+  volume: II
+  designation: Famille des histoires admissibles depuis chaque état
+  notations_canoniques:
+  - (\Madm_x)_{x\in C}, \Madm_x
+  statut: conservee_sans_arbitrage
+  portee: globale ; donnée constitutive de la présentation
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HIST.ADMISSIBLE_UNION
+  volume: II
+  designation: Union des histoires admissibles quelque part
+  notations_canoniques:
+  - \Madm
+  statut: conservee_sans_arbitrage
+  portee: restreinte
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HIST.END_STATE
+  volume: II
+  designation: État terminal d'une histoire exécutée
+  notations_canoniques:
+  - \End(x,\mathcal H)
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C2
+  - S1
+- id: II.HIST.CONTINUATIONS
+  volume: II
+  designation: Continuations admissibles après un préfixe
+  notations_canoniques:
+  - \mathcal H_0^{-1}\Madm_{x_0}
+  - \mathcal H_k^{-1}\mathcal B_{x_0}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HIST.PREFIX_STATE_COMPATIBILITY
+  volume: II
+  designation: Compatibilité préfixe–état
+  notations_canoniques:
+  - \mathcal H_0^{-1}\Madm_{x_0}=\Madm_{\End(x_0,\mathcal H_0)}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.PRES.PRESENTATION
+  volume: II
+  designation: Présentation IWS candidate
+  notations_canoniques:
+  - \mathbf S=(S,\rho_X,(\Madm_x)_{x\in C})
+  statut: conservee_arbitree
+  portee: globale ; « provisoirement »
+  categorie:
+  - notation_locale
+  macros: []
+  statut_scientifique_provisoire: true
+  decisions:
+  - B0
+  - C4
+  - C4-COMPL
+- id: II.PRES.READOUT
+  volume: II
+  designation: Lecture séparée (lecture complète de l'état)
+  notations_canoniques:
+  - \rho_X=(\pi_s,\rho_{\mathrm{int}})
+  - \rho_{X,S}, \rho_{X,T}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B4
+  - C1
+- id: II.PRES.STRUCT_READOUT
+  volume: II
+  designation: Lecture structurelle
+  notations_canoniques:
+  - \pi_s
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.PRES.INTERNAL_READOUT
+  volume: II
+  designation: Lecture non structurelle (interne)
+  notations_canoniques:
+  - \rho_{\mathrm{int}}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C1
+  - D-C
+- id: II.PRES.STRUCT_VALUES
+  volume: II
+  designation: Espace des valeurs structurelles
+  notations_canoniques:
+  - \Sstruct (macro → \mathcal S)
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+- id: II.PRES.INTERNAL_OBS_SPACE
+  volume: II
+  designation: Espace des lectures internes
+  notations_canoniques:
+  - Y_{\mathrm{int}}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.PRES.OBS_SPACE
+  volume: II
+  designation: Espace des lectures (codomaine observable)
+  notations_canoniques:
+  - Y=\Sstruct\times Y_{\mathrm{int}}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.PRES.STRUCT_PROJECTION
+  volume: II
+  designation: Projection structurelle dans l'espace des lectures
+  notations_canoniques:
+  - r_s=\operatorname{pr}_1
+  - r_{s,S}, r_{s,T}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.EXP.REGIME
+  volume: II
+  designation: 'Régime expérimental : états initiaux et classe d''histoires'
+  notations_canoniques:
+  - (I,\mathcal B), I\subseteq C, \mathcal B\subseteq\M
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C3
+- id: II.PRES.ADMISSIBLE_PAIRS
+  volume: II
+  designation: Domaine des paires admissibles
+  notations_canoniques:
+  - \mathcal E_I^{\mathrm{adm}}
+  statut: conservee_arbitree
+  portee: tour des projections
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: II.PRES.ORGANISATION_FIBRE
+  volume: II
+  designation: Fibre d'organisation
+  notations_canoniques:
+  - X_s=\pi_s^{-1}(s)
+  - X_A, X_{A'}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: II.PRES.OPACITY_FIBRE_READOUT
+  volume: II
+  designation: Fibre d'opacité complète (désignation provisoire, décision C2)
+  designation_reference:
+    valeur: fibre d'opacité complète
+    decisions:
+    - B1
+  notations_canoniques:
+  - \rho_X^{-1}(s,y_{\mathrm{int}})
+  statut: conservee_arbitree
+  portee: section 3
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B1
+- id: II.OPAC.OPACITY_FIBRE
+  volume: II
+  designation: Fibre d'opacité admissible au flot \mathcal O_y (désignation provisoire, décision C2)
+  designation_reference:
+    valeur: fibre d'opacité admissible au flot
+    decisions:
+    - B1
+  notations_canoniques:
+  - \mathcal O_y
+  statut: conservee_arbitree
+  portee: section 13 et suivantes
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B1
+  - CLOTURE-G05b
+- id: II.HIST.EFFECTIVE_HISTORICITY
+  volume: II
+  designation: Historicité effective générale
+  notations_canoniques:
+  - H_{\rho,I,\mathcal B}
+  - H_\rho^{\max}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B4
+- id: II.HIST.CHRONOLOGICAL_HISTORICITY
+  volume: II
+  designation: Historicité structurelle chronologique
+  notations_canoniques:
+  - H_t^s
+  statut: conservee_arbitree
+  portee: locale ; non retenue comme constitutive
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C5
+- id: II.HIST.STRUCTURAL_WORD
+  volume: II
+  designation: Mot structurel d'une exécution
+  notations_canoniques:
+  - \Word_s(\gamma)=\operatorname{red}(\pi_s\circ\gamma)
+  - \mathbf w, w
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HIST.PREFIX_ORDER
+  volume: II
+  designation: Ordre préfixe et incomparabilité des mots
+  notations_canoniques:
+  - \preceq_{\mathrm{pref}}, \perp
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.HIST.ORDINAL_HISTORICITY
+  volume: II
+  designation: Historicité structurelle ordinale
+  notations_canoniques:
+  - H_\rho^{s,\mathrm{ord}}, H_\rho^{s,\mathrm{ord},\max}, H^{s,\mathrm{ord}}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B9
+  - C5
+- id: II.EFF.INTERNAL_RESPONSE
+  volume: II
+  designation: Application partielle de réponse interne
+  notations_canoniques:
+  - R_x^{\rho_{\mathrm{int}}}
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C1
+  - C2
+  - C8-C10
+  - D-A1
+  - D-A1-COMPL
+  - S1
+  - S4
+- id: II.EFF.MAX_REPERTOIRE
+  volume: II
+  designation: Répertoire comportemental maximal d'une structure
+  notations_canoniques:
+  - \Rep^{\max}(s)
+  - \Rep_{I,\mathcal B}(s)
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.EFF.SUPPORT_REACH
+  volume: II
+  designation: Support et ensembles atteints (régime, granularité G1)
+  notations_canoniques:
+  - \Supp, \Supp^{G_1}_{\mathcal B}(I)
+  - \Reach^{G_1}_{\mathcal B}(I), \Reach^{\mathrm{flow}}_{\mathcal B}(I)
+  statut: conservee_sans_arbitrage
+  portee: sections efficacité et granularités
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.CLASS.IWS_CANDIDATE
+  volume: II
+  designation: Classe IWS — candidat courant (C0, C1, C23^pot, C4)
+  notations_canoniques:
+  - \IWS (macro → \mathfrak{IWS})
+  - C0, C1, C23^{\mathrm{pot}}, C4
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  statut_scientifique_provisoire: true
+  decisions:
+  - B0
+- id: II.CLASS.C23_ACT
+  volume: II
+  designation: Renforcement actualisé de C23
+  notations_canoniques:
+  - C23^{\mathrm{act}}
+  statut: conservee_sans_arbitrage
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.TAX.MECHANISM_WITNESSES
+  volume: II
+  designation: Témoins mécanistiques I1_ρ et I2 (F, D, K^*)
+  notations_canoniques:
+  - I1_\rho^F, I1_\rho^D, I1_\rho^{K^*}, I2^F, I2^D, I2^{K^*}
+  - \mathcal L_F
+  statut: conservee_arbitree
+  portee: section taxonomie ; non constitutif
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B4
+  - D-B3
+- id: II.GRAN.G1
+  volume: II
+  designation: Granularités G0 et G1 ; trajectoire G1, temps événementiels, bords de cascade
+  notations_canoniques:
+  - G_0, G_1
+  - \bar\gamma, \mathcal T_{\mathrm{ev}}(\gamma), \gamma^-(t), \gamma^+(t)
+  statut: conservee_arbitree
+  portee: globale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.MOR.DYNAMIC_MORPHISM
+  volume: II
+  designation: Morphisme dynamique, flèches observationnelles et structurelles
+  notations_canoniques:
+  - (f,\eta):S\to T
+  - \psi_X, \psi_X=\psi_s\times\psi_{\mathrm{int}}
+  statut: conservee_arbitree
+  portee: sections flèches et morphismes
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B6
+  - C11
+- id: II.DEPTH.DEPTH_RANK
+  volume: II
+  designation: Profondeur comportementale k et rang local r d'un Kairos
+  designation_reference:
+    valeur: profondeur événementielle (comptée en nombre de Kairos)
+    decisions:
+    - S6
+    - C6
+  notations_canoniques:
+  - k
+  - r, 1\le r\le k
+  statut: conservee_arbitree
+  portee: sections 8 et 13 ; convention k/r à partir de l. 1299
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C6
+  - D-B2
+  - S6
+- id: II.OPAC.SECTION_PARAM
+  volume: II
+  designation: Coupe d'une fibre d'opacité et sa paramétrisation (Σ, Ω, Φ, ϑ)
+  notations_canoniques:
+  - \Sigma\subset\mathcal O_y
+  - \Omega
+  - \Phi:\Omega\to\Sigma
+  - \vartheta\in\Omega
+  statut: conservee_sans_arbitrage
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.OPAC.WORD_PARTITION
+  volume: II
+  designation: Partition expérimentale à profondeur k ; classes de mot ; chambres
+  notations_canoniques:
+  - \mathcal P_k(\Sigma), \mathcal P_k
+  - \Xi
+  - \pi_0(\mathcal P_{k-1}), \mathcal P_k^{\mathrm{conn}}
+  - \Omega_w
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  notation_provisoire: true
+  decisions:
+  - B0
+  - C6
+  - CLOTURE-G05b
+  - D-B3
+  - S6
+- id: II.OPAC.DEPTH_EQUIVALENCE
+  volume: II
+  designation: Équivalence à profondeur k sous une histoire commune
+  notations_canoniques:
+  - x\equiv_k^{\mathcal H}x'
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B4
+  - S6
+- id: II.OPAC.NERODE_EQUIVALENCE
+  volume: II
+  designation: Équivalence comportementale de Nerode dans une fibre d'opacité
+  notations_canoniques:
+  - x\sim_N x'
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A4
+- id: II.OPAC.SEPARATING_FAMILY
+  volume: II
+  designation: Famille séparante ; familles emboîtées de protocoles du noyau
+  notations_canoniques:
+  - \mathcal U
+  - \mathcal U_5\subset\mathcal U_4\subset\mathcal U_3
+  statut: conservee_sans_arbitrage
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.WALLS.SCORES_WALLS
+  volume: II
+  designation: Scores cosinus, candidats, murs actifs et lieux dégénérés au k-ième Kairos
+  notations_canoniques:
+  - c_j^{(k)}(x)
+  - J_k^-, J_k^+ (puis J_r^\pm)
+  - W_{ij}^{(k)}(\Xi)
+  - \mathcal D_k
+  - g_{ij}^{(r)}
+  statut: conservee_arbitree
+  portee: bloc « Murs actifs » (spécifique au noyau)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: II.SA.DEPENDENCE_SUPPORT
+  volume: II
+  designation: Support nodal de dépendance d'une coupe et comptages associés
+  notations_canoniques:
+  - \operatorname{Dep}(\Sigma)
+  - n_r^\varepsilon, \nu_r^\varepsilon
+  statut: conservee_sans_arbitrage
+  portee: bloc trace affine
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.SA.SEMIALGEBRAIC_BLOCK
+  volume: II
+  designation: 'Bloc semi-algébrique : trace du déclencheur, coefficients, normes, polynômes de signe'
+  notations_canoniques:
+  - \tau_\star:=\tau_{i_r^*}^{(r)}(z)
+  - a_i, s_i, \chi_{ij}
+  - \mathscr F_w
+  - b_{i,w}, \lambda_{r,w}
+  statut: conservee_arbitree
+  portee: sous-sections 13.13–13.14
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+- id: II.KERNEL.DECOUPLED_READOUT
+  volume: II
+  designation: Lecture du noyau dans le régime découplé
+  notations_canoniques:
+  - \rho_X=(A,H,V,P), \gamma_1=\lambda=0
+  - y=(A,H,V,P)
+  statut: conservee_sans_arbitrage
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.HYBRID_SYSTEM
+  volume: I
+  designation: 'Système hybride du noyau : données (\mathcal X, C, F, D, \mathcal K)'
+  notations_canoniques:
+  - (\mathcal X,C,F,D,\mathcal K)
+  statut: conservee_sans_arbitrage
+  portee: volume I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.STATE_SPACE
+  volume: I
+  designation: Espace des états du noyau
+  notations_canoniques:
+  - \mathcal X
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C2
+- id: I.CORE.NODAL_VARIABLES
+  volume: I
+  designation: 'Variables nodales : état rapide, vitesse, trace, pression'
+  notations_canoniques:
+  - H_i, V_i, \tau_i\in\mathbb R^d ; P_i\in\mathbb R_+
+  - x=(H,V,\tau,P,A)
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.GRAPH
+  volume: I
+  designation: Nœuds, graphe, matrice d'adjacence et matrice relationnelle normalisée
+  notations_canoniques:
+  - \mathcal V=\{1,\ldots,N\}, N, d
+  - A\in\{0,1\}^{N\times N}
+  - \mathfrak G_N
+  - \widetilde A(A)=\operatorname{Deg}(A+I)^{-1}(A+I)
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.FLOW_JUMP_SETS
+  volume: I
+  designation: Seuil, ensemble de flot et ensemble de saut du noyau
+  notations_canoniques:
+  - \Theta>0
+  - C=\{x:P_i\le\Theta\ \forall i\}
+  - D=\{x:\exists i,P_i\ge\Theta\}
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.KAIROS_OPERATOR
+  volume: I
+  designation: Opérateurs de Kairos nodaux et opérateur sélectionné
+  notations_canoniques:
+  - \mathcal K_i:\mathcal D_i\to\mathcal X
+  - \iota(x), \mathcal K(x)=\mathcal K_{\iota(x)}(x)
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  lean:
+  - contenu: 'jumpNode, jumpStep, fullJumpStep : saut sélectionné \mathcal K (sélection P_i = Θ en Lean, P_i ≥ Θ
+      au livre I : différence de présentation) ; aucune définition Lean dédiée aux opérateurs nodaux'
+    decisions:
+    - D-A5
+  decisions:
+  - D-A5
+  - D-B1
+- id: I.CORE.REWIRING
+  volume: I
+  designation: 'Recâblage conservatif : nœud sélectionné, voisinages, similarité, nombre d''arêtes modifiées'
+  notations_canoniques:
+  - i^\ast, \mathcal N(i^\ast), \mathcal N^c(i^\ast)
+  - s(i,j)
+  - m=\min(2,|\mathcal N(i^\ast)|,|\mathcal N^c(i^\ast)|)
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.CORE.DISSIPATION_PRECONDITIONER
+  volume: I
+  designation: Friction et préconditionneur dépendant de la trace
+  notations_canoniques:
+  - \Gamma(\tau)=\gamma_0+\gamma_1\|\tau\|
+  - M(\tau)=Q(\tau)^{-1}
+  - Q(\tau)=I_d+\frac{\lambda}{1+\|\tau\|^2}\tau\tau^\top, \lambda\ge0 ; m_0=\frac1{1+\lambda}
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.DYNAMICS_PARAMETERS
+  volume: I
+  designation: Paramètres d'écriture et de couplage de la dynamique nodale
+  notations_canoniques:
+  - \alpha, \beta (trace)
+  - \zeta (couplage \tanh)
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.B.ENERGY
+  volume: I
+  designation: Énergie sans terme croisé (annexe B)
+  notations_canoniques:
+  - E
+  statut: conservee_arbitree
+  portee: annexe B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.R1.PERMEABILITY
+  volume: I
+  designation: Perméabilité dynamique de l'interface (R1)
+  notations_canoniques:
+  - q
+  - \dot q=\rho(1-q)-\eta qgw
+  statut: conservee_arbitree
+  portee: R1
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B4
+- id: I.R1.REOPENING_RATE
+  volume: I
+  designation: Coefficient de réouverture de la perméabilité (R1)
+  notations_canoniques:
+  - \rho
+  statut: conservee_arbitree
+  portee: R1
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C1
+  - D-B4
+- id: I.C.MODAL_EIGENVALUE
+  volume: I
+  designation: Valeur propre de la matrice relationnelle (mode du réseau)
+  notations_canoniques:
+  - \rho
+  statut: conservee_arbitree
+  portee: strictement locale
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.E.SPECTRAL_RADIUS
+  volume: I
+  designation: Rayon spectral (analyse de Floquet de R2)
+  notations_canoniques:
+  - \rho_{\mathrm{sp}}
+  statut: conservee_arbitree
+  portee: annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.E.MONODROMY
+  volume: I
+  designation: Matrice fondamentale et matrice de monodromie du bloc réduit (R2)
+  notations_canoniques:
+  - \Phi_g(t)
+  - \mathcal M_g
+  - A_g(t), R_V=\mathrm{diag}(1,r_V)
+  statut: conservee_arbitree
+  portee: annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+  - D-B3
+  - D-C
+- id: I.D.APPROPRIATION
+  volume: I
+  designation: Appropriation d'une interaction (définition par les bassins, annexe D)
+  notations_canoniques:
+  - (g,T,\mathcal P)\ \text{appropriée depuis}\ z_0
+  statut: conservee_arbitree
+  portee: annexe D ; exclusions l. 1460–1469 (réponse transitoire, copie maintenue, transmission directe)
+  categorie:
+  - notation_locale
+  macros: []
+  lean:
+  - contenu: IsAppropriated (AnnexD/Appropriation.lean) suit def:D-appropriation (A₀, A₁) ; Lean non modifié
+    decisions:
+    - D-C
+  decisions:
+  - D-C
+  - D-C-COMPL
+- id: I.III.EPISODES_HISTORIES
+  volume: I
+  designation: Épisodes, transitions et histoires (livre III)
+  notations_canoniques:
+  - \mathcal E, e\in\mathcal E
+  - \Phi_e:\mathfrak X\to\mathfrak X, \Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}
+  - \mathcal H=e_1e_2\cdots e_n, \varepsilon, \mathcal H_1\cdot\mathcal H_2
+  statut: conservee_sans_arbitrage
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.III.REALIZATION_SPACE
+  volume: I
+  designation: Espace des réalisations du système (livre III)
+  designation_reference:
+    valeur: domaine déclaré de réalisations soumises à comparaison observationnelle
+    decisions:
+    - S1
+    - C2
+  notations_canoniques:
+  - \mathfrak X
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSReal
+  decisions:
+  - C2
+  - D-B2
+  - S1
+- id: I.III.READING
+  volume: I
+  designation: Lecture (résolution d'observation) d'une sonde
+  designation_reference:
+    valeur: résolution d'observation
+    decisions:
+    - C1
+    - C2
+  notations_canoniques:
+  - \mathfrak r
+  statut: cible_arbitree
+  portee: livre III, annexes G–L, main.tex l. 170
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSRes
+  alias_historiques:
+  - historique: \rho
+    cible: \mathfrak r
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - C2
+  - D-B4
+- id: I.III.EXECUTION
+  volume: I
+  designation: Exécution d'une sonde
+  notations_canoniques:
+  - \operatorname{Exec}_{\mathcal H}(X)
+  statut: conservee_arbitree
+  portee: livre III et annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C2
+  - S1
+- id: I.III.RESPONSE
+  volume: I
+  designation: Réponse observée d'une réalisation sous une sonde et une lecture
+  notations_canoniques:
+  - \mathcal R_X^{\mathfrak r}(\mathcal H)
+  - \mathcal R_{\mathcal H_0}(\mathfrak u)
+  statut: cible_arbitree
+  portee: livre III, annexes G–L
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSResp
+  alias_historiques:
+  - historique: \mathcal R_X^\rho(\mathcal H)
+    cible: \mathcal R_X^{\mathfrak r}(\mathcal H)
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  - historique: \mathcal R_{\mathcal H_0}(u)
+    cible: \mathcal R_{\mathcal H_0}(\mathfrak u)
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  decisions:
+  - C1
+  - C2
+  - C8-C10
+  - C8-C10-COMPL
+  - D-A1
+  - D-A1-COMPL
+  - S1
+  - S4
+- id: I.G.HISTORY_MONOID
+  volume: I
+  designation: Monoïde libre des histoires sur l'alphabet des épisodes (actifs et délais)
+  notations_canoniques:
+  - \mathfrak M=\mathcal E^\ast, (\mathfrak M,\cdot,\varepsilon)
+  - \mathcal E=\mathcal E_{\mathrm{act}}\cup\mathcal D
+  statut: conservee_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B8
+  - C3
+  - D-B1
+  - D-B2
+  - D-B3
+- id: I.G.REALIZATION_SPACE
+  volume: I
+  designation: Ensemble des états complets ou des présentations admises (annexe G)
+  designation_reference:
+    valeur: domaine déclaré de réalisations soumises à comparaison observationnelle
+    decisions:
+    - S1
+    - C2
+  notations_canoniques:
+  - \mathfrak X
+  statut: conservee_arbitree
+  portee: annexes G–L
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSReal
+  decisions:
+  - C2
+  - C4
+  - C4-COMPL
+  - S1
+- id: I.G.ADMISSIBLE_CLASS
+  volume: I
+  designation: Classe admissible d'histoires (déclarée) et continuations après un préfixe
+  notations_canoniques:
+  - \mathfrak B\subseteq\mathfrak M
+  - \mathcal H_0^{-1}\mathfrak B
+  statut: conservee_arbitree
+  portee: annexes G–L
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSClass
+  decisions:
+  - C3
+- id: I.G.RESOLUTION
+  volume: I
+  designation: 'Résolution : lecture terminale, lecture de chemin, espace d''observation'
+  notations_canoniques:
+  - \mathcal Y_{\mathfrak r}
+  - \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+  - \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal Y_\rho
+    cible: \mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  - historique: \tau_\rho:\mathfrak X\to\mathcal Y_\rho
+    cible: \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  - historique: \omega_\rho:\operatorname{Exec}\to\mathcal Y_\rho, \omega_\rho^{\mathrm{fin}}
+    cible: \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.OBS_EQUIVALENCE
+  volume: I
+  designation: Équivalence observationnelle relative à (\mathfrak B,ρ) et quotient d'observation
+  notations_canoniques:
+  - X\sim_{\mathfrak B,\mathfrak r}Y
+  - \mathfrak X/{\sim_{\mathfrak B,\mathfrak r}}, [X]_{\mathfrak B,\mathfrak r}
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSEquiv
+  alias_historiques:
+  - historique: X\sim_{\mathfrak B,\rho}Y
+    cible: X\sim_{\mathfrak B,\mathfrak r}Y
+    decisions:
+    - C1
+    application: G0.7
+  - historique: \mathfrak X/{\sim_{\mathfrak B,\rho}}, [X]_{\mathfrak B,\rho}
+    cible: \mathfrak X/{\sim_{\mathfrak B,\mathfrak r}}, [X]_{\mathfrak B,\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - D-A4
+- id: I.H.SLOW_SUMMARY_VARIABLES
+  volume: I
+  designation: 'Variables du résumé lent : charge résiduelle, interface rapide, horloge lente, contenu mnésique'
+  notations_canoniques:
+  - p, \chi, \theta, \mathbf s
+  - z_4=(p,\chi,\theta,s)
+  statut: conservee_sans_arbitrage
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.I.OBSERVATION_DISTANCE
+  volume: I
+  designation: Distance d'observation implicite (cas d'étude)
+  designation_reference:
+    valeur: distance déclarée sur \mathcal Y_𝔯, locale à l'extinction approchée, non canonique
+    decisions:
+    - S3
+  notations_canoniques:
+  - d_{\mathfrak r}
+  statut: cible_arbitree
+  portee: locale (une occurrence)
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: d_\rho
+    cible: d_{\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - S3
+- id: I.K.CLASS_RESPONSE
+  volume: I
+  designation: Réponse relative à une classe (\mathfrak B, ρ) sans réalisation indiquée (cas d'étude)
+  designation_reference:
+    valeur: application globale de réponse sur 𝔅
+    decisions:
+    - S4
+    - D-A1
+  notations_canoniques:
+  - \mathcal R^{\mathfrak B,\mathfrak r}:\mathfrak X\to(\mathcal Y_{\mathfrak r})^{\mathfrak B},\ X\mapsto(\mathcal
+    R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}
+  statut: cible_arbitree
+  portee: annexe K
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSGlobResp
+  alias_historiques:
+  - historique: \mathcal R^{\mathfrak B,\rho}
+    cible: \mathcal R^{\mathfrak B,\mathfrak r}:\mathfrak X\to(\mathcal Y_{\mathfrak r})^{\mathfrak B},\ X\mapsto(\mathcal
+      R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}
+    decisions:
+    - S4
+    - C1
+    - D-A1
+    application: G0.7
+  decisions:
+  - C1
+  - D-A1
+  - S4
+- id: I.K.AUGMENTED_STATE
+  volume: I
+  designation: État augmenté d'une présentation plastique et exécutions plastique / figée
+  notations_canoniques:
+  - \widetilde x=(x,\gamma)\in\widetilde X:=X\times\Gamma
+  - \operatorname{Exec}_{\mathrm{pl}}, \operatorname{Exec}_{\mathrm{fig}}
+  statut: conservee_arbitree
+  portee: annexe K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: C.CERT.KERNEL_STATE_PARAMS
+  volume: C
+  designation: État, paramètre caché et données du protocole kept1 (compagnons)
+  notations_canoniques:
+  - x'=(H,V,\tau)\in\R^{36}, P\in\R^6
+  - q=(\vth,\varepsilon)\in\R^{12}\times\R
+  - \zeta, \alpha, \beta, \gamma_0, \kappa_{1,2,3}, \Theta, r_P, r_V, u_0
+  statut: conservee_sans_arbitrage
+  portee: compagnons (corpus auxiliaire)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: C.CERT.IMPACT_SEQUENCE
+  volume: C
+  designation: Temps d'impact, nœud déclencheur, état post-saut et recâblage par rang (compagnons)
+  notations_canoniques:
+  - T_r(q)=\inf\{t>0:\max_jP_j(t)=\Theta\}
+  - i_r
+  - y_r^+(q)\in\R^{42}
+  - A_{r+1}=\mathrm{Rew}(A_r,\tau(T_r))
+  statut: conservee_arbitree
+  portee: compagnons
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: II.KERNEL.EXTERNAL_VARIABLES
+  volume: II
+  designation: Variables et paramètres du noyau employés par le volume II sans redéfinition
+  notations_canoniques:
+  - A, H, V, P, \tau, \tau_i, N, d, \Theta, \gamma_1, \lambda, \zeta
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.CONIC.BLOCK
+  volume: II
+  designation: 'Bloc de bifurcation conique : paramètre visible, translation, rayon, discriminant'
+  notations_canoniques:
+  - \mu, \mu_*
+  - b_{j,w}^{(r)}(\mu), R_j(\mu)=\lambda_{r,w}(\mu)\rho_j
+  - \rho_j>0
+  - \Delta_{j,w}^{(r)}(\mu), \varphi, \varphi_*, e(\varphi), \mathcal V_{w^-}
+  statut: conservee_arbitree
+  portee: sous-section « Bifurcation conique »
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B4
+  - B8
+  - B9
+  - C6
+  - CLOTURE-G05b
+  - D-B2
+- id: I.CORE.INPUT
+  volume: I
+  designation: Entrée exogène du noyau
+  notations_canoniques:
+  - u_i(t), u, \|u_i(t)\|\le u_{\max}
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C8-C10
+- id: I.CORE.LYAPUNOV
+  volume: I
+  designation: Fonction de Lyapunov pour le flot et sa variation au saut
+  notations_canoniques:
+  - \mathcal L, \Delta\mathcal L
+  statut: conservee_arbitree
+  portee: livre I, annexe B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+  - D-B3
+- id: I.II.TWO_SYSTEM_COUPLING
+  volume: I
+  designation: Couplage unidirectionnel d'un système source A vers un système B ; intensité du couplage
+  notations_canoniques:
+  - g\ge0
+  - h_X, v_X, \tau_X, X\in\{A,B\}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.CRITICAL_COUPLING
+  volume: I
+  designation: Seuil critique de couplage (perte de stabilité du repos)
+  notations_canoniques:
+  - g_c=\frac{\beta\tau_{\mathrm{ign}}}{\sqrt2\,w}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes D, F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.H.RESPONSE_MAP
+  volume: I
+  designation: Carte de réponse d'une sonde en fonction du contenu survivant
+  notations_canoniques:
+  - \mathcal Q_{\mathcal P,\mathfrak r}
+  - \mathbf s_{\mathrm r}
+  statut: cible_arbitree
+  portee: annexes H–K
+  categorie:
+  - symbole_de_famille
+  macros:
+  - \IWSRespMap
+  alias_historiques:
+  - historique: \Omega_{\mathcal P,\rho}
+    cible: \mathcal Q_{\mathcal P,\mathfrak r}
+    decisions:
+    - C1
+    - C8-C10
+    application: G0.7
+  decisions:
+  - C1
+  - C8-C10
+- id: I.L.SEPARATION_GEOMETRY
+  volume: I
+  designation: Profondeur de séparabilité et pseudo-ultramétrique d'observation
+  notations_canoniques:
+  - \ell_{c,\mathfrak B,\mathfrak r}(X,Y)
+  - d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+  statut: cible_arbitree
+  portee: annexes G et L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \ell_{c,\mathfrak B,\rho}(X,Y)
+    cible: \ell_{c,\mathfrak B,\mathfrak r}(X,Y)
+    decisions:
+    - C1
+    application: G0.7
+  - historique: d_{c,\mathfrak B,\rho}(X,Y)=\exp[-\ell_{c,\mathfrak B,\rho}(X,Y)]
+    cible: d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.CORE.FAST_STATE
+  volume: I
+  designation: État rapide H_i
+  notations_canoniques:
+  - H_i\in\mathbb R^d
+  statut: conservee_sans_arbitrage
+  portee: noyau (livre I, annexes A–F)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.VELOCITY
+  volume: I
+  designation: Vitesse V_i (non nécessairement physique)
+  notations_canoniques:
+  - V_i\in\mathbb R^d
+  statut: conservee_sans_arbitrage
+  portee: noyau (livre I, annexes A–F)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.TRACE
+  volume: I
+  designation: Trace τ_i
+  notations_canoniques:
+  - \tau_i\in\mathbb R^d
+  statut: conservee_arbitree
+  portee: noyau (livre I, annexes A–F)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C11
+- id: I.CORE.PRESSURE
+  volume: I
+  designation: Pression de Kairos P_i (non physique)
+  notations_canoniques:
+  - P_i\in\mathbb R_+
+  statut: conservee_sans_arbitrage
+  portee: noyau (livre I, annexes A–F)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.WRITE_RATE
+  volume: I
+  designation: Taux d'écriture interne de la trace α
+  notations_canoniques:
+  - \alpha>0
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.FORGET_RATE
+  volume: I
+  designation: Taux d'oubli de la trace β
+  notations_canoniques:
+  - \beta>0
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.COUPLING_GAIN
+  volume: I
+  designation: Gain du couplage relationnel ζ
+  notations_canoniques:
+  - \zeta
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.PRESSURE_GAIN_H
+  volume: I
+  designation: Coefficient de contribution de ‖H_i‖ à la pression κ_1
+  notations_canoniques:
+  - \kappa_1
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.PRESSURE_GAIN_V
+  volume: I
+  designation: Coefficient de contribution de ‖V_i‖ à la pression κ_2
+  notations_canoniques:
+  - \kappa_2
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.PRESSURE_RELAXATION
+  volume: I
+  designation: Taux de relaxation de la pression κ_3
+  notations_canoniques:
+  - \kappa_3
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.PRESSURE_RESET
+  volume: I
+  designation: Coefficient de relaxation de la pression au saut r_P
+  notations_canoniques:
+  - r_P\in[0,1)
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  lean:
+  - contenu: rP désigne r_P (coefficient de réinitialisation), non la norme de trace
+    decisions:
+    - D-B2
+  decisions:
+  - D-B2
+  - D-B4
+  - S7
+- id: I.CORE.VELOCITY_RESET
+  volume: I
+  designation: Coefficient de relaxation de la vitesse au saut r_V
+  notations_canoniques:
+  - r_V\in[0,1)
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.CORE.FRICTION
+  volume: I
+  designation: Friction dépendant de la trace Γ(τ)
+  notations_canoniques:
+  - \Gamma(\tau)=\gamma_0+\gamma_1\|\tau\|
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.FRICTION_COEFFS
+  volume: I
+  designation: Friction minimale γ_0 et dépendance de la friction à la trace γ_1
+  notations_canoniques:
+  - \gamma_0>0
+  - \gamma_1\ge0
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.TRACE_METRIC
+  volume: I
+  designation: Matrice Q(τ)
+  notations_canoniques:
+  - Q(\tau)=I_d+\frac{\lambda}{1+\|\tau\|^2}\tau\tau^\top
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.PRECONDITIONER
+  volume: I
+  designation: Préconditionneur M(τ)=Q(τ)^{-1}
+  notations_canoniques:
+  - M(\tau)=Q(\tau)^{-1}
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.ANISOTROPY
+  volume: I
+  designation: Anisotropie du préconditionneur historique λ
+  notations_canoniques:
+  - \lambda\ge0
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.COERCIVITY
+  volume: I
+  designation: Constante de coercivité m_0 du préconditionneur
+  notations_canoniques:
+  - m_0=\frac1{1+\lambda}
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.THRESHOLD
+  volume: I
+  designation: Seuil de déclenchement des Kairos Θ
+  notations_canoniques:
+  - \Theta>0
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.FLOW_SET
+  volume: I
+  designation: Ensemble de flot du noyau C
+  notations_canoniques:
+  - C=\{x\in\mathcal X:P_i\le\Theta\ \forall i\}
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C11
+  - D-B2
+- id: I.CORE.JUMP_SET
+  volume: I
+  designation: Ensemble de saut du noyau D
+  notations_canoniques:
+  - D=\{x\in\mathcal X:\exists i,P_i\ge\Theta\}
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: I.CORE.NODES
+  volume: I
+  designation: Ensemble des nœuds \mathcal V et nombre de nœuds N
+  notations_canoniques:
+  - \mathcal V=\{1,\ldots,N\}, N
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: I.CORE.DIMENSION
+  volume: I
+  designation: Dimension interne d d'un nœud
+  notations_canoniques:
+  - d
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.ADJACENCY
+  volume: I
+  designation: Matrice d'adjacence A
+  notations_canoniques:
+  - A\in\{0,1\}^{N\times N}
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.CORE.GRAPH_SPACE
+  volume: I
+  designation: Ensemble des graphes admissibles \mathfrak G_N
+  notations_canoniques:
+  - \mathfrak G_N
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.CORE.RELATIONAL_MATRIX
+  volume: I
+  designation: Matrice relationnelle normalisée \widetilde A
+  notations_canoniques:
+  - \widetilde A(A)=\operatorname{Deg}(A+I)^{-1}(A+I)
+  - \operatorname{Deg}(B)=\operatorname{diag}(\sum_jB_{ij})
+  statut: conservee_sans_arbitrage
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.SIMILARITY
+  volume: I
+  designation: Similarité de traces s(i,j)
+  notations_canoniques:
+  - s(i,j)=\frac{\langle\tau_i,\tau_j\rangle}{\|\tau_i\|\|\tau_j\|}
+  statut: conservee_arbitree
+  portee: noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.H.RESIDUAL_LOAD
+  volume: I
+  designation: Pression ou charge résiduelle p (résumé lent)
+  notations_canoniques:
+  - p
+  statut: conservee_sans_arbitrage
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.H.FAST_INTERFACE
+  volume: I
+  designation: Variable d'interface rapide χ (résumé lent)
+  notations_canoniques:
+  - \chi
+  statut: conservee_arbitree
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+  - S2
+- id: I.H.SLOW_CLOCK
+  volume: I
+  designation: Horloge ou phase lente intermédiaire θ (résumé lent)
+  notations_canoniques:
+  - \theta
+  statut: conservee_arbitree
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A2
+  - S2
+- id: I.H.MEMORY_CONTENT
+  volume: I
+  designation: Contenu mnésique survivant \mathbf s
+  notations_canoniques:
+  - \mathbf s
+  statut: conservee_arbitree
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+  - S2
+- id: I.G.OBS_SPACE
+  volume: I
+  designation: Espace d'observation \mathcal Y_ρ
+  notations_canoniques:
+  - \mathcal Y_{\mathfrak r}
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSObs
+  alias_historiques:
+  - historique: \mathcal Y_\rho
+    cible: \mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.TERMINAL_READING
+  volume: I
+  designation: Lecture terminale τ_ρ
+  notations_canoniques:
+  - \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \tau_\rho:\mathfrak X\to\mathcal Y_\rho
+    cible: \tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.PATH_READING
+  volume: I
+  designation: Lecture de chemin ω_ρ
+  notations_canoniques:
+  - \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \omega_\rho:\operatorname{Exec}\to\mathcal Y_\rho, \omega_\rho^{\mathrm{fin}}
+    cible: \omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.III.EPISODES
+  volume: I
+  designation: Épisodes e∈\mathcal E (livre III)
+  notations_canoniques:
+  - \mathcal E, e\in\mathcal E
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C3
+  - D-B3
+- id: I.III.TRANSITIONS
+  volume: I
+  designation: Transitions Φ_e et Φ_{\mathcal H}
+  notations_canoniques:
+  - \Phi_e:\mathfrak X\to\mathfrak X, \Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  derogations:
+  - contenu: 'Φ-1 : Φ_e, Φ_{\mathcal H} conservés malgré la réservation V5.16 de Φ (paramétrisation locale du volume
+      II, l. 875) ; objet central du cadre des histoires'
+    decisions:
+    - D-B2
+  decisions:
+  - C2
+  - D-B2
+  - S1
+- id: I.III.HISTORIES
+  volume: I
+  designation: Histoires \mathcal H=e_1\cdots e_n, histoire vide ε, concaténation
+  notations_canoniques:
+  - \mathcal H=e_1e_2\cdots e_n, \varepsilon, \mathcal H_1\cdot\mathcal H_2
+  statut: conservee_sans_arbitrage
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.COUPLING_INTENSITY
+  volume: I
+  designation: Intensité du couplage g
+  notations_canoniques:
+  - g\ge0
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.TWO_SYSTEM_STATES
+  volume: I
+  designation: Variables réduites des systèmes A et B
+  notations_canoniques:
+  - h_X, v_X, \tau_X, X\in\{A,B\}
+  - w=\tanh(x_A)
+  statut: conservee_arbitree
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+  - D-C
+- id: II.KERNEL.ADJACENCY
+  volume: II
+  designation: Matrice d'adjacence A du noyau (usage)
+  notations_canoniques:
+  - A
+  statut: conservee_arbitree
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: II.KERNEL.FAST_STATE
+  volume: II
+  designation: État rapide H du noyau (usage)
+  notations_canoniques:
+  - H
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.VELOCITY
+  volume: II
+  designation: Vitesse V du noyau (usage)
+  notations_canoniques:
+  - V
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.PRESSURE
+  volume: II
+  designation: Pression P du noyau (usage)
+  notations_canoniques:
+  - P
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.NODE_COUNT
+  volume: II
+  designation: Nombre de nœuds N (témoins N=6, N=9)
+  notations_canoniques:
+  - N
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.THRESHOLD
+  volume: II
+  designation: Seuil Θ du noyau (usage)
+  notations_canoniques:
+  - \Theta
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.COUPLING_GAIN
+  volume: II
+  designation: Gain de couplage ζ du noyau (usage)
+  notations_canoniques:
+  - \zeta
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.TRACE
+  volume: II
+  designation: Trace τ, τ_i du noyau (usage)
+  notations_canoniques:
+  - \tau, \tau_i
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.FRICTION_COEFFS
+  volume: II
+  designation: Coefficients de friction γ_0, γ_1 du noyau (usage)
+  notations_canoniques:
+  - \gamma_0, \gamma_1
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.ANISOTROPY
+  volume: II
+  designation: Anisotropie λ du noyau (usage)
+  notations_canoniques:
+  - \lambda
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau (usages l. 580–1925)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.OPAC.SECTION
+  volume: II
+  designation: Coupe Σ⊂\mathcal O_y d'une fibre d'opacité
+  notations_canoniques:
+  - \Sigma\subset\mathcal O_y
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C7
+- id: II.OPAC.PARAM_DOMAIN
+  volume: II
+  designation: Domaine paramétrique Ω
+  notations_canoniques:
+  - \Omega
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C8-C10
+- id: II.OPAC.PARAMETRIZATION
+  volume: II
+  designation: Homéomorphisme de paramétrisation Φ:Ω→Σ
+  notations_canoniques:
+  - \Phi:\Omega\to\Sigma
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: II.OPAC.HIDDEN_PARAMETER
+  volume: II
+  designation: Paramètre caché ϑ∈Ω
+  notations_canoniques:
+  - \vartheta\in\Omega
+  statut: conservee_arbitree
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C9
+  - C9-COMPL
+- id: II.OPAC.CHAMBER
+  volume: II
+  designation: 'Chambre Ξ : composante connexe d''une classe de mot'
+  notations_canoniques:
+  - \Xi
+  statut: conservee_sans_arbitrage
+  portee: section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: C.CERT.SECTION_PARAMETER
+  volume: C
+  designation: Paramètre de coupe q=(ϑ,ε) du certificat
+  notations_canoniques:
+  - q=(\vth,\varepsilon)\in\R^{12}\times\R
+  statut: conservee_arbitree
+  portee: compagnon certification
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B5
+  - C9
+- id: C.CERT.KERNEL_PARAMS
+  volume: C
+  designation: Jeu de paramètres du noyau déclaré par le certificat
+  notations_canoniques:
+  - \zeta, \alpha, \beta, \gamma_0, \kappa_{1,2,3}, \Theta, r_P, r_V, u_0
+  statut: conservee_sans_arbitrage
+  portee: compagnon certification
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.APPROPRIATION
+  volume: I
+  designation: Appropriation d'une interaction (définition par les bassins, livre II)
+  notations_canoniques:
+  - (g,T,\mathcal P)\ \text{appropriée depuis}\ z_0 ; y_T=\Phi^T_{g,\mathcal P}(z_0)
+  - \omega_0(y_T)=\mathcal A_1,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A_1\neq\mathcal A_0
+  statut: cible_arbitree
+  portee: livre II (système receveur B couplé à la source A)
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \omega_0(y_T)=\mathcal A,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A\neq\mathcal A_0
+    cible: \omega_0(y_T)=\mathcal A_1,\ \omega_0(z_0)=\mathcal A_0,\ \mathcal A_1\neq\mathcal A_0
+    decisions:
+    - D-C
+    application: G0.7
+  decisions:
+  - D-C
+  - D-C-COMPL
+- id: I.II.INTERFACE_PRIMING
+  volume: I
+  designation: Amorçage d'interface
+  notations_canoniques:
+  - amorçage d'interface
+  statut: conservee_sans_arbitrage
+  portee: livre II ; annexe F (amorçage scalaire)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.AUTONOMOUS_ATTRACTORS
+  volume: I
+  designation: Attracteurs autonomes du système receveur
+  notations_canoniques:
+  - \mathcal A, \mathcal A_0, \mathcal A_1
+  statut: conservee_arbitree
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+  - D-C
+- id: I.D.CONTACT_PROTOCOL
+  volume: I
+  designation: Protocole de mise sous contact \mathcal P
+  notations_canoniques:
+  - \mathcal P
+  statut: conservee_arbitree
+  portee: livre II, annexes D–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: I.D.INTERACTION_MAP
+  volume: I
+  designation: Application d'interaction Φ^T_{g,\mathcal P}
+  notations_canoniques:
+  - \Phi^T_{g,\mathcal P}
+  statut: conservee_arbitree
+  portee: livre II, annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.D.LIMIT_SET
+  volume: I
+  designation: Ensemble limite sous la dynamique autonome ω_0(z)
+  notations_canoniques:
+  - \omega_0(z)
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.A.CONTINUOUS_STATE
+  volume: I
+  designation: État continu à graphe fixé z=(H,V,τ,P)
+  notations_canoniques:
+  - z=(H,V,\tau,P)
+  statut: conservee_arbitree
+  portee: annexe A
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.A.NORM_INF2
+  volume: I
+  designation: Norme ‖·‖_{∞,2}
+  notations_canoniques:
+  - \|Y\|_{\infty,2}=\max_i\|Y_i\|_2
+  statut: conservee_sans_arbitrage
+  portee: annexes A–B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.A.FIXED_GRAPH_FIELD
+  volume: I
+  designation: Champ de vecteurs à graphe fixé F_A(t,z)
+  notations_canoniques:
+  - \dot z=F_A(t,z)
+  statut: conservee_sans_arbitrage
+  portee: annexe A
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.A.PRECOND_SPECTRUM
+  volume: I
+  designation: Valeurs propres parallèles q_∥(τ), m_∥(τ) et constante de Lipschitz L_M(λ)
+  notations_canoniques:
+  - q_\parallel(\tau), m_\parallel(\tau)
+  - L_M(\lambda)=\frac{\lambda}{\sqrt{1+\lambda}}(1+\frac{3\sqrt3}{8})
+  statut: conservee_sans_arbitrage
+  portee: annexes A–B, livre I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.TRACE_BOUND
+  volume: I
+  designation: Borne uniforme de trace \bar τ
+  notations_canoniques:
+  - \bar\tau_i:=\max(\|\tau_i(0)\|,\alpha\sqrt d/\beta)
+  - \bar\tau (annexes A–B)
+  statut: conservee_sans_arbitrage
+  portee: livre I, annexes A–B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.A.FORCING_BOUND
+  volume: I
+  designation: Borne du forçage B=ζ√d+u_max
+  notations_canoniques:
+  - B=\zeta\sqrt d+u_{\max}
+  statut: conservee_sans_arbitrage
+  portee: livre I, annexes A–B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.A.FINITE_HORIZON_BOUNDS
+  volume: I
+  designation: Bornes sur horizon fini R_T, K_T, δ_T
+  notations_canoniques:
+  - R_T
+  - K_T
+  - \delta_T
+  statut: conservee_arbitree
+  portee: livre I, annexe A
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.B.CROSS_TERM_PARAMETER
+  volume: I
+  designation: Paramètre du terme croisé ε de la fonctionnelle \mathcal L
+  notations_canoniques:
+  - \varepsilon>0
+  statut: conservee_arbitree
+  portee: livre I, annexe B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.B.UNIFORM_BOUNDS
+  volume: I
+  designation: Bornes uniformes \bar Γ, μ et forçage f_i
+  notations_canoniques:
+  - \bar\Gamma=\gamma_0+\gamma_1\bar\tau
+  - \mu=L_M(\lambda)(\alpha\sqrt d+\beta\bar\tau)
+  - f_i(t)
+  statut: conservee_sans_arbitrage
+  portee: livre I, annexes A–B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.B.LYAPUNOV_CONSTANTS
+  volume: I
+  designation: Constantes d'équivalence et de décroissance c^±, A_V, A_H, a, b, d_0
+  notations_canoniques:
+  - c^{-}, c^{+}
+  - A_V, A_H
+  - a, b, d_0
+  statut: conservee_arbitree
+  portee: livre I, annexe B
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.B.JUMP_ENVELOPE
+  volume: I
+  designation: Facteur de saut q, facteur de fenêtre r_J, bornes R et \widehat R, constante C=b/(2a)
+  notations_canoniques:
+  - q=\frac{\varepsilon^2}{c^-m_0}
+  - r_J=(1+q)^N
+  - R, \widehat R=r_J(R+R_\infty)
+  - R_\infty=b/(2a)
+  - \widehat R=r_J(R+R_\infty)
+  statut: cible_arbitree
+  portee: livre I, annexe B
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: R, \widehat R=r_J(R+C)
+    cible: R, \widehat R=r_J(R+R_\infty)
+    decisions:
+    - D-B2
+    - D-C
+    application: G0.7
+  - historique: C=b/(2a)
+    cible: R_\infty=b/(2a)
+    decisions:
+    - D-B2
+    - D-C
+    application: G0.7
+  - historique: R_b=r_J(R+C)
+    cible: \widehat R=r_J(R+R_\infty)
+    decisions:
+    - D-B2
+    - D-C
+    application: G0.7
+  decisions:
+  - D-B2
+  - D-B4
+  - D-C
+- id: I.B.CONDITION_S
+  volume: I
+  designation: Condition suffisante (S) de contrôle pendant le flot
+  notations_canoniques:
+  - (S)\ \mu<\frac{3m_0\gamma_0}{4(1+\bar\Gamma^2/m_0)}
+  statut: conservee_arbitree
+  portee: livre I, annexe B, table des énoncés
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.B.CONDITION_ZR
+  volume: I
+  designation: Condition (Z_R^♯) sur les fenêtres de saut
+  notations_canoniques:
+  - (Z_R^\sharp)\ R\ge2r_JC
+  statut: conservee_sans_arbitrage
+  portee: livre I, annexe B, table des énoncés
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.C.HOMOGENEOUS_MANIFOLD
+  volume: I
+  designation: Variété homogène Δ du réseau
+  notations_canoniques:
+  - \Delta=\{H_i=h,V_i=v,\tau_i=\theta,P_i=p\ \forall i\}
+  statut: conservee_arbitree
+  portee: annexe C
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: I.C.REDUCED_VARIABLES
+  volume: I
+  designation: Variables réduites (h,v,θ,p) sur Δ
+  notations_canoniques:
+  - h,v,\theta\in\mathbb R^d, p\in\mathbb R_+
+  statut: conservee_arbitree
+  portee: annexe C
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.C.INTERNAL_DIAGONAL
+  volume: I
+  designation: Diagonale des composantes internes \mathcal D (d=2)
+  notations_canoniques:
+  - \mathcal D=\{h=(x,x),v=(y,y),\theta=(\theta_D,\theta_D)\}
+  statut: cible_arbitree
+  portee: annexes C–F, livre II
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSDiag
+  alias_historiques:
+  - historique: \mathcal D=\{h=(x,x),v=(y,y),\theta=(\vartheta,\vartheta)\}
+    cible: \mathcal D=\{h=(x,x),v=(y,y),\theta=(\theta_D,\theta_D)\}
+    decisions:
+    - C9
+    - C9-COMPL
+    application: G0.7
+  lean:
+  - contenu: θ_D (manuscrit) ↔ ϑ (Reduction.lean, ιD) ; identifiants Lean conservés ; correspondance fichier par
+      fichier, pas de correspondance globale θ_D ↔ ϑ
+    decisions:
+    - C9
+    - C9-COMPL
+  decisions:
+  - C9
+  - C9-COMPL
+  - D-B1
+- id: I.C.STRUCTURAL_EQUILIBRIUM
+  volume: I
+  designation: Équilibre structurel (h*,v*,θ*) et amplitude commune x_q
+  notations_canoniques:
+  - v^\ast=0, \theta^\ast=k\tanh(h^\ast)
+  - x=\zeta\Lambda_q(x)\tanh x, x_q
+  statut: conservee_arbitree
+  portee: annexes C–D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.C.AMPLITUDE_FACTOR
+  volume: I
+  designation: Facteurs Λ(h), Λ_q(x), Λ_q(x;k) et rapport k=α/β
+  notations_canoniques:
+  - k=\alpha/\beta
+  - \Lambda_q(x)=1+\frac{\lambda qk^2\tanh^2x}{1+qk^2\tanh^2x}
+  - \Lambda_q(x;k)
+  statut: conservee_arbitree
+  portee: annexes C–D
+  categorie:
+  - notation_locale
+  macros: []
+  derogations:
+  - contenu: k = α/β conservé malgré la réservation de k (profondeur) ; portée locale des annexes C–D
+    decisions:
+    - D-B2
+  lean:
+  - contenu: LambdaQ lam k (AnnexC/FrozenTrace.lean), appelé avec α/β
+    decisions:
+    - D-B2
+  decisions:
+  - D-B2
+  - D-B4
+- id: I.C.IGNITION_TRACE_THRESHOLD
+  volume: I
+  designation: Seuil de trace τ_ign qui déstabilise le repos
+  notations_canoniques:
+  - \tau_{\mathrm{ign}}=\sqrt{\frac{1-\zeta}{\zeta(1+\lambda)-1}}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes C–E
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.C.PARALLEL_STIFFNESS
+  volume: I
+  designation: Rappel effectif dans la direction de la trace m(r)
+  notations_canoniques:
+  - m(r)=\frac{1+r^2}{1+(1+\lambda)r^2}
+  - m'(r), m''(r)
+  statut: conservee_arbitree
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  derogations:
+  - contenu: r = ‖τ‖ dans m(r) conservé malgré la réservation de r (rang local) ; central aux annexes C–D
+    decisions:
+    - D-B2
+  lean:
+  - contenu: 'r = ‖τ‖ : paramètre de AnnexC/ScalarSystem.lean'
+    decisions:
+    - D-B2
+  decisions:
+  - D-B2
+- id: I.C.REFERENCE_PARAMETERS
+  volume: I
+  designation: Jeu de paramètres de référence
+  notations_canoniques:
+  - ζ=0,8 ; λ=2 ; α=0,45 ; β=0,12 ; γ_0=0,25 ; γ_1=1,25 ; κ_1=0,6 ; κ_2=0,4 ; κ_3=0,5 ; Θ=1,25 ; r_P=0,35 ; r_V=0,5
+    ; d=2
+  statut: conservee_sans_arbitrage
+  portee: volume I (simulations et valeurs numériques)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.C.EQUILIBRIUM_JACOBIAN
+  volume: I
+  designation: Jacobien J_* et coefficients de Routh–Hurwitz (a_2,a_1,a_0)
+  notations_canoniques:
+  - J_\ast
+  - p(s)=s^3+a_2s^2+a_1s+a_0
+  statut: conservee_arbitree
+  portee: livre II, annexes C–D
+  categorie:
+  - notation_locale
+  macros: []
+  lean:
+  - contenu: 'jeu de Routh–Hurwitz de l''annexe D : AnnexD/ForcedBranch.lean (a₂, a₁, a₀), charCoeffs, routhHurwitz_gap_eq'
+    decisions:
+    - D-B4
+  decisions:
+  - D-B4
+- id: I.C.DIAGONAL_STABILITY_BLOCKS
+  volume: I
+  designation: Blocs transverses J_⊥, J_± et coefficients κ_±, b_±, b_⊥
+  notations_canoniques:
+  - J_\perp^{\mathrm{axe}}, J_\pm
+  - \kappa_\pm, b_\pm, b_\perp
+  statut: conservee_sans_arbitrage
+  portee: annexe C
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.C.ACTIVE_WELL_CYCLE
+  volume: I
+  designation: Pression asymptotique p_∞ du puits actif et période Δ_p des cascades
+  notations_canoniques:
+  - p_\infty=\frac{\kappa_1}{\kappa_3}\|h^\ast\|
+  - \Delta_p
+  statut: conservee_arbitree
+  portee: annexe C
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: I.C.LYAPUNOV_LAMBDA0
+  volume: I
+  designation: Fonction de Lyapunov \mathcal V(h,v) du cas λ=0
+  notations_canoniques:
+  - \mathcal V(h,v)=\frac12\|v\|^2+\frac12\|h\|^2-\zeta\sum_k\log\cosh h_k
+  statut: conservee_arbitree
+  portee: annexe C
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: I.D.SOURCE_PROJECTION
+  volume: I
+  designation: Projection du système source w=tanh(x_A)
+  notations_canoniques:
+  - w=\tanh(x_A)=0{,}98006
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes C–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.REST_LOAD
+  volume: I
+  designation: Charge de trace au repos forcé θ_0(g), r_0(g)
+  notations_canoniques:
+  - \theta_0(g)=gw/\beta
+  - r_0(g)=\sqrt2\,gw/\beta
+  - \theta_\infty=gw/\beta
+  statut: conservee_arbitree
+  portee: livre II, annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A2
+  - D-B2
+- id: I.D.EQUILIBRIUM_RESIDUAL
+  volume: I
+  designation: Résidu de la branche F(x,g), F_g(x) et quotient G(x,g)
+  notations_canoniques:
+  - F(x,g)=m(r(x,g))x-\zeta\tanh x
+  - G(x,g)
+  - F_g(x)
+  statut: conservee_arbitree
+  portee: livre II, annexes D, F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.RESISTANT_BRANCH
+  volume: I
+  designation: Branche résistante x_res(g)
+  notations_canoniques:
+  - x_{\mathrm{res}}(g)=-\frac{w}{\alpha}(g-g_c)+0{,}3220(g-g_c)^2+O(\cdot)
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes D, F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.BRANCH_EXPANSION_COEFFS
+  volume: I
+  designation: Coefficients du développement de la branche (r_c, m_1, m_2, A, B, δ, a_1, a_2, a_xx, a_xg, a_gg,
+    c_1, c_2)
+  notations_canoniques:
+  - r_c=\tau_{\mathrm{ign}}, m_1, m_2
+  - A=\sqrt2\alpha/\beta, B=\sqrt2 w/\beta, \delta=g-g_c
+  - a_g, a_x, a_{xx}, a_{xg}, a_{gg}, c_1, c_2
+  - F_g(x)=x[a_{g}(g-g_c)+a_{x}x+a_3x^2+\cdots], a_{g}<0, a_{x}<0
+  statut: cible_arbitree
+  portee: annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: a_1, a_2, a_{xx}, a_{xg}, a_{gg}, c_1, c_2
+    cible: a_g, a_x, a_{xx}, a_{xg}, a_{gg}, c_1, c_2
+    decisions:
+    - D-B4
+    - D-B4-COMPL
+    application: G0.7
+  - historique: F_g(x)=x[a_1(g-g_c)+a_2x+a_3x^2+\cdots], a_1<0, a_2<0
+    cible: F_g(x)=x[a_{g}(g-g_c)+a_{x}x+a_3x^2+\cdots], a_{g}<0, a_{x}<0
+    decisions:
+    - D-B4
+    - D-B4-COMPL
+    application: G0.7
+  decisions:
+  - D-B2
+  - D-B4
+  - D-B4-COMPL
+- id: I.D.HOPF_THRESHOLD
+  volume: I
+  designation: Seuil de Hopf g_H et pulsation ω_H de la branche résistante (R0)
+  notations_canoniques:
+  - g_H=0{,}1285
+  - \omega_H=\sqrt{a_1}\simeq0{,}334
+  - g_H^0 (notation R0, annexe E)
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes D–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.CAPTURE_THRESHOLD
+  volume: I
+  designation: Seuil de capture g_ign(x_0,v_0,θ_0;\mathcal P)
+  notations_canoniques:
+  - g_{\mathrm{ign}}(x_0,v_0,\theta_0;\mathcal P)\simeq0{,}0556
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes D, F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.MIN_EXPOSURE_TIME
+  volume: I
+  designation: Durée minimale d'exposition T^*(g;z_0,\mathcal P)
+  notations_canoniques:
+  - T^\ast(g;z_0,\mathcal P)=\inf\{T>0:(g,T,\mathcal P)\text{ appropriée}\}
+  - T^\ast(g)
+  statut: conservee_arbitree
+  portee: livre II, annexes D–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.D.LINEAR_PREDICTOR
+  volume: I
+  designation: 'Prédicteur linéaire de T^* : charge θ^{(0)}_{g,T}, matrice A_{g,T}(t), selle x_u, T^*_lin'
+  notations_canoniques:
+  - \theta^{(0)}_{g,T}, r^{(0)}_{g,T}
+  - A_{g,T}(t)
+  - x_u=0{,}0717
+  - T^\ast_{\mathrm{lin}}(g)
+  statut: conservee_arbitree
+  portee: livre II, annexes D, F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.D.EFFECTIVE_WRITE_RATE
+  volume: I
+  designation: Taux d'écriture effectif α_eff=α±g et seuil de compétition g_comp
+  notations_canoniques:
+  - \alpha_{\mathrm{eff}}=\alpha\pm g
+  - k_{\mathrm{eff}}
+  - \zeta_{\min}(k)
+  - g_{\mathrm{comp}}=0{,}3757
+  statut: conservee_arbitree
+  portee: livre II, annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.R1.CLOSURE_RATE
+  volume: I
+  designation: Coefficient de fermeture de la perméabilité η (R1)
+  notations_canoniques:
+  - \eta>0
+  statut: conservee_arbitree
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R1.EFFECTIVE_COUPLING
+  volume: I
+  designation: Couplage effectif g_eff(t;g)=gq(t), plafond g_eff^∞
+  notations_canoniques:
+  - g_{\mathrm{eff}}(t;g)=gq(t)
+  - g_{\mathrm{eff}}^\infty(g)=\frac{\rho g}{\rho+\eta gw}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R1.TRANSPORTED_THRESHOLD
+  volume: I
+  designation: 'Seuil d''un modèle R0 transporté par R1 : g_⋆^0, g_⋆^{R1}, g_c^{R1}'
+  notations_canoniques:
+  - g_\star^0
+  - g_\star^{R1}=\frac{\rho g_\star^0}{\rho-\eta wg_\star^0}
+  - g_c^{R1}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexe E
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.INTERFACE_VARIABLE
+  volume: I
+  designation: Variable d'interface χ de R2 (et vecteur \boldsymbol χ)
+  notations_canoniques:
+  - \dot\chi=gw-\lambda_\chi\chi
+  - \boldsymbol\chi=(\chi,\chi)
+  statut: conservee_arbitree
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+  - S2
+- id: I.R2.RELAXATION_RATE
+  volume: I
+  designation: Taux de relaxation λ_χ de l'interface
+  notations_canoniques:
+  - \lambda_\chi
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.QUANTUM_GAIN
+  volume: I
+  designation: Gain des quanta κ_Q
+  notations_canoniques:
+  - \kappa_Q
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.RESET_FRACTION
+  volume: I
+  designation: Fraction de décharge r_χ de l'interface
+  notations_canoniques:
+  - r_\chi
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.PRESSURE_GAIN
+  volume: I
+  designation: Gain de pression κ_χ de l'interface
+  notations_canoniques:
+  - \kappa_\chi
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.PARAMETERS
+  volume: I
+  designation: Paramètres de l'interface R2
+  notations_canoniques:
+  - \lambda_\chi, \kappa_Q, r_\chi, \kappa_\chi
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.EVENT_CYCLE
+  volume: I
+  designation: 'Cycle événementiel de R2 : charge χ_∞, période Δ, charges χ_*^±, trace θ_∞^±, moyenne \bar θ'
+  notations_canoniques:
+  - \chi_\infty(g)=gw/\lambda_\chi
+  - \Delta, \Delta_n
+  - \chi_\ast^\pm(\Delta), \chi_n^\pm
+  - \theta_\infty^\pm, \theta_n^\pm
+  - \bar\theta=\frac{\kappa_Q\chi_\ast^-}{\beta\Delta}
+  statut: conservee_arbitree
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+  - D-C
+  - S7
+- id: I.R2.RETURN_MAP
+  volume: I
+  designation: Application de retour \mathcal R_g de la charge d'interface
+  notations_canoniques:
+  - \chi_{n+1}^+=\mathcal R_g(\chi_n^+)
+  statut: conservee_arbitree
+  portee: annexe E
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A1
+  - D-A1-COMPL
+- id: I.R2.EVENT_THRESHOLD
+  volume: I
+  designation: Seuil d'activité événementielle soutenue g_K
+  notations_canoniques:
+  - g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}=0{,}03608
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.FLOQUET_THRESHOLD
+  volume: I
+  designation: Seuil de Floquet g_F, approximation g_F^{qs}, multiplicateur μ_max, seuil par composante θ_ign
+  notations_canoniques:
+  - g_F=0{,}0763
+  - g_F^{qs}=0{,}0760
+  - \mu_{\max}(g)=\rho_{\mathrm{sp}}(\mathcal M_g)
+  - \theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.R2.APPROPRIATION_THRESHOLD
+  volume: I
+  designation: Seuil d'appropriation sous R2 g_app^{R2}(x_0;\mathcal P) et borne g_H^{R2}
+  notations_canoniques:
+  - g_{\mathrm{app}}^{R2}(x_0;\mathcal P)=0{,}1632
+  - g_H^{R2}>0{,}30
+  - \Delta g_{\mathrm{app}}
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes E–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.F.STATUS_LABELS
+  volume: I
+  designation: Étiquettes de statut [PROP-NUM], [NUM], [CTRL]
+  notations_canoniques:
+  - '[PROP-NUM], [NUM], [CTRL]'
+  statut: conservee_sans_arbitrage
+  portee: volume I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.F.TWO_EXPOSURE_PROTOCOL
+  volume: I
+  designation: 'Protocole des deux expositions : délai D, durée sous-critique T_sub, durée T_2'
+  notations_canoniques:
+  - g=0{,}18, T_{\mathrm{sub}}=41{,}9, D\in\{2,\ldots,60\}
+  - T_2, T_1^\ast, T_2^\ast
+  statut: conservee_arbitree
+  portee: annexe F, livre II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: I.F.PHASE_PREDICTOR
+  volume: I
+  designation: 'Prédicteur de phase : pulsation ω de la spirale libre, extrapolation x_lib, temps de recharge t_c,
+    charge livrée Q_net'
+  notations_canoniques:
+  - \omega=\sqrt{(1-\zeta)-\gamma_0^2/4}
+  - x_{\mathrm{lib}}(t), (x_d,v_d,\theta_d)
+  - t_c=4{,}74
+  - Q_{\mathrm{net}}=\sum_n\kappa_Q\chi_n^-
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexe F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.F.INTERFACE_MEMORY
+  volume: I
+  designation: 'Mémoire lente d''interface : scalaire s (ε_s, c_s) et vectorielle \boldsymbol s'
+  notations_canoniques:
+  - \dot s=\varepsilon_s(\chi-s)
+  - \kappa_Q(s)=\kappa_Q(1+c_ss)
+  - \mathbf s\in\mathbb R^2, \langle\mathbf s,\widehat{\boldsymbol\chi}\rangle
+  - \dot{\mathbf s}=\varepsilon_s(\boldsymbol\chi-\mathbf s)
+  statut: cible_arbitree
+  portee: livre II, livre III, annexe F
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSMem
+  alias_historiques:
+  - historique: \boldsymbol s\in\mathbb R^2, \langle\boldsymbol s,\widehat{\boldsymbol\chi}\rangle
+    cible: \mathbf s\in\mathbb R^2, \langle\mathbf s,\widehat{\boldsymbol\chi}\rangle
+    decisions:
+    - D-A3
+    application: G0.7
+  decisions:
+  - D-A3
+  - S2
+- id: I.III.RESPONSE_EQUIVALENCE
+  volume: I
+  designation: Équivalence en réponse X∼_{𝔅,ρ}Y (livre III)
+  notations_canoniques:
+  - X\sim_{\mathfrak B,\mathfrak r}Y\iff\forall\mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal H)=\mathcal
+    R_Y^{\mathfrak r}(\mathcal H)
+  statut: cible_arbitree
+  portee: livre III
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSEquiv
+  alias_historiques:
+  - historique: X\sim_{\mathfrak B,\rho}Y\iff\forall\mathcal H\in\mathfrak B,\ \mathcal R_X^\rho(\mathcal H)=\mathcal
+      R_Y^\rho(\mathcal H)
+    cible: X\sim_{\mathfrak B,\mathfrak r}Y\iff\forall\mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal
+      H)=\mathcal R_Y^{\mathfrak r}(\mathcal H)
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - D-A4
+- id: I.III.SEPARATING_HISTORY
+  volume: I
+  designation: Histoire séparatrice
+  notations_canoniques:
+  - \mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal H)\neq\mathcal R_Y^{\mathfrak r}(\mathcal H)
+  statut: cible_arbitree
+  portee: livre III ; annexe L (Sep)
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal H\in\mathfrak B,\ \mathcal R_X^\rho(\mathcal H)\neq\mathcal R_Y^\rho(\mathcal H)
+    cible: \mathcal H\in\mathfrak B,\ \mathcal R_X^{\mathfrak r}(\mathcal H)\neq\mathcal R_Y^{\mathfrak r}(\mathcal
+      H)
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.III.FUNCTIONAL_HISTORY_EQUIVALENCE
+  volume: I
+  designation: Équivalence fonctionnelle entre histoires \mathcal H_1≡\mathcal H_2
+  notations_canoniques:
+  - \mathcal H_1\equiv\mathcal H_2
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B4
+- id: I.III.SURVIVING_CONTENT
+  volume: I
+  designation: Contenu survivant d'une histoire
+  notations_canoniques:
+  - contenu survivant
+  statut: conservee_sans_arbitrage
+  portee: livre III ; annexes H–I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.III.SUBCRITICAL_EPISODE
+  volume: I
+  designation: Épisode sous-critique ; histoire compressible
+  notations_canoniques:
+  - e_k sous-critique
+  statut: conservee_sans_arbitrage
+  portee: livre III ; annexe H
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.III.REST_REALIZATION
+  volume: I
+  designation: Réalisation au repos à mémoire lente donnée X_repos[\vec s]
+  notations_canoniques:
+  - X_{\mathrm{repos}}[\vec s]
+  - X^{\mathrm{repos}}_{P,\Delta}
+  statut: conservee_sans_arbitrage
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.III.SLOW_MEMORY
+  volume: I
+  designation: Mémoire lente \vec s, \vec s_{\mathcal H} (livre III)
+  notations_canoniques:
+  - \vec s, \vec s_{\mathcal H}
+  - \dot{\vec s}=\varepsilon_s(\vec\chi-\vec s)
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A3
+  - S2
+- id: I.III.RESIDUAL_CONTRIBUTION
+  volume: I
+  designation: Contribution résiduelle \vec r(e), \vec r(e;\vec s) et poids de récence w_k
+  notations_canoniques:
+  - \vec s_{\mathcal H}=\sum_k w_k\vec r(e_k)
+  - \vec r(e;\vec s)
+  statut: conservee_arbitree
+  portee: livre III ; annexe H (\mathbf r_i, w_i)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.III.COMPOSITION_EFFECT
+  volume: I
+  designation: Effet de composition ; épisode conditionnel
+  notations_canoniques:
+  - effet de composition
+  - épisode conditionnel (relatif à X_1, X_2 et au protocole)
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B2
+- id: I.III.RELAXATION_PROTOCOL
+  volume: I
+  designation: Protocole de relaxation \mathcal L, \mathcal L_Δ
+  notations_canoniques:
+  - \mathcal L
+  - \mathcal L_\Delta
+  statut: conservee_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+  - D-B3
+- id: I.III.ACCESSIBILITY
+  volume: I
+  designation: Ensemble des réponses accessibles Acc_{𝔅,ρ}(X)
+  notations_canoniques:
+  - \operatorname{Acc}_{\mathfrak B,\mathfrak r}(X)=\{\mathcal R_X^{\mathfrak r}(\mathcal H);\mathcal H\in\mathfrak
+    B\}
+  statut: cible_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \operatorname{Acc}_{\mathfrak B,\rho}(X)=\{\mathcal R_X^\rho(\mathcal H);\mathcal H\in\mathfrak
+      B\}
+    cible: \operatorname{Acc}_{\mathfrak B,\mathfrak r}(X)=\{\mathcal R_X^{\mathfrak r}(\mathcal H);\mathcal H\in\mathfrak
+      B\}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.III.PROBE_FAMILY
+  volume: I
+  designation: Famille paramétrée de sondes u∈Ω⊂R^m, \mathcal H_u, \mathfrak B_Ω
+  notations_canoniques:
+  - \mathfrak u\in\mathfrak U\subset\mathbb R^m
+  - \mathcal H_{\mathfrak u}
+  - \mathfrak B_{\mathfrak U}
+  statut: cible_arbitree
+  portee: livre III
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSProbe
+  - \IWSProbeDom
+  alias_historiques:
+  - historique: u\in\Omega\subset\mathbb R^m
+    cible: \mathfrak u\in\mathfrak U\subset\mathbb R^m
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  - historique: \mathcal H_u
+    cible: \mathcal H_{\mathfrak u}
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  - historique: \mathfrak B_\Omega
+    cible: \mathfrak B_{\mathfrak U}
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  decisions:
+  - C8-C10
+  - C8-C10-COMPL
+- id: I.III.RESPONSE_REGION
+  volume: I
+  designation: Région de réponse S_A(X) et frontière de réponse ∂_Ω S_A(X)
+  notations_canoniques:
+  - S_A(X)=\{\mathfrak u\in\mathfrak U;\mathcal R_X^{\mathfrak r}(\mathcal H_{\mathfrak u})=A\}
+  - \partial_{\mathfrak U} S_A(X)
+  statut: cible_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: S_A(X)=\{u\in\Omega;\mathcal R_X^\rho(\mathcal H_u)=A\}
+    cible: S_A(X)=\{\mathfrak u\in\mathfrak U;\mathcal R_X^{\mathfrak r}(\mathcal H_{\mathfrak u})=A\}
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  - historique: \partial_\Omega S_A(X)
+    cible: \partial_{\mathfrak U} S_A(X)
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  decisions:
+  - C1
+  - C8-C10
+  - C8-C10-COMPL
+  - D-B2
+- id: I.III.NEIGHBOURHOOD_GRAPH
+  volume: I
+  designation: Graphe des voisinages \mathcal G_{Ω,ρ}(X)
+  notations_canoniques:
+  - \mathcal G_{\mathfrak U,\mathfrak r}(X)
+  statut: cible_arbitree
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal G_{\Omega,\rho}(X)
+    cible: \mathcal G_{\mathfrak U,\mathfrak r}(X)
+    decisions:
+    - C1
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  decisions:
+  - C1
+  - C8-C10
+  - C8-C10-COMPL
+  - D-B3
+- id: I.III.FOLD_SEAM
+  volume: I
+  designation: Pli et couture d'une frontière de réponse
+  notations_canoniques:
+  - A|B|A (indice de pli)
+  - couture
+  statut: conservee_sans_arbitrage
+  portee: livre III ; annexe J
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.III.RESPONSE_GEOMETRY
+  volume: I
+  designation: Géométrie de réponse
+  notations_canoniques:
+  - géométrie de réponse de X relative à (𝔅,ρ)
+  statut: conservee_sans_arbitrage
+  portee: livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.H.REGRAINING
+  volume: I
+  designation: Regraine canonique \mathcal G et configuration mécanique y_0
+  notations_canoniques:
+  - \Phi_{\mathcal G}(y,p,\chi,\theta,\mathbf s)=(y_0,p,\chi,\theta,\mathbf s)
+  statut: conservee_arbitree
+  portee: annexes H–I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: I.H.EXTINCTION_REGIME
+  volume: I
+  designation: Régime d'extinction exacte Σ_ext et état réduit X_r(\mathbf s)
+  notations_canoniques:
+  - (aucun symbole) régime d'extinction exacte ; p = χ = θ = 0
+  - X_{\mathrm r}(\mathbf s)=(y_0,0,0,0,\mathbf s)
+  statut: cible_arbitree
+  portee: annexes H–I
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \Sigma_{\mathrm{ext}}=\{p=\chi=\theta=0\}
+    cible: (aucun symbole) régime d'extinction exacte ; p = χ = θ = 0
+    decisions:
+    - C7
+    - C7-COMPL
+    application: G0.7
+  decisions:
+  - C7
+  - C7-COMPL
+- id: I.H.REDUCTION_HYPOTHESES
+  volume: I
+  designation: Hypothèses de réduction O1, (E1)–(E3), A-H1
+  notations_canoniques:
+  - O1
+  - (E1), (E2), (E3)
+  - A-H1
+  statut: conservee_arbitree
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.H.CONTENT_SPACE
+  volume: I
+  designation: Espace des contenus \mathcal S
+  designation_reference:
+    valeur: espace des contenus survivants
+    decisions:
+    - D-A3
+  notations_canoniques:
+  - \mathcal C
+  statut: cible_arbitree
+  portee: annexe H
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSContents
+  alias_historiques:
+  - historique: \mathcal S
+    cible: \mathcal C
+    decisions:
+    - D-A3
+    application: G0.7
+  decisions:
+  - D-A3
+- id: I.H.PROBE
+  volume: I
+  designation: Sonde \mathcal P (annexes H–K)
+  notations_canoniques:
+  - \mathcal P
+  statut: conservee_arbitree
+  portee: annexes H–K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+- id: I.H.APPROPRIATION_SET
+  volume: I
+  designation: Ensemble d'appropriation A_{\mathcal P,ρ}⊆\mathcal S et frontière ∂A_{\mathcal P,ρ}
+  notations_canoniques:
+  - A_{\mathcal P,\mathfrak r}
+  - \partial A_{\mathcal P,\mathfrak r}
+  statut: cible_arbitree
+  portee: annexe H
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: A_{\mathcal P,\rho}
+    cible: A_{\mathcal P,\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  - historique: \partial A_{\mathcal P,\rho}
+    cible: \partial A_{\mathcal P,\mathfrak r}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - D-B2
+- id: I.H.PREFIX
+  volume: I
+  designation: Préfixe complet \mathcal A=\mathcal A_act·\mathcal D·\mathcal G
+  notations_canoniques:
+  - \mathcal A
+  - \mathcal A_{\mathrm{act}}\cdot\mathcal D\cdot\mathcal G
+  statut: conservee_arbitree
+  portee: annexe H
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+  - D-B3
+- id: I.H.WRITING_MAP
+  volume: I
+  designation: Carte totale d'écriture S_{\mathcal A} et écriture nette δ_{\mathcal A}
+  notations_canoniques:
+  - S_{\mathcal A}:I\to\mathbb R
+  - S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)
+  statut: conservee_sans_arbitrage
+  portee: annexe H
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.H.SWITCH_POINT
+  volume: I
+  designation: Commutation de la sonde nue s^⋆ et points de bascule b
+  notations_canoniques:
+  - s^\star
+  - S_{\mathcal A}(b)=s^\star
+  statut: conservee_arbitree
+  portee: annexe H
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.I.ALIGNED_SLOW_STATE
+  volume: I
+  designation: État lent aligné z=(p,χ,θ,s)∈Z
+  notations_canoniques:
+  - z=(p,\chi,\theta,s)\in Z\subseteq\mathbb R^4
+  - Z_{\mathrm{ext}}=\{(0,0,0,s)\}
+  - z_4
+  statut: conservee_arbitree
+  portee: livre III, annexes I–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+  - S2
+- id: I.I.ALIGNED_SUBSPACE
+  volume: I
+  designation: Sous-espace aligné \mathcal M_al et direction \mathbf u_1
+  notations_canoniques:
+  - \mathcal M_{\mathrm{al}}
+  - \mathbf u_1=(1,1)/\sqrt2
+  statut: conservee_arbitree
+  portee: annexes H–I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B3
+  - D-B4
+- id: I.I.INJECTION
+  volume: I
+  designation: Injection canonique ι(z;ssc) et variable additionnelle ssc
+  notations_canoniques:
+  - \iota(z;ssc)=(y_0,p,\chi\mathbf u_1,\theta\mathbf u_1,s\mathbf u_1,ssc)
+  statut: conservee_sans_arbitrage
+  portee: annexe I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.I.CLOSURE_HYPOTHESES
+  volume: I
+  designation: Hypothèses de fermeture (A1)–(A4)
+  notations_canoniques:
+  - (A1), (A2), (A3), (A4)
+  statut: conservee_arbitree
+  portee: annexe I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.I.SLOW_RESPONSE_MAP
+  volume: I
+  designation: Carte de réponse sur l'état lent aligné \widehat Ω_{\mathcal P,ρ}
+  notations_canoniques:
+  - \widehat{\mathcal Q}_{\mathcal P,\mathfrak r}:Z\to\mathcal Y_{\mathfrak r}
+  statut: cible_arbitree
+  portee: annexes I–K
+  categorie:
+  - symbole_de_famille
+  macros:
+  - \IWSRespMap
+  alias_historiques:
+  - historique: \widehat\Omega_{\mathcal P,\rho}:Z\to\mathcal Y_\rho
+    cible: \widehat{\mathcal Q}_{\mathcal P,\mathfrak r}:Z\to\mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    - C8-C10
+    application: G0.7
+  decisions:
+  - C1
+  - C8-C10
+- id: I.I.SLOW_APPROPRIATION_SET
+  volume: I
+  designation: Ensemble d'appropriation A_{\mathcal P,ρ}⊆Z et frontière Σ_{\mathcal P,ρ}=∂_Z A
+  notations_canoniques:
+  - A_{\mathcal P,\mathfrak r}\subseteq Z
+  - \mathcal F_{\mathcal P,\mathfrak r}=\partial_Z A_{\mathcal P,\mathfrak r}
+  statut: cible_arbitree
+  portee: annexes I–K
+  categorie:
+  - symbole_de_famille
+  macros:
+  - \IWSFront
+  alias_historiques:
+  - historique: A_{\mathcal P,\rho}\subseteq Z
+    cible: A_{\mathcal P,\mathfrak r}\subseteq Z
+    decisions:
+    - C1
+    - C7
+    application: G0.7
+  - historique: \Sigma_{\mathcal P,\rho}=\partial_Z A_{\mathcal P,\rho}
+    cible: \mathcal F_{\mathcal P,\mathfrak r}=\partial_Z A_{\mathcal P,\mathfrak r}
+    decisions:
+    - C1
+    - C7
+    application: G0.7
+  decisions:
+  - C1
+  - C7
+  - D-B2
+- id: I.I.DEPOSIT_MAP
+  volume: I
+  designation: Carte de dépôt H:I→Z d'une famille historique
+  notations_canoniques:
+  - H:I\to Z
+  statut: conservee_sans_arbitrage
+  portee: annexe I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.I.COORDINATE_ACTIVITY
+  volume: I
+  designation: Activité ponctuelle, locale, globale d'une coordonnée ; ablation abl_i
+  notations_canoniques:
+  - \operatorname{abl}_i(z)
+  - codage 0 / L / P+L
+  statut: conservee_sans_arbitrage
+  portee: annexes I–K, livre III (tableaux)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.J.DOMAINS
+  volume: I
+  designation: Domaines causal D_c, markovien D_m, réalisable D_r (D:=D_r)
+  notations_canoniques:
+  - D_{\mathrm r}\subseteq D_{\mathrm m}\subseteq D_{\mathrm c}\subseteq Q
+  - D_{\mathrm r}\subseteq D_{\mathrm m}\subseteq D_{\mathrm c}\subseteq Q
+  statut: cible_arbitree
+  portee: annexes J–K
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: D:=D_{\mathrm r}
+    cible: D_{\mathrm r}\subseteq D_{\mathrm m}\subseteq D_{\mathrm c}\subseteq Q
+    decisions:
+    - D-B1
+    application: G0.7
+  decisions:
+  - D-B1
+  - D-B4
+- id: I.J.SIGNATURE
+  volume: I
+  designation: Signature combinatoire d'exécution κ(q)∈\mathcal K
+  notations_canoniques:
+  - \kappa(q)\in\mathcal K
+  statut: conservee_arbitree
+  portee: annexe J
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A5
+- id: I.J.HYBRID_CELLS
+  volume: I
+  designation: Cellules hybrides C_k et lieu de recomposition K_κ
+  notations_canoniques:
+  - C_k=\operatorname{int}_{D_{\mathrm r}}\{\kappa=k\}
+  - K_\kappa=D_{\mathrm r}\setminus\bigcup_kC_k
+  statut: cible_arbitree
+  portee: annexe J
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: C_k=\operatorname{int}_D\{\kappa=k\}
+    cible: C_k=\operatorname{int}_{D_{\mathrm r}}\{\kappa=k\}
+    decisions:
+    - D-B1
+    application: G0.7
+  - historique: K_\kappa=D\setminus\bigcup_kC_k
+    cible: K_\kappa=D_{\mathrm r}\setminus\bigcup_kC_k
+    decisions:
+    - D-B1
+    application: G0.7
+  decisions:
+  - D-B1
+  - D-B2
+- id: I.J.CELL_RESPONSE
+  volume: I
+  designation: Carte de réponse \widehat Ω_ρ sur D, frontière Σ=Σ_K⊔⨆Σ_C, factorisation L_C∘E_C, observable g_C
+  notations_canoniques:
+  - \widehat{\mathcal Q}_{\mathfrak r}:D_{\mathrm r}\to\mathcal Y_{\mathfrak r}
+  - A, \mathcal F=\partial_{D_{\mathrm r}}A
+  - \mathcal F_C, \mathcal F_K
+  - E_C, L_C, g_C
+  statut: cible_arbitree
+  portee: annexe J
+  categorie:
+  - symbole_de_famille
+  macros:
+  - \IWSRespMap
+  - \IWSFront
+  alias_historiques:
+  - historique: \widehat\Omega_\rho:D\to\mathcal Y_\rho
+    cible: \widehat{\mathcal Q}_{\mathfrak r}:D_{\mathrm r}\to\mathcal Y_{\mathfrak r}
+    decisions:
+    - C1
+    - C8-C10
+    - C7
+    - D-B1
+    application: G0.7
+  - historique: A, \Sigma=\partial_DA
+    cible: A, \mathcal F=\partial_{D_{\mathrm r}}A
+    decisions:
+    - C1
+    - C8-C10
+    - C7
+    - D-B1
+    application: G0.7
+  - historique: \Sigma_C, \Sigma_K
+    cible: \mathcal F_C, \mathcal F_K
+    decisions:
+    - C1
+    - C8-C10
+    - C7
+    - D-B1
+    application: G0.7
+  decisions:
+  - C1
+  - C7
+  - C8-C10
+  - D-B1
+  - D-B2
+  - D-C
+- id: I.J.TRANSITION_TYPES
+  volume: I
+  designation: Types de transition C, K, mixte le long d'un chemin γ
+  notations_canoniques:
+  - type C, type K, type mixte
+  - \gamma:I\to D, t_\ast
+  statut: conservee_sans_arbitrage
+  portee: annexe J, livre III
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.K.PLASTIC_VARIABLE
+  volume: I
+  designation: Variable plastique γ∈Γ et sa dynamique (G, K_e ; r_γ, ε_γ)
+  notations_canoniques:
+  - \gamma\in\Gamma
+  - \dot\gamma=G(\gamma,x,u), \gamma^+=K_e(\gamma,x)
+  - \gamma^+=\gamma(1-r_\gamma), \dot\gamma=\varepsilon_\gamma(1-\gamma)
+  statut: conservee_arbitree
+  portee: annexes I–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A5
+  - D-B1
+- id: I.K.PRESENTATIONS
+  volume: I
+  designation: Présentations plastique (Ψ,\mathcal G_pl) et à loi figée (Ψ⊕γ,\mathcal G_fig) ; lois F_γ, J_{γ,e}
+  designation_reference:
+    valeur: présentation état–loi (sens général de « présentation » conservé)
+    decisions:
+    - C4
+    - C4-COMPL
+  notations_canoniques:
+  - \dot x=F_\gamma(x,u), x^+=J_{\gamma,e}(x)
+  - (\Psi,\mathcal G_{\mathrm{pl}}), (\Psi\oplus\gamma,\mathcal G_{\mathrm{fig}})
+  - \mathcal R^{\mathfrak r}_{\mathrm{pl}}, \mathcal R^{\mathfrak r}_{\mathrm{fig}}
+  statut: cible_arbitree
+  portee: annexe K, livre III
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal R^\rho_{\mathrm{pl}}, \mathcal R^\rho_{\mathrm{fig}}
+    cible: \mathcal R^{\mathfrak r}_{\mathrm{pl}}, \mathcal R^{\mathfrak r}_{\mathrm{fig}}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - C4
+  - C4-COMPL
+  - D-B3
+  - S4
+- id: I.K.EQUIVALENCE_HYPOTHESES
+  volume: I
+  designation: Hypothèses (P1)–(P6) de l'équivalence de présentation
+  notations_canoniques:
+  - (P1)–(P6)
+  statut: conservee_arbitree
+  portee: annexe K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.K.FIVE_CLOCK_STATE
+  volume: I
+  designation: Extension plastique z_5=(p,χ,θ,s,γ), Z_5, projection π_4
+  notations_canoniques:
+  - z_5=(p,\chi,\theta,s,\gamma)\in Z_5
+  - \pi_4:Z_5\to Z_4
+  statut: conservee_sans_arbitrage
+  portee: annexes I–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.K.EXTENDED_RESPONSE
+  volume: I
+  designation: Carte \widehat Ω^{(5)}, ensemble A^{(5)}, frontière Σ^{(5)} et section Σ^γ
+  notations_canoniques:
+  - \widehat{\mathcal Q}^{(5)}_{\mathcal P,\mathfrak r}, \widehat{\mathcal Q}^{(4)}_{\mathcal P,\mathfrak r}
+  - A^{(5)}, \mathcal F^{(5)}, \mathcal F^{\gamma}
+  statut: cible_arbitree
+  portee: annexe K
+  categorie:
+  - symbole_de_famille
+  macros:
+  - \IWSRespMap
+  - \IWSFront
+  alias_historiques:
+  - historique: \widehat\Omega^{(5)}_{\mathcal P,\rho}, \widehat\Omega^{(4)}_{\mathcal P,\rho}
+    cible: \widehat{\mathcal Q}^{(5)}_{\mathcal P,\mathfrak r}, \widehat{\mathcal Q}^{(4)}_{\mathcal P,\mathfrak
+      r}
+    decisions:
+    - C1
+    - C8-C10
+    - C7
+    application: G0.7
+  - historique: A^{(5)}, \Sigma^{(5)}, \Sigma^{\gamma}
+    cible: A^{(5)}, \mathcal F^{(5)}, \mathcal F^{\gamma}
+    decisions:
+    - C1
+    - C8-C10
+    - C7
+    application: G0.7
+  decisions:
+  - C1
+  - C7
+  - C8-C10
+- id: I.K.SPECIES_INDIVIDUAL_DECISION
+  volume: I
+  designation: 'Décision D-08 : frontière espèce/individu déclarative'
+  notations_canoniques:
+  - D-08
+  statut: conservee_sans_arbitrage
+  portee: annexe K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.K.ACTIVE_CLOCK_SPECTRUM
+  volume: I
+  designation: Spectre des horloges actives
+  notations_canoniques:
+  - spectre des horloges actives ; hiérarchie p<χ<θ<s<γ
+  statut: conservee_sans_arbitrage
+  portee: annexe K
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.L.SEPARATORS
+  volume: I
+  designation: Ensemble des histoires séparatrices Sep_{𝔅,ρ}(X,Y)
+  notations_canoniques:
+  - \operatorname{Sep}_{\mathfrak B,\mathfrak r}(X,Y)
+  statut: cible_arbitree
+  portee: annexe L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)
+    cible: \operatorname{Sep}_{\mathfrak B,\mathfrak r}(X,Y)
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.L.COMPLEXITY
+  volume: I
+  designation: Complexité des histoires c:𝔅→R_+
+  notations_canoniques:
+  - c:\mathfrak B\to\mathbb R_+
+  statut: conservee_arbitree
+  portee: livre III, annexes G, L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - S6
+- id: I.L.BUDGET_FILTRATION
+  volume: I
+  designation: Budgets stricts \mathfrak B^c_{<b} et indiscernabilité ≡_b
+  notations_canoniques:
+  - \mathfrak B_{<b}^{c}
+  - X\equiv_bY
+  statut: conservee_arbitree
+  portee: annexe L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C6
+  - D-B4
+  - S6
+- id: I.L.SEPARABILITY_TREE
+  volume: I
+  designation: Arbre (dendrogramme) de séparabilité
+  notations_canoniques:
+  - dendrogramme
+  statut: conservee_sans_arbitrage
+  portee: annexe L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: C.TRANS.HYPOTHESES
+  volume: C
+  designation: Hypothèses (H1)–(H5) au point de base q_0 de la transmission C²
+  notations_canoniques:
+  - (H1)–(H5)
+  statut: conservee_arbitree
+  portee: compagnons ; volume II l. 1792
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B7
+  - CLOTURE-G05b
+- id: C.TRANS.EPISODE_DYNAMICS
+  volume: C
+  designation: Dynamique d'épisode (1)–(2), préconditionneur M_λ et normalisation \tilde A_r=D_r^{-1}(A_r+I)
+  notations_canoniques:
+  - (1), (2)
+  - M_\lambda(\tau)H=H-c(\tau\cdot H)\tau, c=\lambda/(1+(1+\lambda)\|\tau\|^2)
+  - \tilde A_r=D_r^{-1}(A_r+I)
+  statut: conservee_arbitree
+  portee: compagnons
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1
+- id: C.TRANS.REGULARITY_NEIGHBOURHOOD
+  volume: C
+  designation: Voisinage de régularité \mathcal N de q_0
+  notations_canoniques:
+  - \mathcal N\ni q_0
+  statut: conservee_sans_arbitrage
+  portee: compagnons ; volume II cor:transmission-huit-kairos
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.ANTISYMMETRIC_TRACE_INCREMENT
+  volume: II
+  designation: Incrément antisymétrique de trace Δτ_h écrit par une boucle h
+  notations_canoniques:
+  - \Delta\tau_h:=\alpha\int_0^Te^{-\beta(T-s)}\tanh(\widetilde Ah(s))ds
+  statut: conservee_arbitree
+  portee: volume II, noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B8
+  - D-B1
+- id: II.KERNEL.HIDDEN_TRACE_DIFFERENCE
+  volume: II
+  designation: Écart de trace Δτ_j(t) entre deux exécutions de même chemin structurel
+  notations_canoniques:
+  - \Delta\tau_j(t)=e^{-\beta(t-t_0)}\Delta\tau_j(t_0)
+  statut: conservee_arbitree
+  portee: volume II, section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B8
+  - D-B1
+- id: II.SYM.GRAPH_AUTOMORPHISMS
+  volume: II
+  designation: Groupe d'automorphismes du graphe Aut(A), Aut_k, permutation σ et action Π_σ
+  notations_canoniques:
+  - \operatorname{Aut}(A), \operatorname{Aut}_k:=\operatorname{Aut}(A_k)
+  - \sigma\in\operatorname{Aut}(A)
+  - \Pi_\sigma
+  statut: conservee_sans_arbitrage
+  portee: volume II, noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.SYM.TRACE_STABILISER
+  volume: II
+  designation: Stabilisateur de la trace Aut_k^τ
+  notations_canoniques:
+  - \operatorname{Aut}_k^\tau:=\operatorname{Stab}_{\operatorname{Aut}(A_k)}(\tau_k)
+  statut: conservee_sans_arbitrage
+  portee: volume II, noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.OPAC.SELECTION_MARGIN
+  volume: II
+  designation: Marge signée de sélection mar_q^{(r)}, déclencheur i_r^*, nombre d'arêtes échangées m_r, rang k_min
+  notations_canoniques:
+  - \operatorname{mar}_q^{(r)}
+  - i_r^\ast (noté i_r dans la certification)
+  - m_r=\min(2,d_r,N-1-d_r)
+  - k_{\min}
+  - j_0
+  statut: cible_arbitree
+  portee: volume II, section 13
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: q (nœud du bloc du premier franchissement, l. 1262–1286)
+    cible: j_0
+    decisions:
+    - B5
+    - B5-NOT
+    application: G0.7
+  decisions:
+  - B5
+  - B5-NOT
+  - B9
+  - CLOTURE-G05b
+  - D-C
+- id: II.OPAC.JOINT_REACHABLE_SET
+  volume: II
+  designation: Angles θ_r(u) de τ_0 et ensemble conjoint atteignable \mathcal R_0^{(1,2)}(\mathcal U_4)
+  notations_canoniques:
+  - \theta_r(u)
+  - \mathcal R_0^{(1,2)}(\mathcal U_4):=\{(\theta_1(u),\theta_2(u)):u\in\mathcal U_4\}\subset S^1\times S^1
+  statut: conservee_arbitree
+  portee: volume II, témoin N=9
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A1
+  - D-A1-COMPL
+- id: II.TRANS.PROTOCOL_PARAMETER
+  volume: II
+  designation: Paramètre de protocole q, point de base q_0=(ϑ,ε)=(0,0), déformation γ_1=εγ̄, λ=ελ̄
+  notations_canoniques:
+  - q_0=(\vartheta,\varepsilon)=(0,0)
+  - \gamma_1=\varepsilon\bar\gamma, \lambda=\varepsilon\bar\lambda
+  statut: conservee_arbitree
+  portee: volume II, sous-section certification (V5.17)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B5
+  - B5-NOT
+  - B8
+  - D-B2
+- id: II.TRANS.EIGHT_KAIROS_NEIGHBOURHOOD
+  volume: II
+  designation: Voisinage de transmission à huit impacts (énoncé conditionnel)
+  notations_canoniques:
+  - voisinage ouvert de q_0
+  statut: conservee_sans_arbitrage
+  portee: volume II, V5.17
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.QUEST.C5
+  volume: II
+  designation: Condition C5 — fermeture de la boucle historique (question ouverte)
+  notations_canoniques:
+  - C5
+  statut: conservee_sans_arbitrage
+  portee: volume II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.GRAN.G2
+  volume: II
+  designation: Granularité G_2 — temps intrinsèque (question ouverte)
+  notations_canoniques:
+  - G_2
+  statut: conservee_arbitree
+  portee: volume II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.EFF.SUPPORT
+  volume: II
+  designation: Support d'un régime \Supp, \Supp^{G_1}_{\mathcal B}(I)
+  notations_canoniques:
+  - \Supp, \Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I)
+  statut: conservee_arbitree
+  portee: sections efficacité et granularités
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B2
+  - S5
+- id: II.EFF.REACH
+  volume: II
+  designation: Ensembles atteints \Reach^{G_1}_{\mathcal B}(I) et \Reach^{\mathrm{flow}}_{\mathcal B}(I)
+  notations_canoniques:
+  - \Reach^{G_1}_{\mathcal B}(I)=\Reach^{\mathrm{flow}}_{\mathcal B}(I)\cup\{\gamma^\pm(t)\}
+  statut: conservee_arbitree
+  portee: sections efficacité et granularités
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B2
+  - S5
+- id: I.L.SEPARABILITY_DEPTH
+  volume: I
+  designation: Profondeur de séparabilité ℓ_{c,𝔅,ρ}(X,Y)
+  designation_reference:
+    valeur: profondeur de séparabilité
+    decisions:
+    - S6
+    - C6
+  notations_canoniques:
+  - \ell_{c,\mathfrak B,\mathfrak r}(X,Y)=\inf\{c(\mathcal H):\mathcal H\in\operatorname{Sep}_{\mathfrak B,\mathfrak
+    r}(X,Y)\}
+  statut: cible_arbitree
+  portee: livre III, annexes G, L
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSSepDepth
+  alias_historiques:
+  - historique: \ell_{c,\mathfrak B,\rho}(X,Y)=\inf\{c(\mathcal H):\mathcal H\in\operatorname{Sep}_{\mathfrak B,\rho}(X,Y)\}
+    cible: \ell_{c,\mathfrak B,\mathfrak r}(X,Y)=\inf\{c(\mathcal H):\mathcal H\in\operatorname{Sep}_{\mathfrak
+      B,\mathfrak r}(X,Y)\}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - C6
+  - C8-C10-COMPL
+  - S6
+- id: I.L.SEPARABILITY_PSEUDOMETRIC
+  volume: I
+  designation: Pseudo-ultramétrique de séparabilité d_{c,𝔅,ρ}
+  notations_canoniques:
+  - d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+  statut: cible_arbitree
+  portee: annexe L
+  categorie:
+  - famille_parametree
+  macros:
+  - \IWSSepDist
+  alias_historiques:
+  - historique: d_{c,\mathfrak B,\rho}(X,Y)=\exp[-\ell_{c,\mathfrak B,\rho}(X,Y)]
+    cible: d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+  - S3
+- id: I.C.SCALAR_DIAGONAL_REDUCTION
+  volume: I
+  designation: Réduction scalaire sur la diagonale interne (x, vitesse, composante de trace)
+  notations_canoniques:
+  - h=(x,x), v=(y,y), \theta=(\theta_D,\theta_D) ; \dot{\theta_D}=\alpha\tanh x+gw-\beta\theta_D
+  - h_B=(x,x), v_B=(v,v), \tau_B=(\theta,\theta), r=\sqrt2|\theta|
+  - h=(x,x), v=(\dot x,\dot x), \tau=(\theta,\theta)
+  statut: cible_arbitree
+  portee: livre II, annexes C–F
+  categorie:
+  - objet_structurant
+  macros:
+  - \IWSDiag
+  alias_historiques:
+  - historique: h=(x,x), v=(y,y), \theta=(\vartheta,\vartheta) ; \dot\vartheta=\alpha\tanh x+gw-\beta\vartheta
+    cible: h=(x,x), v=(y,y), \theta=(\theta_D,\theta_D) ; \dot{\theta_D}=\alpha\tanh x+gw-\beta\theta_D
+    decisions:
+    - C9
+    - C9-COMPL
+    application: G0.7
+  lean:
+  - contenu: ϑ en Lean pour la réduction diagonale (Reduction.lean), le système scalaire (ScalarSystem.lean), les
+      points d'axe (PlanarSystem.lean) et le système forcé de l'annexe D (écrit θ au manuscrit)
+    decisions:
+    - C9-COMPL
+    - D-A2
+  decisions:
+  - C9
+  - C9-COMPL
+  - D-A2
+  - D-C
+  - S2
+- id: I.D.FORCED_EQUILIBRIUM
+  volume: I
+  designation: Équilibre forcé (x*,0,θ*) et quantités locales r*, Γ_*, s_*, c_*, κ_*, b_*
+  notations_canoniques:
+  - (x^\ast,0,\theta^\ast), r^\ast=\sqrt2\theta^\ast
+  - \Gamma_\ast, s_\ast, c_\ast, \kappa_\ast, b_\ast
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexe D
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: C.TRANS.STATE
+  volume: C
+  designation: État x'=(H,V,τ)∈R^36 et pression P∈R^6 (note de transmission)
+  notations_canoniques:
+  - x'=(H,V,\tau)\in\R^{36}, P\in\R^6
+  statut: conservee_sans_arbitrage
+  portee: compagnons
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.G.COMPOSITION_CONVENTION
+  volume: I
+  designation: Convention de composition chronologique Φ_{H_1·H_2}=Φ_{H_2}∘Φ_{H_1}
+  notations_canoniques:
+  - \Phi_{\mathcal H_1\cdot\mathcal H_2}=\Phi_{\mathcal H_2}\circ\Phi_{\mathcal H_1}
+  - \Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}
+  statut: conservee_sans_arbitrage
+  portee: livre III, annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.G.EXECUTION_CONCATENATION
+  volume: I
+  designation: Axiome de concaténation des exécutions (⌢)
+  notations_canoniques:
+  - \operatorname{Exec}_{\mathcal H_1\cdot\mathcal H_2}(X)=\operatorname{Exec}_{\mathcal H_1}(X)\frown\operatorname{Exec}_{\mathcal
+    H_2}(\Phi_{\mathcal H_1}(X))
+  statut: conservee_sans_arbitrage
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.G.SUFFIX_TRANSPORT
+  volume: I
+  designation: Lecture ancrée sur le suffixe \mathcal R_X^{ρ,fin} et transport par préfixe
+  notations_canoniques:
+  - \mathcal R^{\mathfrak r}_{\Phi_{\mathcal H_0}(X)}(\mathcal H)=\mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal
+    H_0\cdot\mathcal H;\cdot)
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal R^\rho_{\Phi_{\mathcal H_0}(X)}(\mathcal H)=\mathcal R_X^{\rho,\mathrm{fin}}(\mathcal H_0\cdot\mathcal
+      H;\cdot)
+    cible: \mathcal R^{\mathfrak r}_{\Phi_{\mathcal H_0}(X)}(\mathcal H)=\mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal
+      H_0\cdot\mathcal H;\cdot)
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.RESOLUTION_REFINEMENT
+  volume: I
+  designation: Raffinement des résolutions ρ_1⪯ρ_2 (condition (O3))
+  notations_canoniques:
+  - \mathfrak r_1\preceq\mathfrak r_2
+  - (\mathfrak B_1,\mathfrak r_1)\preceq(\mathfrak B_2,\mathfrak r_2) ; \pi_{21}
+  statut: cible_arbitree
+  portee: annexes G, L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \rho_1\preceq\rho_2
+    cible: \mathfrak r_1\preceq\mathfrak r_2
+    decisions:
+    - C1
+    application: G0.7
+  - historique: (\mathfrak B_1,\rho_1)\preceq(\mathfrak B_2,\rho_2) ; \pi_{21}
+    cible: (\mathfrak B_1,\mathfrak r_1)\preceq(\mathfrak B_2,\mathfrak r_2) ; \pi_{21}
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.QUOTIENT_SYSTEM
+  volume: I
+  designation: Quotient d'observation, quotient de Nerode et système inverse des quotients
+  notations_canoniques:
+  - quotient d'observation (budget fini)
+  - quotient de Nerode (classe complète)
+  - système inverse des quotients
+  statut: conservee_arbitree
+  portee: livre III, annexes G, L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-A4
+- id: I.G.SUFFICIENT_SUMMARY
+  volume: I
+  designation: Résumé suffisant Z_{𝔅,ρ} à un niveau d'observation
+  notations_canoniques:
+  - Z_{\mathfrak B,\mathfrak r}:\mathfrak X\to\mathcal Z
+  - Z(X)=Z(Y)\Rightarrow X\sim_{\mathfrak B,\mathfrak r}Y
+  statut: cible_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: Z_{\mathfrak B,\rho}:\mathfrak X\to\mathcal Z
+    cible: Z_{\mathfrak B,\mathfrak r}:\mathfrak X\to\mathcal Z
+    decisions:
+    - C1
+    application: G0.7
+  - historique: Z(X)=Z(Y)\Rightarrow X\sim_{\mathfrak B,\rho}Y
+    cible: Z(X)=Z(Y)\Rightarrow X\sim_{\mathfrak B,\mathfrak r}Y
+    decisions:
+    - C1
+    application: G0.7
+  decisions:
+  - C1
+- id: I.G.OBSERVATIONAL_RELATIVITY
+  volume: I
+  designation: Principe de relativité observationnelle
+  notations_canoniques:
+  - relativité au couple (𝔅,ρ)
+  statut: conservee_sans_arbitrage
+  portee: livre III, annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.HISTORY_RESPONSE_FUNCTION
+  volume: I
+  designation: Fonction de réponse d'une histoire \mathcal R_{\mathcal H}(u) (passage vers le tome III)
+  notations_canoniques:
+  - \mathcal R_{\mathcal H}(\mathfrak u)=(T^\ast_{\mathcal H}(\mathfrak u),g_{\mathrm{app},\mathcal H}(\mathfrak
+    u),\mathcal A_{\infty,\mathcal H}(\mathfrak u))
+  statut: cible_arbitree
+  portee: livre II (ch. Passage vers le tome III)
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: \mathcal R_{\mathcal H}(u)=(T^\ast_{\mathcal H}(u),g_{\mathrm{app},\mathcal H}(u),\mathcal A_{\infty,\mathcal
+      H}(u))
+    cible: \mathcal R_{\mathcal H}(\mathfrak u)=(T^\ast_{\mathcal H}(\mathfrak u),g_{\mathrm{app},\mathcal H}(\mathfrak
+      u),\mathcal A_{\infty,\mathcal H}(\mathfrak u))
+    decisions:
+    - C8-C10
+    - C8-C10-COMPL
+    application: G0.7
+  decisions:
+  - C8-C10
+  - C8-C10-COMPL
+  - D-A1
+  - D-A1-COMPL
+- id: I.CORE.STATEMENT_TAXONOMY
+  volume: I
+  designation: Taxonomie des statuts d'énoncé
+  notations_canoniques:
+  - '[DEF], [CHOIX], [PROP], [PROP-COND], [PROP-NUM], [NUM], …'
+  statut: conservee_sans_arbitrage
+  portee: volume I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.CORE.ADMISSIBLE_INITIAL_CONDITION
+  volume: I
+  designation: Condition initiale admissible
+  notations_canoniques:
+  - P_i(0)\in[0,\Theta]\ \forall i, A(0)\in\mathfrak G_N
+  statut: cible_arbitree
+  portee: livre I, annexe A
+  categorie:
+  - notation_locale
+  macros: []
+  alias_historiques:
+  - historique: P_i(0)\in[0,\Theta]\ \forall i, A(0)\in\mathcal G_N
+    cible: P_i(0)\in[0,\Theta]\ \forall i, A(0)\in\mathfrak G_N
+    decisions:
+    - D-C
+    application: G0.7
+  decisions:
+  - D-C
+- id: I.CORE.STRUCTURAL_HISTORICITY
+  volume: I
+  designation: Historicité structurelle (non-commutativité des opérateurs de Kairos)
+  designation_reference:
+    valeur: non-commutativité des Kairos
+    decisions:
+    - C5
+  notations_canoniques:
+  - \mathcal K_i(\mathcal K_j(x))\neq\mathcal K_j(\mathcal K_i(x))
+  statut: conservee_arbitree
+  portee: livre I
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C5
+- id: I.II.INTERACTION_OUTCOMES
+  volume: I
+  designation: Inertie, résistance et appropriation (trois réponses à une influence)
+  notations_canoniques:
+  - inertie, résistance, appropriation
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexes D–F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.INTERFACE_AXIOMS
+  volume: I
+  designation: Axiomes minimaux de l'interface [CHOIX]
+  notations_canoniques:
+  - projection de l'état
+  - co-modification de l'interface
+  - intégration conditionnelle
+  - l'influence agit par la trace
+  statut: conservee_sans_arbitrage
+  portee: livre II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.STATE_PROJECTION
+  volume: I
+  designation: Projection de l'état de la source π(h_A)=σ(h_A), σ=tanh
+  notations_canoniques:
+  - \pi(h_A)=\sigma(h_A), \sigma=\tanh
+  statut: conservee_sans_arbitrage
+  portee: livre II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.II.INTERACTION_TRANSFORMATIONS
+  volume: I
+  designation: Appropriation, amorçage, mémoire spécifique ; écriture événementielle ; inhibition directionnelle
+  notations_canoniques:
+  - \mathcal A_0\to\mathcal A_1
+  - T_2^\ast\neq T_1^\ast
+  - T^\ast(\varphi)
+  - écriture événementielle
+  - inhibition directionnelle
+  statut: conservee_sans_arbitrage
+  portee: livre II, annexe F
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.G.CLOSURE_LEVELS
+  volume: I
+  designation: 'Niveaux de fermeture des classes : minimale, préfixe-fermée, stable par continuation'
+  notations_canoniques:
+  - classe minimale
+  - classe préfixe-fermée
+  - classe stable par continuation
+  statut: conservee_sans_arbitrage
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: I.G.OBSERVATION_CONDITIONS
+  volume: I
+  designation: Conditions de cohérence (O1), (O2), (O2′), (O3) des lectures
+  notations_canoniques:
+  - (O1), (O2), (O2'), (O3)
+  statut: conservee_arbitree
+  portee: annexes G–L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-C
+- id: I.G.COMPLEXITY_BUDGETS
+  volume: I
+  designation: 'Graduations et budgets d''histoires : |\mathcal H|_ep, durées, dose, complexité vectorielle \mathbf
+    c, budgets \mathfrak B_{\mathbf b}, \mathfrak B_b^c'
+  notations_canoniques:
+  - '|\mathcal H|_{\mathrm{ep}}, |\mathcal H|_{\mathrm{dur}}, |\mathcal H|_{\mathrm{tot}}'
+  - \mathbf c(\mathcal H)=(n_{\mathrm{ep}},T_{\mathrm{actif}},T_{\mathrm{total}},Q)
+  - \mathfrak B_{\mathbf b}
+  - \mathfrak B_b^c=\{c(\mathcal H)\le b\}
+  statut: conservee_sans_arbitrage
+  portee: annexes G, L
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.PRES.FIBRE_CONVENTION
+  volume: II
+  designation: 'Convention : fibre = préimage d''un point, sans structure de fibré'
+  notations_canoniques:
+  - f^{-1}(b), f:E\to B
+  statut: conservee_sans_arbitrage
+  portee: volume II
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.INPUT_BOUND
+  volume: II
+  designation: Borne essentielle d'une entrée u_max
+  notations_canoniques:
+  - u_{\max}:=\operatorname*{ess\,sup}_t\max_i\|u_i(t)\|
+  statut: conservee_arbitree
+  portee: volume II, noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - C8-C10
+- id: II.OPAC.REALIZABLE_WORDS
+  volume: II
+  designation: Mots réalisables de profondeur k \mathcal W_k
+  notations_canoniques:
+  - \mathcal W_k
+  - \Omega=\bigsqcup_{w\in\mathcal W_k}\Omega_w
+  statut: conservee_sans_arbitrage
+  portee: volume II, section 13
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.ADMISSIBLE_READINGS
+  volume: II
+  designation: Lectures admissibles du noyau Y_adm:=ρ_X(C), espace des traces T et famille y↦\mathcal P_k(T;y)
+  notations_canoniques:
+  - Y_{\mathrm{adm}}:=\rho_X(C)
+  - C\simeq Y_{\mathrm{adm}}\times T, T=(\mathbb R^d)^N
+  - y\mapsto\mathcal P_k(T;y)
+  statut: conservee_arbitree
+  portee: volume II, noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - B6
+  - C11
+- id: II.KERNEL.TRACE_METRIC
+  volume: II
+  designation: Matrice Q(τ) du noyau (reprise par renvoi)
+  notations_canoniques:
+  - Q(\tau)=I_d+\frac{\lambda}{1+\|\tau\|^2}\tau\tau^\top
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.PRECONDITIONER
+  volume: II
+  designation: Préconditionneur M(τ)=Q(τ)^{-1} du noyau (reprise par renvoi)
+  notations_canoniques:
+  - M(\tau)=Q(\tau)^{-1}
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.FRICTION
+  volume: II
+  designation: Friction Γ(τ) du noyau (reprise par renvoi)
+  notations_canoniques:
+  - \Gamma(\tau)=\gamma_0+\gamma_1\|\tau\|
+  statut: conservee_sans_arbitrage
+  portee: volume II, sections sur le noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
+- id: II.KERNEL.JUMP_SET
+  volume: II
+  designation: Ensemble de saut du noyau D={x:∃i,P_i≥Θ} (reprise par renvoi)
+  notations_canoniques:
+  - D=\{x:\exists i,\ P_i\geq\Theta\}
+  statut: conservee_arbitree
+  portee: volume II, sections sur le noyau
+  categorie:
+  - notation_locale
+  macros: []
+  decisions:
+  - D-B1

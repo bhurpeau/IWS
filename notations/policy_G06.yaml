@@ -1,0 +1,367 @@
+# G0.6 — Politique du référentiel canonique (source rédigée ; tout le reste est généré par
+# notations/scripts/render_registry.py à partir de cette politique, du registre consolidé et de la table).
+# Chaque macro, convention et motif cite au moins une décision du journal notations/decisions_G05.yaml.
+meta:
+  phase: G0.6
+  date: '2026-11-30'
+  registre: notations/registry.yaml (consolidé en G0.5e, bloc consolidation_G05)
+  regles:
+    - "Une macro n'est créée que pour un objet structurant, récurrent et porteur d'une notation arbitrée ; les notations locales n'en reçoivent pas."
+    - "Préfixe \\IWS suivi d'un nom en casse mixte ; aucune redéfinition des macros existantes des volumes (\\IWS, \\Hyb, \\X, \\Sstruct, \\M, \\Madm, \\Supp, \\Reach, \\End, \\Word, \\Rep, \\Exec, \\Id) ni des compagnons (\\vth, \\eps, \\D, \\R, \\Pt, \\norm…)."
+    - "Toute macro se développe en un groupe entre accolades. Sans argument, elle s'emploie telle quelle en indice, en exposant et sous un accent (x_\\IWSRes). Avec arguments, elle s'emploie entre accolades en indice et en exposant (x_{\\IWSObs}), comme toute commande à arguments."
+    - "Une famille paramétrée prend ses paramètres en arguments optionnels, avec pour défaut la notation arbitrée (résolution \\IWSRes, classe \\IWSClass)."
+    - "Une macro de relation est définie par \\mathrel{…} (et non par un groupe), afin de conserver l'espacement de relation."
+    - "Les macros sont définies pour le mode mathématique ; le rendu de chaque macro est contrôlé contre sa notation cible."
+    - "Aucune macro n'est appliquée aux manuscrits avant G0.7."
+    - "Rôle strictement notationnel : une macro abrège une notation arbitrée et n'introduit aucune hypothèse, identification ni relation scientifique nouvelle. Deux objets rendus par la même macro ou par des macros voisines ne sont pas identifiés pour autant ; les relations entre objets sont celles de la table (crosswalk_relations.yaml) et du journal."
+  notation_canonique_registre: "Le champ notation_canonique du registre reste vide par décision de validation de G0.6 (30/11/2026), afin de ne pas dédoubler l'information. Ce champ vide ne signifie pas l'absence de notation canonique : le référentiel canonique est notations/canonical.yaml, généré à partir du registre consolidé et de la présente politique."
+  validation: "G0.6 validée le 30/11/2026 : architecture de génération, canonical.yaml comme référentiel canonique, champ notation_canonique du registre laissé vide, cinq macros supplémentaires (IWSClass, IWSObs, IWSEquiv, IWSSepDepth, IWSSepDist) à rôle strictement notationnel, conventions de nommage, de groupement et de classe des relations, statut conservee_sans_arbitrage des objets non touchés par une décision."
+
+macros:
+  - nom: IWSRes
+    objets: [I.III.READING]
+    definition: '{\mathfrak r}'
+    cible: '\mathfrak r'
+    categorie: objet_structurant
+    decisions: [C1, C2]
+    usage: "résolution d'observation du volume I ; distincte de \\rho_X et \\rho_{\\mathrm{int}} (volume II)"
+  - nom: IWSReal
+    objets: [I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE]
+    definition: '{\mathfrak X}'
+    cible: '\mathfrak X'
+    categorie: objet_structurant
+    decisions: [S1, C2]
+    usage: "domaine déclaré de réalisations soumises à comparaison observationnelle ; distinct de \\X (volume II)"
+  - nom: IWSClass
+    objets: [I.G.ADMISSIBLE_CLASS]
+    definition: '{\mathfrak B}'
+    cible: '\mathfrak B'
+    categorie: objet_structurant
+    decisions: [C3]
+    usage: "classe admissible d'histoires du volume I ; correspondance candidate avec \\mathcal B (X016), sans harmonisation"
+  - nom: IWSObs
+    objets: [I.G.OBS_SPACE]
+    arguments: 1
+    defaut: '\IWSRes'
+    definition: '{\mathcal Y_{#1}}'
+    cible: '\mathcal Y_{\mathfrak r}'
+    categorie: famille_parametree
+    decisions: [C1]
+    usage: "espace des lectures ; argument optionnel : résolution"
+  - nom: IWSResp
+    objets: [I.III.RESPONSE]
+    arguments: 3
+    defaut: '\IWSRes'
+    definition: '{\mathcal R_{#2}^{#1}(#3)}'
+    cible: '\mathcal R_X^{\mathfrak r}(\mathcal H)'
+    exemple: '\IWSResp{X}{\mathcal H}'
+    categorie: famille_parametree
+    decisions: [C1, D-A1]
+    usage: "réponse individuelle \\mathcal R_X^{\\mathfrak r}(\\mathcal H) ; arguments : [résolution]{réalisation}{histoire}"
+  - nom: IWSGlobResp
+    objets: [I.K.CLASS_RESPONSE]
+    arguments: 1
+    defaut: '\IWSClass'
+    definition: '{\mathcal R^{#1,\IWSRes}}'
+    cible: '\mathcal R^{\mathfrak B,\mathfrak r}'
+    categorie: famille_parametree
+    decisions: [S4, C1, D-A1]
+    usage: "application globale de réponse ; argument optionnel : classe d'histoires"
+  - nom: IWSEquiv
+    objets: [I.G.OBS_EQUIVALENCE, I.III.RESPONSE_EQUIVALENCE]
+    arguments: 1
+    defaut: '\IWSClass'
+    definition: '\mathrel{\sim_{#1,\IWSRes}}'
+    cible: '\sim_{\mathfrak B,\mathfrak r}'
+    categorie: famille_parametree
+    decisions: [C1, D-A4]
+    usage: "équivalence observationnelle ; « Nerode » réservé à la classe complète des continuations admissibles"
+  - nom: IWSSepDepth
+    objets: [I.L.SEPARABILITY_DEPTH]
+    arguments: 1
+    defaut: '\IWSClass'
+    definition: '{\ell_{c,#1,\IWSRes}}'
+    cible: '\ell_{c,\mathfrak B,\mathfrak r}'
+    categorie: famille_parametree
+    decisions: [S6, C6, C1]
+    usage: "profondeur de séparabilité ; distincte de la profondeur événementielle k du volume II (X037 DIST)"
+  - nom: IWSSepDist
+    objets: [I.L.SEPARABILITY_PSEUDOMETRIC]
+    arguments: 1
+    defaut: '\IWSClass'
+    definition: '{d_{c,#1,\IWSRes}}'
+    cible: 'd_{c,\mathfrak B,\mathfrak r}'
+    categorie: famille_parametree
+    decisions: [S3, C1]
+    usage: "pseudo-ultramétrique de séparabilité ; distincte de la distance locale d_{\\mathfrak r} (annexe I, sans macro)"
+  - nom: IWSProbe
+    objets: [I.III.PROBE_FAMILY]
+    definition: '{\mathfrak u}'
+    cible: '\mathfrak u'
+    categorie: objet_structurant
+    decisions: [C8-C10, C8-C10-COMPL]
+    usage: "paramètre de sonde ; non assimilé à l'entrée u du noyau"
+  - nom: IWSProbeDom
+    objets: [I.III.PROBE_FAMILY]
+    definition: '{\mathfrak U}'
+    cible: '\mathfrak U'
+    categorie: objet_structurant
+    decisions: [C8-C10, C8-C10-COMPL]
+    usage: "domaine des paramètres de sonde ; Ω conservé pour le domaine paramétrique des coupes (volume II)"
+  - nom: IWSRespMap
+    objets: [I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
+    definition: '{\mathcal Q}'
+    cible: '\mathcal Q'
+    categorie: symbole_de_famille
+    decisions: [C8-C10]
+    usage: "symbole principal des cartes de réponse des annexes H–K ; indices, exposants et chapeaux ajoutés à l'emploi (\\IWSRespMap_{\\mathcal P,\\IWSRes}, \\widehat\\IWSRespMap)"
+  - nom: IWSFront
+    objets: [I.I.SLOW_APPROPRIATION_SET, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
+    definition: '{\mathcal F}'
+    cible: '\mathcal F'
+    categorie: symbole_de_famille
+    decisions: [C7]
+    usage: "symbole principal des frontières du volume I ; Σ conservé pour les coupes du volume II"
+  - nom: IWSDiag
+    objets: [I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION]
+    definition: '{\theta_D}'
+    cible: '\theta_D'
+    categorie: objet_structurant
+    decisions: [C9, C9-COMPL]
+    usage: "composante scalaire commune de la trace dans la réduction diagonale de l'annexe C ; ϑ en Lean (correspondance fichier par fichier)"
+  - nom: IWSMem
+    objets: [I.F.INTERFACE_MEMORY]
+    definition: '{\mathbf s}'
+    cible: '\mathbf s'
+    categorie: objet_structurant
+    decisions: [D-A3]
+    usage: "mémoire vectorielle de R2 (livre II, annexe F) ; harmonisation locale, non érigée en identification générale des mémoires vectorielles"
+  - nom: IWSContents
+    objets: [I.H.CONTENT_SPACE]
+    definition: '{\mathcal C}'
+    cible: '\mathcal C'
+    categorie: objet_structurant
+    decisions: [D-A3]
+    usage: "espace des contenus survivants (annexe H) ; distinct de \\Sstruct"
+
+conventions:
+  - id: CONV-01
+    decisions: [B0]
+    regle: "Primauté notationnelle du volume II (V5.17) : ses conventions validées en G0.5b forment le référentiel cible ; ses macros existantes sont conservées telles quelles."
+  - id: CONV-02
+    decisions: [C1, B4]
+    regle: "Résolution : \\mathfrak r au volume I ; \\rho_X et \\rho_{\\mathrm{int}} au volume II ; ρ en indice au volume II abrège ρ_X. Les autres ρ du volume I (R1, mode, rayon spectral) sont conservés."
+  - id: CONV-03
+    decisions: [C1]
+    regle: "Toute construction du volume I qui dépend de la résolution porte l'indice \\mathfrak r (espaces de lecture, réponses, équivalences, séparateurs, profondeurs, distances, cartes et frontières)."
+  - id: CONV-04
+    decisions: [B1, C6]
+    regle: "Désignations complètes dans les définitions, énoncés, tables et passages mobilisant deux notions voisines ; terme générique admis en portée locale non ambiguë."
+  - id: CONV-05
+    decisions: [D-A2, C9]
+    regle: "Trace : τ (ou τ_B) vecteur et θ composante scalaire (annexes D–F, livre II) ; dans l'annexe C, θ vecteur réduit et θ_D composante diagonale. θ des annexes H–K et du livre III : horloge intermédiaire, distincte."
+  - id: CONV-06
+    decisions: [S7]
+    regle: "Reset de pression : P⁺ = r_P P⁻ écriture générale ; P⁺ = r_P Θ spécialisation conditionnelle (noyau ; R2 : cycle au repos seulement)."
+  - id: CONV-07
+    decisions: [D-A3]
+    regle: "Mémoire vectorielle de R2 notée \\mathbf s ; \\vec s et \\vec\\chi conservés au livre III ; la typographie commune ne vaut pas identité."
+  - id: CONV-08
+    decisions: [B7]
+    regle: "Étiquettes d'hypothèses ((H1)–(H5), (A1)–(A4), (P1)–(P6)…) qualifiées par leur source hors de leur portée locale."
+  - id: CONV-09
+    decisions: [D-B2]
+    regle: "Dérogations motivées à la réservation V5.16 : Φ_e, Φ_{\\mathcal H} (transitions), k = α/β, r = ‖τ‖ ; aucune autre lettre réservée n'est employée au volume I dans une portée partagée."
+  - id: CONV-10
+    decisions: [C9, D-A5, D-B2, D-B4, D-C]
+    regle: "Aucun identifiant Lean n'est renommé ; les correspondances manuscrit–Lean sont documentées (G0.8)."
+  - id: CONV-11
+    decisions: [CLOTURE-G05e]
+    regle: "Trois états distincts : historique (champs du registre), cible arbitrée (bloc consolidation_G05 et référentiel canonique), appliqué (G0.7). Une notation cible n'est pas encore appliquée aux manuscrits."
+  - id: CONV-12
+    decisions: [D-B4, D-B4-COMPL]
+    regle: "Une notation cible indicée suivie d'une variable s'écrit avec accolades (a_{x}x), pour éviter toute confusion avec un indice double (a_{xx})."
+
+# Motifs de contrôle lexical des notations remplacées (état historique → cible). Un motif borne une portée ;
+# il ne prouve pas l'identité de chaque occurrence (faux positifs documentés). « attendu » : inventaire
+# avant G0.7 (état a91de65), à ramener à 0 par l'application.
+controles:
+  - id: P-C1-RHO
+    decisions: [C1]
+    fichiers: ['Volume_I/main.tex', 'Volume_I/IWS_PART_III.tex', 'Volume_I/Annexes/IWS_ANNEXE_[G-L].tex']
+    motif: '\\rho(?![a-zA-Z])'
+    cible: '\mathfrak r'
+    attendu: 395
+    exemples_interdits: ['\mathcal R_X^\rho', 'd_\rho']
+    exemples_autorises: ['\mathcal R_X^{\mathfrak r}', '\varrho']
+  - id: P-C8-OMEGA-III
+    decisions: [C8-C10]
+    fichiers: ['Volume_I/IWS_PART_III.tex']
+    motif: '\\Omega(?![a-zA-Z])'
+    cible: '\mathfrak U'
+    attendu: 28
+    exemples_interdits: ['u\in\Omega']
+    exemples_autorises: ['\mathfrak u\in\mathfrak U']
+  - id: P-C8-OMEGA-HK
+    decisions: [C8-C10]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_[H-K].tex']
+    motif: '\\Omega(?![a-zA-Z])'
+    cible: '\mathcal Q'
+    attendu: 72
+    exemples_interdits: ['\widehat\Omega_{\mathcal P,\rho}']
+    exemples_autorises: ['\widehat{\mathcal Q}_{\mathcal P,\mathfrak r}']
+  - id: P-C8-U-III
+    decisions: [C8-C10]
+    fichiers: ['Volume_I/IWS_PART_III.tex']
+    motif: '(?<![^\W\d_])(?<!\\)(?<!\\mathfrak )(?<!\\mathfrak\{)(?<!\\mathbf )u(?![^\W\d_]|[''’])'
+    cible: '\mathfrak u'
+    attendu: 53
+    exemples_interdits: ['\mathcal H_u', '$u$']
+    exemples_autorises: ['reçu', 'qu''il', '\mathfrak u', '\mathfrak{u}', 'un']
+  - id: P-C8-U-II
+    decisions: [C8-C10-COMPL]
+    fichiers: ['Volume_I/IWS_PART_II.tex']
+    entre: ['\label{t2-passage-vers-le-tome-iii}', null]
+    motif: '(?<![^\W\d_])(?<!\\)(?<!\\mathfrak )(?<!\\mathfrak\{)(?<!\\mathbf )u(?![^\W\d_]|[''’_])'
+    cible: '\mathfrak u'
+    attendu: 4
+    exemples_interdits: ['(u)']
+    exemples_autorises: ['u_i', 'reçu']
+  - id: P-C9-VTH
+    decisions: [C9, C9-COMPL]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_C.tex']
+    motif: '\\vartheta(?![a-zA-Z])'
+    cible: '\theta_D (groupe A), \theta (groupe B), \theta_1^* (groupe C)'
+    attendu: 40
+    exemples_interdits: ['\theta=(\vartheta,\vartheta)']
+    exemples_autorises: ['\theta=(\theta_D,\theta_D)']
+  - id: P-C7-SIGMA-EXT
+    decisions: [C7, C7-COMPL]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_*.tex', 'Volume_I/IWS_PART_*.tex']
+    motif: '\\Sigma_\{?\\mathrm\{ext\}'
+    cible: "(aucun symbole) régime d'extinction exacte"
+    attendu: 6
+    exemples_interdits: ['\Sigma_{\mathrm{ext}}']
+    exemples_autorises: ['Z_{\mathrm{ext}}']
+  - id: P-C7-SIGMA
+    decisions: [C7]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_[IJK].tex']
+    motif: '\\Sigma(?![a-zA-Z])'
+    cible: '\mathcal F'
+    attendu: 34
+    exemples_interdits: ['\Sigma_{\mathcal P,\rho}']
+    exemples_autorises: ['\mathcal F_{\mathcal P,\mathfrak r}', '\sum']
+  - id: P-DA3-BOLDS
+    decisions: [D-A3]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_F.tex']
+    motif: '\\boldsymbol\s*\{?s(?![a-zA-Z])'
+    cible: '\mathbf s'
+    attendu: 6
+    exemples_interdits: ['\boldsymbol s']
+    exemples_autorises: ['\mathbf s', '\boldsymbol\chi']
+  - id: P-DA3-CALS
+    decisions: [D-A3]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_H.tex']
+    motif: '\\mathcal\s*\{?S(?![a-zA-Z])'
+    cible: '\mathcal C'
+    attendu: 3
+    exemples_interdits: ['\mathcal S']
+    exemples_autorises: ['\mathcal C', '\Sstruct']
+  - id: P-DB1-D
+    decisions: [D-B1]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_J.tex']
+    motif: '(?<=_)D(?![a-z])|(?<![^\W\d_])(?<![\\{_-])D(?![^\W\d_]|[_{-])'
+    cible: 'D_{\mathrm r}'
+    attendu: 12
+    exemples_interdits: ['q\in D', '\partial_DA']
+    exemples_autorises: ['D_{\mathrm r}', 'Définissons', 'D-08']
+  - id: P-DB2-C-I
+    decisions: [D-B2]
+    fichiers: ['Volume_I/IWS_PART_I.tex']
+    entre: ['\label{t1-combinaison-du-flot-et-des-sauts}', '\section{Limite de la preuve}']
+    motif: '(?<![^\W\d_])(?<![\\_{])C(?![^\W\d_]|[_{])'
+    cible: 'R_\infty'
+    attendu: 4
+    exemples_interdits: ['r_J(R+C)']
+    exemples_autorises: ['R_\infty', 'C_k']
+  - id: P-DB2-C-B
+    decisions: [D-B2]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_B.tex']
+    entre: ['\label{annexe-energie-combinaison}', '\section{Résultat final}']
+    motif: '(?<![^\W\d_])(?<![\\_{])C(?![^\W\d_]|[_{])'
+    cible: 'R_\infty'
+    attendu: 5
+    exemples_interdits: ['C=\frac{b}{2a}']
+    exemples_autorises: ['R_\infty=\frac{b}{2a}']
+  - id: P-DB4-A12-D
+    decisions: [D-B4]
+    fichiers: ['Volume_I/Annexes/IWS_ANNEXE_D.tex']
+    entre: ['\label{annexe-resistance-second-ordre}', '\section{La trace n']
+    motif: 'a_[12](?![0-9])'
+    cible: 'a_g, a_x'
+    attendu: 8
+    exemples_interdits: ['a_1\delta', 'a_2x']
+    exemples_autorises: ['a_{g}\delta', 'a_{x}x', 'a_{xx}']
+  - id: P-DB4-A12-II
+    decisions: [D-B4-COMPL]
+    fichiers: ['Volume_I/IWS_PART_II.tex']
+    entre: ['\label{t2-naissance-par-bifurcation-transcritique}', '\section{Développement local}']
+    motif: 'a_[12](?![0-9])'
+    cible: 'a_g, a_x'
+    attendu: 5
+    exemples_interdits: ['a_1(g-g_c)']
+    exemples_autorises: ['a_{g}(g-g_c)', 'a_3x^2']
+  - id: P-DC-RB
+    decisions: [D-C]
+    fichiers: ['Volume_I/IWS_PART_I.tex']
+    motif: 'R_b(?![a-zA-Z])'
+    cible: '\widehat R'
+    attendu: 14
+    exemples_interdits: ['\delta(R_b)']
+    exemples_autorises: ['\delta(\widehat R)', 'R_\infty']
+  - id: P-DC-GN
+    decisions: [D-C]
+    fichiers: ['Volume_I/IWS_PART_I.tex']
+    motif: '\\mathcal\s*\{?G\}?_N'
+    cible: '\mathfrak G_N'
+    attendu: 1
+    exemples_interdits: ['A(0)\in\mathcal G_N']
+    exemples_autorises: ['\mathfrak G_N']
+  - id: P-DC-A
+    decisions: [D-C]
+    fichiers: ['Volume_I/IWS_PART_II.tex']
+    entre: ['\label{t2-definition-par-les-bassins-def}', '\section{Durée minimale']
+    motif: '\\mathcal\s*A(?![_a-zA-Z{])'
+    cible: '\mathcal A_1'
+    attendu: 3
+    exemples_interdits: ['\omega_0(y_T)=\mathcal A,']
+    exemples_autorises: ['\mathcal A_1', '\mathcal A_0']
+  - id: P-C6-PROF
+    decisions: [C6]
+    fichiers: ['Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex']
+    motif: '(?i)profondeur comportementale'
+    cible: 'profondeur événementielle'
+    attendu: 1
+    exemples_interdits: ['Profondeur comportementale et raffinement']
+    exemples_autorises: ['profondeur événementielle', 'équivalence comportementale']
+  - id: P-B9-K7
+    decisions: [B9]
+    fichiers: ['Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex']
+    motif: 'K\s*=\s*7(?![0-9])'
+    cible: "« jusqu'au septième Kairos »"
+    attendu: 3
+    exemples_interdits: ['K=7', 'K = 7']
+    exemples_autorises: ['K=70', 'k=7']
+
+# Contrôles non lexicaux (manuels en G0.7) : terminologie et périmètres sémantiques sans motif fiable.
+controles_manuels:
+  - {decisions: [C2], contenu: "déclarations doubles de \\mathfrak X alignées sur S1 ; libellé de l'annexe G l. 46"}
+  - {decisions: [C4, C4-COMPL], contenu: "« présentation état–loi » : périmètre de contrôle de ≈ 40 occurrences techniques"}
+  - {decisions: [C5], contenu: "« non-commutativité des Kairos » : livre I l. 1380 ; table des énoncés l. 27"}
+  - {decisions: [B1], contenu: "« fibre d'opacité » : classement des 10 emplois"}
+  - {decisions: [B5-NOT], contenu: "q → j_0 (17 occurrences, l. 1262–1286) : q reste le paramètre de protocole ; aucun motif lexical sûr"}
+  - {decisions: [D-A1, D-A1-COMPL], contenu: "définition de l'application globale (annexe G), raccord du livre III l. 333–344"}
+  - {decisions: [D-A2], contenu: "qualifications de θ (annexe F l. 740–744, 862 ; annexe H l. 63)"}
+  - {decisions: [D-A4], contenu: "« dans une fibre » (volume II l. 1150) ; renvoi et encadré de l'annexe G"}
+  - {decisions: [S7], contenu: "écriture du reset site par site, sans modification des gardes"}
+  - {decisions: [B9], contenu: "titre de la l. 571 qualifié (B9.1)"}

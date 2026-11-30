@@ -1,0 +1,39 @@
+% GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer ; modifier notations/policy_G06.yaml.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{iws-notations}[2026/11/30 G0.6 macros semantiques IWS]
+\RequirePackage{amsmath}
+\RequirePackage{amssymb}
+
+% I.III.READING — objet_structurant (C1, C2)
+\newcommand{\IWSRes}{{{\mathfrak r}}}
+% I.G.REALIZATION_SPACE, I.III.REALIZATION_SPACE — objet_structurant (S1, C2)
+\newcommand{\IWSReal}{{{\mathfrak X}}}
+% I.G.ADMISSIBLE_CLASS — objet_structurant (C3)
+\newcommand{\IWSClass}{{{\mathfrak B}}}
+% I.G.OBS_SPACE — famille_parametree (C1)
+\newcommand{\IWSObs}[1][\IWSRes]{{{\mathcal Y_{#1}}}}
+% I.III.RESPONSE — famille_parametree (C1, D-A1)
+\newcommand{\IWSResp}[3][\IWSRes]{{{\mathcal R_{#2}^{#1}(#3)}}}
+% I.K.CLASS_RESPONSE — famille_parametree (S4, C1, D-A1)
+\newcommand{\IWSGlobResp}[1][\IWSClass]{{{\mathcal R^{#1,\IWSRes}}}}
+% I.G.OBS_EQUIVALENCE, I.III.RESPONSE_EQUIVALENCE — famille_parametree (C1, D-A4)
+\newcommand{\IWSEquiv}[1][\IWSClass]{\mathrel{\sim_{#1,\IWSRes}}}
+% I.L.SEPARABILITY_DEPTH — famille_parametree (S6, C6, C1)
+\newcommand{\IWSSepDepth}[1][\IWSClass]{{{\ell_{c,#1,\IWSRes}}}}
+% I.L.SEPARABILITY_PSEUDOMETRIC — famille_parametree (S3, C1)
+\newcommand{\IWSSepDist}[1][\IWSClass]{{{d_{c,#1,\IWSRes}}}}
+% I.III.PROBE_FAMILY — objet_structurant (C8-C10, C8-C10-COMPL)
+\newcommand{\IWSProbe}{{{\mathfrak u}}}
+% I.III.PROBE_FAMILY — objet_structurant (C8-C10, C8-C10-COMPL)
+\newcommand{\IWSProbeDom}{{{\mathfrak U}}}
+% I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE — symbole_de_famille (C8-C10)
+\newcommand{\IWSRespMap}{{{\mathcal Q}}}
+% I.I.SLOW_APPROPRIATION_SET, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE — symbole_de_famille (C7)
+\newcommand{\IWSFront}{{{\mathcal F}}}
+% I.C.INTERNAL_DIAGONAL, I.C.SCALAR_DIAGONAL_REDUCTION — objet_structurant (C9, C9-COMPL)
+\newcommand{\IWSDiag}{{{\theta_D}}}
+% I.F.INTERFACE_MEMORY — objet_structurant (D-A3)
+\newcommand{\IWSMem}{{{\mathbf s}}}
+% I.H.CONTENT_SPACE — objet_structurant (D-A3)
+\newcommand{\IWSContents}{{{\mathcal C}}}
+\endinput

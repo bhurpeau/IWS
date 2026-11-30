@@ -1,0 +1,109 @@
+% GÉNÉRÉ par notations/scripts/render_registry.py — document de test isolé (G0.6), aucun manuscrit.
+\documentclass{article}
+\usepackage{iws-notations}
+\newcount\iwsfail \iwsfail=0
+% \iwscheck{nom}{expression par macro}{expression cible} : compare largeur, hauteur et profondeur
+\newcommand{\iwscheck}[3]{\setbox0\hbox{$#2$}\setbox2\hbox{$#3$}%
+  \ifdim\wd0=\wd2 \ifdim\ht0=\ht2 \ifdim\dp0=\dp2 \typeout{IWSCHECK OK #1}%
+  \else\global\advance\iwsfail1 \typeout{IWSCHECK FAIL #1 (profondeur)}\fi
+  \else\global\advance\iwsfail1 \typeout{IWSCHECK FAIL #1 (hauteur)}\fi
+  \else\global\advance\iwsfail1 \typeout{IWSCHECK FAIL #1 (largeur)}\fi}
+% \iwsdiff{nom}{a}{b} : témoin négatif, doit détecter une différence de rendu
+\newcommand{\iwsdiff}[3]{\setbox0\hbox{$#2$}\setbox2\hbox{$#3$}%
+  \ifdim\wd0=\wd2 \global\advance\iwsfail1 \typeout{IWSCHECK FAIL temoin #1 non detecte}\else\typeout{IWSCHECK OK temoin #1}\fi}
+\begin{document}
+\iwsdiff{relation-groupee}{X{\sim_{\mathfrak B,\mathfrak r}}Y}{X\sim_{\mathfrak B,\mathfrak r}Y}
+\iwsdiff{glyphe-different}{\mathfrak r}{\rho}
+\iwsdiff{indice-different}{\mathcal Y_{\mathfrak r}}{\mathcal Y_{\mathfrak r_1}}
+\iwscheck{IWSRes}{\IWSRes}{\mathfrak r}
+\iwscheck{IWSRes-indice}{x_\IWSRes}{x_{\mathfrak r}}
+\iwscheck{IWSRes-exposant-nu}{x^\IWSRes}{x^{\mathfrak r}}
+\iwscheck{IWSRes-exposant}{x^{\IWSRes}}{x^{\mathfrak r}}
+\iwscheck{IWSRes-accent}{\widehat{\IWSRes}}{\widehat{\mathfrak r}}
+\iwscheck{IWSReal}{\IWSReal}{\mathfrak X}
+\iwscheck{IWSReal-indice}{x_\IWSReal}{x_{\mathfrak X}}
+\iwscheck{IWSReal-exposant-nu}{x^\IWSReal}{x^{\mathfrak X}}
+\iwscheck{IWSReal-exposant}{x^{\IWSReal}}{x^{\mathfrak X}}
+\iwscheck{IWSReal-accent}{\widehat{\IWSReal}}{\widehat{\mathfrak X}}
+\iwscheck{IWSClass}{\IWSClass}{\mathfrak B}
+\iwscheck{IWSClass-indice}{x_\IWSClass}{x_{\mathfrak B}}
+\iwscheck{IWSClass-exposant-nu}{x^\IWSClass}{x^{\mathfrak B}}
+\iwscheck{IWSClass-exposant}{x^{\IWSClass}}{x^{\mathfrak B}}
+\iwscheck{IWSClass-accent}{\widehat{\IWSClass}}{\widehat{\mathfrak B}}
+\iwscheck{IWSObs}{\IWSObs}{\mathcal Y_{\mathfrak r}}
+\iwscheck{IWSObs-indice}{x_{\IWSObs}}{x_{\mathcal Y_{\mathfrak r}}}
+\iwscheck{IWSObs-exposant}{x^{\IWSObs}}{x^{\mathcal Y_{\mathfrak r}}}
+\iwscheck{IWSObs-accent}{\widehat{\IWSObs}}{\widehat{\mathcal Y_{\mathfrak r}}}
+\iwscheck{IWSResp}{\IWSResp{X}{\mathcal H}}{\mathcal R_X^{\mathfrak r}(\mathcal H)}
+\iwscheck{IWSResp-indice}{x_{\IWSResp{X}{\mathcal H}}}{x_{\mathcal R_X^{\mathfrak r}(\mathcal H)}}
+\iwscheck{IWSResp-exposant}{x^{\IWSResp{X}{\mathcal H}}}{x^{\mathcal R_X^{\mathfrak r}(\mathcal H)}}
+\iwscheck{IWSResp-accent}{\widehat{\IWSResp{X}{\mathcal H}}}{\widehat{\mathcal R_X^{\mathfrak r}(\mathcal H)}}
+\iwscheck{IWSGlobResp}{\IWSGlobResp}{\mathcal R^{\mathfrak B,\mathfrak r}}
+\iwscheck{IWSGlobResp-indice}{x_{\IWSGlobResp}}{x_{\mathcal R^{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSGlobResp-exposant}{x^{\IWSGlobResp}}{x^{\mathcal R^{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSGlobResp-accent}{\widehat{\IWSGlobResp}}{\widehat{\mathcal R^{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSEquiv}{\IWSEquiv}{\sim_{\mathfrak B,\mathfrak r}}
+\iwscheck{IWSEquiv-indice}{x_{\IWSEquiv}}{x_{\sim_{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSEquiv-exposant}{x^{\IWSEquiv}}{x^{\sim_{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSEquiv-accent}{\widehat{\IWSEquiv}}{\widehat{\sim_{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDepth}{\IWSSepDepth}{\ell_{c,\mathfrak B,\mathfrak r}}
+\iwscheck{IWSSepDepth-indice}{x_{\IWSSepDepth}}{x_{\ell_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDepth-exposant}{x^{\IWSSepDepth}}{x^{\ell_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDepth-accent}{\widehat{\IWSSepDepth}}{\widehat{\ell_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDist}{\IWSSepDist}{d_{c,\mathfrak B,\mathfrak r}}
+\iwscheck{IWSSepDist-indice}{x_{\IWSSepDist}}{x_{d_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDist-exposant}{x^{\IWSSepDist}}{x^{d_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSSepDist-accent}{\widehat{\IWSSepDist}}{\widehat{d_{c,\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSProbe}{\IWSProbe}{\mathfrak u}
+\iwscheck{IWSProbe-indice}{x_\IWSProbe}{x_{\mathfrak u}}
+\iwscheck{IWSProbe-exposant-nu}{x^\IWSProbe}{x^{\mathfrak u}}
+\iwscheck{IWSProbe-exposant}{x^{\IWSProbe}}{x^{\mathfrak u}}
+\iwscheck{IWSProbe-accent}{\widehat{\IWSProbe}}{\widehat{\mathfrak u}}
+\iwscheck{IWSProbeDom}{\IWSProbeDom}{\mathfrak U}
+\iwscheck{IWSProbeDom-indice}{x_\IWSProbeDom}{x_{\mathfrak U}}
+\iwscheck{IWSProbeDom-exposant-nu}{x^\IWSProbeDom}{x^{\mathfrak U}}
+\iwscheck{IWSProbeDom-exposant}{x^{\IWSProbeDom}}{x^{\mathfrak U}}
+\iwscheck{IWSProbeDom-accent}{\widehat{\IWSProbeDom}}{\widehat{\mathfrak U}}
+\iwscheck{IWSRespMap}{\IWSRespMap}{\mathcal Q}
+\iwscheck{IWSRespMap-indice}{x_\IWSRespMap}{x_{\mathcal Q}}
+\iwscheck{IWSRespMap-exposant-nu}{x^\IWSRespMap}{x^{\mathcal Q}}
+\iwscheck{IWSRespMap-exposant}{x^{\IWSRespMap}}{x^{\mathcal Q}}
+\iwscheck{IWSRespMap-accent}{\widehat{\IWSRespMap}}{\widehat{\mathcal Q}}
+\iwscheck{IWSFront}{\IWSFront}{\mathcal F}
+\iwscheck{IWSFront-indice}{x_\IWSFront}{x_{\mathcal F}}
+\iwscheck{IWSFront-exposant-nu}{x^\IWSFront}{x^{\mathcal F}}
+\iwscheck{IWSFront-exposant}{x^{\IWSFront}}{x^{\mathcal F}}
+\iwscheck{IWSFront-accent}{\widehat{\IWSFront}}{\widehat{\mathcal F}}
+\iwscheck{IWSDiag}{\IWSDiag}{\theta_D}
+\iwscheck{IWSDiag-indice}{x_\IWSDiag}{x_{\theta_D}}
+\iwscheck{IWSDiag-exposant-nu}{x^\IWSDiag}{x^{\theta_D}}
+\iwscheck{IWSDiag-exposant}{x^{\IWSDiag}}{x^{\theta_D}}
+\iwscheck{IWSDiag-accent}{\widehat{\IWSDiag}}{\widehat{\theta_D}}
+\iwscheck{IWSMem}{\IWSMem}{\mathbf s}
+\iwscheck{IWSMem-indice}{x_\IWSMem}{x_{\mathbf s}}
+\iwscheck{IWSMem-exposant-nu}{x^\IWSMem}{x^{\mathbf s}}
+\iwscheck{IWSMem-exposant}{x^{\IWSMem}}{x^{\mathbf s}}
+\iwscheck{IWSMem-accent}{\widehat{\IWSMem}}{\widehat{\mathbf s}}
+\iwscheck{IWSContents}{\IWSContents}{\mathcal C}
+\iwscheck{IWSContents-indice}{x_\IWSContents}{x_{\mathcal C}}
+\iwscheck{IWSContents-exposant-nu}{x^\IWSContents}{x^{\mathcal C}}
+\iwscheck{IWSContents-exposant}{x^{\IWSContents}}{x^{\mathcal C}}
+\iwscheck{IWSContents-accent}{\widehat{\IWSContents}}{\widehat{\mathcal C}}
+\iwscheck{IWSResp-option}{\IWSResp[\mathfrak r_1]{X}{\mathcal H}}{\mathcal R_X^{\mathfrak r_1}(\mathcal H)}
+\iwscheck{IWSObs-option}{\IWSObs[\mathfrak r_2]}{\mathcal Y_{\mathfrak r_2}}
+\iwscheck{IWSEquiv-option}{\IWSEquiv[\mathfrak M]}{\sim_{\mathfrak M,\mathfrak r}}
+\iwscheck{IWSRespMap-famille}{\widehat\IWSRespMap_{\mathcal P,\IWSRes}^{(5)}}{\widehat{\mathcal Q}_{\mathcal P,\mathfrak r}^{(5)}}
+\iwscheck{IWSFront-famille}{\IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}}{\mathcal F_{\mathcal P,\mathfrak r}=\partial_Z A_{\mathcal P,\mathfrak r}}
+\iwscheck{IWSDiag-composition}{\theta=(\IWSDiag,\IWSDiag),\ \dot\IWSDiag}{\theta=(\theta_D,\theta_D),\ \dot{\theta_D}}
+\iwscheck{IWSGlobResp-image}{\IWSGlobResp(X)=(\IWSResp{X}{\mathcal H})_{\mathcal H\in\IWSClass}}{\mathcal R^{\mathfrak B,\mathfrak r}(X)=(\mathcal R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}}
+\iwscheck{IWSEquiv-relation}{X\IWSEquiv Y}{X\sim_{\mathfrak B,\mathfrak r}Y}
+\iwscheck{IWSEquiv-quotient}{\IWSReal/{\IWSEquiv}}{\mathfrak X/{\sim_{\mathfrak B,\mathfrak r}}}
+\iwscheck{IWSClass-contexte}{\mathcal H\in\IWSClass\subseteq\mathfrak M}{\mathcal H\in\mathfrak B\subseteq\mathfrak M}
+\iwscheck{IWSObs-fleche}{\tau_\IWSRes\colon\IWSReal\to\IWSObs}{\tau_{\mathfrak r}\colon\mathfrak X\to\mathcal Y_{\mathfrak r}}
+\iwscheck{IWSProbe-contexte}{\IWSProbe\in\IWSProbeDom\subset\mathbb R^m,\ \mathcal H_\IWSProbe}{\mathfrak u\in\mathfrak U\subset\mathbb R^m,\ \mathcal H_{\mathfrak u}}
+\iwscheck{IWSSepDist-contexte}{\IWSSepDist(X,Y)=\exp[-\IWSSepDepth(X,Y)]}{d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]}
+\iwscheck{IWSContents-contexte}{\IWSRespMap_{\mathcal P,\IWSRes}\colon\IWSContents\to\IWSObs}{\mathcal Q_{\mathcal P,\mathfrak r}\colon\mathcal C\to\mathcal Y_{\mathfrak r}}
+\iwscheck{IWSMem-indice-double}{\IWSMem_{\mathcal H}}{\mathbf s_{\mathcal H}}
+\ifnum\iwsfail=0 \typeout{IWSCHECK RESULTAT 0 ECHEC}\else\typeout{IWSCHECK RESULTAT \the\iwsfail\space ECHEC(S)}\fi
+Test isolé des macros IWS (G0.6).
+\end{document}
