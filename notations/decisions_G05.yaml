@@ -1009,3 +1009,264 @@ decisions:
     - "Ouverture de G0.5d après clôture effective et push : dossiers D-A (ambiguïtés résiduelles), D-B (N2), D-C (N0–N1) ; référentiel S1–S7, B0–B9, C1–C11 ; arrêt avant l'application et avant G0.5e."
   intervention_manuscrits: "aucune"
 
+- id: D-A1
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#d-a1
+  option: "T-A enrichie ; G-A"
+  types: [NOT, SEM]
+  collisions: [COL-RESP-03, COL-RESP-02, COL-RHO-08]
+  objets: [I.III.RESPONSE, I.II.HISTORY_RESPONSE_FUNCTION, II.EFF.INTERNAL_RESPONSE]
+  anomalies: []
+  reserves: [R-G0-17]
+  enonce:
+    - "Triplet du livre II : réponse particulière \\mathcal R_{\\mathcal H}(\\mathfrak u) = (T^*_{\\mathcal H}(\\mathfrak u), g_{app,\\mathcal H}(\\mathfrak u), \\mathcal A_{∞,\\mathcal H}(\\mathfrak u)) conservée ; raccord avec la réponse observationnelle du livre III documenté à partir des l. 333–344 et du renommage \\mathfrak u (C8–C10) ; trois quantités observées explicitées sans nouveau symbole de résolution."
+    - "Le triplet n'est pas présumé définir une résolution admissible au sens de l'annexe G ; ni unicité de la résolution associée, ni transfert automatique des propriétés observationnelles du cadre général ; si le raccord ne relève ni d'une lecture terminale ni d'une lecture de chemin telles que définies, la difficulté est documentée sans extension des définitions ; aucune démonstration nouvelle."
+    - "Application globale de réponse : \\mathcal R^{\\mathfrak B,\\mathfrak r} : \\mathfrak X → (\\mathcal Y_{\\mathfrak r})^{\\mathfrak B}, X ↦ (\\mathcal R_X^{\\mathfrak r}(\\mathcal H))_{\\mathcal H∈\\mathfrak B} ; codomaine : ensemble des applications de \\mathfrak B dans \\mathcal Y_{\\mathfrak r}, sans symbole nouveau ni structure supplémentaire ; conditions d'exécutabilité et de comparabilité de S1 et S4 préservées."
+    - "Distinctions explicites : réponse individuelle, application globale de réponse, équivalence observationnelle, quotient d'observation, cartes de réponse \\mathcal Q ; égalité des images par l'application globale conservée comme caractérisation de ∼_{\\mathfrak B,\\mathfrak r} (S4) ; statuts de X026, X027, X080 et des relations voisines préservés ; R-G0-17 maintenue ouverte."
+    - "Contrôle de typage du triplet (lecture seule) présenté à l'auteur (dossier, § 7) ; COL-RESP-03 non déclarée intégralement résolue."
+  consequences:
+    catalogue: {collisions: [COL-RESP-03, COL-RESP-02, COL-RHO-08], effet: "volet notationnel arbitré ; volet sémantique de COL-RESP-03 en attente de la validation des résultats du contrôle ; niveaux historiques maintenus"}
+    registre: "à reporter en G0.5e : application globale et codomaine ; raccord documenté du triplet"
+    macros: "macros sémantiques à prévoir en G0.6 (application globale, réponse individuelle)"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (application en G0.7 : renvoi du livre II, définition S4 en annexe G, annexe K l. 101 et 348)"
+- id: D-A1-COMPL
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#8
+  option: "P1 et P4 validées ; P2 et P3 enrichies par l'ouverture de R-G0-23"
+  complete: D-A1
+  types: [SEM, NOT, EDI]
+  collisions: [COL-RESP-03]
+  objets: [I.III.RESPONSE, I.II.HISTORY_RESPONSE_FUNCTION]
+  anomalies: []
+  reserves: [R-G0-23, R-G0-17]
+  enonce:
+    - "P1 : constats du contrôle de typage (§ 7.2) validés ; triplet du livre II conservé comme écriture particulière historique ; lectures d'une exécution et quantités construites sur des familles d'expériences explicitement distinguées ; en G0.7, raccord du livre III l. 333–344 reformulé pour ne plus présenter la réponse individuelle comme identification formelle de l'ensemble du triplet ; identification non restreinte à \\mathcal A_∞ (définition absente) ; filiation conceptuelle préservée sans identité mathématique ; renommage 𝔲 maintenu sans identité de rôle paramétrique entre les deux cadres ; définitions de lecture de l'annexe G inchangées."
+    - "P2 : R-G0-23 ouverte (raccord entre lectures d'exécution et quantités expérimentales dérivées de familles de réponses) : typage incomplet du triplet, absence de définition générale de g_app et de \\mathcal A_∞, rôle non entièrement typé de 𝔲, construction éventuelle de T^* et g_app par restriction de l'application globale (piste de recherche, ni définition ni résultat), compatibilité éventuelle du contact soutenu avec les histoires finies ; constats et hypothèses distingués ; aucune démonstration en G0."
+    - "P3 : rattachée à R-G0-23 ; détermination de l'attracteur terminal distinguée de la comparaison entre attracteurs initial et terminal ; dépendance du verdict d'appropriation à l'état de référence documentée ; vérification en G0.7 que la présentation de la résolution binaire n'excède pas les hypothèses justifiant son caractère terminal ; aucune extension des définitions ni nouveau type de résolution."
+    - "P4 : COL-RESP-03 : volet notationnel arbitré ; volet sémantique « documenté, non résolu — R-G0-23 » ; N2 historique maintenu ; G-A confirmée ; X026, X027, X080 inchangées ; R-G0-17 et autres réserves ouvertes ; la résolution de R-G0-23 ne conditionne ni la clôture de D-A1 ni celle de G0.5d."
+  consequences:
+    catalogue: {collision: COL-RESP-03, effet: "volet notationnel arbitré ; volet sémantique documenté, non résolu (R-G0-23) ; N2 historique"}
+    reserves: "R-G0-23 ouverte (RESERVES.md)"
+    registre: "à reporter en G0.5e : distinction lectures d'exécution / quantités dérivées ; renvoi à R-G0-23"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : reformulation du livre III l. 333–344 ; vérification de la présentation de la résolution binaire, annexe G l. 293–297)"
+- id: D-A2
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#9
+  option: "Θ-2, Θd-2, Θh-1, Θ0-1, avec compléments documentaires"
+  types: [NOT, SEM, EDI]
+  collisions: [COL-THETA-01, COL-SYN-01, COL-SYN-02]
+  objets: [I.C.SCALAR_DIAGONAL_REDUCTION, I.H.SLOW_CLOCK, I.D.REST_LOAD]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Θ-2 : θ_D conservé dans l'annexe C (C9, non rouverte) ; θ conservé dans les annexes D, E, F et le livre II ; décompte révisé validé : 114 occurrences hors annexe C (D 32, livre II 32, E 31, F 19), dont 45 déjà indicées ; annexe E intégrée au périmètre."
+    - "Θ-2 (documentation) : conventions de représentation de la trace documentées (annexe C : θ vecteur réduit, θ_D composante scalaire ; annexes D–F, livre II : τ ou τ_B vecteur, θ scalaire) ; distinguées : identité de la construction diagonale [vérifiée], correspondance des variables scalaires θ (D–F, livre II) ↔ θ_D (C) [vérifiée pour le rôle ; identité exacte conditionnelle à la trivialité de la réduction homogène pour le système unique B, hypothèse non généralisée], identité des équations dynamiques [vérifiée seulement pour le système forcé continu : annexe C l. 1800–1811 et annexe D / livre II, au changement de notation près y ↔ v, ϑ ↔ θ] ; systèmes autonome, forcé continu et événementiel R2 distingués ; conservation motivée par les conventions locales, les indices existants et le rôle de D comme délai dans l'annexe F."
+    - "Θd-2 : triplet (x_d, v_d, θ_d) de l'état au découplage conservé ; indice d = découplage (correction du dossier, § 2) documenté ; ni t_d introduit, ni θ_d remplacé isolément par θ(0)."
+    - "Θh-1 : θ conservé comme composante de trace (C–F, livre II) et comme horloge intermédiaire (H–K, livre III) ; décompte révisé de l'horloge validé : 68 occurrences, dont 7 \\boldsymbol\\theta ; S2 strictement préservée ; en G0.7 : θ qualifié composante de trace dans l'annexe F l. 740–744 et 862, et identifié comme horloge intermédiaire à proximité de l'annexe H l. 63 ; le parallélisme des triplets (p, χ, θ) ne doit pas suggérer de correspondance terme à terme ; statuts des correspondances fonctionnelles candidates inchangés ; aucun renommage de l'horloge, aucune figure modifiée."
+    - "Θ0-1 : θ_∞ (livre II) et θ_0(g) (annexe D) conservés ; synonymie documentée dans le cadre vérifié (système B exactement au repos, θ̇ = gw − βθ, valeur gw/β) ; distinguée des égalités conditionnelles (θ^*(x,g) en x = 0 ; condition √2 θ_∞ = τ_ign définissant g_c ; critère quasi-statique θ̄ = θ_ign) ; θ_0 (condition initiale) et θ_∞^± (points fixes de la carte de trace R2) préservés dans leurs rôles ; homonymie θ_0 / θ_0(g) non étendue au livre II."
+    - "S2, C9 et toutes les réserves scientifiques existantes préservées ; aucune réserve, définition ni démonstration nouvelle ; hypothèses ouvertes distinguées des correspondances vérifiées."
+  consequences:
+    catalogue: {collisions: [COL-THETA-01, COL-SYN-01, COL-SYN-02], effet: "arbitrées par conservation motivée et documentation ; niveaux historiques maintenus (N2)"}
+    registre: "à reporter en G0.5e : conventions vectorielle / scalaire de la trace ; correspondance θ (D–F, livre II) ↔ θ_D (C) avec son hypothèse ; synonymie θ_∞ ≡ θ_0(g) ; indice d de découplage ; portées trace / horloge"
+    lean: "correspondances manuscrit–Lean documentées dans les phases prévues (ϑ pour le système forcé de l'annexe D, écrit θ au manuscrit ; C9-COMPL) ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : qualifications de θ dans l'annexe F l. 740–744, 862 et près de l'annexe H l. 63 ; documentation éditoriale des conventions)"
+- id: D-A3
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#11
+  option: "X-1, S-1, S-2a, S-3 et Σc-1 avec \\mathcal C"
+  types: [NOT, SEM, EDI]
+  collisions: [COL-CHI-01, COL-S-01, COL-S-02, COL-SSTRUCT-01]
+  objets: [I.R2.INTERFACE_VARIABLE, I.H.FAST_INTERFACE, I.III.SLOW_MEMORY, II.SA.SEMIALGEBRAIC_BLOCK, I.F.INTERFACE_MEMORY, I.H.MEMORY_CONTENT, II.PRES.STRUCT_VALUES, I.H.CONTENT_SPACE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "X-1 : χ conservé dans R2 (livre II, annexes E–F), dans les annexes H–K, au livre III et au volume II ; convention scalaire / vectorielle de R2 documentée (χ composante scalaire, \\boldsymbol\\chi vecteur) ; correspondance fonctionnelle χ R2 ↔ χ H–K maintenue au statut candidat (S2) ; rôle propre de \\vec\\chi au livre III documenté sans correspondance nouvelle ; correspondance candidate (consignée) distinguée de correspondance non instruite ; χ_{ij} conservé dans son rôle polynomial au volume II."
+    - "S-1 : usages scalaires, vectoriels, alignés et locaux de s conservés ; distinctions S2 strictement préservées entre mécanisme de constitution, contenu mnésique, représentation du contenu, lenteur dynamique et persistance après extinction ; aucune identité déduite de la seule proximité des lois ou fonctions ; dynamique de R2 non imposée aux annexes H–K."
+    - "S-2a : \\mathbf s retenu comme écriture de référence pour la synonymie établie entre la mémoire vectorielle du livre II et celle de l'annexe F ; les six occurrences de \\boldsymbol s concernées de l'annexe F remplacées en G0.7 ; typographie existante des annexes H–I préservée ; \\vec s et \\vec\\chi conservés au livre III ; harmonisation locale, non érigée en convention générale d'identification des mémoires vectorielles."
+    - "S-3 : usages de s conservés au volume II et au volume I ; types et portées documentés (valeur structurelle s ∈ \\Sstruct, s_i réservé V5.16, mémoires et contenus du volume I) ; B9.7 et notations réservées du volume II préservées."
+    - "Σc-1 : \\mathcal C retenu en remplacement de \\mathcal S dans l'annexe H aux trois sites recensés (l. 203, 293, 594) ; l'espace des contenus survivants désigné en toutes lettres à sa première introduction ; rôles existants préservés (domaine de la carte de réponse, ensemble ambiant de l'ensemble d'appropriation) ; ni espace ambiant supplémentaire, ni structure vectorielle, ni topologie nouvelle introduits."
+    - "Σc-1 (contrôle G0.7) : hypothèse topologique mobilisée à l'annexe H l. 594 (frontière ∂A, complémentaire \\mathcal S ∖ ∂A) à contrôler : disponibilité dans un cadre applicable ou difficulté scientifique résiduelle ; rapprochement de R-G0-19 uniquement si sa portée le justifie ; aucune réserve nouvelle à ce stade."
+    - "S2, B9.7, R-G0-19 et statuts des relations existantes préservés ; D-A2 non rouverte ; aucune définition ni démonstration nouvelle."
+  consequences:
+    catalogue: {collisions: [COL-CHI-01, COL-S-01, COL-S-02, COL-SSTRUCT-01], effet: "COL-CHI-01, COL-S-01, COL-S-02 arbitrées par conservation documentée (S-2a : correction typographique locale) ; COL-SSTRUCT-01 arbitrée par renommage (\\mathcal C) ; niveaux historiques maintenus (N2)"}
+    registre: "à reporter en G0.5e : portées de χ et convention scalaire / vectorielle de R2 ; statut candidat χ R2 ↔ χ H–K ; \\vec\\chi (livre III) sans correspondance ; portées et types de s ; distinctions lenteur / persistance et mécanisme / contenu ; synonymie \\mathbf s (livre II) ≡ \\boldsymbol s (annexe F) ; espace des contenus survivants \\mathcal C (annexe H)"
+    macros: "G0.6 : macros éventuelles pour la mémoire vectorielle \\mathbf s et l'espace des contenus \\mathcal C ; \\Sstruct inchangée"
+    lean: "aucun impact ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : \\boldsymbol s → \\mathbf s, annexe F, 6 sites ; \\mathcal S → \\mathcal C, annexe H l. 203, 293, 594, avec désignation en toutes lettres à la première introduction ; contrôle de l'hypothèse topologique de la l. 594 ; documentation éditoriale des portées)"
+- id: D-A4
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#13
+  option: "N-1b"
+  types: [TERM, SEM, EDI]
+  collisions: [COL-EQ-01]
+  objets: [I.G.OBS_EQUIVALENCE, I.III.RESPONSE_EQUIVALENCE, I.G.QUOTIENT_SYSTEM, II.OPAC.NERODE_EQUIVALENCE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "N-1b : désignations « Nerode » conservées dans les deux volumes (quotient et congruence de Nerode au volume I ; équivalence comportementale de Nerode dans une fibre d'opacité, ∼_N, au volume II)."
+    - "Précision documentée : la classe complète des continuations du volume I (annexe G l. 336–338) est une classe de continuations admissibles."
+    - "Différences préservées : restriction à une fibre d'opacité admissible (volume II) ; lecture ρ_int ; égalité explicite des domaines admissibles \\Madm_x = \\Madm_{x'} ; distinction entre équivalence, quotient et congruence."
+    - "G0.7 : qualifier « l'équivalence de Nerode » du volume II l. 1150 par « dans une fibre » ; introduire dans l'annexe G un renvoi rendant visible la clause d'égalité des domaines ; vérifier que l'encadré relatif à Nerode restitue les conditions existantes sur la classe des histoires et sur la résolution, notamment pour la propriété de congruence (ρ terminale ou de chemin compatible au suffixe)."
+    - "H-EXEC non assimilée à l'égalité des domaines admissibles sans justification supplémentaire ; X028 et X029 maintenues SPEC candidates ; aucune modification des définitions ni des hypothèses mathématiques ; N2 maintenu comme diagnostic historique de COL-EQ-01."
+  consequences:
+    catalogue: {collisions: [COL-EQ-01], effet: "arbitrée par conservation terminologique qualifiée ; niveau historique maintenu (N2)"}
+    registre: "à reporter en G0.5e : deux emplois du terme ; classe complète = classe des continuations admissibles ; clause de domaine du volume II ; distinction équivalence / quotient / congruence ; statut candidat de X028–X029"
+    lean: "aucun impact"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : qualification au volume II l. 1150 ; renvoi dans l'annexe G ; vérification de l'encadré « Vocabulaire »)"
+- id: D-A5
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#13
+  option: "K-1, Kj-1, Ke-1"
+  types: [NOT, SEM]
+  collisions: [COL-SYN-05]
+  objets: [I.CORE.KAIROS_OPERATOR, II.HYB.JUMP_OPERATOR, II.HYB.CASCADE_MAP, I.J.SIGNATURE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "K-1 : \\mathcal K_i (opérateurs nodaux partiels, \\mathcal D_i → \\mathcal X) et \\mathcal K (opérateur de saut sélectionné du noyau) conservés au volume I ; K (opérateur de saut) et K^* (cascade) conservés au volume II ; différences de type, de portée et de niveau de construction documentées."
+    - "X007 maintenue GEN établie : la correspondance K = \\mathcal K = \\mathcal K_{ι(x)} intervient dans le cadre d'instanciation du noyau (granularité G_0) et ne constitue pas une identité universelle des opérateurs de saut ; X008 maintenue DER candidate."
+    - "Kj-1 : \\mathcal K, ensemble des signatures de l'annexe J, conservé (portée locale)."
+    - "Ke-1 : K_e (annexe K, composante γ du saut \\widetilde J_e) conservé ; aucune relation supplémentaire déduite de son rôle."
+    - "Matrices K_i de l'annexe A (l. 676–685) conservées."
+    - "Correspondances Lean documentées : jumpStep (et fullJumpStep) pour le saut sélectionné ; cascadeState pour la cascade, conditions et statut du raccord préservés ; absence de définition Lean dédiée aux opérateurs nodaux dans le périmètre examiné ; aucun renommage Lean."
+    - "N1 maintenu comme diagnostic historique de COL-SYN-05 ; aucune réserve, définition ni démonstration nouvelle."
+  consequences:
+    catalogue: {collisions: [COL-SYN-05], effet: "arbitrée par conservation documentée ; niveau historique maintenu (N1)"}
+    registre: "à reporter en G0.5e : types et niveaux de construction (\\mathcal K_i nodal partiel, \\mathcal K sélectionné, K, K^*) ; portée de X007 (instanciation du noyau) ; statut candidat de X008 ; \\mathcal K des signatures (annexe J) ; K_e (annexe K) ; correspondances Lean"
+    lean: "correspondances documentées (jumpStep, fullJumpStep, cascadeState ; pas de définition nodale) ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune"
+- id: D-B1
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#15
+  option: "D-1 ; conservations DCAL et DELTA"
+  types: [NOT, EDI]
+  collisions: [COL-D-01, COL-DCAL-01, COL-DELTA-01]
+  objets: [I.CORE.JUMP_SET, I.F.TWO_EXPOSURE_PROTOCOL, I.J.DOMAINS, I.K.PLASTIC_VARIABLE, II.HYB.JUMP_SET, II.KERNEL.JUMP_SET, C.TRANS.EPISODE_DYNAMICS, I.CORE.KAIROS_OPERATOR, I.C.INTERNAL_DIAGONAL, I.G.HISTORY_MONOID, I.H.PREFIX, II.WALLS.SCORES_WALLS, I.C.HOMOGENEOUS_MANIFOLD, I.CORE.LYAPUNOV, I.R2.EVENT_CYCLE, I.III.RELAXATION_PROTOCOL, I.C.ACTIVE_WELL_CYCLE, II.KERNEL.ANTISYMMETRIC_TRACE_INCREMENT, II.KERNEL.HIDDEN_TRACE_DIFFERENCE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "COL-D-01 : usages recensés de D conservés (délai D de l'annexe F, classe D ⊆ Z de l'annexe I, D_r compagnon, ensemble de saut du noyau et du volume II) ; dans l'annexe J, D harmonisé sur D_r pour le domaine de paramètres aux douze sites recensés (l. 65–253, G0.7) ; définition du domaine (D_r ⊆ D_m ⊆ D_c ⊆ Q) et partition D_r = K_κ ⊔ ⨆ C préservées ; ce domaine n'est pas assimilé à l'ensemble de saut du système hybride ; D conservé dans l'annexe K (D ⊆ X × Γ, l. 79)."
+    - "COL-DCAL-01 et COL-DELTA-01 : usages de \\mathcal D et Δ conservés conformément aux contrôles de portée et de type ; les écritures des délais (D, \\mathcal D, Δ) ne sont pas unifiées sans identité sémantique établie."
+    - "Niveaux historiques maintenus (N2) ; aucune réserve, définition ni démonstration nouvelle."
+  consequences:
+    catalogue: {collisions: [COL-D-01, COL-DCAL-01, COL-DELTA-01], effet: "arbitrées ; niveaux historiques maintenus"}
+    registre: "à reporter en G0.5e : types et portées de D, \\mathcal D, Δ ; domaines de paramètres D_c, D_m, D_r de l'annexe J distingués de l'ensemble de saut ; D de l'annexe K"
+    lean: "aucun impact ; identifiants préservés ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : D → D_r dans l'annexe J (12 sites))"
+- id: D-B2
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#15
+  option: "Φ-1, dérogations k et r, C-a (R_∞), conservations A, ε, X"
+  types: [NOT, EDI]
+  collisions: [COL-PHI-01, COL-K-01, COL-R-01, COL-C-01, COL-A-01, COL-EPS-01, COL-X-02]
+  objets: [II.OPAC.PARAMETRIZATION, I.III.TRANSITIONS, I.E.MONODROMY, I.D.INTERACTION_MAP, II.DEPTH.DEPTH_RANK, I.C.AMPLITUDE_FACTOR, I.D.EFFECTIVE_WRITE_RATE, I.C.PARALLEL_STIFFNESS, I.D.REST_LOAD, I.CORE.PRESSURE_RESET, I.CORE.VELOCITY_RESET, I.III.RESIDUAL_CONTRIBUTION, I.CORE.FLOW_SET, II.HYB.FLOW_SET, I.B.JUMP_ENVELOPE, I.III.COMPOSITION_EFFECT, I.J.HYBRID_CELLS, I.CORE.ADJACENCY, II.KERNEL.ADJACENCY, I.II.TWO_SYSTEM_STATES, I.III.RESPONSE_REGION, I.D.BRANCH_EXPANSION_COEFFS, I.B.LYAPUNOV_CONSTANTS, I.H.APPROPRIATION_SET, I.I.SLOW_APPROPRIATION_SET, I.D.LINEAR_PREDICTOR, I.G.HISTORY_MONOID, II.HIST.MONOID, I.B.CROSS_TERM_PARAMETER, II.TRANS.PROTOCOL_PARAMETER, II.CONIC.BLOCK, I.III.REALIZATION_SPACE, I.K.AUGMENTED_STATE, II.PRES.ORGANISATION_FIBRE, I.J.CELL_RESPONSE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Dérogations motivées validées : Φ-1 pour la famille des transitions Φ_e, Φ_{\\mathcal H} (objet central du cadre des histoires ; réservation V5.16 portant sur une paramétrisation locale) ; k pour le rapport α/β (portée locale des annexes C–D ; Lean LambdaQ lam k) ; r pour la norme de trace (m(r) central aux annexes C–D)."
+    - "Correction de la justification documentaire de COL-R-01 : en Lean, rP désigne le coefficient de réinitialisation r_P, non la norme de trace ; le raccord pertinent de r = ‖τ‖ passe par AnnexC/ScalarSystem.lean."
+    - "COL-C-01 : R_∞ retenu en remplacement de C = b/(2a) aux neuf sites du livre I (l. 1057, 1063, 1117, 1133) et de l'annexe B (l. 815, 824, 841, 857, 861), en G0.7 ; statut préservé : niveau asymptotique de la borne de la fonction de Lyapunov sous \\dot{\\mathcal L} ≤ −2a\\mathcal L + b ; aucun statut de limite effective de la dynamique sans résultat correspondant ; autres usages de C conservés (ensemble de flot, épisode C, cellules C_k, constante C > 0 de l'annexe C, étiquette de témoin du volume II)."
+    - "COL-A-01, COL-EPS-01, COL-X-02 : conservations validées ; hypothèse non confirmée du dossier G0.5d (§ 3) relative à la désignation du graphe par A au livre II retirée ([CTRL] le livre II ne désigne pas le graphe par A ; A(t) y est une linéarisation locale) ; correction de COL-X-02 consignée pour G0.5e : le volume I emploie x_A, coordonnée scalaire de la source, et non X_A."
+    - "Niveaux historiques maintenus (N2) ; identifiants LaTeX et Lean préservés ; aucune réserve, définition ni démonstration nouvelle."
+  consequences:
+    catalogue: {collisions: [COL-PHI-01, COL-K-01, COL-R-01, COL-C-01, COL-A-01, COL-EPS-01, COL-X-02], effet: "arbitrées ; niveaux historiques maintenus"}
+    registre: "à reporter en G0.5e : dérogations Φ, k, r et leurs motifs ; raccord Lean de r par ScalarSystem (rP = r_P) ; R_∞ niveau asymptotique ; correction x_A / X_A (COL-X-02) ; retrait de l'hypothèse sur le graphe A au livre II (COL-A-01)"
+    lean: "aucun impact ; identifiants préservés ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : C = b/(2a) → R_∞ (livre I, 4 sites ; annexe B, 5 sites))"
+- id: D-B3
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#15
+  option: "conservation groupée"
+  types: [NOT, SEM]
+  collisions: [COL-CAL-01, COL-E-ALPH-01]
+  objets: [I.II.AUTONOMOUS_ATTRACTORS, I.H.PREFIX, I.D.CONTACT_PROTOCOL, I.H.PROBE, II.OPAC.WORD_PARTITION, I.CORE.LYAPUNOV, I.III.RELAXATION_PROTOCOL, II.TAX.MECHANISM_WITNESSES, I.H.REGRAINING, I.III.NEIGHBOURHOOD_GRAPH, I.K.PRESENTATIONS, I.CORE.NODES, I.C.LYAPUNOV_LAMBDA0, I.I.ALIGNED_SUBSPACE, I.E.MONODROMY, I.G.HISTORY_MONOID, I.III.EPISODES, II.PRES.ADMISSIBLE_PAIRS]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Conservation groupée des usages recensés de \\mathcal A, \\mathcal P, \\mathcal L, \\mathcal G, \\mathcal V, \\mathcal M et \\mathcal E ; types et portées documentés."
+    - "\\mathcal P protocole de contact (livre II, annexes D–F) et \\mathcal P sonde (annexes H–K) : aucune correspondance candidate attribuée ; relation non instruite."
+    - "Statuts des relations existantes préservés, notamment X079 (DIST établie) ; niveaux historiques maintenus (N2)."
+  consequences:
+    catalogue: {collisions: [COL-CAL-01, COL-E-ALPH-01], effet: "arbitrées ; niveaux historiques maintenus"}
+    registre: "à reporter en G0.5e : types et portées des lettres calligraphiques ; \\mathcal P contact / sonde sans correspondance consignée ; X079"
+    lean: "aucun impact ; identifiants préservés ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d"
+- id: D-B4
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#15
+  option: "conservations ; Sa-1 (a_g, a_x)"
+  types: [NOT, EDI]
+  collisions: [COL-RHO-02, COL-Q-01, COL-SYN-08, COL-SYN-10, COL-EQ-02]
+  objets: [I.R1.REOPENING_RATE, I.III.READING, I.R1.PERMEABILITY, I.B.JUMP_ENVELOPE, I.C.AMPLITUDE_FACTOR, I.J.DOMAINS, I.I.ALIGNED_SUBSPACE, I.CORE.PRESSURE_RESET, I.D.BRANCH_EXPANSION_COEFFS, I.C.EQUILIBRIUM_JACOBIAN, I.III.FUNCTIONAL_HISTORY_EQUIVALENCE, I.L.BUDGET_FILTRATION, II.OPAC.DEPTH_EQUIVALENCE]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Conservations validées pour COL-RHO-02, COL-Q-01, COL-SYN-08 et COL-EQ-02 ; disparition du motif initial de COL-RHO-02 à la suite de C1 (retrait de la lecture ρ du volume I) documentée, diagnostic historique N2 inchangé ; écritures indexées du glyphe ≡ (≡, ≡_b, ≡_k^{\\mathcal H}) conservées."
+    - "COL-SYN-10 : a_g et a_x retenus en remplacement de a_1 et a_2 du développement de G(x, g) dans l'annexe D, aux sept sites recensés (l. 661–758), en G0.7 ; association exacte préservée : a_1 (coefficient de δ, = m_1B) → a_g ; a_2 (coefficient de x, = m_1A) → a_x ; relation l. 721 écrite a_g + a_x c_1 = 0 ; jeu de Routh–Hurwitz (a_0, a_1, a_2) et ses correspondances Lean (ForcedBranch, charCoeffs, routhHurwitz_gap_eq) conservés intégralement."
+    - "Niveaux historiques maintenus (N2) ; aucune réserve, définition ni démonstration nouvelle."
+  consequences:
+    catalogue: {collisions: [COL-RHO-02, COL-Q-01, COL-SYN-08, COL-SYN-10, COL-EQ-02], effet: "arbitrées ; niveaux historiques maintenus"}
+    registre: "à reporter en G0.5e : portées de ρ (R1), q, P / p, ≡ ; coefficients a_g, a_x du développement distingués du jeu de Routh–Hurwitz"
+    lean: "aucun impact ; identifiants préservés ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : a_1, a_2 → a_g, a_x dans l'annexe D (7 sites, l. 661–758))"
+- id: D-C
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#17
+  option: "huit conservations ; Rb-1 ; correction de COL-SYN-04 ; Ap-1"
+  types: [NOT, EDI]
+  collisions: [COL-RHO-03, COL-RHO-04, COL-V-01, COL-E-01, COL-SYN-07, COL-LAB-01, COL-LOC-01, COL-LOC-03, COL-SYN-03, COL-SYN-04, COL-SYN-09]
+  objets: [I.C.MODAL_EIGENVALUE, I.E.SPECTRAL_RADIUS, II.PRES.INTERNAL_READOUT, I.C.REDUCED_VARIABLES, I.C.SCALAR_DIAGONAL_REDUCTION, I.II.TWO_SYSTEM_STATES, I.B.ENERGY, I.J.CELL_RESPONSE, I.R2.EVENT_CYCLE, I.CORE.REWIRING, II.OPAC.SELECTION_MARGIN, C.CERT.IMPACT_SEQUENCE, I.I.CLOSURE_HYPOTHESES, I.H.REDUCTION_HYPOTHESES, I.G.OBSERVATION_CONDITIONS, I.K.EQUIVALENCE_HYPOTHESES, I.B.CONDITION_S, I.A.CONTINUOUS_STATE, I.I.ALIGNED_SLOW_STATE, I.E.MONODROMY, I.B.JUMP_ENVELOPE, I.CORE.GRAPH_SPACE, I.CORE.ADMISSIBLE_INITIAL_CONDITION, I.II.APPROPRIATION, I.D.APPROPRIATION]
+  anomalies: []
+  reserves: []
+  enonce:
+    - "Conservations groupées validées sans instruction supplémentaire : COL-RHO-03, COL-RHO-04, COL-V-01, COL-E-01, COL-SYN-07, COL-LAB-01, COL-LOC-01, COL-LOC-03 ; portées et justifications existantes documentées (dossier G0.5d § 4.1) ; aucun nouveau symbole ; niveaux historiques maintenus (N0–N1)."
+    - "COL-SYN-03 — Rb-1 : \\widehat R notation de référence de l'enveloppe définie dans l'annexe B ; les 14 occurrences de R_b du livre I (l. 1049–1177) remplacées en G0.7 ; les 16 occurrences de \\widehat R de l'annexe B conservées ; définitions, hypothèses, résultats et identifiants LaTeX préservés ; enveloppe \\widehat R = r_J(R + R_∞) distinguée du niveau asymptotique R_∞ (D-B2)."
+    - "COL-SYN-04 : correction typographique \\mathcal G_N → \\mathfrak G_N au livre I l. 764, sans modification scientifique ; définition existante (l. 165–169) conservée ; références de lignes du catalogue (l. 154, 168, 761 → l. 165, 168, 764) corrigées en G0.5e."
+    - "COL-SYN-09 — Ap-1 : énoncé def:D-appropriation (annexe D) désigné comme référence documentaire de l'appropriation, notamment pour le raccord avec Lean (IsAppropriated) ; \\mathcal A_1 retenu pour l'attracteur final aux trois sites du livre II (l. 644, 648, 651) en G0.7 ; définition du livre II (def:t2-appropriation), hypothèses, contenu mathématique et identifiants LaTeX conservés ; conditions d'équivalence documentées dans R001 et E6 préservées ; équivalence non généralisée au-delà du cadre vérifié ; Lean non modifié."
+    - "Aucune réserve, définition ni démonstration nouvelle ; statuts des relations préservés."
+  consequences:
+    catalogue: {collisions: [COL-RHO-03, COL-RHO-04, COL-V-01, COL-E-01, COL-SYN-07, COL-LAB-01, COL-LOC-01, COL-LOC-03, COL-SYN-03, COL-SYN-04, COL-SYN-09], effet: "arbitrées ; niveaux historiques maintenus (N0–N1)"}
+    registre: "à reporter en G0.5e : portées des huit conservations ; synonymie R_b ≡ \\widehat R et référence \\widehat R ; \\mathfrak G_N et lignes corrigées de COL-SYN-04 ; référence documentaire def:D-appropriation, attracteur final \\mathcal A_1, cadre de R001 et E6"
+    lean: "aucun impact ; IsAppropriated suit déjà l'annexe D ; aucun dépôt connexe modifié"
+    table: "aucune"
+  intervention_manuscrits: "aucune en G0.5d (G0.7 : R_b → \\widehat R, livre I, 14 sites ; \\mathcal G_N → \\mathfrak G_N, livre I l. 764 ; \\mathcal A → \\mathcal A_1, livre II l. 644, 648, 651)"
+- id: CLOTURE-G05d
+  date: '2026-11-30'
+  phase: G0.5d
+  dossier: audits/G0/G0_05d_residual_dossiers.md#21
+  option: "D-A, D-B et D-C définitivement validés ; contrôles de clôture des §§ 18–20 acceptés"
+  types: [NOT, SEM, EDI]
+  collisions: [COL-OME-01]
+  objets: []
+  anomalies: [A-G02-03, A-G02-09, A-G02-10, A-G02-11, A-G02-12, A-G02-13]
+  reserves: [R-G0-23]
+  enonce:
+    - "Arbitrages D-A1 à D-A5 (et complément de D-A1), D-B1 à D-B4 et D-C définitivement validés ; contrôles de clôture et synthèse des reports (dossier G0.5d §§ 18–20) acceptés."
+    - "Renvoi documentaire COL-OME-01 → D-A1 (G-A) validé, sans décision nouvelle ni modification du diagnostic historique (N3)."
+    - "Dix ajouts dérivés de collisions_summary.json issus de D-C acceptés (après COL-SSTRUCT-01, COL-EQ-01 et huit collisions D-B)."
+    - "Anomalies A-G02-03, -09, -10, -11, -12, -13 : statut « arbitrée, à appliquer ; non corrigée », distinct de « corrigée »."
+    - "Préservés : références figées ; diagnostics historiques, dont le reclassement validé de COL-DEPTH-01 ; statuts des relations scientifiques, sous réserve des reports déjà arbitrés ; réserves existantes ; R-G0-23 ouverte et non bloquante."
+    - "Commit et push autorisés sur harmonisation/g0 (dossier G0.5d, journal, catalogue, résumé dérivé, RESERVES.md, STATUS.md) ; pas de fusion dans main."
+    - "Ouverture de G0.5e (consolidation) après clôture effective et push : report des décisions dans le registre, la table (décisions explicites seulement) et le catalogue ; aucune nouvelle phase d'arbitrage ; arrêt avant commit et avant G0.6."
+  intervention_manuscrits: "aucune"

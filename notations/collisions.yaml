@@ -63,6 +63,7 @@ collisions:
   objets: [I.R1.REOPENING_RATE, I.III.READING]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B4 (30/11/2026) : conservation ; motif initial disparu à la suite de C1 (lecture ρ retirée du volume I), diagnostic historique N2 inchangé"
   intervention: A_ARBITRER
   portee: intra_I
   portees_respectives: "R1 : livre II ch. R1, annexes E–F (48 occurrences) ; lecture : livre III, annexes G–L"
@@ -83,6 +84,7 @@ collisions:
   objets: [I.C.MODAL_EIGENVALUE, I.E.SPECTRAL_RADIUS]
   nature: [HOMONYMIE]
   niveau: N0
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: PRESERVER
   portee: intra_I
   portees_respectives: "valeur propre : annexe C § Portée pour le réseau complet (8 occurrences) ; ρ_sp : annexes E–F (4)"
@@ -103,6 +105,7 @@ collisions:
   objets: [I.E.SPECTRAL_RADIUS, II.PRES.INTERNAL_READOUT]
   nature: [QUASI_COLLISION]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: PRESERVER
   portee: inter
   justification: "glyphes indexés proches, objets sans rapport (rayon spectral contre lecture interne) ; indices explicites"
@@ -181,7 +184,7 @@ collisions:
   objets: [I.K.CLASS_RESPONSE, I.III.RESPONSE]
   nature: [AMBIGUITE]
   niveau: N4
-  decision_G05: "S4 rendue le 28/11/2026 (option A, lecture L1, notations/decisions_G05.yaml) : application globale de réponse X ↦ (\\mathcal R_X^ρ(\\mathcal H))_{\\mathcal H∈𝔅}, à définir en annexe G ; ∼_{𝔅,ρ} est l'égalité des images ; niveau N4 conservé comme diagnostic ; notation en G0.5d ; C1 (30/11/2026) : indice de résolution \\mathfrak r retenu pour l'application globale de réponse ; symbole principal et codomaine reportés à G0.5d"
+  decision_G05: "S4 rendue le 28/11/2026 (option A, lecture L1, notations/decisions_G05.yaml) : application globale de réponse X ↦ (\\mathcal R_X^ρ(\\mathcal H))_{\\mathcal H∈𝔅}, à définir en annexe G ; ∼_{𝔅,ρ} est l'égalité des images ; niveau N4 conservé comme diagnostic ; notation en G0.5d ; C1 (30/11/2026) : indice de résolution \\mathfrak r retenu pour l'application globale de réponse ; symbole principal et codomaine reportés à G0.5d ; D-A1 (30/11/2026, G-A) : \\mathcal R^{\\mathfrak B,\\mathfrak r} : \\mathfrak X → (\\mathcal Y_{\\mathfrak r})^{\\mathfrak B}, X ↦ (\\mathcal R_X^{\\mathfrak r}(\\mathcal H))_{\\mathcal H∈\\mathfrak B} ; codomaine : applications de 𝔅 dans \\mathcal Y_{\\mathfrak r}, sans symbole nouveau ni structure supplémentaire ; égalité des images = caractérisation de ∼_{𝔅,𝔯} (S4) ; N4 conservé comme diagnostic historique"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-05]
@@ -227,6 +230,7 @@ collisions:
   objets: [I.III.REALIZATION_SPACE, I.II.TWO_SYSTEM_STATES, I.K.AUGMENTED_STATE, II.PRES.ORGANISATION_FIBRE, I.J.CELL_RESPONSE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N2
+  decision_G05: "D-B2 (30/11/2026) : conservation validée ; correction G0.5e : le volume I emploie x_A (coordonnée scalaire de la source), non X_A"
   intervention: A_ARBITRER
   portee: inter
   justification: "X nu ou indexé désigne au volume I une réalisation, un indice de système ou un ensemble d'états ; au volume II, X_s et X_A sont des fibres d'organisation ; X_A en particulier existe dans les deux volumes avec des sens différents (état x_A de la source, livre II, contre fibre de structure A, volume II)"
@@ -336,7 +340,7 @@ collisions:
   objets: [II.OPAC.PARAM_DOMAIN, I.III.PROBE_FAMILY, I.H.RESPONSE_MAP, I.I.SLOW_RESPONSE_MAP, I.J.CELL_RESPONSE, I.K.EXTENDED_RESPONSE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N3
-  decision_G05: "S4 : le terme « carte de réponse » désigne déjà Ω_{\\mathcal P,ρ} et \\widehat Ω (annexes H, K) ; distinguer l'application globale de réponse en G0.5d ; C8 (30/11/2026, S-B et R-B) : domaine des paramètres de sonde du livre III noté \\mathfrak U (28 occurrences, dont ∂_Ω → ∂_{\\mathfrak U}, \\mathcal G_{Ω,ρ} → \\mathcal G_{\\mathfrak U,\\mathfrak r}, \\mathfrak B_Ω → \\mathfrak B_{\\mathfrak U}) ; cartes de réponse des annexes H–K notées \\mathcal Q (72 occurrences, décorations et indices préservés, indice \\mathfrak r) ; Ω conservé pour le domaine paramétrique des coupes (volume II) ; X077 inchangée ; macros en G0.6 ; N3 conservé comme diagnostic historique"
+  decision_G05: "S4 : le terme « carte de réponse » désigne déjà Ω_{\\mathcal P,ρ} et \\widehat Ω (annexes H, K) ; distinguer l'application globale de réponse en G0.5d ; C8 (30/11/2026, S-B et R-B) : domaine des paramètres de sonde du livre III noté \\mathfrak U (28 occurrences, dont ∂_Ω → ∂_{\\mathfrak U}, \\mathcal G_{Ω,ρ} → \\mathcal G_{\\mathfrak U,\\mathfrak r}, \\mathfrak B_Ω → \\mathfrak B_{\\mathfrak U}) ; cartes de réponse des annexes H–K notées \\mathcal Q (72 occurrences, décorations et indices préservés, indice \\mathfrak r) ; Ω conservé pour le domaine paramétrique des coupes (volume II) ; X077 inchangée ; macros en G0.6 ; N3 conservé comme diagnostic historique ; renvoi documentaire (clôture G0.5d, 30/11/2026) : distinction entre application globale de réponse et cartes de réponse acquise par D-A1 (G-A : \\mathcal R^{𝔅,𝔯} : 𝔛 → (\\mathcal Y_𝔯)^{𝔅}) et C8–C10 (\\mathcal Q) ; sans décision nouvelle ; N3 historique inchangé"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   revue_F1: "N3 maintenu (F1) : espace des paramètres de sonde contre domaine du paramètre caché (X077, ANA) : proximité de rôle"
@@ -359,6 +363,7 @@ collisions:
   objets: [II.OPAC.PARAMETRIZATION, I.III.TRANSITIONS, I.E.MONODROMY, I.D.INTERACTION_MAP]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B2 (30/11/2026) : Φ-1 — dérogation motivée pour la famille des transitions Φ_e, Φ_{\\mathcal H} ; autres usages conservés"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   niveau_G04_initial: N3
@@ -405,6 +410,7 @@ collisions:
   objets: [II.PRES.STRUCT_VALUES, I.H.CONTENT_SPACE]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-A3 (30/11/2026) : Σc-1 — \\mathcal S de l'annexe H renommé \\mathcal C (l. 203, 293, 594, en G0.7), désigné en toutes lettres à sa première introduction ; rôles préservés ; aucune structure nouvelle ; hypothèse topologique de la l. 594 à contrôler en G0.7 ; \\Sstruct inchangée"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -449,7 +455,7 @@ collisions:
   objets: [I.R2.RETURN_MAP, I.III.RESPONSE, I.II.HISTORY_RESPONSE_FUNCTION, II.OPAC.JOINT_REACHABLE_SET]
   nature: [HOMONYMIE]
   niveau: N1
-  decision_G05: "S4 : forme \\mathcal R^{𝔅,ρ} (application globale) ajoutée à la famille \\mathcal R ; examen en G0.5d"
+  decision_G05: "S4 : forme \\mathcal R^{𝔅,ρ} (application globale) ajoutée à la famille \\mathcal R ; examen en G0.5d ; D-A1 (30/11/2026) : forme \\mathcal R^{\\mathfrak B,\\mathfrak r} retenue (G-A) ; réponse individuelle, application globale, équivalence, quotient et cartes \\mathcal Q distingués ; \\mathcal R_g et \\mathcal R_0^{(1,2)} réemplois disjoints (X080 DIST) ; N1 maintenu"
   intervention: DOCUMENTER
   portee: inter
   relations: [X080, X027]
@@ -470,7 +476,7 @@ collisions:
   objets: [I.II.HISTORY_RESPONSE_FUNCTION, I.III.RESPONSE]
   nature: [AMBIGUITE, SYNONYMIE]
   niveau: N2
-  decision_G05: "S4 : distinguer réponse individuelle, application globale et quotient d'observation ; examen en G0.5d ; complément C8–C10 (30/11/2026) : u de \\mathcal R_{\\mathcal H}(u) (livre II l. 1822–1827, livre III) renommé \\mathfrak u, avec renvoi anticipé du livre II vers le livre III ; résolution de la collision (lecture associée au triplet) non acquise, examen en G0.5d (S4)"
+  decision_G05: "S4 : distinguer réponse individuelle, application globale et quotient d'observation ; examen en G0.5d ; complément C8–C10 (30/11/2026) : u de \\mathcal R_{\\mathcal H}(u) (livre II l. 1822–1827, livre III) renommé \\mathfrak u, avec renvoi anticipé du livre II vers le livre III ; résolution de la collision (lecture associée au triplet) non acquise, examen en G0.5d (S4) ; D-A1 (30/11/2026, T-A enrichie) : triplet du livre II conservé comme réponse particulière ; raccord avec le livre III (l. 333–344, \\mathfrak u) documenté sans nouveau symbole de résolution ; triplet non présumé résolution admissible de l'annexe G ; contrôle de typage présenté à l'auteur (G0_05d, § 7) ; volet sémantique non intégralement résolu ; N2 maintenu comme diagnostic historique ; D-A1-COMPL (30/11/2026, P1–P4) : volet notationnel arbitré ; volet sémantique « documenté, non résolu — R-G0-23 » ; triplet conservé comme écriture particulière historique, filiation conceptuelle sans identité mathématique ; raccord du livre III l. 333–344 à reformuler en G0.7 ; N2 maintenu comme diagnostic historique"
   intervention: A_ARBITRER
   portee: intra_I
   justification: "le livre III (l. 333–341) « précise » l'écriture du livre II comme \\mathcal R^ρ_{Φ_{\\mathcal H_0}(X_0)}(\\mathcal H_u) ; au livre II, la réponse est un triplet (T^*, g_app, \\mathcal A_∞) : la lecture ρ correspondante n'est pas explicitée"
@@ -492,6 +498,7 @@ collisions:
   objets: [I.G.OBS_EQUIVALENCE, I.III.RESPONSE_EQUIVALENCE, I.G.QUOTIENT_SYSTEM, II.OPAC.NERODE_EQUIVALENCE]
   nature: [SYNONYMIE, QUASI_COLLISION]
   niveau: N2
+  decision_G05: "D-A4 (30/11/2026) : N-1b — désignations « Nerode » conservées dans les deux volumes ; classe complète = classe des continuations admissibles ; fibre, ρ_int, égalité des domaines et distinction équivalence / quotient / congruence préservées ; G0.7 : qualification vol. II l. 1150, renvoi dans l'annexe G, vérification de l'encadré ; H-EXEC non assimilée à l'égalité des domaines ; X028, X029 candidates"
   intervention: A_ARBITRER
   revue_F1: "N2 maintenu (F1) ; reclassement N3 à examiner si X028 est rejetée (objets alors distincts sous le même terme « Nerode »)"
   portee: inter
@@ -513,7 +520,7 @@ collisions:
   objets: [I.III.FUNCTIONAL_HISTORY_EQUIVALENCE, I.L.BUDGET_FILTRATION, II.OPAC.DEPTH_EQUIVALENCE]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N2
-  decision_G05: "S6 : ≡_b (budgets, annexe L) et ≡_k^{\\mathcal H} (profondeur événementielle, volume II) restent des relations distinctes ; analogie de filtration X036 conservée ; N2 maintenu au réexamen (validé par l'auteur, clôture de G0.5a) : le risque d'interprétation porte sur le terme « profondeur », traité dans COL-DEPTH-01, non sur le glyphe ≡ indexé"
+  decision_G05: "S6 : ≡_b (budgets, annexe L) et ≡_k^{\\mathcal H} (profondeur événementielle, volume II) restent des relations distinctes ; analogie de filtration X036 conservée ; N2 maintenu au réexamen (validé par l'auteur, clôture de G0.5a) : le risque d'interprétation porte sur le terme « profondeur », traité dans COL-DEPTH-01, non sur le glyphe ≡ indexé ; D-B4 (30/11/2026) : conservation confirmée des écritures indexées de ≡"
   intervention: A_ARBITRER
   revue_F1: "N2 maintenu (F1) ; à réexaminer avec COL-DEPTH-01"
   portee: inter
@@ -588,7 +595,7 @@ collisions:
   objets: [II.DEPTH.DEPTH_RANK, I.C.AMPLITUDE_FACTOR, I.D.EFFECTIVE_WRITE_RATE]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B9.3 (30/11/2026), composante interne : k indice du dernier Kairos (i_k^*, t_k^*, τ^{(k)}, l. 1306–1351) conforme à la convention déclarée l. 1298 (r = k au dernier Kairos) ; instanciation d'indice, non collision ; volet intervolumes en G0.5c"
+  decision_G05: "B9.3 (30/11/2026), composante interne : k indice du dernier Kairos (i_k^*, t_k^*, τ^{(k)}, l. 1306–1351) conforme à la convention déclarée l. 1298 (r = k au dernier Kairos) ; instanciation d'indice, non collision ; volet intervolumes en G0.5c ; D-B2 (30/11/2026) : dérogation motivée pour k = α/β (annexes C–D ; Lean LambdaQ lam k)"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -610,7 +617,7 @@ collisions:
   objets: [II.DEPTH.DEPTH_RANK, I.C.PARALLEL_STIFFNESS, I.D.REST_LOAD, I.CORE.PRESSURE_RESET, I.CORE.VELOCITY_RESET, I.III.RESIDUAL_CONTRIBUTION]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B9.4 (30/11/2026), composante interne : r_s = pr_1 (DEC-06) et r du contre-exemple de la l. 440 (DEC-01) conservés, réemplois locaux ; volet intervolumes en G0.5c"
+  decision_G05: "B9.4 (30/11/2026), composante interne : r_s = pr_1 (DEC-06) et r du contre-exemple de la l. 440 (DEC-01) conservés, réemplois locaux ; volet intervolumes en G0.5c ; D-B2 (30/11/2026) : dérogation motivée pour r = ‖τ‖ (m(r)) ; justification Lean corrigée : rP = coefficient r_P, raccord de r par AnnexC/ScalarSystem.lean"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -634,7 +641,7 @@ collisions:
   objets: [I.CORE.FLOW_SET, II.HYB.FLOW_SET, I.B.JUMP_ENVELOPE, I.III.COMPOSITION_EFFECT, I.J.HYBRID_CELLS]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "Application de B9.6 (30/11/2026), composante interne : étiquette de témoin C (l. 1208) conservée (DEC-11) ; volet intervolumes en G0.5c"
+  decision_G05: "Application de B9.6 (30/11/2026), composante interne : étiquette de témoin C (l. 1208) conservée (DEC-11) ; volet intervolumes en G0.5c ; D-B2 (30/11/2026) : C = b/(2a) → R_∞ (livre I 4 sites, annexe B 5 sites, G0.7), niveau asymptotique de la borne de Lyapunov, sans statut de limite effective ; autres usages de C conservés"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   niveau_G04_initial: N3
@@ -660,7 +667,7 @@ collisions:
   objets: [I.CORE.JUMP_SET, I.F.TWO_EXPOSURE_PROTOCOL, I.J.DOMAINS, I.K.PLASTIC_VARIABLE, II.HYB.JUMP_SET, II.KERNEL.JUMP_SET, C.TRANS.EPISODE_DYNAMICS]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B8 rendue le 30/11/2026 (option DA), composante interne au volume II seulement : D ensemble de saut et D_{(φ,μ)} différentielle locale (l. 1709) conservés, sans renommage ; N2 conservé ; volet intervolumes (délai, domaines, matrice D_r) à instruire en G0.5c"
+  decision_G05: "B8 rendue le 30/11/2026 (option DA), composante interne au volume II seulement : D ensemble de saut et D_{(φ,μ)} différentielle locale (l. 1709) conservés, sans renommage ; N2 conservé ; volet intervolumes (délai, domaines, matrice D_r) à instruire en G0.5c ; D-B1 (30/11/2026) : usages de D conservés ; annexe J : D → D_r (domaine de paramètres, 12 sites, G0.7), définition et partition préservées, non assimilé à l'ensemble de saut ; D conservé dans l'annexe K"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|D']
@@ -682,6 +689,7 @@ collisions:
   objets: [I.CORE.KAIROS_OPERATOR, I.C.INTERNAL_DIAGONAL, I.G.HISTORY_MONOID, I.H.PREFIX, II.WALLS.SCORES_WALLS]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B1 (30/11/2026) : usages de \\mathcal D conservés ; écritures des délais non unifiées sans identité sémantique établie"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|\mathcal{D}']
@@ -702,6 +710,7 @@ collisions:
   objets: [I.R1.PERMEABILITY, I.B.JUMP_ENVELOPE, I.C.AMPLITUDE_FACTOR, I.J.DOMAINS, I.I.ALIGNED_SUBSPACE]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B4 (30/11/2026) : conservation avec portées documentées"
   intervention: A_ARBITRER
   portee: intra_I
   cles_ambigues: ['volI|q']
@@ -742,7 +751,7 @@ collisions:
   objets: [I.CORE.ADJACENCY, II.KERNEL.ADJACENCY, I.II.TWO_SYSTEM_STATES, I.III.RESPONSE_REGION, I.D.BRANCH_EXPANSION_COEFFS, I.B.LYAPUNOV_CONSTANTS, I.H.APPROPRIATION_SET, I.I.SLOW_APPROPRIATION_SET, I.D.LINEAR_PREDICTOR, I.E.MONODROMY]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B9.6 (30/11/2026), composante interne : étiquette « paire miroir A » conservée ([CTRL] étiquette de témoin, non variable algébrique : l. 1206, 1211) ; étiquette B du même tableau conservée par application de B9.6 (DEC-11) ; volet intervolumes en G0.5c"
+  decision_G05: "B9.6 (30/11/2026), composante interne : étiquette « paire miroir A » conservée ([CTRL] étiquette de témoin, non variable algébrique : l. 1206, 1211) ; étiquette B du même tableau conservée par application de B9.6 (DEC-11) ; volet intervolumes en G0.5c ; D-B2 (30/11/2026) : conservation validée ; hypothèse du dossier G0.5d § 3 sur la désignation du graphe par A au livre II retirée (non confirmée)"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|A', 'volI|B']
@@ -765,7 +774,7 @@ collisions:
   objets: [I.R2.INTERFACE_VARIABLE, I.H.FAST_INTERFACE, I.III.SLOW_MEMORY, II.SA.SEMIALGEBRAIC_BLOCK]
   nature: [AMBIGUITE, HOMONYMIE]
   niveau: N2
-  decision_G05: "S2 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : annexes H–K cadre observationnel général ; R2 réalisation possible, non établie ; χ R2 ↔ χ H–K : correspondance fonctionnelle candidate, identité non établie ; portées en G0.5d"
+  decision_G05: "S2 rendue le 28/11/2026 (option A enrichie, notations/decisions_G05.yaml) : annexes H–K cadre observationnel général ; R2 réalisation possible, non établie ; χ R2 ↔ χ H–K : correspondance fonctionnelle candidate, identité non établie ; portées en G0.5d ; D-A3 (30/11/2026) : X-1 — χ conservé dans toutes les portées (R2, H–K, livre III, χ_{ij} vol. II) ; convention scalaire / vectorielle de R2 documentée ; χ R2 ↔ χ H–K candidate (S2) ; \\vec\\chi sans correspondance nouvelle"
   intervention: A_ARBITRER
   portee: inter
   justification: "homonymie intravolume à instruire (D4) : χ de R2 et χ des annexes H–K sont tous deux « variable d'interface » ; l'identité n'est pas établie (relation homonyme_a_instruire au registre) ; au volume II, χ_{ij} est un objet technique sans rapport"
@@ -786,7 +795,7 @@ collisions:
   objets: [I.CORE.SIMILARITY, I.C.STRUCTURAL_EQUILIBRIUM, I.C.EQUILIBRIUM_JACOBIAN, I.F.INTERFACE_MEMORY, I.H.MEMORY_CONTENT, I.III.SLOW_MEMORY, I.H.SWITCH_POINT]
   nature: [HOMONYMIE, SYNONYMIE, AMBIGUITE]
   niveau: N2
-  decision_G05: "S2 : mémoires R2, livre III et H–K en correspondance candidate ; mécanisme de constitution, contenu mnésique et représentations (scalaire, vectorielle, alignée) distingués ; pas d'identité générale déduite de lois communes ; G0.5d"
+  decision_G05: "S2 : mémoires R2, livre III et H–K en correspondance candidate ; mécanisme de constitution, contenu mnésique et représentations (scalaire, vectorielle, alignée) distingués ; pas d'identité générale déduite de lois communes ; G0.5d ; D-A3 (30/11/2026) : S-1 — usages de s conservés, distinctions S2 préservées (mécanisme, contenu, représentation, lenteur, persistance) ; S-2a — \\mathbf s référence pour la synonymie livre II ≡ annexe F (6 \\boldsymbol s de l'annexe F en G0.7) ; H–I préservées ; \\vec s, \\vec\\chi conservés"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-13]
@@ -810,7 +819,7 @@ collisions:
   objets: [II.PRES.STRUCT_VALUES, II.SA.SEMIALGEBRAIC_BLOCK, I.H.MEMORY_CONTENT, I.III.SLOW_MEMORY]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B9.7 (30/11/2026), composante interne : s ∈ \\Sstruct et s_i, s_j (réservation V5.16) conservés ; volet intervolumes en G0.5c"
+  decision_G05: "B9.7 (30/11/2026), composante interne : s ∈ \\Sstruct et s_i, s_j (réservation V5.16) conservés ; volet intervolumes en G0.5c ; D-A3 (30/11/2026) : S-3 — s conservé au volume II et au volume I, types et portées documentés ; B9.7 et réservations V5.16 préservées"
   intervention: A_ARBITRER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -830,7 +839,7 @@ collisions:
   objets: [I.C.SCALAR_DIAGONAL_REDUCTION, I.H.SLOW_CLOCK, II.OPAC.JOINT_REACHABLE_SET, II.CONIC.BLOCK, I.D.REST_LOAD]
   nature: [HOMONYMIE, AMBIGUITE]
   niveau: N2
-  decision_G05: "S2 : θ composante de trace (C–F, livre II) et θ horloge ou phase intermédiaire (H–K) déclarés distincts ; homonymie traitée en G0.5d ; identifiants Lean préservés ; B9.8 (30/11/2026), composante interne : angles θ (action-angle l. 598, θ_r(u) l. 1243–1254, polaire l. 1710–1748) conservés"
+  decision_G05: "S2 : θ composante de trace (C–F, livre II) et θ horloge ou phase intermédiaire (H–K) déclarés distincts ; homonymie traitée en G0.5d ; identifiants Lean préservés ; B9.8 (30/11/2026), composante interne : angles θ (action-angle l. 598, θ_r(u) l. 1243–1254, polaire l. 1710–1748) conservés ; D-A2 (30/11/2026, Θh-1) : θ conservé dans les deux portées (trace : C–F, livre II ; horloge intermédiaire : H–K, livre III, 68 occurrences dont 7 \\boldsymbol\\theta) ; S2 strictement préservée ; aucun usage conjoint constaté ; G0.7 : qualification de θ dans l'annexe F l. 740–744 et 862 et près de l'annexe H l. 63, contre le parallélisme des triplets (p, χ, θ) ; aucun renommage ni figure modifiée ; Θd-2 : θ_d conservé, indice d = découplage ; N2 maintenu comme diagnostic historique"
   intervention: A_ARBITRER
   portee: inter
   anomalies: [A-G02-10, A-G02-13]
@@ -876,6 +885,7 @@ collisions:
   objets: [I.C.REDUCED_VARIABLES, I.C.SCALAR_DIAGONAL_REDUCTION, I.II.TWO_SYSTEM_STATES]
   nature: [HOMONYMIE]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: PRESERVER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -897,6 +907,7 @@ collisions:
   objets: [I.B.ENERGY, I.J.CELL_RESPONSE, I.R2.EVENT_CYCLE]
   nature: [HOMONYMIE]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: DOCUMENTER
   facteur_aggravant: reservation_volume_II
   portee: inter
@@ -916,7 +927,7 @@ collisions:
   objets: [I.G.HISTORY_MONOID, II.HIST.MONOID, I.B.CROSS_TERM_PARAMETER, II.TRANS.PROTOCOL_PARAMETER, II.CONIC.BLOCK]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N2
-  decision_G05: "B8 rendue le 30/11/2026 (option EA, notations/decisions_G05.yaml), composante interne au volume II seulement : ε unité du monoïde, ε paramètre de déformation (compagnons préservés, B5), ε indice de côté dans {−,+} (l. 1458–1481, 19 occurrences, DEC-05), \\epsilon écart local du bloc conique ; distinction par type, portée et contexte, non par la seule typographie ; N2 conservé ; volet intervolumes (terme croisé, approximation) à instruire en G0.5c"
+  decision_G05: "B8 rendue le 30/11/2026 (option EA, notations/decisions_G05.yaml), composante interne au volume II seulement : ε unité du monoïde, ε paramètre de déformation (compagnons préservés, B5), ε indice de côté dans {−,+} (l. 1458–1481, 19 occurrences, DEC-05), \\epsilon écart local du bloc conique ; distinction par type, portée et contexte, non par la seule typographie ; N2 conservé ; volet intervolumes (terme croisé, approximation) à instruire en G0.5c ; D-B2 (30/11/2026) : conservation validée (types disjoints)"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|\varepsilon', 'volII|\varepsilon', 'volII|\epsilon']
@@ -938,7 +949,7 @@ collisions:
   objets: [I.C.HOMOGENEOUS_MANIFOLD, I.CORE.LYAPUNOV, I.R2.EVENT_CYCLE, I.III.RELAXATION_PROTOCOL, I.C.ACTIVE_WELL_CYCLE, II.KERNEL.ANTISYMMETRIC_TRACE_INCREMENT, II.KERNEL.HIDDEN_TRACE_DIFFERENCE]
   nature: [HOMONYMIE]
   niveau: N2
-  decision_G05: "B8 rendue le 30/11/2026 (option ΔA), composante interne au volume II seulement : Δτ_h (incrément écrit par une boucle) et Δτ_j (différence entre deux exécutions en un nœud) conservés ; schéma cohérent sans identification des objets ni relation algébrique postulée ; N2 conservé ; volet intervolumes (variété homogène, période, délai) à instruire en G0.5c"
+  decision_G05: "B8 rendue le 30/11/2026 (option ΔA), composante interne au volume II seulement : Δτ_h (incrément écrit par une boucle) et Δτ_j (différence entre deux exécutions en un nœud) conservés ; schéma cohérent sans identification des objets ni relation algébrique postulée ; N2 conservé ; volet intervolumes (variété homogène, période, délai) à instruire en G0.5c ; D-B1 (30/11/2026) : usages de Δ conservés ; écritures des délais non unifiées sans identité sémantique établie"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|\Delta', 'volII|\Delta']
@@ -959,6 +970,7 @@ collisions:
   objets: [I.II.AUTONOMOUS_ATTRACTORS, I.H.PREFIX, I.D.CONTACT_PROTOCOL, I.H.PROBE, II.OPAC.WORD_PARTITION, I.CORE.LYAPUNOV, I.III.RELAXATION_PROTOCOL, II.TAX.MECHANISM_WITNESSES, I.H.REGRAINING, I.III.NEIGHBOURHOOD_GRAPH, I.K.PRESENTATIONS, I.CORE.NODES, I.C.LYAPUNOV_LAMBDA0, I.I.ALIGNED_SUBSPACE, I.E.MONODROMY]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B3 (30/11/2026) : conservation groupée, types et portées documentés ; \\mathcal P contact / sonde sans correspondance candidate (relation non instruite)"
   intervention: A_ARBITRER
   portee: inter
   cles_ambigues: ['volI|\mathcal{V}']
@@ -981,6 +993,7 @@ collisions:
   objets: [I.G.HISTORY_MONOID, I.III.EPISODES, II.PRES.ADMISSIBLE_PAIRS]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B3 (30/11/2026) : conservation ; X079 (DIST établie) préservée"
   intervention: A_ARBITRER
   portee: inter
   relations: [X079]
@@ -1003,7 +1016,7 @@ collisions:
   objets: [I.C.SCALAR_DIAGONAL_REDUCTION]
   nature: [SYNONYMIE]
   niveau: N2
-  decision_G05: "S2 : le θ de la réduction scalaire est la composante de trace, distincte de l'horloge des annexes H–K"
+  decision_G05: "S2 : le θ de la réduction scalaire est la composante de trace, distincte de l'horloge des annexes H–K ; D-A2 (30/11/2026, Θ-2) : θ_D conservé dans l'annexe C (C9) et θ dans les annexes D, E, F et le livre II (114 occurrences, dont 45 indicées) ; construction diagonale identique ; correspondance des variables scalaires documentée (identité exacte conditionnelle à la trivialité de la réduction homogène pour B) ; équations identiques seulement pour le système forcé continu (annexes C et D, au changement de notation près) ; systèmes autonome, forcé continu et R2 distingués ; conservation motivée (conventions locales, indices existants, D délai dans l'annexe F) ; N2 maintenu comme diagnostic historique"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-10]
@@ -1023,7 +1036,7 @@ collisions:
   objets: [I.D.REST_LOAD]
   nature: [SYNONYMIE, HOMONYMIE]
   niveau: N2
-  decision_G05: "S2 : θ_∞ et θ_0(g) relèvent de la composante de trace ; sans incidence sur le θ des annexes H–K"
+  decision_G05: "S2 : θ_∞ et θ_0(g) relèvent de la composante de trace ; sans incidence sur le θ des annexes H–K ; D-A2 (30/11/2026, Θ0-1) : θ_∞ et θ_0(g) conservés ; synonymie exacte documentée (B exactement au repos, même équation, gw/β) ; distincte des égalités conditionnelles (θ^*(0,g), √2 θ_∞ = τ_ign, θ̄ = θ_ign) ; θ_0 (condition initiale) et θ_∞^± préservés ; homonymie θ_0 / θ_0(g) non étendue au livre II ; N2 maintenu comme diagnostic historique"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-13]
@@ -1043,6 +1056,7 @@ collisions:
   objets: [I.B.JUMP_ENVELOPE]
   nature: [SYNONYMIE]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : Rb-1 — \\widehat R référence de l'enveloppe (annexe B, 16 sites conservés) ; R_b → \\widehat R au livre I (14 sites, G0.7) ; distinguée de R_∞ (D-B2)"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-11]
@@ -1063,6 +1077,7 @@ collisions:
   objets: [I.CORE.GRAPH_SPACE, I.CORE.ADMISSIBLE_INITIAL_CONDITION]
   nature: [SYNONYMIE, QUASI_COLLISION]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : correction typographique \\mathcal G_N → \\mathfrak G_N (livre I l. 764, G0.7) ; lignes du catalogue à corriger en G0.5e (l. 165, 168, 764)"
   intervention: CORRECTION_CANDIDATE
   portee: intra_I
   anomalies: [A-G02-12]
@@ -1082,7 +1097,7 @@ collisions:
   objets: [I.CORE.KAIROS_OPERATOR, II.HYB.JUMP_OPERATOR, II.HYB.CASCADE_MAP, I.J.SIGNATURE]
   nature: [SYNONYMIE, HOMONYMIE]
   niveau: N1
-  decision_G05: "B9.9 (30/11/2026), composante interne : K = 7 (l. 1286 deux fois, l. 1291) remplacé par une formulation textuelle (« jusqu'au septième Kairos », borne de l'exploration) ; K = B − B′ (l. 674–685) conservé, réemploi local de preuve ; volet intervolumes en G0.5c"
+  decision_G05: "B9.9 (30/11/2026), composante interne : K = 7 (l. 1286 deux fois, l. 1291) remplacé par une formulation textuelle (« jusqu'au septième Kairos », borne de l'exploration) ; K = B − B′ (l. 674–685) conservé, réemploi local de preuve ; volet intervolumes en G0.5c ; D-A5 (30/11/2026) : K-1, Kj-1, Ke-1 — \\mathcal K_i, \\mathcal K (vol. I), K, K^* (vol. II), \\mathcal K des signatures (annexe J), K_e (annexe K) et matrices K_i (annexe A) conservés ; X007 GEN établie dans l'instanciation du noyau, sans identité universelle ; X008 candidate ; correspondances Lean documentées, aucun renommage"
   intervention: A_ARBITRER
   portee: inter
   relations: [X007, X008]
@@ -1125,7 +1140,7 @@ collisions:
   objets: [I.CORE.REWIRING, II.OPAC.SELECTION_MARGIN, C.CERT.IMPACT_SEQUENCE]
   nature: [SYNONYMIE]
   niveau: N1
-  decision_G05: "B9.11 (30/11/2026) : conservation explicitement confirmée (i_r^* = i_r documentée ; i_k^* conforme à la l. 1298) ; N1 historique ; volet intervolumes (i^* du vol. I) en G0.5c"
+  decision_G05: "B9.11 (30/11/2026) : conservation explicitement confirmée (i_r^* = i_r documentée ; i_k^* conforme à la l. 1298) ; N1 historique ; volet intervolumes (i^* du vol. I) en G0.5c ; D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: DOCUMENTER
   portee: inter
   relations: [X063, X072]
@@ -1145,7 +1160,7 @@ collisions:
   objets: [I.CORE.PRESSURE_RESET]
   nature: [SYNONYMIE, AMBIGUITE]
   niveau: N2
-  decision_G05: "S7 rendue le 28/11/2026 (option A et convention d'écriture, notations/decisions_G05.yaml) : équivalence des resets établie pour le noyau (R002) ; pour R2, retenue seulement sur le cycle au repos de l'annexe E (p⁻=Θ) ; convention : P⁺=r_P P⁻ écriture générale, P⁺=r_P Θ spécialisation conditionnelle là où le déclenchement exact au seuil est établi ; gardes et domaines inchangés ; Lean conservé ; R-G0-16 maintenue ; casse P/p en G0.5d"
+  decision_G05: "S7 rendue le 28/11/2026 (option A et convention d'écriture, notations/decisions_G05.yaml) : équivalence des resets établie pour le noyau (R002) ; pour R2, retenue seulement sur le cycle au repos de l'annexe E (p⁻=Θ) ; convention : P⁺=r_P P⁻ écriture générale, P⁺=r_P Θ spécialisation conditionnelle là où le déclenchement exact au seuil est établi ; gardes et domaines inchangés ; Lean conservé ; R-G0-16 maintenue ; casse P/p en G0.5d ; D-B4 (30/11/2026) : conservation de la casse P / p (S7)"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-08]
@@ -1165,6 +1180,7 @@ collisions:
   objets: [I.II.APPROPRIATION, I.D.APPROPRIATION]
   nature: [SYNONYMIE]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : Ap-1 — def:D-appropriation référence documentaire (raccord Lean) ; \\mathcal A → \\mathcal A_1 au livre II (l. 644, 648, 651, G0.7) ; définition du livre II conservée ; cadre de R001 et E6 préservé, non généralisé"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-03]
@@ -1184,6 +1200,7 @@ collisions:
   objets: [I.D.BRANCH_EXPANSION_COEFFS, I.C.EQUILIBRIUM_JACOBIAN]
   nature: [HOMONYMIE]
   niveau: N2
+  decision_G05: "D-B4 (30/11/2026) : a_1, a_2 du développement de G(x, g) → a_g, a_x (annexe D, 7 sites, l. 661–758, G0.7), association terme à terme préservée ; jeu de Routh–Hurwitz et correspondances Lean conservés"
   intervention: A_ARBITRER
   portee: intra_I
   anomalies: [A-G02-09]
@@ -1227,6 +1244,7 @@ collisions:
   objets: [I.I.CLOSURE_HYPOTHESES, I.H.REDUCTION_HYPOTHESES, I.G.OBSERVATION_CONDITIONS, I.K.EQUIVALENCE_HYPOTHESES, I.B.CONDITION_S]
   nature: [HOMONYMIE, QUASI_COLLISION]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: DOCUMENTER
   portee: intra_I
   justification: "étiquettes d'hypothèses réemployées entre annexes ; O1 (annexe H) reprend en substance (O1) de l'annexe G ; (A1) se lit comme la section A.1 dans la table des énoncés"
@@ -1374,6 +1392,7 @@ collisions:
   objets: [I.C.SCALAR_DIAGONAL_REDUCTION, I.A.CONTINUOUS_STATE, I.I.ALIGNED_SLOW_STATE, I.C.REDUCED_VARIABLES]
   nature: [HOMONYMIE]
   niveau: N0
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: PRESERVER
   portee: intra_I
   cles_ambigues: ['volI|x', 'volI|z', 'volI|h', 'volI|x_{0}', 'volI|z_{0}', 'volI|t_{0}']
@@ -1415,6 +1434,7 @@ collisions:
   objets: [I.E.MONODROMY]
   nature: [HOMONYMIE]
   niveau: N1
+  decision_G05: "D-C (30/11/2026) : conservation groupée validée ; portées et justifications documentées ; aucun nouveau symbole"
   intervention: PRESERVER
   portee: intra_I
   cles_ambigues: ['volI|R_{V}']
