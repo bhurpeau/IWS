@@ -10,6 +10,8 @@ hypothèses nommées (lieurs « (h… : …) ») et classes d'instances.
 
 Dimensions (plan G0.8, § 7) : statut ∈ {établie, conditionnelle, non formalisée, indéterminée} ;
 écart ∈ {aucun, notation seule, différence de portée, divergence scientifique potentielle}.
+Les dimensions décrivent le diagnostic à l'état IWS gelé (commit_iws) ; la colonne « resolution » (facultative) rend
+compte d'une résolution ultérieure dans le manuscrit courant, sans effacer ce diagnostic.
 La colonne « verification_G08 » distingue ce qui a été vérifié pendant G0.8 (présence et signature de la
 déclaration au commit gelé) de la certification antérieure (README de iws-lean), qui n'est pas refaite.
 
@@ -37,7 +39,7 @@ STATUTS = {'établie', 'conditionnelle', 'non formalisée', 'indéterminée'}
 ECARTS = {'aucun', 'notation seule', 'différence de portée', 'divergence scientifique potentielle'}
 COLS = ['id', 'objet', 'notation', 'manuscrit', 'decisions', 'lean_nom_qualifie', 'lean_nature', 'lean_fichier',
         'lean_ligne', 'lean_signature', 'lean_hypotheses', 'commit_lean', 'commit_iws', 'statut', 'ecart',
-        'certification_anterieure', 'verification_G08', 'justification']
+        'certification_anterieure', 'verification_G08', 'justification', 'resolution']
 DECL = re.compile(r'^(?:@\[[^\]]*\]\s*)?(?:private |protected )*(?:noncomputable )?(theorem|lemma|def|abbrev|structure|class|instance)\s+(\S+)')
 
 
@@ -131,7 +133,7 @@ def construire():
         base = dict(id=c['id'], objet=c['objet'], notation=c['notation'], manuscrit=c['manuscrit'],
                     decisions=', '.join(c['decisions']), commit_lean=commit, commit_iws=meta['commit_iws'],
                     statut=c['statut'], ecart=c['ecart'], certification_anterieure=c['certification_anterieure'],
-                    justification=c['justification'])
+                    justification=c['justification'], resolution=c.get('resolution', ''))
         if not c['lean']:
             lignes.append(dict(base, lean_nom_qualifie='', lean_nature='', lean_fichier='', lean_ligne='',
                                lean_signature='', lean_hypotheses='',

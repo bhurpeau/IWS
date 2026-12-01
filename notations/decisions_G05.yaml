@@ -1348,3 +1348,7 @@ decisions:
     - "Ne pas affirmer que c₂ est généralement petit : sa valeur dépend des paramètres et du quotient ζc₁²/(3|m₁A|)."
     - "Correction isolée dans un lot scientifique distinct ; rédactions présentées avant application ; A-G02-15 arbitrée, à appliquer."
   intervention_manuscrits: "à appliquer (lot scientifique distinct), après validation des rédactions"
+  application:
+    - "Appliquée le 2026-12-01 : lot A15 (notations/G08/lot_A15.yaml), 7 sites, commit 3bb8103 ; seul ajustement validé : condition a_x = m₁A ≠ 0 explicitée (A15-E02)."
+    - "Contrôles : apply_G07.py --lot A15 --controler conforme ; audits/G0/G0_08_controls/a15_check.py 45/45 (sortie de référence) ; compilation des deux volumes sans erreur ; volume I 309 p. (+1 après D.9, sans compensation)."
+    - "A-G02-15 corrigée ; diagnostic historique (LX-22, EC-S1) conservé."

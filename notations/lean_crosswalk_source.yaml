@@ -290,6 +290,7 @@ correspondances:
   ecart: divergence scientifique potentielle
   certification_anterieure: README D (D) ; 0,3220 [PROP-NUM]
   justification: 'Lean : A c₁ + B = 0 et c₂ = −ζc₁²/(3m₁A) (annulation exacte des termes en m₂) ; manuscrit : « s''annulent presque » (A-G02-15, ouverte) ; commentaire Lean a₂ = m₁A ↔ a_x (notation)'
+  resolution: 'diagnostic historique ci-dessus conservé (état IWS 23acd16) ; résolu dans le manuscrit courant par le lot A15 (A-G02-15 corrigée, option A15-2, commit 3bb8103) : identité A c₁ + B = 0, annulation exacte des termes en m₂ et forme close c₂ = −ζc₁²/(3m₁A) intégrées (7 sites ; a15_check.py) ; écart scientifique courant : aucun ; reste la notation a₂ ↔ a_x du commentaire Lean (EC-N4, EC-D3)'
 - id: LX-23
   objet: I.D.RESISTANT_BRANCH
   notation: bifurcation transcritique

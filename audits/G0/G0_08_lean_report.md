@@ -1,13 +1,13 @@
 # G0.8 — Rapport de raccord documentaire avec Lean
 
-**Phase G0.8-a : inventaire (01/12/2026, lecture seule) — validée et clôturée (§ 9).** G0.8-b : § 10 et dossier A-G02-15 séparé. G0.8-c et d ne sont pas engagées.
+**Phase G0.8-a : inventaire (01/12/2026, lecture seule) — validée et clôturée (§ 9).** G0.8-b : § 10 (clôturée) et dossier A-G02-15 séparé. G0.8-c : § 11 (clôturée). Lot A15 : §§ 12–13 (clôturé, `3bb8103` ; A-G02-15 corrigée, manuscrit modifié par ce seul lot). G0.8-d : § 14 (préparation, rien d'appliqué).
 
 | Référence | Identifiant complet |
 |---|---|
 | IWS (corpus harmonisé) | `23acd16f00b3d86b1ad1973e7720682a12fbb1d6` |
 | iws-lean (tag `annex-d-certified-v4.36.0`) | `e9fb1a6728e458ab14aee37560633c27c5dbea03` |
 
-`iws-lean` a été lu uniquement par `git grep` et `git show` au commit gelé. Il n'a été ni modifié ni recompilé, et son arbre de travail est propre avant comme après. Aucun manuscrit, aucune figure, aucune preuve compagnon ni aucun dépôt connexe n'est modifié.
+`iws-lean` a été lu uniquement par `git grep` et `git show` au commit gelé. Il n'a été ni modifié ni recompilé, et son arbre de travail est propre avant comme après. Hors du lot scientifique A15, aucun manuscrit n'est modifié ; aucune figure, aucune preuve compagnon ni aucun dépôt connexe n'est modifié.
 
 ## 1. Livrables
 
@@ -416,6 +416,14 @@ Sources Lean lues au commit `e9fb1a6728e4…`. Aucune formalisation n'est engag�
 - **correctif d'outil** : L6, dernier lot de sa série, était contrôlé sur l'arbre de travail et signalait les fichiers d'A15 comme « hors fiche ». Son état de clôture est désormais déclaré explicitement (`cloture` = `23acd16`, clôture de G0.7), et exclu de l'instantané de configuration des fiches : les fiches et états de clôture de G0.7 ne sont pas réécrits ;
 - iws-lean propre à `e9fb1a6`.
 
-**Statut :** A-G02-15 reste « arbitrée, à appliquer » jusqu'à validation des contrôles d'application.
+**Statut (avant validation) :** A-G02-15 restait « arbitrée, à appliquer » jusqu'à validation des contrôles d'application.
 
 **Passage à « corrigée » préparé** (à consigner après validation, dans `RESERVES.md`, le journal et le dossier) : « **corrigée en G0.8 (lot A15, <commit>)** : six passages réécrits (7 sites ; annexe D, annexe F, livre II) ; identité A c₁ + B = 0, annulation exacte des termes en m₂, forme close c₂ = −ζc₁²/(3m₁A) (Lean : `quad_cancel`, `c2_eq_closed`) ; table conservée comme illustration (27,41 ; −52,29 ; 26,15) ; aucune extrapolation (ordres supérieurs, jacobien, petitesse générale) ; `a15_check.py` conforme ».
+
+### 13.1 Validation et clôture du lot A15 (01/12/2026)
+
+- Sept sites appliqués et contrôles du § 13 validés intégralement ; explicitation de a_x = m₁A ≠ 0 validée ; réconciliation des contributions et distinction entre annulation exacte et terme résiduel validées ; restrictions (ordres supérieurs, jacobien, domaine de `c2_pos`) maintenues.
+- Variation de pagination du volume I acceptée sans compensation. Correctif du contrôle de L6 (état de clôture `23acd16`) validé ; références historiques et fiches de G0.7 inchangées.
+- Commit scientifique indépendant : `3bb8103`. **A-G02-15 : corrigée** (`RESERVES.md`, journal `A-G02-15-ARB`, champ `application`).
+- **LX-22** : le diagnostic historique (« établie / divergence scientifique potentielle », à l'état IWS `23acd16`) est conservé dans les dimensions du tableau ; la nouvelle colonne `resolution` de `lean_crosswalk.csv` indique sa résolution dans le manuscrit courant (écart scientifique courant : aucun ; reste la notation a₂ ↔ a_x, EC-N4 et EC-D3). EC-S1 (§ 10.4) est de même résolu par A15, le constat restant inchangé ci-dessus.
+
