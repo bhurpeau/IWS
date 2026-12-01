@@ -12,8 +12,8 @@
 ## Statut et limites
 
 - La transmission \(C^2\) est un **théorème conditionnel** de la note compagnon.
-- La vérification de (H1)–(H5) pour huit épisodes de `kept1` en \(q_0\) est **assistée par ordinateur** ; les événements et les non-annulations aux rangs 2–8 sont reproduits par deux méthodes.
-- Les **quotients de factorisation de (H2) au rang 1** ne sont certifiés que par la méthode 1 ; il serait incorrect de dire qu'ils ont été reproduits par la méthode 2.
+- La vérification de (H1)–(H5) de la note compagnon pour huit épisodes de `kept1` en \(q_0\) est **assistée par ordinateur** ; les événements et les non-annulations aux rangs 2–8 sont reproduits par deux méthodes.
+- Les **quotients de factorisation de (H2) au rang 1** (hypothèse de la note compagnon) ne sont certifiés que par la méthode 1 ; il serait incorrect de dire qu'ils ont été reproduits par la méthode 2.
 - La validité des enclosures et du code demeure une condition de la conclusion ; **pas de relecture par un tiers**.
 - Ni rayon explicite du voisinage, ni borne uniforme en profondeur, ni « tameness » globale.
 

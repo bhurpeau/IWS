@@ -129,6 +129,29 @@ LOTS = {
         macros_portee=['\\IWSDiag'],
         rendu={'\\IWSDiag': '\\vartheta'},
     ),
+    'L4': dict(
+        # B5 : aucun motif lexical sûr dans forbidden_patterns ; motif local borné aux lignes arbitrées (base)
+        motifs_locaux=[dict(id='LOC-B5-Q', fichiers=['Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex'],
+                            motif='(?<![\\\\a-zA-Z])q(?![a-zA-Z])', lignes=(1262, 1286), decisions=['B5'])],
+        substitutions=[dict(motif='LOC-B5-Q', avant='q', apres='j_0', apres_indice='{j_0}', decisions=['B5'])],
+        lignes_reservees=[],
+        attendu_par_motif={'LOC-B5-Q': 17, 'P-B9-K7': 3},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II',
+                       'P-B9-K7'],
+        motifs_reduits={},
+        positif={
+            'j_0': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 17),
+            'état--loi': ('Volume_I/*.tex Volume_I/Annexes/*.tex', 13),
+            'non-commutativité des Kairos': ('Volume_I/IWS_PART_I.tex', 1),
+            'Non-commutativité des Kairos': ('Volume_I/TABLE_ENONCES.tex', 1),
+            "d'opacité complète": ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 2),
+            'admissible au flot': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 3),
+            'septième Kairos': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 3),
+            '\\Supp^{G_1}_{\\M}(C)': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 1),
+        },
+    ),
 }
 
 
@@ -175,6 +198,7 @@ def construire(lot):
     red = yaml.safe_load(open('notations/G07/lot_%s_redactionnel.yaml' % lot, encoding='utf-8'))
     base = red['base']
     motifs = {m['id']: m for m in yaml.safe_load(open(PAT, encoding='utf-8'))['motifs']}
+    motifs.update({m['id']: m for m in conf.get('motifs_locaux', [])})
     import glob
     fichiers = {}
 
@@ -213,6 +237,8 @@ def construire(lot):
                     b = t.find(fin, a + len(deb))
             for mt in re.finditer(m['motif'], t[:b]):
                 if mt.start() >= a:
+                    if 'lignes' in m and not m['lignes'][0] <= ligne_de(t, mt.start()) <= m['lignes'][1]:
+                        continue
                     out.append((f, mt.start(), mt.end()))
         return out
 
@@ -322,7 +348,8 @@ def fiche(lot, base, par_f, red):
     for f in sorted(par_f):
         for s in par_f[f]:
             d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
-            for k in ('motif', 'groupe', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts', 'source'):
+            for k in ('motif', 'groupe', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts',
+                      'labels_ajoutes', 'source'):
                 if k in s:
                     d[k] = s[k]
             sites.append(d)
@@ -376,8 +403,9 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
         modifiees = set(lignes_sites)
         if hors:
             err.append('%s : texte modifié hors sites (segments commençant aux lignes %s)' % (f, hors[:10]))
-        if labels(cur) != labels(fichiers[f]):
-            err.append('%s : étiquettes LaTeX modifiées' % f)
+        ajoutes = [l for s in par_f[f] for l in s.get('labels_ajoutes', [])]
+        if labels(cur) != sorted(labels(fichiers[f]) + ajoutes):
+            err.append('%s : étiquettes LaTeX modifiées (hors ajouts déclarés)' % f)
         rapport.append('%-70s sites %3d ; lignes modifiées %3d' % (f, len(par_f[f]), len(modifiees)))
     # fichiers du dépôt hors fiche : inchangés depuis la base
     r = subprocess.run(['git', 'diff', '--name-only', base] + ([ref] if ref else []) + ['--', 'Volume_I', 'Volume_II'],
@@ -406,6 +434,16 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
         rapport.append('%-16s %4d  attendu %4d  %s' % (m['id'], len(h), att, 'OK' if ok else 'ÉCART'))
         if not ok:
             err.append('%s : %d, attendu %d' % (m['id'], len(h), att))
+    # motifs locaux : nuls dans leur plage après le lot (plage valide : variation nette nulle des lignes en amont)
+    for m in conf.get('motifs_locaux', []):
+        for f in m['fichiers']:
+            t = lire(f)
+            amont = sum(s.get('lignes', 0) for s in par_f.get(f, []) if s['ligne'] < m['lignes'][0])
+            a, b = m['lignes'][0] + amont, m['lignes'][1] + amont
+            n = sum(1 for mt in re.finditer(m['motif'], t) if a <= ligne_de(t, mt.start()) <= b)
+            rapport.append('%-16s %4d  attendu    0  %s' % (m['id'], n, 'OK' if n == 0 else 'ÉCART'))
+            if n:
+                err.append('%s : %d occurrences résiduelles' % (m['id'], n))
     # contrôle positif
     for macro, (globs, att) in conf['positif'].items():
         n = sum(compter(lire(f), macro) for g in globs.split() for f in glob.glob(g))

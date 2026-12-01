@@ -723,3 +723,100 @@ Pour une lecture binaire (\mathcal Y_𝔯 = {0, 1}), q = 𝟏_{A_ℓ} sur Λ. Or
 - **complément définitionnel** : définition du point de bascule ; notations Λ, q, A_ℓ.
 
 L'étiquette `cor:H-localisation-bascules` et l'équation `eq:annexe-H-preimage-frontiere` seraient conservées ; la table de notation de l'annexe H recevrait Λ, q et A_ℓ. Ces deux points sont soumis à validation avec la rédaction.
+
+## 15. Lot L4 — corrections locales et terminologiques (01/12/2026 ; validé le 01/12/2026)
+
+**Base :** commit de clôture de L3 (`86589f0`), référence immédiate du lot ; références figées de G0.0 préservées. Résultat validé par l'auteur (§ 15.5), committé et poussé ; le passage de l'annexe H visé par T-1 n'est pas touché.
+
+### 15.1 Fiche et application
+
+**Fiche :** 32 sites rédactionnels (`lot_L4_redactionnel.yaml`) et 14 sites de substitution générés, soit **46 sites** (`lot_L4.yaml`), répartis sur 8 fichiers.
+
+**Adaptations de `apply_G07.py`** (fiches de L1 à L3 régénérées à l'identique) :
+- **motif local** `LOC-B5-Q` : B5 n'a pas de motif lexical sûr dans `forbidden_patterns.yaml`. Le motif q isolé est donc borné aux lignes arbitrées 1262–1286 de la base, et son résidu est contrôlé dans cette plage, recalée de la variation nette des lignes en amont ;
+- **étiquettes ajoutées** : déclarées site par site (`labels_ajoutes`) et contrôlées.
+
+**Réconciliation [CTRL] :**
+- **B5 :** 17 occurrences de q (nœud), réparties en 14 substitutions → j_0 et 3 occurrences traitées dans E28 et E29. q en indice (\operatorname{mar}_q^{(r)}) devient \operatorname{mar}_{j_0}^{(r)}.
+- **Conservés :** q et q_0 du paramètre de protocole, hors du bloc (5 occurrences du volume II, dont l. 1796, 1827, 1831).
+- **P-B9-K7 :** 3 occurrences, traitées dans E29 et E30.
+
+| Décision | Sites | Fichiers |
+|---|---|---|
+| C4 | E01–E13 (13 sites à qualifier, § 17.2 de G0.5c) | annexes K (7), L (3), J (1) ; `TABLE_ENONCES.tex` (1) ; `main.tex` (1) |
+| C5 | E14, E15 | livre I l. 1380 ; `TABLE_ENONCES.tex` l. 27 |
+| B1 | E16–E21 | volume II l. 185, 194, 320, 865, 1137, 1831 |
+| B2 | E22, E23 | volume II l. 300 ; étiquette de la section l. 459 |
+| B3 | E24–E26 | volume II l. 504–508 ; étiquette de la section l. 545 ; l. 569 |
+| B5 | E28, E29 et 14 substitutions | volume II l. 1262–1286 |
+| B9 | E27 (B9.1), E29, E30 (B9.9) | volume II l. 571, 1286, 1291 |
+| B7 | E31, E32 | `Volume_II/NOTES_V5_17.md` l. 15–16 |
+
+**Variation du nombre de lignes :** volume II **+1** (E24 −3, E26 +4) ; autres fichiers 0.
+
+### 15.2 Contrôle du sens (sites rédactionnels)
+
+| Site | Avant → après | Contrôle du sens |
+|---|---|---|
+| **C4** E01–E13 | « équivalence de présentation » → « équivalence de présentations état–loi » (résumé, titres de sections, encadré « Convention de présentation état–loi », titre du théorème, registre, table des énoncés, titre de chapitre, annonce de l'annexe L, tableau de l'annexe L, annonce de l'annexe J) ; « les deux présentations du Théorème K » → « les deux présentations état–loi du Théorème K » | rédactions indicatives du § 17.2. **Préservés** : présentation état–loi (construction de K) distinguée du sens général ; « toute équivalence de présentation » (annexe L, corollaire), l. 345, 348, 518 et livre III l. 50 conservés au sens général (complément C4) ; désignations déjà discriminantes (« présentation plastique », « à loi figée ») et emplois locaux du corps de K non alourdis ; étiquettes (`thm:K-equivalence-plasticite`, `lem:K-identite-executions`, `annexe-equivalence-presentation-plasticite`, `cor:L-invariance-rebapteme`) conservées ; aucune démonstration touchée |
+| **C5** E14, E15 | « sera appelée historicité structurelle » → « sera appelée non-commutativité des Kairos » ; table : « Non-commutativité des Kairos » | la désignation décrit exactement l'énoncé (famille des opérateurs non commutative) ; commentaire de filiation l. 1382–1386 conservé sans statut de relation ; `prop:t1-historicite-structurelle` conservée ; historicité structurelle du volume II non touchée |
+| **B1** E16, E17 | « fibre d'opacité » → « fibre d'opacité complète » (définition l. 185, énoncé de partition l. 194) | objet ρ_X^{-1}(y) |
+| **B1** E18 | « … d'une fibre d'opacité selon » → « … d'une fibre d'opacité admissible au flot \mathcal O_y (section \ref{sec:opacity-finite-depth}) selon » | objet confirmé à la clôture de G0.5b ; renvoi vers la définition ultérieure (l. 863) |
+| **B1** E19, E20 | définition de \mathcal O_y et titre de la définition de Nerode : « fibre d'opacité admissible au flot » | distinction fibre / fibre admissible ; admissibilité au flot non confondue avec l'accessibilité |
+| **B1** E21 | « d'une coupe de fibre d'opacité à lecture fixée » → « d'une coupe Σ ⊂ \mathcal O_y à lecture fixée » | objet identifié (coupe paramétrée par ϑ ∈ Ω, l. 873–876) ; contrôle de la l. 1831 maintenu par B1 |
+| B1, emplois génériques | l. 856, 909, 1790, 1858 | inchangés (portée locale ou programme) |
+| **B2** E22, E23 | « Par l'invariance d'admissibilité du socle, \Supp = C » → « Sous réserve de l'admissibilité des états retenus à granularité G_1, notamment des bords gauches des cascades, l'invariance d'admissibilité du socle donne \Supp^{G_1}_{\M}(C) = C (définition à la section \ref{sec:granularites-execution}). Indépendamment de cette égalité, on pose directement… » ; étiquette ajoutée à la section « Granularités d'exécution » | proposition indicative ; condition des bords gauches rappelée ; égalité conditionnelle (R-G0-20 ouverte) ; Rep^{max} défini indépendamment ; fermeture de C non imposée ; aucun support G_0 |
+| **B3** E24–E26 | l. 504 : « elle induit donc une flèche G_1. On obtient provisoirement une inclusion de granularités [\Hyb_{G_0} ⊆ \Hyb_{G_1}] » → « elle induit donc une flèche G_1 au sens ci-dessus. La traduction de cette remarque au niveau des catégories ambiantes est discutée après leur construction (section \ref{sec:morphismes-dynamiques}) » ; après la construction (l. 569) : « La remarque de la section des granularités donne provisoirement [\Hyb_{G_0} ⊆ \Hyb_{G_1}] ; sa nature exacte, en particulier le passage de G_0 à G_1 de la préservation des exécutions, n'est pas établie ici » ; étiquette ajoutée à la section « Morphismes dynamiques… » | proposition indicative. L'inclusion et son caractère provisoire sont conservés ; seule la place change : les catégories ne sont plus employées avant leur construction. Aucune hypothèse supprimée : \Hyb_{G_0}, \Hyb_{G_1} n'ont aucun usage ultérieur (G0.5b § 13.2). L'inclusion n'est pas requalifiée en foncteur ni en projection ; portée locale des catégories hybrides préservée ; R-G0-22, R-G0-15 maintenues |
+| **B9.1** E27 | « Transport attendu de l'historicité structurelle » → « … structurelle ordinale » | désignation exacte de H^{s,ord} (définition l. 259) ; concept général inchangé |
+| **B5** E28 | « par la trace d'un nœud q » → « par la trace d'un nœud fixé j_0 (l'indice ne renvoie pas à la numérotation des nœuds) » | précision à la première déclaration ; j reste la variable liée (« τ_j, j ≠ j_0 ») ; i_r^*, m_r, d_r et indices des protocoles inchangés |
+| **B5, B9.9** E29 | « avec q = 7 » → « avec j_0 = 7 » ; « que q devienne » → « que j_0 devienne » ; « poussés jusqu'à K = 7 », « non séparés jusqu'à K = 7 » → « jusqu'au septième Kairos » | K = 7 est la borne de l'exploration numérique comptée en Kairos (G0.5b § 23.2) ; sens préservé ; rangs effectivement rencontrés non confondus |
+| **B9.9** E30 | légende : « jusqu'à K = 7 » → « jusqu'au septième Kairos » | image PNG non modifiée (L6, R-G0-04) |
+| **B7** E31, E32 | `NOTES_V5_17.md` : « (H1)–(H5) » → « (H1)–(H5) de la note compagnon » ; « (H2) » qualifiée « (hypothèse de la note compagnon) » | désignation qualifiée hors de la portée locale ; aucune assimilation à H1–H4 du socle ; aucune renumérotation ; compagnons intacts |
+
+**Non engagé :** aucun complément de L5 (application globale de réponse, raccord D-A1, T-1, S5, S7…).
+
+### 15.3 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Réconciliation | 46 sites sur 46 ; LOC-B5-Q 17 (14 + 3), P-B9-K7 3 (dans E29, E30) ; texte hors sites identique à la base ; variation des lignes conforme (volume II +1) ; étiquettes : seulement les deux ajouts déclarés (`sec:granularites-execution`, `sec:morphismes-dynamiques`) ; aucun autre fichier de `Volume_I/` ou `Volume_II/` modifié |
+| Rétro-substitution par site | état de base redonné octet pour octet dans les 8 fichiers |
+| Substitutions pures | les 14 q → j_0 : rétro-substitution textuelle ; écriture d'indice `{j_0}` contrôlée (test) |
+| Contrôle positif | j_0 **17** ; « état--loi » **13** ; « non-commutativité des Kairos » **1** et « Non-commutativité des Kairos » **1** ; « d'opacité complète » **2** ; « admissible au flot » **3** ; « septième Kairos » **3** ; \Supp^{G_1}_{\M}(C) **1** |
+| Motifs | **les 20 motifs nuls** dans leurs portées (`check_notations.py`, état courant : conforme) ; LOC-B5-Q nul dans sa plage. [CONSTAT] Ce résultat est nécessaire mais non suffisant : les sites rédactionnels de L4 n'ont pour la plupart aucun motif, et c'est le contrôle du sens (§ 15.2) qui les valide |
+| Lots clos | L1 (`c163919`), L2 (`ee610fc`), L3 (`86589f0`) conformes sur leur état de clôture |
+
+**Compilations** (séquences de référence, pdflatex, `SOURCE_DATE_EPOCH` fixé) :
+
+| | Volume I L3 → L4 | Volume II L1 (dernier état modifié) → L4 |
+|---|---|---|
+| Codes de sortie | 0 0 0 0 → 0 0 0 0 | 0 0 0 → 0 0 0 |
+| Pages | 306 → 306 | 42 → 42 |
+| Erreurs ; références non définies | 0 ; 0 → identique | 0 ; 0 → identique (les deux nouveaux renvois sont résolus : sections 8 et 9) |
+| Overfull / underfull | 2 / 7 → 2 / 7 | 0 / 0 → 0 / 0 |
+| Avertissements | 0 → 0 | 8 hyperref (R-G0-07) → 8 |
+| Labels | 525 → 525, **identiques avec leurs pages** | 19 → 21 (deux ajouts) ; les 19 existants **inchangés, pages comprises** |
+
+**Écarts de composition :**
+- **Volume I :** le texte de 13 pages diffère. Le découpage ne change qu'en page 280 (titres de l'annexe K allongés) et sur la dernière page de la table des énoncés ; aucun label ne bouge.
+- **Volume II :** le texte de 16 pages diffère. Les débuts de page changent aux pages 4, 11–15 et 27–29 (reflux après B2, B3 et B1) ; le volume garde 42 pages et aucun label existant ne change de page.
+- Aucun réglage de mise en page.
+
+**Non-régression :** `render_registry.py --check`, `consolidate_G05e.py --check`, `build_crosswalk.py`, `build_collisions.py` (fichiers dérivés G0.4 non réécrits), `check_regression.py` (0 différence), `check_notations.py --inventaire --ref 6a637c8` (20 / 20), `check_macros_latex.py` : conformes. 85 tests passent. Lean, figures, preuves compagnons et dépôts connexes non modifiés. Réserves inchangées, notamment R-G0-04, R-G0-07, R-G0-15, R-G0-20, R-G0-21 (les deux renvois nouveaux sont résolus), R-G0-22, R-G0-23 et R-G0-24.
+
+### 15.4 Commit envisagé (après validation)
+
+- **Manuscrits (8 fichiers) :**
+  - `Volume_I/main.tex`, `IWS_PART_I.tex`, `TABLE_ENONCES.tex` ;
+  - `Annexes/IWS_ANNEXE_J.tex`, `K`, `L` ;
+  - le volume II, V5.17 ;
+  - `Volume_II/NOTES_V5_17.md`.
+- `notations/G07/lot_L4_redactionnel.yaml`, `notations/G07/lot_L4.yaml`.
+- `notations/scripts/apply_G07.py`, `notations/scripts/tests/test_G07.py`.
+- `audits/G0/G0_07_application_plan.md`, `audits/G0/STATUS.md`.
+
+Aucune sortie de compilation.
+
+### 15.5 Validation (01/12/2026)
+
+Interventions et contrôles du § 15 validés intégralement ; deux étiquettes de section nouvelles validées ; 544 labels historiques préservés (525 au volume I, 19 au volume II) ; variations locales de composition acceptées sans compensation. **B3 :** le caractère non établi de l'inclusion provisoire \Hyb_{G_0} ⊆ \Hyb_{G_1} est explicitement préservé (« sa nature exacte … n'est pas établie ici ») ; R-G0-22 et R-G0-15 maintenues. Confirmations du groupe C de l'annexe C et du renvoi de la l. 1398 validées définitivement. Périmètre du § 15.4 validé ; commit et push autorisés sur `harmonisation/g0`, sans fusion dans `main`. T-1 validée sur le fond, avec correction du typage demandée (§ 16).

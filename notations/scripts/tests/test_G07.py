@@ -102,5 +102,20 @@ class LotL3(_Lot, unittest.TestCase):
                     self.assertIn(s['apres'], ('a_{g}', 'a_{x}'))
 
 
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL4(_Lot, unittest.TestCase):
+    LOT = 'L4'
+    FICHIER_TEMOIN = 'Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex'
+
+    def test_q_borne_au_bloc_arbitre(self):
+        # B5 : 17 occurrences, toutes dans les lignes 1262–1286 de la base ; q, q_0 conservés ailleurs
+        n = sum(1 for s in self.par_f[self.FICHIER_TEMOIN] if s.get('motif') == 'LOC-B5-Q')
+        self.assertEqual(n, 14)
+        for s in self.par_f[self.FICHIER_TEMOIN]:
+            if s.get('motif') == 'LOC-B5-Q':
+                self.assertTrue(1262 <= s['ligne'] <= 1286)
+                self.assertIn(s['apres'], ('j_0', '{j_0}'))
+
+
 if __name__ == '__main__':
     unittest.main()

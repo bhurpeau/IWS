@@ -1,0 +1,565 @@
+# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_L4_redactionnel.yaml.
+meta:
+  lot: L4
+  base: 86589f0
+  genere_par: notations/scripts/apply_G07.py --fiche
+  sites: 46
+  par_type:
+    substitution: 14
+    redactionnel: 32
+  conf:
+    motifs_locaux:
+    - id: LOC-B5-Q
+      fichiers:
+      - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+      motif: (?<![\\a-zA-Z])q(?![a-zA-Z])
+      lignes:
+      - 1262
+      - 1286
+      decisions:
+      - B5
+    substitutions:
+    - motif: LOC-B5-Q
+      avant: q
+      apres: j_0
+      apres_indice: '{j_0}'
+      decisions: &id002
+      - B5
+    lignes_reservees: []
+    attendu_par_motif:
+      LOC-B5-Q: 17
+      P-B9-K7: 3
+    motifs_soldes:
+    - P-C6-PROF
+    - P-C1-RHO
+    - P-C8-OMEGA-III
+    - P-C8-OMEGA-HK
+    - P-C8-U-III
+    - P-C8-U-II
+    - P-C7-SIGMA-EXT
+    - P-C7-SIGMA
+    - P-DA3-BOLDS
+    - P-DA3-CALS
+    - P-DB1-D
+    - P-DC-A
+    - P-C9-VTH
+    - P-DB2-C-I
+    - P-DB2-C-B
+    - P-DC-RB
+    - P-DC-GN
+    - P-DB4-A12-D
+    - P-DB4-A12-II
+    - P-B9-K7
+    motifs_reduits: {}
+    positif:
+      j_0:
+      - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+      - 17
+      état--loi:
+      - Volume_I/*.tex Volume_I/Annexes/*.tex
+      - 13
+      non-commutativité des Kairos:
+      - Volume_I/IWS_PART_I.tex
+      - 1
+      Non-commutativité des Kairos:
+      - Volume_I/TABLE_ENONCES.tex
+      - 1
+      d'opacité complète:
+      - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+      - 2
+      admissible au flot: &id001
+      - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+      - 3
+      septième Kairos: *id001
+      \Supp^{G_1}_{\M}(C):
+      - Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+      - 1
+sites:
+- id: L4-E13
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 474
+  decisions:
+  - C4
+  avant: présentations pourront alors produire la même réponse en augmentant
+  apres: présentations état--loi pourront alors produire la même réponse en augmentant
+  nature: qualification (annonce de l'annexe K)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E01
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 4
+  decisions:
+  - C4
+  avant: Cette annexe formalise l'équivalence de présentation de la plasticité.
+  apres: Cette annexe formalise l'équivalence de présentations état--loi de la plasticité.
+  nature: qualification (résumé)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E02
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 23
+  decisions:
+  - C4
+  avant: \section{Deux présentations d'un même mécanisme}
+  apres: \section{Deux présentations état--loi d'un même mécanisme}
+  nature: qualification (titre de section)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E03
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 69
+  decisions:
+  - C4
+  avant: \begin{encadre}[title={Convention de présentation}]
+  apres: \begin{encadre}[title={Convention de présentation état--loi}]
+  nature: qualification (titre d'encadré)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E04
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 163
+  decisions:
+  - C4
+  avant: \section{Théorème d'équivalence de présentation}
+  apres: \section{Théorème d'équivalence de présentations état--loi}
+  nature: qualification (titre de section)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E05
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 167
+  decisions:
+  - C4
+  avant: Théorème \theproposition{} --- Équivalence de présentation de la plasticité}]
+  apres: Théorème \theproposition{} --- Équivalence de présentations état--loi de la plasticité}]
+  nature: qualification (titre du théorème)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E06
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 459
+  decisions:
+  - C4
+  avant: Équivalence de présentation de la plasticité sous
+  apres: Équivalence de présentations état--loi de la plasticité sous
+  nature: qualification (registre des résultats)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E07
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 461
+  decisions:
+  - C4
+  avant: Identité trajectorielle des deux présentations.
+  apres: Identité trajectorielle des deux présentations état--loi.
+  nature: qualification (registre des résultats)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E10
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 7
+  decisions:
+  - C4
+  avant: frontières et l'équivalence de présentation. Il reste à identifier la
+  apres: frontières et l'équivalence de présentations état--loi. Il reste à identifier la
+  nature: qualification (annonce, hors portée de K)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E11
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 363
+  decisions:
+  - C4
+  avant: En particulier, les deux présentations du
+  apres: En particulier, les deux présentations état--loi du
+  nature: qualification (corollaire, cas particulier)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2 ; l''énoncé général « toute équivalence de présentation » (sens général, complément C4) est
+    conservé'
+- id: L4-E12
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 484
+  decisions:
+  - C4
+  avant: \text{présentations équivalentes (K)}
+  apres: \text{présentations état--loi équivalentes (K)}
+  nature: qualification (tableau)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E14
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1380
+  decisions:
+  - C5
+  avant: Cette propriété sera appelée \textbf{historicité structurelle}.
+  apres: Cette propriété sera appelée \textbf{non-commutativité des Kairos}.
+  nature: désignation
+  source: 'C5 (G0_05c § 19.1–19.2) : rédaction indicative ; étiquette prop:t1-historicite-structurelle conservée'
+- id: L4-E15
+  type: redactionnel
+  fichier: Volume_I/TABLE_ENONCES.tex
+  ligne: 27
+  decisions:
+  - C5
+  avant: '& Historicité structurelle des Kairos &'
+  apres: '& Non-commutativité des Kairos &'
+  nature: désignation (table des énoncés)
+  source: 'C5 (G0_05c § 19.1–19.2) : rédaction indicative ; étiquette prop:t1-historicite-structurelle conservée'
+- id: L4-E08
+  type: redactionnel
+  fichier: Volume_I/TABLE_ENONCES.tex
+  ligne: 77
+  decisions:
+  - C4
+  avant: '& Équivalence de présentation de la plasticité &'
+  apres: '& Équivalence de présentations état--loi de la plasticité &'
+  nature: qualification (table des énoncés)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2'
+- id: L4-E09
+  type: redactionnel
+  fichier: Volume_I/main.tex
+  ligne: 317
+  decisions:
+  - C4
+  avant: \chapter{Équivalence de présentation de la plasticité}
+  apres: \chapter{Équivalence de présentations état--loi de la plasticité}
+  nature: qualification (titre de chapitre)
+  source: 'C4 (G0_05c § 17.1–17.2, complément § 18.1) : site « à qualifier » ; rédaction indicative du § 17.2 ; étiquette annexe-equivalence-presentation-plasticite conservée'
+- id: L4-E16
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 185
+  decisions:
+  - B1
+  avant: la \emph{fibre d'opacité} $\rho_X^{-1}(s,y_{\mathrm{int}})$
+  apres: la \emph{fibre d'opacité complète} $\rho_X^{-1}(s,y_{\mathrm{int}})$
+  nature: désignation complète (définition)
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 185, désignation complète'
+- id: L4-E17
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 194
+  decisions:
+  - B1
+  avant: Les fibres d'opacité non vides forment ainsi une partition
+  apres: Les fibres d'opacité complètes non vides forment ainsi une partition
+  nature: désignation complète (énoncé)
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 194'
+- id: L4-E22
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 300
+  decisions:
+  - B2
+  avant: Par l'invariance d'admissibilité du socle, $\Supp=C$. On pose directement
+  apres: Sous réserve de l'admissibilité des états retenus à granularité $G_1$, notamment des bords gauches des cascades, l'invariance d'admissibilité du socle donne $\Supp^{G_1}_{\M}(C)=C$ (définition
+    à la section~\ref{sec:granularites-execution}). Indépendamment de cette égalité, on pose directement
+  nature: écriture indexée, renvoi et condition rappelée
+  source: 'B2 (G0_05b § 12.1–12.3) : proposition indicative ; R-G0-20 ouverte ; Rep^{max} défini indépendamment de l''égalité'
+- id: L4-E18
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 320
+  decisions:
+  - B1
+  avant: le raffinement de l'ensemble des états d'une fibre d'opacité selon
+  apres: le raffinement de l'ensemble des états d'une fibre d'opacité admissible au flot $\mathcal O_y$ (section~\ref{sec:opacity-finite-depth}) selon
+  nature: désignation complète avec renvoi
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 320, objet confirmé à la clôture (fibre admissible au flot) ; renvoi vers la définition (l. 863)'
+- id: L4-E23
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 459
+  decisions:
+  - B2
+  - B3
+  avant: \section{Granularités d'exécution}
+  apres: \section{Granularités d'exécution}\label{sec:granularites-execution}
+  nature: étiquette de section (renvoi)
+  labels_ajoutes:
+  - sec:granularites-execution
+  source: 'B2 (§ 12.2) : étiquette requise par le renvoi de la l. 300 (R-G0-21)'
+- id: L4-E24
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 504
+  decisions:
+  - B3
+  avant: 'elle induit donc une flèche $G_1$. On obtient provisoirement une inclusion de granularités
+
+    \[
+
+    \Hyb_{G_0}\subseteq\Hyb_{G_1}.
+
+    \]'
+  apres: elle induit donc une flèche $G_1$ au sens ci-dessus. La traduction de cette remarque au niveau des catégories ambiantes est discutée après leur construction (section~\ref{sec:morphismes-dynamiques}).
+  nature: reformulation (granularités et exécutions) avec renvoi
+  lignes: -3
+  source: 'B3 (G0_05b § 13.1–13.3) : proposition indicative ; catégories non employées avant leur construction'
+- id: L4-E25
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 545
+  decisions:
+  - B3
+  avant: \section{Morphismes dynamiques, observationnels et histoires}
+  apres: \section{Morphismes dynamiques, observationnels et histoires}\label{sec:morphismes-dynamiques}
+  nature: étiquette de section (renvoi)
+  labels_ajoutes:
+  - sec:morphismes-dynamiques
+  source: 'B3 (§ 13.3) : étiquette requise par le renvoi (R-G0-21)'
+- id: L4-E26
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 569
+  decisions:
+  - B3
+  avant: munie d'un foncteur d'oubli vers $\Hyb_G$. Les flèches structurelles
+  apres: 'munie d''un foncteur d''oubli vers $\Hyb_G$. La remarque de la section des granularités donne provisoirement
+
+    \[
+
+    \Hyb_{G_0}\subseteq\Hyb_{G_1} ;
+
+    \]
+
+    sa nature exacte, en particulier le passage de $G_0$ à $G_1$ de la préservation des exécutions, n''est pas établie ici. Les flèches structurelles'
+  nature: inclusion provisoire replacée après la construction des catégories
+  lignes: 4
+  source: 'B3 (§ 13.3) : proposition indicative ; statut provisoire conservé ; R-G0-22 et R-G0-15 maintenues ; aucune hypothèse supprimée'
+- id: L4-E27
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 571
+  decisions:
+  - B9
+  avant: \begin{proposition}[Transport attendu de l'historicité structurelle]
+  apres: \begin{proposition}[Transport attendu de l'historicité structurelle ordinale]
+  nature: qualification de titre
+  source: 'B9.1 (G0_05b § 23.1–23.2) : titre proposé ; concept général inchangé'
+- id: L4-E19
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 865
+  decisions:
+  - B1
+  avant: la fibre d'opacité. Dans le régime étudié ici,
+  apres: la fibre d'opacité admissible au flot. Dans le régime étudié ici,
+  nature: désignation complète (définition)
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 865'
+- id: L4-E20
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1137
+  decisions:
+  - B1
+  avant: \begin{definition}[Équivalence comportementale de Nerode dans une fibre d'opacité]
+  apres: \begin{definition}[Équivalence comportementale de Nerode dans une fibre d'opacité admissible au flot]
+  nature: désignation complète (titre de définition)
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 1137 (x, x'' ∈ \mathcal O_y)'
+- id: L4-E28
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1262
+  decisions:
+  - B5
+  avant: par la trace d'un nœud $q$. Tant
+  apres: par la trace d'un nœud fixé $j_0$ (l'indice ne renvoie pas à la numérotation des nœuds). Tant
+  nature: première déclaration de j_0
+  source: 'B5 (G0_05b § 15.5) : précision à la première déclaration ; proposition indicative'
+- id: L4-R001
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1262
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 521
+  contexte: e précédent implique que toutes les traces $\tau_j$, $j\neq q$, restent identiques entre les deux exécutions. Au $r$-ième
+- id: L4-R002
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1262
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 602
+  contexte: s entre les deux exécutions. Au $r$-ième Kairos, supposons $q\neq i_r^*$, $m_r>0$ et aucune égalité exacte au seuil de sé
+- id: L4-R003
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1262
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 709
+  contexte: au seuil de sélection. Tous les scores autres que celui de $q$ sont alors identiques et déterminent un seuil commun.
+- id: L4-R004
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1265
+  decisions: *id002
+  avant: q
+  apres: '{j_0}'
+  motif: LOC-B5-Q
+  colonne: 48
+  contexte: On définit une marge signée $\operatorname{mar}_q^{(r)}$ positive lorsque $q$ est sélectionné par $K^*$ et né
+- id: L4-R005
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1265
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 75
+  contexte: marge signée $\operatorname{mar}_q^{(r)}$ positive lorsque $q$ est sélectionné par $K^*$ et négative lorsqu'il ne l'est p
+- id: L4-R006
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1265
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 175
+  contexte: ' lorsqu''il ne l''est pas : côté ajout, elle est le score de $q$ moins le seuil des $m_r$ meilleurs autres candidats ; côté'
+- id: L4-R007
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1265
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 323
+  contexte: ' des $m_r$ plus faibles autres candidats moins le score de $q$.'
+- id: L4-R008
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1268
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 163
+  contexte: ent au premier rang testable où les marges de sélection de $q$ ont des signes opposés. Hors tie exact,
+- id: L4-R009
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1273
+  decisions: *id002
+  avant: q
+  apres: '{j_0}'
+  motif: LOC-B5-Q
+  colonne: 20
+  contexte: ' \operatorname{mar}_q^{(r)}(x)\operatorname{mar}_q^{(r)}(x'')<0\Bigr\}.}'
+- id: L4-R010
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1273
+  decisions: *id002
+  avant: q
+  apres: '{j_0}'
+  motif: LOC-B5-Q
+  colonne: 49
+  contexte: ' \operatorname{mar}_q^{(r)}(x)\operatorname{mar}_q^{(r)}(x'')<0\Bigr\}.}'
+- id: L4-R011
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1279
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 56
+  contexte: Avant la première divergence, tous les candidats $j\neq q$ ont exactement les mêmes traces et les mêmes scores dans l
+- id: L4-R012
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1279
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 213
+  contexte: ent est donc commun. Si les deux marges ont le même signe, $q$ a le même statut de sélection et, en l'absence de tie, l'e
+- id: L4-R013
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1279
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 389
+  contexte: 'e : le recâblage reste commun. Si les signes sont opposés, $q$ est sélectionné dans une exécution et pas dans l''autre ; c'
+- id: L4-R014
+  type: substitution
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1283
+  decisions: *id002
+  avant: q
+  apres: j_0
+  motif: LOC-B5-Q
+  colonne: 8
+  contexte: 'Le cas $q=i_r^*$ est exclu de l''énoncé : la trace perturbée devenant '
+- id: L4-E29
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1286
+  decisions:
+  - B5
+  - B9
+  avant: 'Sur le témoin $N=9$ avec $q=7$, $800$ protocoles de $\mathcal U_4$ ont été poussés jusqu''à $K=7$. Parmi eux, $783$ rencontrent uniquement des rangs directement testables avant séparation : le
+    premier flip de signe des marges reproduit $k_{\min}$ avec un accord exact de $100\%$, sans tie et sans que $q$ devienne lui-même déclencheur. Les $17$ autres rencontrent auparavant un Kairos avec $m_r=0$
+    ; ils restent non séparés jusqu''à $K=7$ et ne constituent pas des contre-exemples.'
+  apres: 'Sur le témoin $N=9$ avec $j_0=7$, $800$ protocoles de $\mathcal U_4$ ont été poussés jusqu''au septième Kairos. Parmi eux, $783$ rencontrent uniquement des rangs directement testables avant séparation
+    : le premier flip de signe des marges reproduit $k_{\min}$ avec un accord exact de $100\%$, sans tie et sans que $j_0$ devienne lui-même déclencheur. Les $17$ autres rencontrent auparavant un Kairos
+    avec $m_r=0$ ; ils restent non séparés jusqu''au septième Kairos et ne constituent pas des contre-exemples.'
+  nature: j_0 et formulation textuelle de K = 7
+  source: 'B5 (2 occurrences de q) et B9.9 (G0_05b § 23.2 : borne de l''exploration numérique, comptée en Kairos) ; formulation indicative « jusqu''au septième Kairos »'
+- id: L4-E30
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1291
+  decisions:
+  - B9
+  avant: La validation numérique complète jusqu'à $K=7$ est donnée dans le texte.
+  apres: La validation numérique complète jusqu'au septième Kairos est donnée dans le texte.
+  nature: formulation textuelle de K = 7 (légende)
+  source: 'B9.9 : légende de la figure ; image non modifiée (L6, R-G0-04)'
+- id: L4-E21
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1831
+  decisions:
+  - B1
+  avant: les seules coordonnées cachées d'une coupe de fibre d'opacité à lecture fixée.
+  apres: les seules coordonnées cachées d'une coupe $\Sigma\subset\mathcal O_y$ à lecture fixée.
+  nature: identification de l'objet
+  source: 'B1 (G0_05b § 11.1–11.2 ; clôture § 18.1) : l. 1831, objet identifié : coupe Σ ⊂ \mathcal O_y paramétrée par ϑ ∈ Ω (l. 873–876)'
+- id: L4-E31
+  type: redactionnel
+  fichier: Volume_II/NOTES_V5_17.md
+  ligne: 15
+  decisions:
+  - B7
+  avant: La vérification de (H1)–(H5) pour huit
+  apres: La vérification de (H1)–(H5) de la note compagnon pour huit
+  nature: qualification de la famille d’hypothèses
+  source: 'B7 (G0_05b § 17.1 ; clôture § 18.1 : NOTES_V5_17.md inclus) ; H1–H4 du socle non concernées'
+- id: L4-E32
+  type: redactionnel
+  fichier: Volume_II/NOTES_V5_17.md
+  ligne: 16
+  decisions:
+  - B7
+  avant: '**quotients de factorisation de (H2) au rang 1**'
+  apres: '**quotients de factorisation de (H2) au rang 1** (hypothèse de la note compagnon)'
+  nature: qualification de la famille d’hypothèses
+  source: 'B7 : idem'

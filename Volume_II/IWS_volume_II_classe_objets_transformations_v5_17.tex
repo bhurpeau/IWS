@@ -182,7 +182,7 @@ où
 Le terme ``domaine des paires admissibles'' est purement ensembliste ici : aucune structure fibrée n'est postulée.
 
 La tour distingue alors deux niveaux de fibres. Pour $s\in\Sstruct$, la \emph{fibre d'organisation}
-$X_s=\pi_s^{-1}(s)$ contient tous les états compatibles avec cette structure. Pour un présent lu $y=(s,y_{\mathrm{int}})$, la \emph{fibre d'opacité} $\rho_X^{-1}(s,y_{\mathrm{int}})$ contient les états indiscernables sous la lecture complète. Leur relation est exactement
+$X_s=\pi_s^{-1}(s)$ contient tous les états compatibles avec cette structure. Pour un présent lu $y=(s,y_{\mathrm{int}})$, la \emph{fibre d'opacité complète} $\rho_X^{-1}(s,y_{\mathrm{int}})$ contient les états indiscernables sous la lecture complète. Leur relation est exactement
 \[
 \boxed{
 \rho_X^{-1}(s,y_{\mathrm{int}})\subseteq X_s,
@@ -191,7 +191,7 @@ X_s=\bigcup_{y_{\mathrm{int}}\in Y_{\mathrm{int}}}
 \rho_X^{-1}(s,y_{\mathrm{int}}).
 }
 \]
-Les fibres d'opacité non vides forment ainsi une partition de chaque fibre d'organisation. L'historicité s'étudie à lecture complète fixée ; l'efficacité structurelle se compare entre fibres d'organisation, sans imposer d'identification point par point entre $X_s$ et $X_{s'}$. Une éventuelle structure de fibré, ordinaire ou stratifié, demeure une question géométrique ultérieure et non une hypothèse constitutive.
+Les fibres d'opacité complètes non vides forment ainsi une partition de chaque fibre d'organisation. L'historicité s'étudie à lecture complète fixée ; l'efficacité structurelle se compare entre fibres d'organisation, sans imposer d'identification point par point entre $X_s$ et $X_{s'}$. Une éventuelle structure de fibré, ordinaire ou stratifié, demeure une question géométrique ultérieure et non une hypothèse constitutive.
 
 \section{Historicité : du calendrier à la bifurcation structurelle}
 
@@ -297,7 +297,7 @@ R_x^{\rho_{\mathrm{int}}}:\Madm_x\longrightarrow
 \]
 Le domaine fait partie de l'application partielle : une structure peut donc modifier le répertoire en modifiant les continuations admissibles, et pas seulement la forme des trajectoires.
 
-Dans le régime maximal constitutif, $I=C$. Par l'invariance d'admissibilité du socle, $\Supp=C$. On pose directement
+Dans le régime maximal constitutif, $I=C$. Sous réserve de l'admissibilité des états retenus à granularité $G_1$, notamment des bords gauches des cascades, l'invariance d'admissibilité du socle donne $\Supp^{G_1}_{\M}(C)=C$ (définition à la section~\ref{sec:granularites-execution}). Indépendamment de cette égalité, on pose directement
 \[
 \boxed{
 \Rep^{\max}(s)=
@@ -317,7 +317,7 @@ La version présente ne définit pas encore définitivement $\IWS$. Elle fixe un
 
 \subsection{Profondeur événementielle et raffinement des fibres}
 
-La profondeur événementielle $k\in\mathbb N$ compte le nombre de Kairos successifs pris en considération dans la comparaison comportementale. Elle ne constitue pas une nouvelle variable temporelle du système : pour toute branche atteignant cette profondeur, $k$ coïncide avec le nombre de Kairos traversés. La différence est de point de vue : le comptage événementiel décrit une exécution particulière, tandis que $\mathcal P_k$ décrit simultanément le raffinement de l'ensemble des états d'une fibre d'opacité selon les chemins structurels produits au cours de leurs $k$ premiers Kairos. À la granularité $G_1$, $k$ compte donc les Kairos pris comme événements macroscopiques et ne doit pas être confondu avec l'indice discret $j$ d'une exécution hybride à granularité plus fine.
+La profondeur événementielle $k\in\mathbb N$ compte le nombre de Kairos successifs pris en considération dans la comparaison comportementale. Elle ne constitue pas une nouvelle variable temporelle du système : pour toute branche atteignant cette profondeur, $k$ coïncide avec le nombre de Kairos traversés. La différence est de point de vue : le comptage événementiel décrit une exécution particulière, tandis que $\mathcal P_k$ décrit simultanément le raffinement de l'ensemble des états d'une fibre d'opacité admissible au flot $\mathcal O_y$ (section~\ref{sec:opacity-finite-depth}) selon les chemins structurels produits au cours de leurs $k$ premiers Kairos. À la granularité $G_1$, $k$ compte donc les Kairos pris comme événements macroscopiques et ne doit pas être confondu avec l'indice discret $j$ d'une exécution hybride à granularité plus fine.
 
 
 \begin{candidate}[Classe IWS -- candidat courant]
@@ -456,7 +456,7 @@ La distinction provisoire est donc :
 \]
 Cette formulation est un programme de théorème et non encore un résultat démontré dans toute la généralité hybride.
 
-\section{Granularités d'exécution}
+\section{Granularités d'exécution}\label{sec:granularites-execution}
 
 \subsection{\texorpdfstring{$G_0$}{G0} : microstructure hybride complète}
 
@@ -501,10 +501,7 @@ f(\gamma^-)=f(\gamma^+),
 \]
 et qu'un Kairos devienne invisible après abstraction.
 
-Une flèche $G_0$ préserve chaque état de la cascade ; elle induit donc une flèche $G_1$. On obtient provisoirement une inclusion de granularités
-\[
-\Hyb_{G_0}\subseteq\Hyb_{G_1}.
-\]
+Une flèche $G_0$ préserve chaque état de la cascade ; elle induit donc une flèche $G_1$ au sens ci-dessus. La traduction de cette remarque au niveau des catégories ambiantes est discutée après leur construction (section~\ref{sec:morphismes-dynamiques}).
 
 \subsection{Trois forces de flèches à \texorpdfstring{$G_1$}{G1}}
 
@@ -542,7 +539,7 @@ sur les mots pertinents et préserve l'incomparabilité pour l'ordre préfixe. U
 
 Une flèche événementielle impose en plus le transport explicite des macro-transitions. Cette condition est plus forte et n'est pas requise pour les flèches $G_1$ générales.
 
-\section{Morphismes dynamiques, observationnels et histoires}
+\section{Morphismes dynamiques, observationnels et histoires}\label{sec:morphismes-dynamiques}
 
 La théorie des flèches est construite d'abord sur la classe ambiante. À granularité $G$, un morphisme dynamique
 \[
@@ -566,9 +563,13 @@ f(C_S)\subseteq C_T,\qquad
 \]
 Il doit en outre préserver les exécutions à la granularité déclarée : pour tout $x\in C_S$ et toute histoire $\mathcal H\in\Madm_{S,x}$, l'image par $f$ de cette exécution coïncide avec l'exécution cible associée à l'histoire transportée $\eta(\mathcal H)$, avec les conventions propres à $G_0$ ou $G_1$. Les identités et compositions sont composées composante par composante.
 
-On note $\Hyb_G$ la catégorie ambiante correspondante à la granularité $G$. Lorsque la lecture est transportée par $\psi_X$, on obtient une couche observationnelle $\Hyb_G^{\mathrm{obs}}$ munie d'un foncteur d'oubli vers $\Hyb_G$. Les flèches structurelles forment la sous-classe pertinente pour le transport de $H^{s,\mathrm{ord}}$.
+On note $\Hyb_G$ la catégorie ambiante correspondante à la granularité $G$. Lorsque la lecture est transportée par $\psi_X$, on obtient une couche observationnelle $\Hyb_G^{\mathrm{obs}}$ munie d'un foncteur d'oubli vers $\Hyb_G$. La remarque de la section des granularités donne provisoirement
+\[
+\Hyb_{G_0}\subseteq\Hyb_{G_1} ;
+\]
+sa nature exacte, en particulier le passage de $G_0$ à $G_1$ de la préservation des exécutions, n'est pas établie ici. Les flèches structurelles forment la sous-classe pertinente pour le transport de $H^{s,\mathrm{ord}}$.
 
-\begin{proposition}[Transport attendu de l'historicité structurelle]
+\begin{proposition}[Transport attendu de l'historicité structurelle ordinale]
 Sous les conditions précédentes, une flèche structurelle qui transporte un témoin de $H^{s,\mathrm{ord}}$ sur son support transporte sa divergence structurelle vers la cible.
 \end{proposition}
 
@@ -862,7 +863,7 @@ Pour une lecture présente $y\in Y$, on note
 \[
 \mathcal O_y:=\rho_X^{-1}(y)\cap C
 \]
-la fibre d'opacité. Dans le régime étudié ici,
+la fibre d'opacité admissible au flot. Dans le régime étudié ici,
 \[
 \gamma_1=\lambda=0,
 \qquad
@@ -1134,7 +1135,7 @@ Par conséquent, pour un protocole fixé, $\mathcal P_{k+1}$ raffine $\mathcal P
 Le chemin observé à profondeur $k$ est le préfixe de longueur $k$ du chemin observé à profondeur $k+1$. L'égalité de deux préfixes plus longs implique donc l'égalité de leurs préfixes plus courts.
 \end{proof}
 
-\begin{definition}[Équivalence comportementale de Nerode dans une fibre d'opacité]
+\begin{definition}[Équivalence comportementale de Nerode dans une fibre d'opacité admissible au flot]
 Pour $x,x'\in \mathcal O_y$, on pose
 \[
 \boxed{
@@ -1259,36 +1260,36 @@ Cette expérience montre qu'une famille peut être riche à chaque étape consid
 
 \subsection{Premier franchissement d'une marge de décision}
 
-La projection angulaire reste néanmoins trop grossière pour identifier le mécanisme local de séparation. Au rang $r$, $i_r^*$ (noté $i_r$ dans la certification) désigne le déclencheur et $m_r=\min(2,d_r,N-1-d_r)$ le nombre d’arêtes échangées par $K^*$, où $d_r$ est le degré du déclencheur avant le saut. Considérons deux états d'une même fibre qui ne diffèrent initialement que par la trace d'un nœud $q$. Tant qu'ils suivent le même chemin structurel, le lemme précédent implique que toutes les traces $\tau_j$, $j\neq q$, restent identiques entre les deux exécutions. Au $r$-ième Kairos, supposons $q\neq i_r^*$, $m_r>0$ et aucune égalité exacte au seuil de sélection. Tous les scores autres que celui de $q$ sont alors identiques et déterminent un seuil commun.
+La projection angulaire reste néanmoins trop grossière pour identifier le mécanisme local de séparation. Au rang $r$, $i_r^*$ (noté $i_r$ dans la certification) désigne le déclencheur et $m_r=\min(2,d_r,N-1-d_r)$ le nombre d’arêtes échangées par $K^*$, où $d_r$ est le degré du déclencheur avant le saut. Considérons deux états d'une même fibre qui ne diffèrent initialement que par la trace d'un nœud fixé $j_0$ (l'indice ne renvoie pas à la numérotation des nœuds). Tant qu'ils suivent le même chemin structurel, le lemme précédent implique que toutes les traces $\tau_j$, $j\neq j_0$, restent identiques entre les deux exécutions. Au $r$-ième Kairos, supposons $j_0\neq i_r^*$, $m_r>0$ et aucune égalité exacte au seuil de sélection. Tous les scores autres que celui de $j_0$ sont alors identiques et déterminent un seuil commun.
 
 \pagebreak[4]
-On définit une marge signée $\operatorname{mar}_q^{(r)}$ positive lorsque $q$ est sélectionné par $K^*$ et négative lorsqu'il ne l'est pas : côté ajout, elle est le score de $q$ moins le seuil des $m_r$ meilleurs autres candidats ; côté retrait, elle est le seuil des $m_r$ plus faibles autres candidats moins le score de $q$.
+On définit une marge signée $\operatorname{mar}_{j_0}^{(r)}$ positive lorsque $j_0$ est sélectionné par $K^*$ et négative lorsqu'il ne l'est pas : côté ajout, elle est le score de $j_0$ moins le seuil des $m_r$ meilleurs autres candidats ; côté retrait, elle est le seuil des $m_r$ plus faibles autres candidats moins le score de $j_0$.
 
 \begin{propositionthm}[Premier franchissement de marge]
-Sous les hypothèses précédentes, la première divergence structurelle des deux exécutions a lieu exactement au premier rang testable où les marges de sélection de $q$ ont des signes opposés. Hors tie exact,
+Sous les hypothèses précédentes, la première divergence structurelle des deux exécutions a lieu exactement au premier rang testable où les marges de sélection de $j_0$ ont des signes opposés. Hors tie exact,
 \[
 \boxed{
  k_{\min}
  =\min\Bigl\{r\geq1:
- \operatorname{mar}_q^{(r)}(x)\operatorname{mar}_q^{(r)}(x')<0\Bigr\}.}
+ \operatorname{mar}_{j_0}^{(r)}(x)\operatorname{mar}_{j_0}^{(r)}(x')<0\Bigr\}.}
 \]
 Les rangs où $m_r=0$ ne portent aucune décision compétitive et sont ignorés dans ce minimum.
 \end{propositionthm}
 
 \begin{proof}
-Avant la première divergence, tous les candidats $j\neq q$ ont exactement les mêmes traces et les mêmes scores dans les deux exécutions ; le seuil pertinent est donc commun. Si les deux marges ont le même signe, $q$ a le même statut de sélection et, en l'absence de tie, l'ensemble complet des candidats sélectionnés est identique : le recâblage reste commun. Si les signes sont opposés, $q$ est sélectionné dans une exécution et pas dans l'autre ; comme la cardinalité sélectionnée est imposée, les deux ensembles d'arêtes modifiées diffèrent et les graphes post-Kairos divergent. L'argument s'itère jusqu'au premier changement de signe opposé.
+Avant la première divergence, tous les candidats $j\neq j_0$ ont exactement les mêmes traces et les mêmes scores dans les deux exécutions ; le seuil pertinent est donc commun. Si les deux marges ont le même signe, $j_0$ a le même statut de sélection et, en l'absence de tie, l'ensemble complet des candidats sélectionnés est identique : le recâblage reste commun. Si les signes sont opposés, $j_0$ est sélectionné dans une exécution et pas dans l'autre ; comme la cardinalité sélectionnée est imposée, les deux ensembles d'arêtes modifiées diffèrent et les graphes post-Kairos divergent. L'argument s'itère jusqu'au premier changement de signe opposé.
 \end{proof}
 
 \begin{remark}
-Le cas $q=i_r^*$ est exclu de l'énoncé : la trace perturbée devenant elle-même la référence des similarités, l'argument de seuil commun utilisé dans la preuve ne s'applique plus directement. Ce cas n'est pas rencontré dans l'expérience numérique rapportée ici et reste ouvert pour une extension ultérieure.
+Le cas $j_0=i_r^*$ est exclu de l'énoncé : la trace perturbée devenant elle-même la référence des similarités, l'argument de seuil commun utilisé dans la preuve ne s'applique plus directement. Ce cas n'est pas rencontré dans l'expérience numérique rapportée ici et reste ouvert pour une extension ultérieure.
 \end{remark}
 
-Sur le témoin $N=9$ avec $q=7$, $800$ protocoles de $\mathcal U_4$ ont été poussés jusqu'à $K=7$. Parmi eux, $783$ rencontrent uniquement des rangs directement testables avant séparation : le premier flip de signe des marges reproduit $k_{\min}$ avec un accord exact de $100\%$, sans tie et sans que $q$ devienne lui-même déclencheur. Les $17$ autres rencontrent auparavant un Kairos avec $m_r=0$ ; ils restent non séparés jusqu'à $K=7$ et ne constituent pas des contre-exemples.
+Sur le témoin $N=9$ avec $j_0=7$, $800$ protocoles de $\mathcal U_4$ ont été poussés jusqu'au septième Kairos. Parmi eux, $783$ rencontrent uniquement des rangs directement testables avant séparation : le premier flip de signe des marges reproduit $k_{\min}$ avec un accord exact de $100\%$, sans tie et sans que $j_0$ devienne lui-même déclencheur. Les $17$ autres rencontrent auparavant un Kairos avec $m_r=0$ ; ils restent non séparés jusqu'au septième Kairos et ne constituent pas des contre-exemples.
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.92\linewidth]{margin_first_crossing_N9}
-\caption{Cas illustratif $r=2$ pour le témoin $N=9$, paire ne différant que par $\tau_7$. Les quadrants opposés correspondent exactement à une divergence de signe de la marge. La validation numérique complète jusqu'à $K=7$ est donnée dans le texte.}
+\caption{Cas illustratif $r=2$ pour le témoin $N=9$, paire ne différant que par $\tau_7$. Les quadrants opposés correspondent exactement à une divergence de signe de la marge. La validation numérique complète jusqu'au septième Kairos est donnée dans le texte.}
 \label{fig:margin-first-crossing-n9}
 \end{figure}
 
@@ -1828,7 +1829,7 @@ Si les enclosures publiées contiennent effectivement les trajectoires et pressi
 \end{corollary}
 
 \begin{remark}[Portée et statut]
-La transmission est un résultat \emph{conditionnel} démontré dans la note compagnon ; la vérification des hypothèses pour \texttt{kept1} est \emph{assistée par ordinateur}, avec reproduction des événements par une seconde méthode, sauf la certification des quotients au rang~1. Les méthodes partagent les entrées et Arb/FLINT, et l'ensemble n'a pas été relu par un tiers. Aucune borne quantitative du voisinage, aucune uniformité lorsque le nombre d'impacts croît, et aucune propriété de définissabilité ou de \emph{tameness} globale n'en découlent. Les paramètres $q$ de ce protocole ne se confondent pas avec les seules coordonnées cachées d'une coupe de fibre d'opacité à lecture fixée.
+La transmission est un résultat \emph{conditionnel} démontré dans la note compagnon ; la vérification des hypothèses pour \texttt{kept1} est \emph{assistée par ordinateur}, avec reproduction des événements par une seconde méthode, sauf la certification des quotients au rang~1. Les méthodes partagent les entrées et Arb/FLINT, et l'ensemble n'a pas été relu par un tiers. Aucune borne quantitative du voisinage, aucune uniformité lorsque le nombre d'impacts croît, et aucune propriété de définissabilité ou de \emph{tameness} globale n'en découlent. Les paramètres $q$ de ce protocole ne se confondent pas avec les seules coordonnées cachées d'une coupe $\Sigma\subset\mathcal O_y$ à lecture fixée.
 \end{remark}
 
 \subsection{Portée pour la question de tameness}
