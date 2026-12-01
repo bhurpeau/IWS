@@ -177,6 +177,24 @@ LOTS = {
             '\\mathcal B\\cap\\Madm_x': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 4),
         },
     ),
+    'L6': dict(
+        # figures : légendes de raccord et complément documentaire (F-III.6) ; images contrôlées contre g0-baseline
+        substitutions=[],
+        lignes_reservees=[],
+        attendu_par_motif={},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II',
+                       'P-B9-K7'],
+        motifs_reduits={},
+        positif={
+            '$\\Sigma_P$ désigne la frontière': ('Volume_I/IWS_PART_III.tex', 2),
+            '\\IWSFront_{\\mathcal P,\\IWSRes}=\\partial_Z A_{\\mathcal P,\\IWSRes}': ('Volume_I/IWS_PART_III.tex', 1),
+            '\\IWSFront=\\partial_{D_{\\mathrm r}}A': ('Volume_I/IWS_PART_III.tex', 1),
+            'NOTE\\_FIII6\\_REGIMES.md': ('Volume_I/IWS_PART_III.tex', 1),
+        },
+        intacts={'g0-baseline': ['Volume_I/fig', 'Volume_II/fig']},
+    ),
 }
 
 
@@ -480,6 +498,14 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
         for s in ss:
             if s['type'] == 'redactionnel' and cur.count(s['apres']) != 1:
                 err.append('%s : texte « apres » non unique ou absent' % s['id'])
+    # fichiers devant rester identiques octet pour octet à une référence (figures)
+    for refi, chemins in conf.get('intacts', {}).items():
+        r = subprocess.run(['git', 'diff', '--name-only', refi] + ([ref] if ref else []) + ['--'] + chemins,
+                           capture_output=True, text=True)
+        n = len(r.stdout.split())
+        rapport.append('intacts depuis %-12s %s : %d fichier(s) modifié(s)  %s' % (refi, ' '.join(chemins), n, 'OK' if n == 0 else 'ÉCART'))
+        if n:
+            err.append('fichiers modifiés depuis %s : %s' % (refi, r.stdout.split()))
     # macros nouvelles du lot : employées seulement dans leur portée
     for macro in sorted(conf.get('macros_portee', ())):
         portee = {f for g in conf['positif'][macro][0].split() for f in glob.glob(g)}

@@ -1,0 +1,97 @@
+# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_L6_redactionnel.yaml.
+meta:
+  lot: L6
+  base: 02edfd9
+  genere_par: notations/scripts/apply_G07.py --fiche
+  sites: 3
+  par_type:
+    substitution: 0
+    redactionnel: 3
+  conf:
+    substitutions: []
+    lignes_reservees: []
+    attendu_par_motif: {}
+    motifs_soldes:
+    - P-C6-PROF
+    - P-C1-RHO
+    - P-C8-OMEGA-III
+    - P-C8-OMEGA-HK
+    - P-C8-U-III
+    - P-C8-U-II
+    - P-C7-SIGMA-EXT
+    - P-C7-SIGMA
+    - P-DA3-BOLDS
+    - P-DA3-CALS
+    - P-DB1-D
+    - P-DC-A
+    - P-C9-VTH
+    - P-DB2-C-I
+    - P-DB2-C-B
+    - P-DC-RB
+    - P-DC-GN
+    - P-DB4-A12-D
+    - P-DB4-A12-II
+    - P-B9-K7
+    motifs_reduits: {}
+    positif:
+      $\Sigma_P$ désigne la frontière:
+      - Volume_I/IWS_PART_III.tex
+      - 2
+      \IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}: &id001
+      - Volume_I/IWS_PART_III.tex
+      - 1
+      \IWSFront=\partial_{D_{\mathrm r}}A: *id001
+      NOTE\_FIII6\_REGIMES.md: *id001
+    intacts:
+      g0-baseline:
+      - Volume_I/fig
+      - Volume_II/fig
+sites:
+- id: L6-E03
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1704
+  decisions:
+  - R-G0-04
+  avant: les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées.
+  apres: les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées. Les points marqués \emph{histoires reelles (F-III.6, $D\geq 15$)} proviennent de la note de travail
+    \texttt{NOTE\_FIII6\_REGIMES.md} du dépôt \texttt{IWS\_1}, et non d'une figure du volume ; $D$ y désigne le délai d'oubli.
+  categorie: complément documentaire de légende
+  nature: 'renvoi « F-III.6 » de l’image F-III.9 : note de travail hors volume ; sens de D'
+  source: constat G-04 (G0_07 § 18.7–18.8) ; complément autorisé le 01/12/2026 ; inscription exacte de l'image reprise (« histoires reelles (F-III.6, D ≥ 15) ») ; destination établie par le générateur IWS_1/fiii9_frontiere.py
+    (l. 299, expérience W4) ; image inchangée
+- id: L6-E01
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1704
+  decisions:
+  - C7
+  - R-G0-04
+  avant: 'La construction et les contrôles numériques sont donnés à l''Annexe~I.}
+
+    \label{fig:t3-frontiere-reponse}'
+  apres: 'La construction et les contrôles numériques sont donnés à l''Annexe~I. Dans la figure, $\Sigma_P$ désigne la frontière d''appropriation $\IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}$
+    de l''Annexe~I, pour la sonde de durée $T_2=80$ et la résolution binaire de bassin.}
+
+    \label{fig:t3-frontiere-reponse}'
+  categorie: légende de raccord
+  nature: correspondance Σ_P → frontière d’appropriation (F-III.9)
+  iwsres_ajoutes: 2
+  source: C7, séquence régénération / correction graphique / légende de raccord ; option « légende de raccord » retenue le 01/12/2026 (G0_07 § 18.2) ; indices de l'annexe I (eq. annexe-I-Sigma) et de la
+    sonde 80 (annexe H) ; image inchangée ; R-G0-04 ouverte ; légende transitoire
+- id: L6-E02
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2179
+  decisions:
+  - C7
+  - R-G0-04
+  avant: 'développée à l''Annexe~J.}
+
+    \label{fig:t3-raccord-frontiere}'
+  apres: 'développée à l''Annexe~J. Dans la figure, $\Sigma_P$ désigne la frontière d''appropriation notée $\IWSFront=\partial_{D_{\mathrm r}}A$ à l''Annexe~J, la sonde et le protocole extérieur étant fixés.}
+
+    \label{fig:t3-raccord-frontiere}'
+  categorie: légende de raccord
+  nature: correspondance Σ_P → frontière d’appropriation (F-III.10)
+  source: 'C7 ; option « légende de raccord » (§ 18.2) ; indices de l''annexe J (\IWSFront = ∂_{D_r} A, sans indice : sonde et protocole fixés) ; image inchangée ; R-G0-04 ouverte ; légende transitoire'

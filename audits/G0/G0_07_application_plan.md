@@ -1123,3 +1123,307 @@ Aucune réserve scientifique n'est close.
 - `G0_07_application_plan.md`, `RESERVES.md`, `STATUS.md`.
 
 Aucune sortie de compilation ni fichier temporaire.
+
+## 18. L6 — inventaire d'application (01/12/2026, lecture seule ; aucune intervention graphique)
+
+**Base :** état de clôture de L5 (`02edfd9`). Figures lues directement (PNG examinés visuellement ; PDF extraits avec `pdftotext`) ; empreintes et provenance selon le manifeste G0.0 (§ 4). Aucun fichier de figure, aucune source de figure et aucun dépôt connexe n'est modifié.
+
+### 18.1 Figures référencées (15) et inscriptions
+
+| Figure | Volume, emplacement | Format, source | Provenance (R-G0-04) | Inscriptions relevées | Écart avec les notations harmonisées |
+|---|---|---|---|---|---|
+| `figure_trois_seuils.pdf` | I, livre II l. 614 | PDF vectoriel, sans source | [IMPOSSIBLE] aucun générateur | g_c = 0,0327, g_ign 0,0556, g_H = 0,1285, g ; « repos stable », « branche résistante » | **aucun** |
+| `figure_duree_appropriation.pdf` | I, livre II l. 764 | PDF vectoriel, sans source | [IMPOSSIBLE] | « durée critique T*(g) », « intensité g » | **aucun** |
+| `figure_frontiere_reponse.png` (titre interne « F-III.9 ») | I, livre III l. 1703 | PNG, sans source | [IMPOSSIBLE] | titre « frontière d'appropriation **Σ_P** (sonde 80) » ; sections (θ, s), (χ, s), (p, s) ; s_c^−, s_c^+ ; « histoires réelles (F-III.6, D ≥ 15) » | **Σ_P** : famille des frontières notée \mathcal F_{𝒫,𝔯} au volume I depuis C7 (L2) ; indice de résolution absent. [CONSTAT] renvoi interne à une figure « F-III.6 » inexistante dans le volume ; numérotation interne « F-III.x » distincte de la numérotation LaTeX |
+| `figure_raccord_frontiere.png` (« F-III.10 ») | I, livre III l. 2178 | PNG, sans source | [IMPOSSIBLE] | « les nappes de **Σ_P** se raccordent-elles aux bords de cellules ? » ; n = 29…37 ; s_c^+, « raccords K », « (C) » | **Σ_P** (idem) ; K, C : cellules et coutures de l'annexe J, conformes |
+| `figure_separabilite_budgets.png` (« F-III.3 ») | I, livre III l. 2392 | PNG, sans source | [IMPOSSIBLE] | 𝔅_1, 𝔅_2, 𝔅_3 ; seuils b_H ; « contenu mnésique s (le long de u_1) » | **aucun notationnel** : u_1 est la direction de l'annexe F, hors C8 (conservée) ; [CONSTAT] u_1 non gras, contre \mathbf u_1 dans l'annexe H (typographie seule) |
+| `planche_I_sillon.pdf` | I, `main.tex` l. 187 | PDF, source TikZ fragmentaire | source présente, non recompilable (**R-G0-06**) | aucun texte extractible | aucun |
+| `planche_II_reste.pdf`, `planche_III_question.pdf` | I, `main.tex` l. 201, 216 | PDF, sources TikZ autonomes | sources présentes, recompilent (G0.0) | aucun texte extractible | aucun |
+| `opacity_walls_protocol_control.png` | II, l. 989 | PNG | générateur candidat ; chemin de sauvegarde défectueux (**R-G0-05**) | « P₂ chambre », φ4, φ5, τ0, τ4, τ5, Fix(σ), « u0 = (Ux, Uy) » | aucun : u entrée du noyau et σ du volume II conservés |
+| `opacity_adaptive_refinement.png` | II, l. 1028 | PNG | générateur candidat (même nom de sortie) | φ4, φ5 ; « 6 chambres », « 5 chambres » | aucun notationnel ; voir « chambre » ci-dessous |
+| `opacity_recursive_refinement.png` | II, l. 1053 | PNG | le script ne produit que le PDF (**R-G0-05**) | « k=4 : 9 chambre(s) », « k=6 : 26 », « k=7 : 26 » ; φ4, φ5 | [CONSTAT] libellé « chambre(s) » (audit V5.16) : le volume II réserve « chambre » à une composante connexe d'une classe de mot (l. 873) ; que les régions colorées comptées soient des chambres ou des classes n'est pas vérifiable sans source |
+| `reachability_joint_N9.png` | II, l. 1273 | PNG | [IMPOSSIBLE] | titre « Ensemble atteignable conjoint **R_0^{(1,2)}** sous **U4** » ; θ_1, θ_2 (angles de τ_0) | [CONSTAT] code LaTeX non rendu dans le titre (« R_0^{(1,2)} », « U4 » pour \mathcal U_4) : défaut typographique ; θ_1, θ_2 angles du volume II (aucune réservation, C9) |
+| `margin_first_crossing_N9.png` | II, l. 1310 | PNG | [IMPOSSIBLE] | « Marge signée du noeud 7 au seuil d'ajout du 2e Kairos », margin7, k_min = 2, « n=771 hors fuite k=1 », « non séparé (k ≤ 4) » | **B5 : aucune inscription q** (l'hypothèse de G0.5b § 15.2 ne se vérifie pas) : la figure désigne le nœud par son numéro (7), compatible avec j_0 = 7. [CONSTAT] effectifs et horizon de l'image (n = 771, k ≤ 4) distincts de ceux du texte (800 protocoles, 783, septième Kairos) : rapport non établi sans source, non notationnel |
+| `active_walls_site2_bas_r4.png` | II, l. 1398 | PNG | candidat par mots-clés seulement | ∂\mathcal P_4 ∖ ∂\mathcal P_3, W_{ij}^{(4)}, c_i, g_{14}^{(4)}, φ4, φ5 | aucun |
+| `structural_wall_fixsigma.png` | II, l. 1415 | PNG | candidat par mots-clés seulement | W_{45}^{(2)}, Fix(σ), σ = (12)(45), τ_1 = τ_2, g_{45}^{(2)} | aucun |
+
+**Notations visées par le plan [CTRL]** (ρ, Ω, u, Σ, R_b, ϑ, q, K = 7) :
+- **Σ_P** dans deux figures du volume I (F-III.9, F-III.10) : seul écart notationnel effectif.
+- **Aucune inscription** de ρ, Ω, R_b, ϑ, q ni K = 7.
+- u n'apparaît que comme entrée du noyau (volume II) ou dans u_1 (direction), deux usages conservés.
+
+Les légendes LaTeX ne portent aucun motif obsolète : les 20 motifs sont nuls dans les portées, et la légende de `margin_first_crossing_N9` a été traitée en L4 (B9.9).
+
+**Constats non notationnels**, signalés sans proposition d'intervention en G0.7 :
+- textes des images sans accents (« frontiere », « separe ») ;
+- numérotation interne « F-III.x » ;
+- renvoi à « F-III.6 » ;
+- effectifs de `margin_first_crossing_N9`.
+
+### 18.2 Options pour F-III.9 et F-III.10 (Σ_P), séquence décidée en C7
+
+| Option | Faisabilité [CTRL] | Effet |
+|---|---|---|
+| 1. Régénération depuis les sources | **impossible en l'état** : aucun générateur trouvé (R-G0-04) | — |
+| 2. Correction strictement graphique (remplacement du seul libellé Σ_P par \mathcal F_{𝒫} ou \mathcal F_{𝒫,𝔯} dans le PNG) | possible techniquement, mais retouche d'image matricielle : risque de ne plus correspondre à une sortie reproductible ; l'indice 𝔯 n'existe pas dans l'image d'origine | à éviter sans décision expresse (« aucune reconstruction approximative ») |
+| 3. **Conservation provisoire avec légende de raccord** | immédiate ; aucune modification de l'image | ajout à la légende LaTeX, par exemple : « Dans la figure, Σ_P désigne la frontière d'appropriation notée \mathcal F_{𝒫,𝔯} dans le texte. » ; R-G0-04 non levée |
+
+Recommandation indicative : **option 3** pour les deux figures, R-G0-04 restant ouverte jusqu'à régénération depuis des sources retrouvées.
+
+### 18.3 Réserves de figures (état)
+
+| Réserve | Objet | État constaté | Proposition |
+|---|---|---|---|
+| R-G0-04 | provenance de 9 figures (5 du volume I, 4 du volume II) | inchangé ; aucune source nouvelle | maintenue ouverte ; à documenter avec la légende de raccord si l'option 3 est retenue |
+| R-G0-05 | `make_fig_walls_control.py` l. 42 ; PNG non produit par `make_fig_recursive.py` | dépôt connexe (IWS_minimality_package), non modifiable dans G0 | maintenue ; constat seulement |
+| R-G0-06 | `planche_I_sillon.tex` sans préambule | inchangé | rendre la source compilable par un document `standalone` enveloppant, hors manuscrit, sur décision ; sinon maintenue |
+| R-G0-07 | 8 avertissements hyperref (volume II) | inchangés après L1–L5 | conservée (cosmétique) ; volet « signets » de l'audit transversal |
+
+### 18.4 Audit transversal prévu (après décision sur les figures)
+
+- `check_notations.py` : les 20 motifs **déjà nuls** (constaté à la clôture de L5) ;
+- les 10 contrôles manuels du plan ;
+- compilation de tous les points d'entrée, dont le point LuaLaTeX (R-G0-24) ;
+- inventaire des labels (525 et 21, dont 2 ajoutés en L4) ;
+- références non résolues (R-G0-21 : 0 aux compilations de L1–L5) ;
+- signets hyperref (R-G0-07) ;
+- titres de section portant une macro : `\texorpdfstring` de l'annexe H (L2-E08) ;
+- mise à jour de l'état « appliqué » du registre et du catalogue, **seulement sur autorisation explicite**.
+
+### 18.5 Décision de l'auteur (01/12/2026) et application de L6
+
+**Décision.**
+- Clôture de L5 actée (`02edfd9`) ; T-1, S5, la précision « ni contrôlabilité ni accessibilité mutuelle » et le script ζ_inf sont validés ; réserves scientifiques maintenues.
+- F-III.9 et F-III.10 : option **légende de raccord**, images préservées octet pour octet, aucune retouche ; R-G0-04 maintenue ouverte.
+- Constats graphiques consignés séparément, sans réserve artificielle ; aucun effectif modifié ; aucune intervention sur la figure de B5.
+
+**Application** (`lot_L6_redactionnel.yaml`, base `02edfd9`, **2 sites**, livre III) :
+
+| Site | Légende complétée | Indices [CTRL] |
+|---|---|---|
+| L6-E01 F-III.9 (`fig:t3-frontiere-reponse`) | « Dans la figure, Σ_P désigne la frontière d'appropriation \mathcal F_{𝒫,𝔯} = ∂_Z A_{𝒫,𝔯} de l'Annexe I, pour la sonde de durée T_2 = 80 et la résolution binaire de bassin. » | annexe I, eq. `annexe-I-Sigma` (\mathcal F_{𝒫,𝔯} = ∂_Z A_{𝒫,𝔯}, Z ⊆ ℝ⁴) ; sonde T_2 = 80 et résolution binaire de bassin (annexe H l. 698) ; sections (θ, s), (χ, s), (p, s) de z = (p, χ, θ, s) |
+| L6-E02 F-III.10 (`fig:t3-raccord-frontiere`) | « Dans la figure, Σ_P désigne la frontière d'appropriation notée \mathcal F = ∂_{D_r} A à l'Annexe J, la sonde et le protocole extérieur étant fixés. » | annexe J l. 121–128 : \mathcal F = ∂_{D_r} A, sans indice, sonde et protocole fixés ; cellules C et coutures K de l'image conformes |
+
+**Caractère transitoire.** Ces légendes valent jusqu'à une éventuelle régénération des figures depuis leurs sources ; elles ne lèvent pas R-G0-04.
+
+**Contrôles L6 :**
+- 2 sites réconciliés, rétro-substitution exacte, étiquettes inchangées ;
+- contrôle positif : 2 correspondances, \mathcal F_{𝒫,𝔯} = ∂_Z A_{𝒫,𝔯} : 1, \mathcal F = ∂_{D_r} A : 1 ;
+- **figures inchangées depuis `g0-baseline`** (0 fichier modifié), contrôle intégré à `apply_G07.py` (`intacts`).
+
+### 18.6 Provenance : constat nouveau [CTRL] (lecture seule des dépôts connexes)
+
+La recherche de G0.0 se faisait par nom de fichier. Une recherche par **empreinte SHA-256** dans `IWS_1` (`4240233`) et `IWS_minimality_package` (`b1a9738`) établit que **trois figures du volume I sont identiques octet pour octet à des sorties versionnées de `IWS_1`** :
+
+| Figure du volume I | Sortie identique | Générateur présent dans `IWS_1` |
+|---|---|---|
+| `figure_frontiere_reponse.png` (F-III.9) | `output_theory/fiii9_frontiere.png` | `fiii9_frontiere.py` (`savefig` l. 320 ; titre et légende « F-III.6, D ≥ 15 », l. 299, 317) |
+| `figure_raccord_frontiere.png` (F-III.10) | `output_theory/fiii10_raccord.png` | `fiii10_raccord.py` (l. 235) |
+| `figure_separabilite_budgets.png` (F-III.3) | `output_theory/fiii3_stabilite.png` | `fiii3_stabilite.py` (l. 224) |
+
+Les 12 autres figures n'ont aucune copie identique dans ces dépôts.
+
+**Conséquences, sans modification :**
+- la provenance de F-III.3, F-III.9 et F-III.10 est **établie** : le volet « provenance » de R-G0-04 se réduit à 2 figures du volume I (`figure_trois_seuils.pdf`, `figure_duree_appropriation.pdf`) et aux figures du volume II déjà recensées ;
+- une **régénération depuis les sources originales devient possible** pour les trois figures, mais aucun script n'a été exécuté ;
+- **R-G0-04 reste ouverte** : la régénération n'est pas faite, elle relèverait du dépôt `IWS_1`, qui est hors G0, et les autres figures restent sans source.
+
+### 18.7 Renvoi « F-III.6 » (figure F-III.9) : destination identifiée, proposition non appliquée
+
+- [CTRL] La destination est **identifiable sans ambiguïté**. Le générateur `fiii9_frontiere.py` construit la série « histoires réelles (F-III.6, D ≥ 15) » à partir de l'expérience W4, « la facilitation de F-III.6 », c'est-à-dire de la **note de travail** `IWS_1/NOTE_FIII6_REGIMES.md` (« Les régimes de résumé », § 2 : « Dans la strate D ≥ 15 (χ ≤ 0,008), la facilitation suit une fonction croissante commune de ‖θ‖ »). D y désigne le **délai d'oubli** (axe D des bisections).
+- « F-III.6 » ne renvoie donc **à aucune figure du volume** : c'est la numérotation des notes de travail du Tome III (F-III.0 à F-III.13), dont relèvent aussi les titres internes « F-III.3 », « F-III.9 » et « F-III.10 ».
+- **Proposition (non appliquée)**, à ajouter à la légende de F-III.9 sans toucher l'image : « Les points « histoires réelles (F-III.6, D ≥ 15) » proviennent d'une note de travail hors volume ; D y désigne le délai d'oubli. Les titres internes « F-III.x » suivent la numérotation de ces notes. »
+
+### 18.8 Constats graphiques et documentaires (consignés séparément, sans réserve scientifique)
+
+| Id | Constat | Figure(s) | Traitement |
+|---|---|---|---|
+| G-01 | « chambre(s) » : le volume II réserve « chambre » à une composante connexe d'une classe de mot (l. 873) ; nature des régions comptées non vérifiable sans source | `opacity_recursive_refinement.png`, `opacity_adaptive_refinement.png` | consigné ; générateur candidat (R-G0-05) ; aucune modification |
+| G-02 | code LaTeX non rendu dans le titre (« R_0^{(1,2)} », « U4 ») | `reachability_joint_N9.png` | consigné ; provenance inconnue (R-G0-04) |
+| G-03 | effectifs de l'image (n = 771 hors fuite k = 1 ; « non séparé (k ≤ 4) ») distincts de ceux du texte (800, 783, 17 ; septième Kairos) | `margin_first_crossing_N9.png` (figure de B5) | consigné ; **aucun effectif modifié** sans provenance expérimentale ; aucune intervention sur la figure |
+| G-04 | renvoi interne à « F-III.6 » et numérotation interne « F-III.x » | F-III.3, F-III.9, F-III.10 | destination identifiée (§ 18.7) ; proposition soumise |
+| G-05 | textes sans accents (« frontiere », « separe », « reorganisation », « mnesique ») | F-III.3, F-III.9, F-III.10, figures du volume II | consigné ; défaut graphique, non scientifique |
+
+R-G0-04 à R-G0-07 sont maintenues.
+
+### 18.9 Usages descriptifs résiduels de ∂A dans l'annexe H (documentés, sans structure attribuée)
+
+[CTRL] Après T-1, ∂A_{𝒫,𝔯} (frontière dans l'espace des contenus \mathcal C) reste employé hors du corollaire :
+- l. 296–301 : « Sa frontière ∂A_{𝒫,𝔯} peut posséder plusieurs composantes » ;
+- l. 466–467 : « plusieurs composantes de la frontière de A_{𝒫,𝔯} » ;
+- l. 560 : « la frontière de l'ensemble A_{𝒫,𝔯} » ;
+- l. 816 : synthèse « S_𝒜^{-1}(∂A_{𝒫,𝔯}) pour localiser les bascules générales » ;
+- table de notation : « frontière de commutation sur l'espace des contenus ».
+
+[CONSTAT] Ces emplois sont **descriptifs** : aucun énoncé ne s'en sert de manière démonstrative depuis T-1, et aucune topologie n'est attribuée à \mathcal C. La synthèse de la l. 816 n'emploie plus la forme du corollaire (∂_Λ \mathcal Q^{-1}(1)). Son alignement relève d'un report éditorial (§ 19.4), non appliqué.
+
+## 19. Audit transversal de G0.7 et bilan (01/12/2026 ; validé, actualisé au § 20)
+
+Script reproductible : `audits/G0/G0_07_controls/audit_G07.py` (fiches, collisions, macros, intégrité des figures), exécuté par un test.
+
+### 19.1 Sites des lots L1–L6 [CTRL]
+
+| Lot | Base (référence intermédiaire) | Sites | Substitutions | Rédactionnels | Contrôle sur l'état de clôture |
+|---|---|---|---|---|---|
+| L1 | `6a637c8` | 317 | 300 | 17 | conforme (`c163919`) |
+| L2 | `c163919` | 312 | 302 | 10 | conforme (`ee610fc`) |
+| L3 | `ee610fc` | 80 | 76 | 4 | conforme (`86589f0`) |
+| L4 | `86589f0` | 46 | 14 | 32 | conforme (`e9cd7a7`) |
+| L5 | `e9cd7a7` | 22 | 0 | 22 | conforme (`02edfd9`) |
+| L6 | `02edfd9` | 2 | 0 | 2 | conforme (arbre de travail) |
+| **Total** | | **779** | **692** | **87** | |
+
+Chaque lot : texte hors sites identique à sa base, rétro-substitution par site exacte, variations de lignes et étiquettes conformes aux déclarations.
+
+### 19.2 Collisions (65) [CTRL]
+
+- **29 « à appliquer en G0.7 » : toutes appliquées.** Chacune a au moins une de ses décisions dans les sites d'un lot :
+  - C1 → L1, L2 ; S3 → L1 ; S4, D-A1, D-A1-COMPL → L5 ; C2 → L1 ;
+  - C4 → L1, L4 ; B1 → L4 ; C7 → L2, L6 ; C8–C10 → L2 ; C9 → L3 ; D-A3 → L2 ; D-A4 → L1 ;
+  - C5, B9 → L4 ; C6 → L1 ; D-B1 → L2 ; D-B2 → L3 ; B5 → L4 ; D-A2 → L3 ;
+  - D-C → L2 (\mathcal A_1), L3 (\widehat R, \mathfrak G_N) ; D-B4 → L3 ; S7 → L5 ; B3 → L4 ; S5, B2 → L4, L5.
+- **36 documentaires** (conservations et dérogations, sans intervention manuscrite). Les dérogations motivées sont au nombre de 3 : COL-PHI-01 (Φ-1), COL-K-01 (k), COL-R-01 (r), conservées.
+- **10 difficultés documentées, non résolues**, maintenues :
+
+  | Collision | Difficulté | État après G0.7 |
+  |---|---|---|
+  | COL-SSTRUCT-01 | hypothèse topologique de l'annexe H | **corollaire corrigé par T-1** ; usages descriptifs résiduels de ∂A (§ 18.9) |
+  | COL-RESP-03 | R-G0-23 | ouverte |
+  | COL-EQ-01 | rapport H-EXEC / égalité des domaines | ouverte (X028, X029) |
+  | COL-DEPTH-01 | R-G0-18 | ouverte |
+  | COL-CHI-01 | χ R2 ↔ χ H–K candidate | ouverte (R-G0-19) |
+  | COL-S-01 | correspondance des mémoires candidate | ouverte (R-G0-19) |
+  | COL-THETA-01 | identité θ (D–F) ↔ θ_D (C) conditionnelle | ouverte |
+  | COL-SYN-08 | R-G0-16 | ouverte |
+  | COL-HYB-01 | R-G0-15, R-G0-22 | ouverte |
+  | COL-SUPP-01 | R-G0-20 | ouverte |
+
+### 19.3 Contrôles globaux [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Vingt motifs historiques | **0 occurrence** dans leurs portées (`check_notations.py`, état courant) ; inventaire de référence `--ref 6a637c8` : 20 / 20 |
+| Notations cibles (macros G0.6, volume I) | `\IWSRes` 408 ; `\IWSRespMap` 81 ; `\IWSProbe` 59 ; `\IWSFront` 36 ; `\IWSProbeDom` 28 ; `\IWSDiag` 18 ; `\IWSMem` 6 ; `\IWSGlobResp` 5 ; `\IWSContents` 4 ; `\IWSObs` 3 ; `\IWSResp` 2 ; macros de famille non employées (écritures existantes conservées) : `\IWSReal`, `\IWSClass`, `\IWSEquiv`, `\IWSSepDepth`, `\IWSSepDist` |
+| Lots clos | L1 à L5 conformes sur leur état de clôture ; L6 conforme |
+| Volume I | codes 0 0 0 0 ; 308 pages ; 0 erreur ; 0 référence, citation ou label multiple non résolu ; 0 « Rerun » ; 0 fichier manquant ; 2 / 7 débordements (comme G0.0) ; 0 avertissement ; **525 labels, numéros identiques à G0.0** (155 changent de page, 0 entre L5 et L6) |
+| Volume II | codes 0 0 0 ; 42 pages (41 en G0.0 ; + 1 depuis L1) ; 0 erreur ; 0 référence ou citation non résolue ; 0 / 0 débordement ; 8 avertissements hyperref (R-G0-07, inchangés) ; **19 labels historiques, numéros identiques à G0.0**, + 2 étiquettes de section (L4) ; 18 changent de page |
+| Figures | 15 / 15 : empreinte égale au manifeste G0.0 ; 0 fichier modifié depuis `g0-baseline` |
+| Référentiel et macros | `render_registry.py --check` (dont la copie `Volume_I/iws-notations.sty`) ; `check_macros_latex.py` (trois moteurs) : conformes |
+| Non-régression | `consolidate_G05e.py --check`, `build_crosswalk.py`, `build_collisions.py` (dérivés G0.4 non réécrits), `check_regression.py` (0 différence) : conformes ; **99 tests** passent |
+| Références figées | `g0-baseline` = `c74fa04` ; `reference_305`, `reference_E`, `reference_F` : un seul commit chacune (création), aucune modification |
+| Dépôts | Lean, preuves compagnons, `iws-lean`, `IWS_minimality_package`, `IWS_1` : non modifiés (lecture seule pour § 18.6–18.7) |
+| Réserves | R-G0-04 à R-G0-07, R-G0-15 à R-G0-24 dans leurs statuts ; A-G02-15 ouverte, non appliquée |
+
+### 19.4 Reports nécessaires au référentiel final (identifiés, non appliqués)
+
+**Registre, référentiel canonique et NOTATIONS** (générés ; mise à jour de l'état « appliqué » sur autorisation explicite) :
+
+| Origine | Report | Fichiers |
+|---|---|---|
+| T-1 | objets nouveaux du cadre aligné de l'annexe H : Λ (domaine scalaire des contenus alignés), « point de bascule » (défini), abréviation \mathcal Q_{𝒫,𝔯}(s) ; typage S_𝒜 : I → Λ, f = \mathcal Q ∘ S_𝒜 ; énoncé du corollaire restreint aux lectures binaires | `registry.yaml` (I.H.*), `canonical.yaml`, `NOTATIONS.md` |
+| T-1 | alignement éditorial de la synthèse de l'annexe H l. 816 (S_𝒜^{-1}(∂A_{𝒫,𝔯}) → forme du corollaire) ; statut descriptif de ∂A (§ 18.9) | manuscrit (proposition à soumettre) ; registre |
+| S5 | `II.EFF.REACH`, `II.EFF.SUPPORT` : définitions désormais dans le manuscrit (quantification existentielle, \mathcal B ∩ \Madm_x, G_1 seulement) ; objet \Reach^{flow} défini (0 entrée au registre) | `registry.yaml`, `canonical.yaml` |
+| S4, D-A1 | `I.K.CLASS_RESPONSE` : désignation « application globale de réponse », définition déplacée vers l'annexe G, codomaine (\mathcal Y_𝔯)^𝔅 | registre, canonique |
+| A-G02-16 | \zeta_{\min} → \zeta_{\inf} (1 entrée au registre, 1 au canonique, 1 dans NOTATIONS) | registre, canonique, NOTATIONS |
+| C4, C5, B1, B9 | désignations « présentation état–loi », « non-commutativité des Kairos » (2 entrées « historicité structurelle » au registre), fibres complète / admissible au flot, « historicité structurelle ordinale » | registre |
+| tous lots | catalogue : `etat_G05e.intervention` « à appliquer en G0.7 » → appliquée, pour les 29 collisions | `collisions.yaml` (dérivés à régénérer ; `reference_F` intacte) |
+| L2–L4 | anomalies appliquées mais encore marquées « à appliquer ; non corrigée » : **A-G02-01** (B1), **A-G02-03** (D-C, Ap-1), **A-G02-07** (B3), **A-G02-09** (D-B4), **A-G02-11** (Rb-1), **A-G02-12** (\mathfrak G_N) | `RESERVES.md` |
+| L6 | R-G0-04 : provenance établie pour F-III.3, F-III.9, F-III.10 (§ 18.6) ; réserve maintenue ouverte | `RESERVES.md`, `STATUS.md` |
+
+**Reports sémantiques** (questions ouvertes, sans action G0.7) : R-G0-20 (bords gauches, S5), R-G0-23 (triplet, D-A1), R-G0-17 ((P4), S4), R-G0-16 (S7), A-G02-15 (m₂), structure topologique de \mathcal C (annexe H, non posée).
+
+### 19.5 Commit envisagé (après validation)
+
+- `Volume_I/IWS_PART_III.tex` (L6) ;
+- `notations/G07/lot_L6*.yaml` ;
+- `apply_G07.py`, `tests/test_G07.py` ;
+- `audits/G0/G0_07_controls/audit_G07.py` ;
+- `G0_07_application_plan.md` (§§ 18–19), `STATUS.md`.
+
+Aucune sortie de compilation.
+
+## 20. Clôture de L6 et de G0.7 (01/12/2026)
+
+### 20.1 Décisions de l'auteur
+
+- **L6 :**
+  - les deux légendes de raccord de F-III.9 et F-III.10 sont validées, avec leurs indices ;
+  - les 15 fichiers graphiques sont préservés octet pour octet ;
+  - les légendes restent transitoires ;
+  - les constats G-01 à G-05 sont validés, sans correction des images ni des effectifs.
+- **Provenance :** R-G0-04 actualisée (§ 20.3), sans exécution des générateurs ni régénération ; la réserve reste ouverte.
+- **F-III.6 :** complément documentaire de la légende de F-III.9 autorisé.
+- **Statuts :** les six anomalies A-G02-01, 03, 07, 09, 11, 12 et les 29 collisions sont actualisées. Aucun statut scientifique n'est modifié sur le seul fondement de l'application éditoriale.
+- **Reports au référentiel (§ 19.4) :**
+  - validés ;
+  - contrôle éditorial de la synthèse de l'annexe H l. 816 ajouté pour **G0.9** (compatibilité avec la portée conditionnelle de T-1) ;
+  - emplois descriptifs de ∂A conservés sans topologie générale ;
+  - reconstruction du référentiel canonique non engagée.
+
+### 20.2 Complément F-III.6 (L6-E03)
+
+Légende de F-III.9, après la description des coupes :
+
+> « Les points marqués *histoires reelles (F-III.6, D ≥ 15)* proviennent de la note de travail `NOTE_FIII6_REGIMES.md` du dépôt `IWS_1`, et non d'une figure du volume ; D y désigne le délai d'oubli. »
+
+L'inscription de l'image est reprise exactement, sans accent comme dans l'image. **Fiche L6 : 3 sites** (E01, E02 : légendes de raccord ; E03 : complément documentaire). G0.7 compte au total **780 sites**.
+
+### 20.3 R-G0-04 actualisée (`STATUS.md`)
+
+- **Provenance retrouvée** par identité d'empreinte avec des sorties versionnées de `IWS_1` (HEAD `4240233`) :
+
+  | Figure | Sortie | SHA-256 | Générateur | Commit |
+  |---|---|---|---|---|
+  | F-III.3 `figure_separabilite_budgets.png` | `output_theory/fiii3_stabilite.png` | `a112cd8b56dbbf7a0471d464400711691c8c4c50ce5e9497b105ff125a2b5041` | `fiii3_stabilite.py` (`savefig` l. 224) | `9944ea8` |
+  | F-III.9 `figure_frontiere_reponse.png` | `output_theory/fiii9_frontiere.png` | `c22285ab19c8edd5bc8625d55e0609777a6a35bd50e966c1a7a5accc91920a85` | `fiii9_frontiere.py` (l. 320) | `1f11408` |
+  | F-III.10 `figure_raccord_frontiere.png` | `output_theory/fiii10_raccord.png` | `a24918f3ce4defa22a9e5be392f0437edd4b54a2fc4c1f26eaec45c29e4e27eb` | `fiii10_raccord.py` (l. 235) | `652e37f` |
+
+- **Reproductibilité non vérifiée :** générateurs non exécutés ; aucune régénération en G0.7.
+- **Restent sans source :** `figure_trois_seuils.pdf`, `figure_duree_appropriation.pdf`, `reachability_joint_N9.png`, `margin_first_crossing_N9.png` ; 4 figures du volume II n'ont que des générateurs candidats.
+- **R-G0-04 reste ouverte.**
+
+### 20.4 Statuts actualisés
+
+**Anomalies** (`RESERVES.md`, colonne Statut ; diagnostics historiques conservés en tête de cellule) :
+
+| Anomalie | Mention ajoutée | Lot, clôture |
+|---|---|---|
+| A-G02-01 | appliquée (B1) | L4, `e9cd7a7` |
+| A-G02-03 | appliquée (D-C, Ap-1) | L2, `ee610fc` |
+| A-G02-07 | volet éditorial appliqué (B3) ; **volet catégorique ouvert** (R-G0-22, R-G0-15) | L4, `e9cd7a7` |
+| A-G02-09 | corrigée (D-B4, 12 occurrences) | L3, `86589f0` |
+| A-G02-11 | corrigée (Rb-1) | L3, `86589f0` |
+| A-G02-12 | corrigée (\mathfrak G_N) | L3, `86589f0` |
+
+Contrôles associés : `apply_G07.py --controler` sur l'état de clôture du lot ; `audit_G07.py`.
+
+**Collisions :** nouveau champ `etat_G07` dans `notations/collisions.yaml`, généré et contrôlé par `notations/scripts/etat_G07.py` (`--apply` / `--check`, testé) à partir des fiches de lot.
+- **29** collisions : « appliquée en G0.7 », avec les lots, leurs commits de clôture et les décisions ;
+- **36** : « documentaire ».
+- `difficulte_scientifique` : « inchangée (voir etat_G05e) ». Les **10 difficultés documentées** sont maintenues.
+- Le champ historique `etat_G05e` et `reference_F` ne sont pas modifiés. `build_collisions.py` et `consolidate_G05e.py --check` restent conformes et ne réécrivent aucun fichier dérivé.
+
+### 20.5 Contrôles de clôture [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| `audit_G07.py` | conforme : 780 sites (L1 317, L2 312, L3 80, L4 46, L5 22, L6 3) ; 29 / 29 collisions appliquées ; 15 / 15 empreintes ; 0 figure modifiée depuis `g0-baseline` |
+| Lots clos | L1 à L5 conformes sur leur état de clôture ; L6 conforme |
+| Vingt motifs | 0 occurrence ; inventaire de référence 20 / 20 |
+| Volume I | codes 0 0 0 0 ; 308 pages ; 0 erreur, 0 référence ou citation non définie, 0 label multiple ; overfull 2, underfull **8** ; 0 avertissement ; **525 labels, numéros identiques à G0.0** |
+| Volume II | codes 0 0 0 ; 42 pages ; 0 erreur ; 0 / 0 débordement ; 8 avertissements hyperref (R-G0-07) ; **19 labels historiques, numéros identiques à G0.0**, + `sec:granularites-execution`, `sec:morphismes-dynamiques` |
+| Tests | **100** tests |
+| Non-régression | `render_registry --check`, `consolidate_G05e --check`, `build_crosswalk`, `build_collisions`, `check_regression` (0 différence), `check_macros_latex`, `etat_G07 --check` : conformes |
+| Références figées | `g0-baseline` = `c74fa04` ; `reference_305`, `reference_E`, `reference_F` : un commit chacune, aucune modification |
+| Dépôts connexes | `iws-lean` `e9fb1a6`, `IWS_minimality_package` `b1a9738`, `IWS_1` `4240233` : propres, non modifiés |
+
+[CONSTAT] Le débordement supplémentaire (underfull 7 → 8) est un « Underfull \vbox … while \output is active », c'est-à-dire un effet de page dû à l'allongement de la légende de F-III.9 par E03. Il est cosmétique et n'a pas été compensé.
+
+### 20.6 Clôture
+
+**G0.7 est clôturée.** Lots L0 à L6 appliqués ; 780 sites ; décisions G0.5 appliquées dans leurs portées ; difficultés scientifiques et réserves maintenues.
+
+**Reports :**
+- vers **G0.8** : raccord documentaire avec Lean ;
+- vers **G0.9** : contrôle éditorial de l'annexe H l. 816 ;
+- vers le **référentiel final** : § 19.4.

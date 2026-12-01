@@ -1,0 +1,47 @@
+# G0.7, lot L6 : figures. Légendes de raccord de F-III.9 et F-III.10 (Σ_P), option retenue le 01/12/2026.
+# Aucune image modifiée (contrôle d'intégrité contre g0-baseline). Légendes transitoires, dans l'attente d'une
+# régénération depuis les sources originales (R-G0-04 ouverte).
+base: 02edfd9
+sites:
+- id: L6-E01
+  fichier: Volume_I/IWS_PART_III.tex
+  decisions:
+  - C7
+  - R-G0-04
+  categorie: légende de raccord
+  nature: correspondance Σ_P → frontière d’appropriation (F-III.9)
+  avant: 'La construction et les contrôles numériques sont donnés à l''Annexe~I.}
+
+    \label{fig:t3-frontiere-reponse}'
+  apres: 'La construction et les contrôles numériques sont donnés à l''Annexe~I. Dans la figure, $\Sigma_P$ désigne la frontière d''appropriation $\IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}$
+    de l''Annexe~I, pour la sonde de durée $T_2=80$ et la résolution binaire de bassin.}
+
+    \label{fig:t3-frontiere-reponse}'
+  iwsres_ajoutes: 2
+  source: C7, séquence régénération / correction graphique / légende de raccord ; option « légende de raccord » retenue le 01/12/2026 (G0_07 § 18.2) ; indices de l'annexe I (eq. annexe-I-Sigma) et de la
+    sonde 80 (annexe H) ; image inchangée ; R-G0-04 ouverte ; légende transitoire
+- id: L6-E02
+  fichier: Volume_I/IWS_PART_III.tex
+  decisions:
+  - C7
+  - R-G0-04
+  categorie: légende de raccord
+  nature: correspondance Σ_P → frontière d’appropriation (F-III.10)
+  avant: 'développée à l''Annexe~J.}
+
+    \label{fig:t3-raccord-frontiere}'
+  apres: 'développée à l''Annexe~J. Dans la figure, $\Sigma_P$ désigne la frontière d''appropriation notée $\IWSFront=\partial_{D_{\mathrm r}}A$ à l''Annexe~J, la sonde et le protocole extérieur étant fixés.}
+
+    \label{fig:t3-raccord-frontiere}'
+  source: 'C7 ; option « légende de raccord » (§ 18.2) ; indices de l''annexe J (\IWSFront = ∂_{D_r} A, sans indice : sonde et protocole fixés) ; image inchangée ; R-G0-04 ouverte ; légende transitoire'
+- id: L6-E03
+  fichier: Volume_I/IWS_PART_III.tex
+  decisions:
+  - R-G0-04
+  categorie: complément documentaire de légende
+  nature: 'renvoi « F-III.6 » de l’image F-III.9 : note de travail hors volume ; sens de D'
+  avant: les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées.
+  apres: les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées. Les points marqués \emph{histoires reelles (F-III.6, $D\geq 15$)} proviennent de la note de travail
+    \texttt{NOTE\_FIII6\_REGIMES.md} du dépôt \texttt{IWS\_1}, et non d'une figure du volume ; $D$ y désigne le délai d'oubli.
+  source: constat G-04 (G0_07 § 18.7–18.8) ; complément autorisé le 01/12/2026 ; inscription exacte de l'image reprise (« histoires reelles (F-III.6, D ≥ 15) ») ; destination établie par le générateur IWS_1/fiii9_frontiere.py
+    (l. 299, expérience W4) ; image inchangée

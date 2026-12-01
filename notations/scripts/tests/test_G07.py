@@ -141,5 +141,26 @@ class LotL5(_Lot, unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout[-500:])
 
 
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL6(_Lot, unittest.TestCase):
+    LOT = 'L6'
+    FICHIER_TEMOIN = 'Volume_I/IWS_PART_III.tex'
+
+
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class AuditTransversal(unittest.TestCase):
+    def test_etat_G07_du_catalogue(self):
+        import subprocess
+        os.chdir(ROOT)
+        r = subprocess.run([sys.executable, '-I', 'notations/scripts/etat_G07.py', '--check'], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_audit_G07(self):
+        import subprocess
+        os.chdir(ROOT)
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_07_controls/audit_G07.py'], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-800:])
+
+
 if __name__ == '__main__':
     unittest.main()
