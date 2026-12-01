@@ -117,5 +117,29 @@ class LotL4(_Lot, unittest.TestCase):
                 self.assertIn(s['apres'], ('j_0', '{j_0}'))
 
 
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL5(_Lot, unittest.TestCase):
+    LOT = 'L5'
+    FICHIER_TEMOIN = 'Volume_I/Annexes/IWS_ANNEXE_D.tex'
+
+    def test_categories_declarees(self):
+        # chaque site distingue complément définitionnel et correction scientifique
+        for ss in self.par_f.values():
+            for s in ss:
+                self.assertIn(s['categorie'], ('complément définitionnel', 'correction scientifique'), s['id'])
+
+    def test_A_G02_15_exclue(self):
+        for ss in self.par_f.values():
+            for s in ss:
+                self.assertNotIn('A-G02-15', s['decisions'], s['id'])
+
+    def test_verification_zeta_inf_reproductible(self):
+        # A-G02-16 : valeurs publiées retrouvées (script versé, indépendant de la session)
+        import subprocess
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_07_controls/zeta_inf_check.py'],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout[-500:])
+
+
 if __name__ == '__main__':
     unittest.main()

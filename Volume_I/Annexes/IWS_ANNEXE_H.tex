@@ -580,31 +580,54 @@ plusieurs bascules si $S$ traverse plusieurs fois son seuil.
 
 \resultstep{cor:H-localisation-bascules}
 \begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive des bascules}]
-Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, l'ensemble des points de bascule
-de la famille préfixée est contenu dans
+Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, considérons
+la famille préfixée alignée $(X_0(s_0))_{s_0\in I}$, pour une lecture binaire.
+Notons
+\[
+\Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+\]
+muni de la topologie induite par $\mathbb R$, le domaine scalaire des contenus
+alignés, et $\IWSRespMap_{\mathcal P,\IWSRes}(s)$ l'abréviation de
+$\IWSRespMap_{\mathcal P,\IWSRes}(s\mathbf u_1)$ pour $s\in\Lambda$.
+La carte totale d'écriture prend ses valeurs dans $\Lambda$, et la réponse
+préfixée est $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$.
+Un paramètre $s_0\in I$ est un \emph{point de bascule} de la famille préfixée
+si $f$ n'est constante sur aucun voisinage de $s_0$ relatif à $I$.
+Si $S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule
+est contenu dans
 \begin{equation}
 \label{eq:annexe-H-preimage-frontiere}
 S_{\mathcal A}^{-1}
-\bigl(\partial A_{\mathcal P,\IWSRes}\bigr).
+\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
 \end{equation}
-Si $\IWSRespMap_{\mathcal P,\IWSRes}$ est localement constante sur chaque
-composante de
-$\IWSContents\setminus\partial A_{\mathcal P,\IWSRes}$ et si
-$S_{\mathcal A}$ est continue, les changements effectifs de réponse ne
-peuvent se produire qu'en ces antécédents.
+où $\partial_\Lambda$ désigne la frontière relative à $\Lambda$ et
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ la trace de
+$A_{\mathcal P,\IWSRes}$ sur la droite des contenus alignés.
 \end{encadre}
 
 \paragraph{Démonstration.}
-Si $S_{\mathcal A}(s_0)$ appartient à l'intérieur d'une composante sur
-laquelle $\IWSRespMap$ est constante, la continuité de $S_{\mathcal A}$
-garantit que, dans un voisinage assez petit de $s_0$, son image reste
-dans cette composante ; la réponse ne change pas. Toute bascule doit
-donc correspondre à un point dont l'image rencontre la frontière.
+Soit $s_0\in I$ tel que $S_{\mathcal A}(s_0)\notin
+\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$. La lecture étant
+binaire, $\Lambda\setminus\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$
+est la réunion des intérieurs relatifs de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ et de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(0)$, ouverts de $\Lambda$ sur lesquels
+$\IWSRespMap_{\mathcal P,\IWSRes}$ vaut respectivement $1$ et $0$ : elle y est
+localement constante. Il existe donc un ouvert $V$ de $\Lambda$ contenant
+$S_{\mathcal A}(s_0)$ sur lequel $\IWSRespMap_{\mathcal P,\IWSRes}$ est
+constante. Par continuité de $S_{\mathcal A}$, il existe un voisinage $U$ de
+$s_0$ relatif à $I$ tel que $S_{\mathcal A}(U)\subseteq V$. Alors $f$ est
+constante sur $U$, et $s_0$ n'est pas un point de bascule.
 \hfill$\square$
 
-L'inclusion peut être stricte : une tangence à la frontière peut ne pas
-changer la valeur binaire, et certaines composantes de frontière peuvent
-être inaccessibles à la carte d'écriture.
+Le corollaire n'énonce qu'une inclusion. Elle peut être stricte : une
+tangence à la frontière peut ne pas changer la valeur binaire, et certains
+points de la frontière peuvent n'être atteints par aucune valeur de la carte
+d'écriture. Un point de bascule est une propriété locale de $f$ en un
+paramètre ; que $f$ prenne des valeurs différentes en deux paramètres séparés
+n'en fournit un entre eux que si l'intervalle qui les joint est contenu dans
+$I$. Aucune évolution temporelle n'intervient : chaque valeur de $f$ est la
+réponse, lue en fin de sonde, d'un système de la famille.
 
 \subsection{Îles de la sonde nue}
 \label{annexe-H-iles}
@@ -835,6 +858,8 @@ $\IWSRespMap_{\mathcal P,\IWSRes}$
 & carte de réponse de la sonde nue à la résolution $\IWSRes$ \\
 $A_{\mathcal P,\IWSRes}$
 & ensemble des contenus donnant l'appropriation pour la sonde nue \\
+$\Lambda$
+& domaine scalaire des contenus alignés \\
 $\partial A_{\mathcal P,\IWSRes}$
 & frontière de commutation sur l'espace des contenus \\
 $\mathcal A$

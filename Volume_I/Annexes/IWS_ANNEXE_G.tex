@@ -292,7 +292,7 @@ suivantes.
 
 La résolution binaire utilisée dans plusieurs chapitres est terminale :
 elle lit seulement le bassin atteint, par exemple repos ou
-appropriation. Une résolution plus fine peut joindre à cette issue une
+appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. Une résolution plus fine peut joindre à cette issue une
 lecture de chemin compatible au suffixe, comme le nombre de Kairos de la
 sonde ou une signature de son calendrier.
 
@@ -300,7 +300,13 @@ sonde ou une signature de son calendrier.
 \label{annexe-histoires-equivalence}
 
 Soient une classe admissible \(\mathfrak B\) et une résolution
-\(\IWSRes\). Deux systèmes \(X,Y\in\mathfrak X\) sont
+\(\IWSRes\). Sous l'hypothèse de la section~\ref{annexe-histoires-admissibilite}, selon laquelle chaque histoire de \(\mathfrak B\) possède une exécution et une lecture bien définies, on appelle \emph{application globale de réponse} sur \(\mathfrak B\) l'application
+\[
+\IWSGlobResp:\mathfrak X\longrightarrow(\IWSObs)^{\mathfrak B},
+\qquad
+X\longmapsto\bigl(\IWSResp{X}{\mathcal H}\bigr)_{\mathcal H\in\mathfrak B},
+\]
+où \((\IWSObs)^{\mathfrak B}\) désigne l'ensemble des applications de \(\mathfrak B\) dans \(\IWSObs\), sans structure supplémentaire. Elle se distingue des réponses individuelles \(\IWSResp{X}{\mathcal H}\) et des cartes de réponse des annexes suivantes. Deux systèmes \(X,Y\in\mathfrak X\) sont
 \emph{observationnellement équivalents relativement à
 \((\mathfrak B,\IWSRes)\)} si leurs réponses coïncident sur toute la
 classe :
@@ -315,7 +321,7 @@ X\sim_{\mathfrak B,\IWSRes}Y
 \mathcal R_Y^\IWSRes(\mathcal H).
 \end{equation}
 
-Cette relation est réflexive, symétrique et transitive, puisqu'elle est
+Autrement dit, \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement si \(\IWSGlobResp(X)=\IWSGlobResp(Y)\). Cette relation est réflexive, symétrique et transitive, puisqu'elle est
 l'égalité de deux fonctions sur un même domaine. Elle définit donc le
 quotient d'observation
 \[

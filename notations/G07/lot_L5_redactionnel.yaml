@@ -1,0 +1,621 @@
+# G0.7, lot L5 (interventions intégralement arbitrées) : S4/D-A1, D-A1-COMPL, S7, A-G02-14, A-G02-16.
+# T-1 et S5 : rédactions du § 16 validées le 01/12/2026 et appliquées.
+# A-G02-15 exclue. « categorie » : complément définitionnel ou correction scientifique.
+base: e9cd7a7
+sites:
+- id: L5-E01
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  decisions:
+  - S4
+  - D-A1
+  categorie: complément définitionnel
+  nature: définition de l'application globale de réponse
+  avant: 'Soient une classe admissible \(\mathfrak B\) et une résolution
+
+    \(\IWSRes\). Deux systèmes'
+  apres: 'Soient une classe admissible \(\mathfrak B\) et une résolution
+
+    \(\IWSRes\). Sous l''hypothèse de la section~\ref{annexe-histoires-admissibilite}, selon laquelle chaque histoire de \(\mathfrak B\) possède une exécution et une lecture bien définies, on appelle \emph{application
+    globale de réponse} sur \(\mathfrak B\) l''application
+
+    \[
+
+    \IWSGlobResp:\mathfrak X\longrightarrow(\IWSObs)^{\mathfrak B},
+
+    \qquad
+
+    X\longmapsto\bigl(\IWSResp{X}{\mathcal H}\bigr)_{\mathcal H\in\mathfrak B},
+
+    \]
+
+    où \((\IWSObs)^{\mathfrak B}\) désigne l''ensemble des applications de \(\mathfrak B\) dans \(\IWSObs\), sans structure supplémentaire. Elle se distingue des réponses individuelles \(\IWSResp{X}{\mathcal
+    H}\) et des cartes de réponse des annexes suivantes. Deux systèmes'
+  source: 'S4 (G0_05a § 13.1, proposition § 13.4) ; D-A1, G-A (G0_05d § 7.1) : codomaine noté (\mathcal Y_𝔯)^𝔅, ensemble des applications, sans symbole ni structure ajoutés ; H-EXEC repris de la section
+    « Protocoles et classes admissibles » ; macros de famille G0.6'
+  lignes: 6
+- id: L5-E02
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  decisions:
+  - S4
+  categorie: complément définitionnel
+  nature: caractérisation de l'équivalence par l'égalité des images
+  avant: Cette relation est réflexive, symétrique et transitive, puisqu'elle est
+  apres: Autrement dit, \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement si \(\IWSGlobResp(X)=\IWSGlobResp(Y)\). Cette relation est réflexive, symétrique et transitive, puisqu'elle est
+  iwsres_ajoutes: 1
+  source: 'S4 : ∼_{𝔅,𝔯} est l''égalité des images ; la relation et sa définition (eq. annexe-G-equivalence) sont inchangées'
+- id: L5-E03
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  decisions:
+  - S4
+  - D-A1
+  categorie: complément définitionnel
+  nature: '(P5) : lecture dépendant de l''exécution ; renvoi'
+  avant: '\item[(P5) Observation par les exécutions.] La lecture
+
+    $\omega_\IWSRes$ et la réponse $\mathcal R^{\mathfrak B,\IWSRes}$ dépendent de
+
+    l''exécution produite, non de l''étiquette ``état'''' ou ``loi'''' attachée à
+
+    ses coordonnées.'
+  apres: '\item[(P5) Observation par les exécutions.] La lecture
+
+    $\omega_\IWSRes$ ne dépend que de l''exécution produite, non de la convention de factorisation entre état et loi, c''est-à-dire de l''étiquette ``état'''' ou ``loi'''' attachée à
+
+    ses coordonnées. L''application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}) est formée de ces lectures. (P5) ne suppose pas l''égalité des réponses des deux présentations
+    : cette égalité résulte de l''identité des exécutions et de cette invariance de la lecture.'
+  iwsres_ajoutes: -1
+  source: 'S4 (§ 13.1 et proposition § 13.4) : (P5) ne suppose pas directement l''égalité des cartes de réponse ; (P4) et R-G0-17 non modifiées'
+  lignes: -1
+- id: L5-E04
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  decisions:
+  - S4
+  - D-A1
+  categorie: complément définitionnel
+  nature: 'D-08 : renvoi à la définition'
+  avant: Elle ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\IWSRes}$.
+  apres: Elle ne constitue pas un invariant de l'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}).
+  iwsres_ajoutes: -1
+  source: 'S4 (proposition § 13.4) : renvoi à la définition de l''annexe G ; contenu de D-08 inchangé'
+- id: L5-E05
+  fichier: Volume_I/IWS_PART_II.tex
+  decisions:
+  - D-A1
+  - D-A1-COMPL
+  categorie: complément définitionnel
+  nature: renvoi du livre II vers le raccord du livre III
+  avant: Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes,
+  apres: Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final ; son rapport avec la réponse observationnelle, qui lit une exécution, est situé au Tome~III
+    (section~\ref{t3-sondes-lectures-separabilite}). Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes,
+  source: 'D-A1, T-A (§ 7.1) : triplet conservé, raccord documenté par renvoi ; D-A1-COMPL P1 : pas d''identification ; R-G0-23'
+- id: L5-E06
+  fichier: Volume_I/IWS_PART_III.tex
+  decisions:
+  - D-A1-COMPL
+  categorie: complément définitionnel
+  nature: raccord reformulé sans identification du triplet
+  avant: 'L''écriture employée à la fin du Tome II peut maintenant être précisée.
+
+
+    Lorsque l''état initial $X_0$, la lecture $\IWSRes$ et une famille de sondes paramétrées par $\IWSProbe$ sont laissés implicites, l''expression
+
+    \[
+
+    \mathcal R_{\mathcal H_0}(\IWSProbe)
+
+    \]
+
+    désigne la réponse obtenue après qu''une réalisation initiale a vécu l''histoire $\mathcal H_0$, puis a été soumise à la sonde associée à $\IWSProbe$.'
+  apres: 'L''écriture employée à la fin du Tome II peut maintenant être située.
+
+
+    Lorsque l''état initial $X_0$, la lecture $\IWSRes$ et une famille de sondes paramétrées par $\IWSProbe$ sont laissés implicites, on abrège en
+
+    \[
+
+    \mathcal R_{\mathcal H_0}(\IWSProbe)
+
+    \]
+
+    la réponse obtenue après qu''une réalisation initiale a vécu l''histoire $\mathcal H_0$, puis a été soumise à la sonde associée à $\IWSProbe$. Cette abréviation reprend la forme de l''écriture du Tome
+    II sans en identifier les composantes : la durée critique et le seuil d''intensité du triplet y sont des quantités construites sur des familles d''expériences, non des lectures d''une exécution, et
+    l''attracteur final n''y est pas défini en général. La filiation est conceptuelle ; le paramètre $\IWSProbe$ n''y joue pas nécessairement le même rôle, et le raccord formel n''est pas établi.'
+  source: 'D-A1-COMPL P1 (G0_05d § 8) : réponse individuelle non présentée comme identification du triplet ; identification non restreinte à \mathcal A_∞ ; filiation sans identité mathématique ; 𝔲 sans
+    identité de rôle ; définitions de lecture de l''annexe G inchangées ; R-G0-23'
+- id: L5-E07
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  decisions:
+  - D-A1-COMPL
+  categorie: complément définitionnel
+  nature: 'résolution binaire : condition du caractère terminal'
+  avant: 'elle lit seulement le bassin atteint, par exemple repos ou
+
+    appropriation. Une résolution plus fine'
+  apres: 'elle lit seulement le bassin atteint, par exemple repos ou
+
+    appropriation, l''attracteur de référence étant fixé. Le verdict d''appropriation du Tome~II compare l''attracteur atteint à l''attracteur initial ; il n''est une lecture terminale que si ce dernier
+    est fixé, par exemple le repos. Une résolution plus fine'
+  source: 'D-A1-COMPL P3 (§ 8) : la présentation n''excède pas les hypothèses de son caractère terminal ; dépendance à l''état de référence documentée ; aucune extension des définitions ni nouveau type
+    de résolution ; R-G0-23'
+- id: L5-E08
+  fichier: Volume_I/Annexes/IWS_ANNEXE_A.tex
+  decisions:
+  - S7
+  categorie: correction scientifique
+  nature: 'reset : spécialisation au seuil (noyau)'
+  avant: avec \(r_V,r_P\in[0,1)\).
+  apres: avec \(r_V,r_P\in[0,1)\). Comme \(P_{i^\ast}^-=\Theta\) au saut (section~\ref{annexe-existence-saut-bien-defini}), cette écriture est la spécialisation, au déclenchement exact au seuil, de la règle
+    générale \(P_{i^\ast}^+=r_PP_{i^\ast}^-\) (section~\ref{t1-relaxation-locale}).
+  source: 'S7 (G0_05a § 17.1, relevé § 17.3) : r_P Θ spécialisation conditionnelle de r_P P⁻ ; déclenchement au seuil établi (premier saut, i* = min{i : P_i = Θ}) ; gardes et domaines inchangés'
+- id: L5-E09
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  decisions:
+  - S7
+  categorie: correction scientifique
+  nature: 'reset : spécialisation au seuil (noyau)'
+  avant: Après un saut,
+  apres: Après un saut, déclenché exactement au seuil (\(P_i^-=\Theta\), section~\ref{annexe-existence-saut-bien-defini}), la règle générale \(P_i^+=r_PP_i^-\) donne
+  source: 'S7 : renvoi à la condition P⁻ = Θ, sans modifier les gardes'
+- id: L5-E10
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  decisions:
+  - S7
+  categorie: correction scientifique
+  nature: 'reset : spécialisation au seuil (noyau)'
+  avant: priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut,
+  apres: priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut, puisque \(P_{i^\ast}^-=\Theta\),
+  source: 'S7 : condition p = Θ explicite dans le contexte (l. 198–200) ; rappel seulement'
+- id: L5-E11
+  fichier: Volume_I/Annexes/IWS_ANNEXE_E.tex
+  decisions:
+  - S7
+  categorie: correction scientifique
+  nature: 'reset R2 : portée limitée au modèle au repos'
+  avant: Lors d'un Kairos,
+  apres: Lors d'un Kairos, déclenché dans ce modèle au repos exactement au seuil \(p^-=\Theta\) (la règle générale \(p^+=r_Pp^-\) du chapitre~\ref{t2-r2-ecriture-aux-kairos} y devient \(p^+=r_P\Theta\)),
+  source: 'S7 : équivalence retenue uniquement sur le cycle au repos ; R-G0-16 maintenue pour l''extension à R2 ; livre II l. 1059 (écriture générale) inchangé, aucune garde ajoutée'
+- id: L5-E12
+  fichier: Volume_I/IWS_PART_II.tex
+  decisions:
+  - A-G02-14
+  categorie: correction scientifique
+  nature: coefficient c₁
+  avant: '-2{,}1774(g-g_c)
+
+    +
+
+    0{,}3216(g-g_c)^2'
+  apres: '-2{,}1779(g-g_c)
+
+    +
+
+    0{,}3220(g-g_c)^2'
+  source: 'A-G02-14 (D2) : recalcul rejoué (G0_03_crosswalk/D2_resistant_branch_check.py, sortie identique à la référence) : c₁ = −w/α = −2,17791, c₂ = 0,321955 ; livre II l. 482, 484'
+- id: L5-E13
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-14
+  categorie: correction scientifique
+  nature: coefficient c₁
+  avant: -2{,}1774(g-g_c)
+  apres: -2{,}1779(g-g_c)
+  source: 'A-G02-14 (D2) : recalcul rejoué (G0_03_crosswalk/D2_resistant_branch_check.py, sortie identique à la référence) : c₁ = −w/α = −2,17791, c₂ = 0,321955 ; annexe D l. 809 (cohérent avec la l. 612
+    : −2,17791)'
+- id: L5-E14
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  decisions:
+  - A-G02-14
+  categorie: correction scientifique
+  nature: coefficient c₁
+  avant: -2{,}1774(g-g_c)
+  apres: -2{,}1779(g-g_c)
+  source: 'A-G02-14 (D2) : recalcul rejoué (G0_03_crosswalk/D2_resistant_branch_check.py, sortie identique à la référence) : c₁ = −w/α = −2,17791, c₂ = 0,321955 ; annexe F l. 319'
+- id: L5-E15
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  decisions:
+  - A-G02-14
+  categorie: correction scientifique
+  nature: résultat dépendant
+  avant: 3g_c & -0{,}1411 & -0{,}1421
+  apres: 3g_c & -0{,}1412 & -0{,}1421
+  source: 'A-G02-14 (D2) : recalcul rejoué (G0_03_crosswalk/D2_resistant_branch_check.py, sortie identique à la référence) : c₁ = −w/α = −2,17791, c₂ = 0,321955 ; développement à 3g_c : c₁δ + c₂δ², δ =
+    2g_c : −0,14116 ; racines numériques inchangées'
+- id: L5-E16
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-16
+  - CLOTURE-G05a
+  categorie: correction scientifique
+  nature: seuil défini par un infimum ; énoncé d'existence sous les hypothèses exactes
+  avant: 'Définissons
+
+
+    \[
+
+    \boxed{
+
+    \zeta_{\min}(k)
+
+    =
+
+    \min_{x>0}
+
+    \frac{x}
+
+    {
+
+    \Lambda_q(x;k)\tanh x
+
+    }.
+
+    }
+
+    \]
+
+
+    Un état actif existe si
+
+
+    \[
+
+    \zeta\geq\zeta_{\min}(k).
+
+    \]'
+  apres: 'Définissons
+
+
+    \[
+
+    \boxed{
+
+    \zeta_{\inf}(k)
+
+    =
+
+    \inf_{x>0}
+
+    \frac{x}
+
+    {
+
+    \Lambda_q(x;k)\tanh x
+
+    }.
+
+    }
+
+    \]
+
+
+    Pour \(\lambda\geq0\), \(q\in\mathbb N\) et \(k\) réel, un état actif existe si \(\zeta>\zeta_{\inf}(k)\) et n''existe pas si \(\zeta<\zeta_{\inf}(k)\). Lorsque \(\zeta_{\inf}(k)<1\), l''infimum est
+    atteint en un \(x>0\). Pour \(\zeta<1\), un état actif existe si et seulement si
+
+
+    \[
+
+    \zeta\geq\zeta_{\inf}(k).
+
+    \]
+
+
+    L''infimum n''est pas toujours un minimum : pour \(k=0\), la fonction minimisée est strictement supérieure à \(1\) sur \(]0,+\infty[\) et tend vers \(1\) en \(0\).'
+  source: 'A-G02-16 (RESERVES ; G0_05a § 9.2, § 19.1) : infimum retenu comme définition générale ; énoncés de iws-lean IWS/AnnexD/CompetitionThreshold.lean (exists_amplitude_of_zetaInf_lt, not_exists_amplitude_of_lt_zetaInf,
+    exists_psiComp_eq_zetaInf, exists_amplitude_iff, psiComp_zero_k_gt_one) ; Lean non modifié'
+  lignes: 2
+- id: L5-E17
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-16
+  categorie: correction scientifique
+  nature: 'seuil de compétition : notation'
+  avant: '\zeta_{\min}
+
+    \left(
+
+    \frac{\alpha-g_{\mathrm{comp}}}{\beta}'
+  apres: '\zeta_{\inf}
+
+    \left(
+
+    \frac{\alpha-g_{\mathrm{comp}}}{\beta}'
+  source: 'A-G02-16 : g_comp = 0,375655 recalculé (ζ = 0,8 < 1, infimum atteint) ; valeur 0,3757 inchangée'
+- id: L5-E18
+  fichier: Volume_I/IWS_PART_II.tex
+  decisions:
+  - A-G02-16
+  categorie: correction scientifique
+  nature: 'valeurs du seuil : notation'
+  avant: '\zeta_{\min}=0{,}3986
+
+    \]
+
+
+    à
+
+
+    \[
+
+    \zeta_{\min}=0{,}3772.'
+  apres: '\zeta_{\inf}=0{,}3986
+
+    \]
+
+
+    à
+
+
+    \[
+
+    \zeta_{\inf}=0{,}3772.'
+  source: 'A-G02-16 : valeurs recalculées (q = 2 ; k = α/β : 0,398579 ; k = (α+g)/β, g = 0,2 : 0,377249), toutes < 1 donc atteintes ; inchangées'
+- id: L5-E19
+  fichier: Volume_I/IWS_PART_II.tex
+  decisions:
+  - A-G02-16
+  categorie: correction scientifique
+  nature: 'branche antipodale : notation'
+  avant: \zeta_{\min}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.
+  apres: \zeta_{\inf}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.
+  source: 'A-G02-16 : idem ; ζ = 0,8 < 1 : équivalence d''existence applicable'
+- id: L5-E20
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  decisions:
+  - T-1
+  categorie: correction scientifique
+  nature: 'corollaire de localisation des bascules : énoncé conditionnel, typage I → Λ → {0,1}, démonstration'
+  avant: '\resultstep{cor:H-localisation-bascules}
+
+    \begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive des bascules}]
+
+    Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, l''ensemble des points de bascule
+
+    de la famille préfixée est contenu dans
+
+    \begin{equation}
+
+    \label{eq:annexe-H-preimage-frontiere}
+
+    S_{\mathcal A}^{-1}
+
+    \bigl(\partial A_{\mathcal P,\IWSRes}\bigr).
+
+    \end{equation}
+
+    Si $\IWSRespMap_{\mathcal P,\IWSRes}$ est localement constante sur chaque
+
+    composante de
+
+    $\IWSContents\setminus\partial A_{\mathcal P,\IWSRes}$ et si
+
+    $S_{\mathcal A}$ est continue, les changements effectifs de réponse ne
+
+    peuvent se produire qu''en ces antécédents.
+
+    \end{encadre}
+
+
+    \paragraph{Démonstration.}
+
+    Si $S_{\mathcal A}(s_0)$ appartient à l''intérieur d''une composante sur
+
+    laquelle $\IWSRespMap$ est constante, la continuité de $S_{\mathcal A}$
+
+    garantit que, dans un voisinage assez petit de $s_0$, son image reste
+
+    dans cette composante ; la réponse ne change pas. Toute bascule doit
+
+    donc correspondre à un point dont l''image rencontre la frontière.
+
+    \hfill$\square$
+
+
+    L''inclusion peut être stricte : une tangence à la frontière peut ne pas
+
+    changer la valeur binaire, et certaines composantes de frontière peuvent
+
+    être inaccessibles à la carte d''écriture.'
+  apres: '\resultstep{cor:H-localisation-bascules}
+
+    \begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive des bascules}]
+
+    Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, considérons
+
+    la famille préfixée alignée $(X_0(s_0))_{s_0\in I}$, pour une lecture binaire.
+
+    Notons
+
+    \[
+
+    \Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+
+    \]
+
+    muni de la topologie induite par $\mathbb R$, le domaine scalaire des contenus
+
+    alignés, et $\IWSRespMap_{\mathcal P,\IWSRes}(s)$ l''abréviation de
+
+    $\IWSRespMap_{\mathcal P,\IWSRes}(s\mathbf u_1)$ pour $s\in\Lambda$.
+
+    La carte totale d''écriture prend ses valeurs dans $\Lambda$, et la réponse
+
+    préfixée est $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$.
+
+    Un paramètre $s_0\in I$ est un \emph{point de bascule} de la famille préfixée
+
+    si $f$ n''est constante sur aucun voisinage de $s_0$ relatif à $I$.
+
+    Si $S_{\mathcal A}:I\to\Lambda$ est continue, l''ensemble des points de bascule
+
+    est contenu dans
+
+    \begin{equation}
+
+    \label{eq:annexe-H-preimage-frontiere}
+
+    S_{\mathcal A}^{-1}
+
+    \bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+
+    \end{equation}
+
+    où $\partial_\Lambda$ désigne la frontière relative à $\Lambda$ et
+
+    $\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ la trace de
+
+    $A_{\mathcal P,\IWSRes}$ sur la droite des contenus alignés.
+
+    \end{encadre}
+
+
+    \paragraph{Démonstration.}
+
+    Soit $s_0\in I$ tel que $S_{\mathcal A}(s_0)\notin
+
+    \partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$. La lecture étant
+
+    binaire, $\Lambda\setminus\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$
+
+    est la réunion des intérieurs relatifs de
+
+    $\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ et de
+
+    $\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(0)$, ouverts de $\Lambda$ sur lesquels
+
+    $\IWSRespMap_{\mathcal P,\IWSRes}$ vaut respectivement $1$ et $0$ : elle y est
+
+    localement constante. Il existe donc un ouvert $V$ de $\Lambda$ contenant
+
+    $S_{\mathcal A}(s_0)$ sur lequel $\IWSRespMap_{\mathcal P,\IWSRes}$ est
+
+    constante. Par continuité de $S_{\mathcal A}$, il existe un voisinage $U$ de
+
+    $s_0$ relatif à $I$ tel que $S_{\mathcal A}(U)\subseteq V$. Alors $f$ est
+
+    constante sur $U$, et $s_0$ n''est pas un point de bascule.
+
+    \hfill$\square$
+
+
+    Le corollaire n''énonce qu''une inclusion. Elle peut être stricte : une
+
+    tangence à la frontière peut ne pas changer la valeur binaire, et certains
+
+    points de la frontière peuvent n''être atteints par aucune valeur de la carte
+
+    d''écriture. Un point de bascule est une propriété locale de $f$ en un
+
+    paramètre ; que $f$ prenne des valeurs différentes en deux paramètres séparés
+
+    n''en fournit un entre eux que si l''intervalle qui les joint est contenu dans
+
+    $I$. Aucune évolution temporelle n''intervient : chaque valeur de $f$ est la
+
+    réponse, lue en fin de sonde, d''un système de la famille.'
+  iwsres_ajoutes: 9
+  source: 'T-1 validée (G0_07 § 14, § 16.1 ; décision du 01/12/2026) : cadre aligné, lecture binaire ; continuité de S_𝒜 seule hypothèse ajoutée à l''énoncé (elle figurait dans la seconde phrase historique)
+    ; constance locale rappelée dans la preuve ; aucune topologie sur \mathcal C ; aucune condition sur les composantes ; étiquettes conservées'
+  lignes: 23
+- id: L5-E21
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  decisions:
+  - T-1
+  categorie: complément définitionnel
+  nature: 'table de notation : Λ'
+  avant: '& ensemble des contenus donnant l''appropriation pour la sonde nue \\'
+  apres: '& ensemble des contenus donnant l''appropriation pour la sonde nue \\
+
+    $\Lambda$
+
+    & domaine scalaire des contenus alignés \\'
+  source: 'T-1 (§ 16.1) : ajout proposé à la table de notation, validé avec la rédaction'
+  lignes: 2
+- id: L5-E22
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  decisions:
+  - S5
+  - CLOTURE-G05a
+  categorie: complément définitionnel
+  nature: 'définitions de Reach^{flow}, Reach^{G_1} et Supp^{G_1} : quantification existentielle'
+  avant: 'Le support $G_1$ doit contenir les phases de flot et les deux bords de chaque cascade :
+
+    \[
+
+    \Reach^{G_1}_{\mathcal B}(I)
+
+    =
+
+    \Reach^{\mathrm{flow}}_{\mathcal B}(I)
+
+    \cup
+
+    \{\gamma^-(t),\gamma^+(t):t\in\mathcal T_{\mathrm{ev}}(\gamma)\},
+
+    \]
+
+    \[
+
+    \Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I).
+
+    \]'
+  apres: 'Pour un domaine initial $I\subseteq C$ et une classe $\mathcal B\subseteq\M$,
+
+    les ensembles suivants sont définis existentiellement : un état est retenu
+
+    s''il est visité par au moins une exécution $\gamma_{x,\mathcal H}$ issue d''un
+
+    état $x\in I$ sous une histoire $\mathcal H\in\mathcal B\cap\Madm_x$.
+
+    L''ensemble des états visités pendant les phases de flot est
+
+    \[
+
+    \Reach^{\mathrm{flow}}_{\mathcal B}(I)
+
+    =
+
+    \bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+
+    \bigl\{\bar\gamma_{x,\mathcal H}(s):
+
+    s\notin\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
+
+    \]
+
+    où $s$ parcourt les temps externes où $\bar\gamma_{x,\mathcal H}$ est définie.
+
+    Le support $G_1$ doit contenir en outre les deux bords de chaque cascade :
+
+    \[
+
+    \Reach^{G_1}_{\mathcal B}(I)
+
+    =
+
+    \Reach^{\mathrm{flow}}_{\mathcal B}(I)
+
+    \cup
+
+    \bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+
+    \bigl\{\gamma_{x,\mathcal H}^-(t),\gamma_{x,\mathcal H}^+(t):
+
+    t\in\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
+
+    \]
+
+    \[
+
+    \Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I).
+
+    \]
+
+    Les états intermédiaires d''une cascade, portés par des composantes de durée
+
+    nulle du domaine hybride, ne sont pas retenus à granularité $G_1$ ; aucun
+
+    support à granularité $G_0$ n''est défini. Le support ainsi défini n''exprime ni
+
+    une contrôlabilité ni une accessibilité mutuelle.'
+  source: S5 (G0_05a § 18.1, forme validée § 19.2) ; texte du § 16.2 validé le 01/12/2026, dernière phrase redondante avec la l. 300 retirée sauf la précision « ni contrôlabilité ni accessibilité mutuelle
+    » (S5 § 18.1), absente de la l. 300 ; R-G0-20 ouverte
+  lignes: 19

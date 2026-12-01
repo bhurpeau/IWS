@@ -820,3 +820,306 @@ Aucune sortie de compilation.
 ### 15.5 Validation (01/12/2026)
 
 Interventions et contrôles du § 15 validés intégralement ; deux étiquettes de section nouvelles validées ; 544 labels historiques préservés (525 au volume I, 19 au volume II) ; variations locales de composition acceptées sans compensation. **B3 :** le caractère non établi de l'inclusion provisoire \Hyb_{G_0} ⊆ \Hyb_{G_1} est explicitement préservé (« sa nature exacte … n'est pas établie ici ») ; R-G0-22 et R-G0-15 maintenues. Confirmations du groupe C de l'annexe C et du renvoi de la l. 1398 validées définitivement. Périmètre du § 15.4 validé ; commit et push autorisés sur `harmonisation/g0`, sans fusion dans `main`. T-1 validée sur le fond, avec correction du typage demandée (§ 16).
+
+## 16. Rédactions T-1 (annexe H) et S5 (volume II) (01/12/2026 ; validées et appliquées, § 17.4)
+
+Rédactions soumises avant application, puis validées par l'auteur le 01/12/2026 (T-1 dans le cadre des lectures binaires, sans généralisation aux lectures multivaluées ; S5 sans sa dernière phrase redondante).
+
+### 16.1 T-1 — typage corrigé
+
+**Décision de l'auteur.** T-1 validée sur le fond. À corriger : distinguer le domaine des paramètres de la famille du domaine scalaire des contenus ; définir la bascule sur la réponse composée et non sur la carte de réponse ; obtenir l'inclusion sous la seule continuité de l'application de contenu ; rappeler la constance locale (automatique en binaire) dans la démonstration ; conserver une inclusion ; privilégier les notations existantes ; aucune topologie sur \mathcal C ; aucune condition sur les composantes ; distinguer bascule locale, changement entre paramètres séparés et évolution temporelle.
+
+**Correction du typage [CONSTAT].** Au § 14, la condition de constance locale portait sur q, définie sur Λ, alors que la bascule est une propriété de f = q ∘ S_𝒜, définie sur I, et que la conclusion est une préimage par S_𝒜. Les deux niveaux sont désormais séparés :
+
+| Schéma demandé | Notation retenue | Statut dans l'annexe H |
+|---|---|---|
+| I, domaine des paramètres | I (s_0 ∈ I, l. 316–320) | **existante** |
+| Λ, domaine scalaire des contenus alignés | Λ = {s ∈ ℝ : s𝐮_1 ∈ \mathcal C}, topologie induite par ℝ | **seul symbole nouveau** (voir ci-dessous) |
+| σ : I → Λ | S_𝒜 : I → Λ (carte totale d'écriture) | **existante** ; seul son codomaine est précisé |
+| q : Λ → {0, 1} | \mathcal Q_{𝒫,𝔯}(s), abréviation de \mathcal Q_{𝒫,𝔯}(s𝐮_1) | **existante** (eq. `annexe-H-omega-seuil`), déclarée explicitement |
+| b = q ∘ σ | f(s_0) = \mathcal Q_{𝒫,𝔯}(S_𝒜(s_0)) | **existante** (section « Décomposition des sources de non-monotonie ») |
+| A_ℓ = q^{-1}({1}) | \mathcal Q_{𝒫,𝔯}^{-1}(1) ⊆ Λ, trace de A_{𝒫,𝔯} sur la droite | écrit sans symbole nouveau |
+| B_b | « l'ensemble des points de bascule » | en toutes lettres, sans symbole |
+
+**Pourquoi Λ est nécessaire.**
+- [CTRL] L'annexe emploie I à la fois pour le paramètre (s_0 ∈ I) et pour les contenus scalaires de la famille alignée (« 𝐬 = s𝐮_1, s ∈ I ⊆ ℝ », l. 69).
+- La carte d'écriture est déclarée S_𝒜 : I → ℝ ; ses valeurs sont des contenus survivants, qui peuvent sortir de I.
+- Prendre ℝ comme domaine des contenus supposerait que \mathcal C contient la droite entière : ce serait une hypothèse nouvelle.
+- Λ est la plus petite précision qui type correctement q sans rien poser sur \mathcal C. [CTRL] S_𝒜(I) ⊆ Λ, puisque S_𝒜(s_0)𝐮_1 = 𝐬_r est un contenu survivant (eq. `annexe-H-carte-ecriture`).
+
+**Rédaction exacte proposée** (remplace l'encadré, la démonstration et la remarque des l. 581–607 ; étiquettes `cor:H-localisation-bascules` et `eq:annexe-H-preimage-frontiere` conservées) :
+
+```latex
+\resultstep{cor:H-localisation-bascules}
+\begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive des bascules}]
+Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, considérons
+la famille préfixée alignée $(X_0(s_0))_{s_0\in I}$, pour une lecture binaire.
+Notons
+\[
+\Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+\]
+muni de la topologie induite par $\mathbb R$, le domaine scalaire des contenus
+alignés, et $\IWSRespMap_{\mathcal P,\IWSRes}(s)$ l'abréviation de
+$\IWSRespMap_{\mathcal P,\IWSRes}(s\mathbf u_1)$ pour $s\in\Lambda$.
+La carte totale d'écriture prend ses valeurs dans $\Lambda$, et la réponse
+préfixée est $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$.
+Un paramètre $s_0\in I$ est un \emph{point de bascule} de la famille préfixée
+si $f$ n'est constante sur aucun voisinage de $s_0$ relatif à $I$.
+Si $S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule
+est contenu dans
+\begin{equation}
+\label{eq:annexe-H-preimage-frontiere}
+S_{\mathcal A}^{-1}
+\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+\end{equation}
+où $\partial_\Lambda$ désigne la frontière relative à $\Lambda$ et
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ la trace de
+$A_{\mathcal P,\IWSRes}$ sur la droite des contenus alignés.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Soit $s_0\in I$ tel que $S_{\mathcal A}(s_0)\notin
+\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$. La lecture étant
+binaire, $\Lambda\setminus\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$
+est la réunion des intérieurs relatifs de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ et de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(0)$, ouverts de $\Lambda$ sur lesquels
+$\IWSRespMap_{\mathcal P,\IWSRes}$ vaut respectivement $1$ et $0$ : elle y est
+localement constante. Il existe donc un ouvert $V$ de $\Lambda$ contenant
+$S_{\mathcal A}(s_0)$ sur lequel $\IWSRespMap_{\mathcal P,\IWSRes}$ est
+constante. Par continuité de $S_{\mathcal A}$, il existe un voisinage $U$ de
+$s_0$ relatif à $I$ tel que $S_{\mathcal A}(U)\subseteq V$. Alors $f$ est
+constante sur $U$, et $s_0$ n'est pas un point de bascule.
+\hfill$\square$
+
+Le corollaire n'énonce qu'une inclusion. Elle peut être stricte : une
+tangence à la frontière peut ne pas changer la valeur binaire, et certains
+points de la frontière peuvent n'être atteints par aucune valeur de la carte
+d'écriture. Un point de bascule est une propriété locale de $f$ en un
+paramètre ; que $f$ prenne des valeurs différentes en deux paramètres séparés
+n'en fournit un entre eux que si l'intervalle qui les joint est contenu dans
+$I$. Aucune évolution temporelle n'intervient : chaque valeur de $f$ est la
+réponse, lue en fin de sonde, d'un système de la famille.
+```
+
+**Contrôle du sens :**
+- **Hypothèses :** les hypothèses du théorème, la lecture binaire (cadre de la discussion qui précède, l. 554) et la continuité de S_𝒜. La constance locale n'est plus une hypothèse : elle est rappelée et justifiée dans la démonstration. Aucune condition sur les composantes, aucune topologie sur \mathcal C.
+- [CONSTAT] **Lectures à plus de deux valeurs :** l'énoncé historique ne précisait pas binaire, mais sa démonstration supposait la constance de \mathcal Q sur des composantes. La version proposée restreint explicitement le corollaire au cas binaire, le seul où cette constance est acquise. Pour une lecture non binaire, l'inclusion vaudrait sous la condition de constance locale de \mathcal Q hors de la frontière, sans être automatique. Ce cas n'est pas énoncé : à confirmer par l'auteur.
+- **Préservés :** `cor:H-equation-seuil`, la section « Nombre de seuils », les îles, `thm:H-contenu-survivant` et l'étiquette de l'équation.
+- **Table de notation de l'annexe H :** ajout proposé de « Λ & domaine scalaire des contenus alignés ».
+
+### 16.2 S5 — site d'insertion et texte exact
+
+**Site confirmé [CTRL].** Volume II, sous-section « G_1 : flot et bords de cascade » (section « Granularités d'exécution », étiquette `sec:granularites-execution` posée en L4). Le texte proposé remplace le paragraphe « Le support G_1 doit contenir… » et ses deux formules (l. 480–489), placés **après** les définitions dont ils dépendent :
+- \bar γ et \mathcal T_ev(γ) ;
+- les valeurs unilatérales γ^±(t) et la convention γ^-(0) := x_0 ;
+- K^* ;
+- et, plus haut, γ_{x,\mathcal H} (l. 86–89), I ⊆ C et \mathcal B ⊆ \M (l. 165), \Madm_x.
+
+Le renvoi de la l. 300 (posé en L4) pointe vers cette section : la définition précède donc sa première utilisation formelle, ou y est renvoyée.
+
+**Défaut corrigé [CONSTAT].** Dans la formule actuelle de \Reach^{G_1}, l'exécution γ est libre, ni quantifiée ni rattachée à I et \mathcal B. \Reach^{flow} est employé sans être défini.
+
+**Texte exact proposé :**
+
+```latex
+Pour un domaine initial $I\subseteq C$ et une classe $\mathcal B\subseteq\M$,
+les ensembles suivants sont définis existentiellement : un état est retenu
+s'il est visité par au moins une exécution $\gamma_{x,\mathcal H}$ issue d'un
+état $x\in I$ sous une histoire $\mathcal H\in\mathcal B\cap\Madm_x$.
+L'ensemble des états visités pendant les phases de flot est
+\[
+\Reach^{\mathrm{flow}}_{\mathcal B}(I)
+=
+\bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+\bigl\{\bar\gamma_{x,\mathcal H}(s):
+s\notin\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
+\]
+où $s$ parcourt les temps externes où $\bar\gamma_{x,\mathcal H}$ est définie.
+Le support $G_1$ doit contenir en outre les deux bords de chaque cascade :
+\[
+\Reach^{G_1}_{\mathcal B}(I)
+=
+\Reach^{\mathrm{flow}}_{\mathcal B}(I)
+\cup
+\bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+\bigl\{\gamma_{x,\mathcal H}^-(t),\gamma_{x,\mathcal H}^+(t):
+t\in\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
+\]
+\[
+\Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I).
+\]
+Les états intermédiaires d'une cascade, portés par des composantes de durée
+nulle du domaine hybride, ne sont pas retenus à granularité $G_1$ ; aucun
+support à granularité $G_0$ n'est défini. Dans le régime maximal, l'égalité
+$\Supp^{G_1}_{\M}(C)=C$ résulte de l'inclusion de $C$ dans le support et de
+l'invariance d'admissibilité des états retenus ; celle des bords gauches
+$\gamma^-(t)$, $t>0$, n'est pas établie en général, et l'égalité reste
+conditionnelle. Elle n'exprime ni une contrôlabilité ni une accessibilité
+mutuelle.
+```
+
+**Contrôle du sens :**
+
+| Point | Avant | Après |
+|---|---|---|
+| Quantification | γ libre | existentielle sur x ∈ I et \mathcal H ∈ \mathcal B ∩ \Madm_x (S5, § 18.1). L'intersection est écrite explicitement : \mathcal B_x n'est défini (l. 202) que pour la classe globale fixée |
+| \Reach^{flow} | non défini | défini par la trajectoire G_1 hors des temps événementiels (forme validée à la clôture de G0.5a, § 19.2) |
+| Granularités | G_1 implicite | états intermédiaires exclus à G_1 ; aucun support G_0 ; distinction G_0 / G_1 préservée |
+| Valeurs unilatérales | γ^-(t) = lim_{s↑t} \bar γ(s), convention γ^-(0) := x_0 | inchangées : définitions conservées en amont, aucune existence de limite ajoutée |
+| Domaines admissibles | I ⊆ C, \Madm_x | inchangés |
+| Égalité Supp^{G_1}_{\M}(C) = C | « Supp = C » (corrigé en L4) | conditionnelle, sans fermeture de C imposée ; R-G0-20 ouverte |
+
+[CONSTAT] La dernière phrase recoupe celle qu'a introduite B2 à la l. 300 : la condition y est rappelée là où l'égalité est employée, et justifiée ici où le support est défini. L'auteur peut préférer s'arrêter à « …n'est défini. ». Aucune autre modification ; aucun énoncé démontré ne dépend de l'admissibilité des bords gauches (G0.5a § 19.2).
+
+## 17. Lot L5 — corrections scientifiques et compléments définitionnels (01/12/2026 ; validé et clôturé le 01/12/2026)
+
+**Base :** commit de clôture de L4 (`e9cd7a7`) ; références figées préservées. **Appliqués :** S4/D-A1, D-A1-COMPL, S7, A-G02-14, A-G02-16 (19 sites rédactionnels, 10 fichiers, `lot_L5_redactionnel.yaml` / `lot_L5.yaml`). Puis, après validation de leurs rédactions, **T-1 et S5** (§ 17.4). A-G02-15 exclue. L6 n'est pas engagé (inventaire au § 18).
+
+### 17.1 Fiches par intervention
+
+Chaque site porte sa **catégorie** (complément définitionnel ou correction scientifique), contrôlée par un test.
+
+**(a) S4 et D-A1 — application globale de réponse** *(complément définitionnel)*
+
+| Site | Texte historique → texte cible | Hypothèses | Énoncés dépendants | Contrôles spécifiques |
+|---|---|---|---|---|
+| E01 annexe G, avant l'éq. `annexe-G-equivalence` | — → « Sous l'hypothèse de la section [Protocoles et classes admissibles], selon laquelle chaque histoire de 𝔅 possède une exécution et une lecture bien définies, on appelle application globale de réponse sur 𝔅 l'application \mathcal R^{𝔅,𝔯} : 𝔛 → (\mathcal Y_𝔯)^{𝔅}, X ↦ (\mathcal R_X^𝔯(\mathcal H))_{\mathcal H∈𝔅}, où (\mathcal Y_𝔯)^{𝔅} désigne l'ensemble des applications de 𝔅 dans \mathcal Y_𝔯, sans structure supplémentaire. Elle se distingue des réponses individuelles et des cartes de réponse. » | H-EXEC repris textuellement de l'annexe (l. 128–131) ; H-COMP implicite dans la lecture à valeurs dans \mathcal Y_𝔯 ; aucune structure | ∼_{𝔅,𝔯}, quotient, théorème K : inchangés | G-A : aucun symbole nouveau ([CTRL] macros de famille `\IWSGlobResp`, `\IWSObs`, `\IWSResp`) ; distinction des trois niveaux (S4) |
+| E02 annexe G | ajout : « Autrement dit, X ∼_{𝔅,𝔯} Y si et seulement si \mathcal R^{𝔅,𝔯}(X) = \mathcal R^{𝔅,𝔯}(Y). » | — | définition de ∼ inchangée (S4 : égalité des images) | relation et étiquette inchangées |
+| E03 annexe K, (P5) | « La lecture ω_𝔯 et la réponse \mathcal R^{𝔅,𝔯} dépendent de l'exécution produite, non de l'étiquette… » → « La lecture ω_𝔯 ne dépend que de l'exécution produite, non de la convention de factorisation entre état et loi, c'est-à-dire de l'étiquette… L'application globale de réponse \mathcal R^{𝔅,𝔯} (renvoi) est formée de ces lectures. (P5) ne suppose pas l'égalité des réponses des deux présentations : cette égalité résulte de l'identité des exécutions et de cette invariance de la lecture. » | (P5) allégée de la réponse : conforme à S4 ; **(P4) non modifiée, R-G0-17 ouverte** | théorème K : sa démonstration conclut déjà à l'égalité des cartes par l'identité des exécutions (G0.5a § 13.2) | proposition indicative § 13.4 |
+| E04 annexe K, D-08 | « … un invariant de \mathcal R^{𝔅,𝔯} » → « … un invariant de l'application globale de réponse \mathcal R^{𝔅,𝔯} (renvoi) » | contenu de D-08 inchangé | — | — |
+| E05 livre II, chapitre « Passage vers le Tome III » | ajout avant la phrase de L2 : « Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final ; son rapport avec la réponse observationnelle, qui lit une exécution, est situé au Tome III (renvoi). » | triplet conservé (T-A) ; aucune résolution déclarée (T-B non retenue) | — | R-G0-23 ouverte |
+
+**(b) D-A1-COMPL** *(complément définitionnel)*
+
+| Site | Texte historique → texte cible | Contrôle |
+|---|---|---|
+| E06 livre III l. 333–339 | « L'écriture employée à la fin du Tome II peut maintenant être précisée. […] l'expression \mathcal R_{\mathcal H_0}(𝔲) désigne la réponse obtenue… » → « …peut maintenant être située. […] on abrège en \mathcal R_{\mathcal H_0}(𝔲) la réponse obtenue… Cette abréviation reprend la forme de l'écriture du Tome II sans en identifier les composantes : la durée critique et le seuil d'intensité du triplet y sont des quantités construites sur des familles d'expériences, non des lectures d'une exécution, et l'attracteur final n'y est pas défini en général. La filiation est conceptuelle ; le paramètre 𝔲 n'y joue pas nécessairement le même rôle, et le raccord formel n'est pas établi. » | P1 : la réponse individuelle n'est plus présentée comme une identification du triplet ; l'identification n'est pas restreinte à \mathcal A_∞ ; 𝔲 sans identité de rôle. L'abréviation est conservée, car le livre III l'emploie l. 80–227. La formule développée (l. 341–344) et les définitions de lecture de l'annexe G sont inchangées |
+| E07 annexe G l. 293–297 | « …par exemple repos ou appropriation. » → « …repos ou appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. » | P3 : la présentation n'excède plus les hypothèses de son caractère terminal ; dépendance à l'état de référence documentée ; aucune extension des définitions, aucun nouveau type de résolution ; R-G0-23 ouverte |
+
+**(c) S7 — reset de pression** *(correction scientifique de présentation : spécialisation conditionnelle)*
+
+| Site | Ajout | Justification du déclenchement au seuil [CTRL] |
+|---|---|---|
+| E08 annexe A (après P^+_{i*} = r_P Θ) | « Comme P^-_{i*} = Θ au saut (renvoi), cette écriture est la spécialisation, au déclenchement exact au seuil, de la règle générale P^+_{i*} = r_P P^-_{i*} (renvoi au Tome I). » | annexe A : i^* = min{i : P_i = Θ} et P_i(t_1) = Θ par continuité (section « Le saut est bien défini ») |
+| E09 annexe B l. 750 | « Après un saut, déclenché exactement au seuil (P_i^- = Θ, renvoi), la règle générale P_i^+ = r_P P_i^- donne » | même noyau (R002) |
+| E10 annexe C l. 203 | « Après ce saut, puisque P^-_{i*} = Θ, » | p = Θ posé l. 198–200 |
+| E11 annexe E l. 548 | « Lors d'un Kairos, déclenché dans ce modèle au repos exactement au seuil p^- = Θ (la règle générale p^+ = r_P p^- du chapitre [R2] y devient p^+ = r_P Θ), » | modèle réduit au repos (l. 508) ; événement au plus petit Δ tel que p(Δ) = Θ (l. 726). La spécialisation couvre la section (l. 719, 822 inchangées) |
+
+- **Inchangés :** livre I l. 626 (r_P P^-) ; livre II l. 1059 (r_P p^-, aucune garde ajoutée).
+- **Gardes et domaines :** inchangés.
+- **R-G0-16 :** maintenue ; l'équivalence n'est pas étendue au-delà du cycle au repos.
+- **Lean :** correspondance déjà documentée (README l. 127–131) ; non modifié.
+
+**(d) A-G02-14 — branche résistante** *(correction scientifique, numérique)*
+
+| Site | Historique → cible | Recalcul |
+|---|---|---|
+| E12 livre II l. 482, 484 | −2,1774 → **−2,1779** ; 0,3216 → **0,3220** | c₁ = −w/α = −2,177911 ; c₂ = −ζc₁²/(3m₁A) = 0,321955 |
+| E13 annexe D l. 809 | −2,1774 → −2,1779 | cohérent avec la l. 612 (−2,17791) |
+| E14 annexe F l. 319 | −2,1774 → −2,1779 | idem |
+| E15 annexe F l. 330 (dépendant) | à 3g_c : −0,1411 → **−0,1412** | c₁δ + c₂δ², δ = 2g_c : −0,14116 (ancien c₁ : −0,14113) ; à 2g_c : −0,07092, soit −0,0709, inchangé ; racines numériques −0,0710 et −0,1421 inchangées |
+
+[CTRL] `D2_resistant_branch_check.py` rejoué : sortie **identique** à la sortie de référence (contrôle de Newton compris). Les contributions 27,40 ; −52,31 ; 26,15 (annexe D l. 783–788) et les énoncés « s'annulent presque » relèvent de **A-G02-15, exclue** : non modifiés. Les copies du dépôt connexe iws-lean, qui portent encore −2,1774, ne sont pas modifiées.
+
+**(e) A-G02-16 — seuil de compétition** *(correction scientifique : définition et portée d'un énoncé)*
+
+| Site | Historique → cible | Contrôles |
+|---|---|---|
+| E16 annexe D l. 1912–1933 | « ζ_min(k) = min_{x>0} x/(Λ_q tanh x). Un état actif existe si ζ ≥ ζ_min(k). » → « ζ_inf(k) = inf_{x>0} … Pour λ ≥ 0, q ∈ ℕ et k réel, un état actif existe si ζ > ζ_inf(k) et n'existe pas si ζ < ζ_inf(k). Lorsque ζ_inf(k) < 1, l'infimum est atteint en un x > 0. Pour ζ < 1, un état actif existe si et seulement si ζ ≥ ζ_inf(k). L'infimum n'est pas toujours un minimum : pour k = 0, la fonction minimisée est strictement supérieure à 1 sur ]0, +∞[ et tend vers 1 en 0. » | énoncés repris un à un des théorèmes Lean cités dans A-G02-16, sans hypothèse ajoutée ; Lean non modifié ni recompilé |
+| E17 annexe D l. 1947 ; E18 livre II l. 816, 822 ; E19 livre II l. 861 | ζ_min → ζ_inf | **valeurs inchangées après vérification** (script `zeta_inf_check.py`, scratchpad) : q = 2, k = α/β, ζ_inf = 0,398579 → 0,3986 ; k = (α + 0,2)/β, ζ_inf = 0,377249 → 0,3772 ; g_comp tel que ζ_inf((α − g)/β) = 0,8 : 0,375655 → 0,3757. Infima atteints (valeurs < 1) ; ζ = 0,8 < 1, donc l'équivalence d'existence s'applique aux énoncés « sous ce seuil / au-dessus » ; k = 0 : borne 1 non atteinte |
+
+[CONSTAT] Avec q = 1, on obtiendrait 0,428926 et g_comp = 0,344861. Les valeurs du manuscrit correspondent donc à la branche à deux composantes actives, conformément au texte de l'annexe D (« branche à deux composantes actives »). La phrase « la valeur numérique vient de la minimisation » reste exacte, puisque l'infimum y est atteint.
+
+### 17.2 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Réconciliation | 19 sites sur 19 ; texte hors sites identique à la base ; variations de lignes conformes aux déclarations ; étiquettes inchangées ; aucun autre fichier modifié ; volume II non modifié |
+| Rétro-substitution par site | état de base redonné octet pour octet. **Elle ne valide pas les corrections scientifiques** : celles-ci reposent sur les recalculs (d), (e) et la confrontation aux énoncés Lean |
+| Contrôle positif | \mathcal R^{𝔅,𝔯} (macro) **5** (G 3, K 2) ; \mathcal R^{\mathfrak B,\IWSRes} en écriture directe : **0** ; \zeta_{\inf} **9** ; \zeta_{\min} **0** ; −2,1774 **0** ; −2,1779(g − g_c) **3** ; 0,3216 **0** ; −0,1411 **0** |
+| Motifs | **les 20 motifs nuls** (`check_notations.py`, état courant) |
+| Lots clos | L1 à L4 conformes sur leur état de clôture |
+| Volume I compilé | codes 0 0 0 0 ; **306 → 307 pages** (texte ajouté) ; 0 erreur ; 0 référence ou citation non définie ; 2 / 7 débordements ; 0 avertissement ; **525 labels conservés avec leurs numéros**, 155 changent de page (à partir de la page 93, puis de l'annexe G : décalage d'une page) ; tous les nouveaux renvois sont résolus |
+| Non-régression | `render_registry --check`, `consolidate_G05e --check`, `build_crosswalk`, `build_collisions` (dérivés G0.4 non réécrits), `check_regression` (0 différence), `check_notations --inventaire --ref 6a637c8` (20 / 20), `check_macros_latex` : conformes ; 92 tests passent |
+| Dépôts | Lean, figures, preuves compagnons et dépôts connexes non modifiés |
+| Réserves | R-G0-16, R-G0-17, R-G0-20, R-G0-23 dans leur statut ; A-G02-15 ouverte, non appliquée |
+
+### 17.3 Commit envisagé (après validation)
+
+- **Manuscrits (10 fichiers) :**
+  - `Volume_I/IWS_PART_II.tex`, `IWS_PART_III.tex` ;
+  - `Annexes/IWS_ANNEXE_A.tex`, `B`, `C`, `D`, `E`, `F`, `G`, `K`.
+- `notations/G07/lot_L5_redactionnel.yaml`, `notations/G07/lot_L5.yaml`.
+- `notations/scripts/apply_G07.py`, `notations/scripts/tests/test_G07.py`.
+- `audits/G0/G0_07_application_plan.md` (§§ 15.5, 16, 17), `audits/G0/STATUS.md`.
+- Le script de vérification de ζ_inf est aujourd'hui dans le scratchpad. Je propose de le verser dans `audits/G0/G0_07_controls/zeta_inf_check.py` pour la reproductibilité, sur ta décision.
+
+Aucune sortie de compilation.
+
+### 17.4 Validation, application de T-1 et S5, contrôles finaux (01/12/2026)
+
+**Validation de l'auteur.** Les 19 sites des §§ 17.1–17.3 et leurs contrôles sont validés. Les corrections numériques A-G02-14 et la correction de définition A-G02-16 sont validées. R-G0-16, R-G0-17, R-G0-20 et R-G0-23 restent dans leurs statuts ; A-G02-15 reste ouverte et exclue. Variations de pagination acceptées sans compensation.
+
+**T-1 et S5 :** rédactions du § 16 validées. Le typage est préservé : S_𝒜 : I → Λ, \mathcal Q : Λ → {0, 1}, f = \mathcal Q ∘ S_𝒜. Les sites ont été ajoutés à la fiche L5, régénérée (**22 sites**, 12 fichiers) ; le lot a été réappliqué depuis la base `e9cd7a7`.
+
+| Site | Intervention | Catégorie |
+|---|---|---|
+| L5-E20 annexe H, l. 581–607 | corollaire `cor:H-localisation-bascules`, démonstration et remarque remplacés par la rédaction exacte du § 16.1 ; étiquettes conservées | correction d'énoncé |
+| L5-E21 table de notation de l'annexe H | entrée « Λ & domaine scalaire des contenus alignés » | complément définitionnel |
+| L5-E22 volume II, l. 480–489 | définitions quantifiées de \Reach^{flow}, \Reach^{G_1}, \Supp^{G_1} (texte du § 16.2) | complément définitionnel |
+
+**Dernière phrase de S5 [CTRL].** Elle se composait de deux parties :
+- **la condition des bords gauches et le caractère conditionnel de l'égalité** : déjà portés par la l. 300 (L4, B2), donc retirés ;
+- **« n'exprime ni une contrôlabilité ni une accessibilité mutuelle »** : précision de la décision S5 (§ 18.1) **absente de la l. 300**. Elle est conservée sous la forme « Le support ainsi défini n'exprime ni une contrôlabilité ni une accessibilité mutuelle. »
+
+**Dépendances entre définitions et énoncés [CTRL] :**
+- **T-1 :** f (« Décomposition des sources de non-monotonie »), S_𝒜 (eq. `annexe-H-carte-ecriture`), \mathcal C (théorème de réduction, L2-E07) et 𝐮_1 (l. 66) sont définis avant le corollaire ; `cor:H-equation-seuil`, les îles et le nombre de seuils sont inchangés.
+- [CONSTAT] ∂A_{𝒫,𝔯} reste employé de façon descriptive aux l. 297–301 et 466, et dans la table (« frontière de commutation sur l'espace des contenus »), sans topologie déclarée sur \mathcal C. T-1 ne portait que sur le corollaire ; signalé, non modifié.
+- **S5 :** \bar γ, \mathcal T_ev, γ^± et la convention γ^-(0) sont définis juste avant ; γ_{x,\mathcal H} (l. 86), I ⊆ C et \mathcal B ⊆ \M (l. 165), \Madm_x plus haut. Le renvoi de la l. 300 pointe vers la section qui contient désormais la définition ; aucun énoncé démontré n'en dépend (G0.5a § 19.2).
+
+**Vérification numérique de ζ_inf.** Le script est versé dans `audits/G0/G0_07_controls/zeta_inf_check.py` et rattaché à A-G02-16. Il documente :
+- les paramètres, les expressions et la méthode (grille logarithmique, section dorée, dichotomie) ;
+- la tolérance (5·10⁻⁵ à l'arrondi publié), l'absence de dépendance (bibliothèque standard) et les valeurs attendues.
+
+[CTRL] Il est reproductible hors du dépôt et de la session, avec le Python de l'environnement comme avec celui du système (code 0, environ 2 s). Un test l'exécute. Sa portée est explicite : cas particuliers numériques ; les énoncés généraux relèvent de la formalisation Lean, que le script ne réexécute pas.
+
+**Anomalies actualisées** (`RESERVES.md`, colonne Statut) :
+- **corrigées :** A-G02-14, A-G02-16 ;
+- **appliquées :** A-G02-02 (R-G0-20 ouverte), A-G02-08 (R-G0-16 maintenue) ;
+- **levée :** A-G02-05 (R-G0-17 ouverte).
+
+Aucune réserve scientifique n'est close.
+
+**Contrôles finaux [CTRL] :**
+
+| Contrôle | Résultat |
+|---|---|
+| Fiche L5 | 22 sites (19 + T-1 ×2 + S5) ; texte hors sites identique à la base ; lignes et étiquettes conformes ; rétro-substitution exacte |
+| Contrôle positif | \mathcal R^{𝔅,𝔯} (macro) 5 ; \zeta_{\inf} 9 ; −2,1779(g − g_c) 3 ; ∂_Λ 4 ; \Reach^{flow}_{\mathcal B}(I) 2 ; \mathcal B ∩ \Madm_x 4 ; écritures supprimées (\zeta_{\min}, −2,1774, 0,3216, −0,1411, \mathcal R^{\mathfrak B,\IWSRes} direct) : 0 |
+| Contrôles mathématiques | D2 rejoué (sortie identique) ; annexe F l. 330 recalculée (−0,14116) ; `zeta_inf_check.py` conforme ; démonstration de T-1 relue (contraposée, voisinages relatifs à I et Λ) |
+| Vingt motifs historiques | nuls (`check_notations.py`, état courant) |
+| Lots clos | L1 (`c163919`), L2 (`ee610fc`), L3 (`86589f0`), L4 (`e9cd7a7`) conformes sur leur état de clôture |
+| Tests et non-régression | 93 tests ; `render_registry --check`, `consolidate_G05e --check`, `build_crosswalk`, `build_collisions` (dérivés G0.4 non réécrits), `check_regression` (0 différence), inventaire de référence 20 / 20, `check_macros_latex` : conformes |
+| Références figées | intactes (g0-baseline, reference_305, reference_E, reference_F) |
+| Dépôts | Lean, figures, preuves compagnons et dépôts connexes non modifiés |
+
+**Compilations intégrales** (séquences de référence, pdflatex, `SOURCE_DATE_EPOCH` fixé) :
+
+| | Volume I (L4 → L5) | Volume II (L4 → L5) |
+|---|---|---|
+| Codes de sortie | 0 0 0 0 | 0 0 0 |
+| Pages | 306 → **308** | 42 → 42 |
+| Erreurs ; références non définies ; citations non définies ; « Rerun » | 0 ; 0 ; 0 ; 0 | 0 ; 0 ; 0 ; 0 |
+| Overfull / underfull | 2 / 7 (inchangé) | 0 / 0 (inchangé) |
+| Avertissements | 0 | 8 « Token not allowed in a PDF string » d'hyperref (R-G0-07), inchangés |
+| Labels | 525, numéros identiques ; 155 changent de page (texte ajouté dans les livres II–III et les annexes D–H) | 21, numéros identiques ; 4 changent de page (`fig:opacity-walls-control`, `fig:opacity-adaptive-refinement`, `fig:opacity-recursive-refinement`, `fig:reachability-joint-n9`), après S5 |
+
+**Commit :**
+- 12 manuscrits ;
+- `notations/G07/lot_L5*.yaml` ;
+- `apply_G07.py`, `tests/test_G07.py` ;
+- `audits/G0/G0_07_controls/zeta_inf_check.py` ;
+- `G0_07_application_plan.md`, `RESERVES.md`, `STATUS.md`.
+
+Aucune sortie de compilation ni fichier temporaire.

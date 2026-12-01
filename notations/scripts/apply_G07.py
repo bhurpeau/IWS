@@ -152,6 +152,31 @@ LOTS = {
             '\\Supp^{G_1}_{\\M}(C)': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 1),
         },
     ),
+    'L5': dict(
+        # interventions arbitrées, T-1 et S5 (rédactions validées le 01/12/2026) ; aucune substitution : sites
+        # rédactionnels, contrôlés par le sens et par les calculs de référence
+        substitutions=[],
+        lignes_reservees=[],
+        attendu_par_motif={},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II',
+                       'P-B9-K7'],
+        motifs_reduits={},
+        positif={
+            '\\IWSGlobResp': ('Volume_I/Annexes/IWS_ANNEXE_G.tex Volume_I/Annexes/IWS_ANNEXE_K.tex', 5),
+            '\\mathcal R^{\\mathfrak B,\\IWSRes}': ('Volume_I/*.tex Volume_I/Annexes/*.tex', 0),
+            '\\zeta_{\\inf}': ('Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/IWS_PART_II.tex', 9),
+            '\\zeta_{\\min}': ('Volume_I/*.tex Volume_I/Annexes/*.tex', 0),
+            '-2{,}1774': ('Volume_I/*.tex Volume_I/Annexes/*.tex', 0),
+            '-2{,}1779(g-g_c)': ('Volume_I/IWS_PART_II.tex Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/Annexes/IWS_ANNEXE_F.tex', 3),
+            '0{,}3216': ('Volume_I/*.tex Volume_I/Annexes/*.tex', 0),
+            '-0{,}1411': ('Volume_I/Annexes/IWS_ANNEXE_F.tex', 0),
+            '\\partial_\\Lambda': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 4),
+            '\\Reach^{\\mathrm{flow}}_{\\mathcal B}(I)': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 2),
+            '\\mathcal B\\cap\\Madm_x': ('Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex', 4),
+        },
+    ),
 }
 
 
@@ -348,8 +373,8 @@ def fiche(lot, base, par_f, red):
     for f in sorted(par_f):
         for s in par_f[f]:
             d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
-            for k in ('motif', 'groupe', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts',
-                      'labels_ajoutes', 'source'):
+            for k in ('motif', 'groupe', 'colonne', 'contexte', 'categorie', 'nature', 'rho', 'iwsres_ajoutes', 'lignes',
+                      'ajouts', 'labels_ajoutes', 'source'):
                 if k in s:
                     d[k] = s[k]
             sites.append(d)

@@ -477,17 +477,36 @@ l'ensemble de ses temps événementiels. Pour $t\in\mathcal T_{\mathrm{ev}}(\gam
 Si $t=0$ et $x_0\in D$, la limite à gauche n'existe pas ; on pose alors par convention $\gamma^-(0):=x_0$.
 Lorsque la cascade est déterministe et finie, $\gamma^+(t)=K^*(\gamma^-(t))$.
 
-Le support $G_1$ doit contenir les phases de flot et les deux bords de chaque cascade :
+Pour un domaine initial $I\subseteq C$ et une classe $\mathcal B\subseteq\M$,
+les ensembles suivants sont définis existentiellement : un état est retenu
+s'il est visité par au moins une exécution $\gamma_{x,\mathcal H}$ issue d'un
+état $x\in I$ sous une histoire $\mathcal H\in\mathcal B\cap\Madm_x$.
+L'ensemble des états visités pendant les phases de flot est
+\[
+\Reach^{\mathrm{flow}}_{\mathcal B}(I)
+=
+\bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+\bigl\{\bar\gamma_{x,\mathcal H}(s):
+s\notin\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
+\]
+où $s$ parcourt les temps externes où $\bar\gamma_{x,\mathcal H}$ est définie.
+Le support $G_1$ doit contenir en outre les deux bords de chaque cascade :
 \[
 \Reach^{G_1}_{\mathcal B}(I)
 =
 \Reach^{\mathrm{flow}}_{\mathcal B}(I)
 \cup
-\{\gamma^-(t),\gamma^+(t):t\in\mathcal T_{\mathrm{ev}}(\gamma)\},
+\bigcup_{x\in I}\ \bigcup_{\mathcal H\in\mathcal B\cap\Madm_x}
+\bigl\{\gamma_{x,\mathcal H}^-(t),\gamma_{x,\mathcal H}^+(t):
+t\in\mathcal T_{\mathrm{ev}}(\gamma_{x,\mathcal H})\bigr\},
 \]
 \[
 \Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I).
 \]
+Les états intermédiaires d'une cascade, portés par des composantes de durée
+nulle du domaine hybride, ne sont pas retenus à granularité $G_1$ ; aucun
+support à granularité $G_0$ n'est défini. Le support ainsi défini n'exprime ni
+une contrôlabilité ni une accessibilité mutuelle.
 
 Une flèche $G_1$ générale préserve les trajectoires lues aux deux côtés :
 \[

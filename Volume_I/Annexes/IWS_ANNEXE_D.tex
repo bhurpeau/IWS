@@ -806,7 +806,7 @@ Finalement,
 \boxed{
 x_{\mathrm{res}}(g)
 =
--2{,}1774(g-g_c)
+-2{,}1779(g-g_c)
 +
 0{,}3220(g-g_c)^2
 +
@@ -1916,9 +1916,9 @@ Définissons
 
 \[
 \boxed{
-\zeta_{\min}(k)
+\zeta_{\inf}(k)
 =
-\min_{x>0}
+\inf_{x>0}
 \frac{x}
 {
 \Lambda_q(x;k)\tanh x
@@ -1926,11 +1926,13 @@ Définissons
 }
 \]
 
-Un état actif existe si
+Pour \(\lambda\geq0\), \(q\in\mathbb N\) et \(k\) réel, un état actif existe si \(\zeta>\zeta_{\inf}(k)\) et n'existe pas si \(\zeta<\zeta_{\inf}(k)\). Lorsque \(\zeta_{\inf}(k)<1\), l'infimum est atteint en un \(x>0\). Pour \(\zeta<1\), un état actif existe si et seulement si
 
 \[
-\zeta\geq\zeta_{\min}(k).
+\zeta\geq\zeta_{\inf}(k).
 \]
+
+L'infimum n'est pas toujours un minimum : pour \(k=0\), la fonction minimisée est strictement supérieure à \(1\) sur \(]0,+\infty[\) et tend vers \(1\) en \(0\).
 
 Dans le sous-espace antipodal,
 
@@ -1944,7 +1946,7 @@ Le seuil de compétition vérifie donc
 
 \[
 \boxed{
-\zeta_{\min}
+\zeta_{\inf}
 \left(
 \frac{\alpha-g_{\mathrm{comp}}}{\beta}
 \right)
