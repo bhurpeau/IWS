@@ -282,3 +282,96 @@ Pas d'écart à corriger : la formalisation éventuelle relève de travaux ulté
 - **Ajustements de clôture de G0.8-a validés :** contrôles Git, conventions de décompte (53 couples et 51 éléments), séparation de LX-01 et LX-02.
 - **LX-03** reste indéterminée.
 - **A-G02-15 :** option **A15-2** retenue, consignée dans le journal et le dossier (§ 8). Statut « arbitrée, à appliquer » ; fiche d'application préparée en lot scientifique distinct (§ 11).
+
+## 11. G0.8-c — constructions structurantes de l'annexe G (01/12/2026, lecture seule ; validé et clôturé, § 11.1)
+
+**Périmètre :**
+- les 18 objets `I.G.*` du registre ;
+- les quatre résultats de l'annexe G (`lem:G-transport-prefixe`, `prop:G-congruence-nerode`, `prop:G-c-independance-quotient`, `prop:G-monotonie-observabilite`) ;
+- l'application globale de réponse (S4, introduite dans l'annexe G en L5).
+
+Sources Lean lues au commit `e9fb1a6728e4…`. Aucune formalisation n'est engagée, et ce recensement n'est pas un programme de certification.
+
+**Trois niveaux de couverture :**
+- **formalisation directe** : l'objet de l'annexe G lui-même ;
+- **couverture partielle** par une construction sous-jacente, qui porte sur un cas particulier, un autre type ou un autre objet ;
+- **absence**.
+
+[CTRL] **Aucune formalisation directe** n'existe au commit gelé : `git grep` ne trouve ni histoire, ni monoïde d'épisodes, ni lecture, ni équivalence, ni quotient dans `IWS/` hors `Vendor`. Le type de sortie `Y` de `ContinuousSystem` (LeanForControl) est un paramètre générique, jamais instancié comme lecture.
+
+| Objet ou résultat (annexe G) | Couverture | Construction Lean sous-jacente | Dépendance et limite |
+|---|---|---|---|
+| I.G.REALIZATION_SPACE (𝔛) | partielle | `ContinuousState N d` (noyau), `ℝ³` (systèmes réduits), `ℝ³ × ℝ³` (couplage) | types d'états de systèmes particuliers ; 𝔛 est un domaine déclaré de réalisations (S1), non formalisé |
+| I.G.HISTORY_MONOID (\mathfrak M) | absente | — | `AnnexD.Protocol := ℝ → ℝ` est une intensité temporelle, non un mot d'épisodes : autre objet |
+| I.G.ADMISSIBLE_CLASS, I.G.CLOSURE_LEVELS | absentes | — | — |
+| I.G.COMPOSITION_CONVENTION (Φ_{H_1·H_2} = Φ_{H_2} ∘ Φ_{H_1}) | partielle | unicité des solutions (`eqOn_of_caratheodorySolutionOn_finite_horizon`, `exists_unique_caratheodoryExecution`) : propriété de flot du noyau | composition d'exécutions d'un système fixé ; pas d'action d'un monoïde d'histoires |
+| I.G.EXECUTION_CONCATENATION (⌢) | partielle | section `HybridConcatenation` (`HybridContinuation.lean` l. 362–505), `IsCaratheodoryExecution`, `hybridDomain` | concaténation de **segments d'exécution hybride** du noyau ; l'axiome de G porte sur des exécutions indexées par des histoires |
+| I.G.RESOLUTION, I.G.OBS_SPACE | absentes | — | — |
+| I.G.TERMINAL_READING (τ_𝔯) | partielle (cas binaire de l'annexe D) | `HasAutonomousOmega`, `IsAppropriated` (ω-limites de Mathlib) | verdict d'appropriation défini, pas une résolution terminale au sens de G ; ancré sur l'état de référence (D-A1-COMPL, P3) |
+| I.G.PATH_READING (ω_𝔯), I.G.OBSERVATION_CONDITIONS (O1–O4), I.G.RESOLUTION_REFINEMENT | absentes | — | — |
+| réponse \mathcal R_X^𝔯(\mathcal H), application globale \mathcal R^{𝔅,𝔯} (S4) | absentes | — | LX-36 |
+| I.G.OBS_EQUIVALENCE, I.G.QUOTIENT_SYSTEM (quotient d'observation, quotient de Nerode, système inverse) | absents | — | — |
+| I.G.SUFFIX_TRANSPORT, `lem:G-transport-prefixe` | absents | — | — |
+| `prop:G-congruence-nerode` | absente | — | — |
+| I.G.COMPLEXITY_BUDGETS, `prop:G-c-independance-quotient`, `prop:G-monotonie-observabilite` | absents | `minExposure` (durée minimale, annexe D) | `minExposure` est une durée d'exposition minimale, sans lien établi avec les budgets d'histoires |
+| I.G.SUFFICIENT_SUMMARY, I.G.OBSERVATIONAL_RELATIVITY | absents | — | — |
+
+**Bilan :**
+- 0 objet formalisé directement ;
+- 4 objets partiellement couverts par des constructions sous-jacentes du noyau ou de l'annexe D (réalisations, composition, concaténation, lecture terminale binaire) ;
+- les autres sont absents.
+
+**Aucune certification** des constructions observationnelles n'est déduite de celle du noyau dynamique. Les théorèmes du noyau (existence, unicité, absence de Zénon) sont des **prérequis possibles** d'une formalisation future de \operatorname{Exec}_{\mathcal H}(X) pour le cas du noyau, sans en tenir lieu.
+
+**Conventions de nommage observées** (pour mémoire, aucune proposition d'identifiant) :
+- espaces de noms par annexe (`IWS.AnnexC`, `IWS.AnnexD`), et `IWS` pour le noyau ;
+- prédicats en `Is…` et `Has…` ;
+- théorèmes nommés selon l'usage de Mathlib (`exists_…`, `tendsto_…`, `…_iff`).
+
+### 11.1 Validation et clôture de G0.8-c (01/12/2026)
+
+- Recensement validé intégralement : 0 formalisation directe, 4 couvertures partielles, le reste absent.
+- La distinction entre formalisation directe et couverture partielle par des constructions sous-jacentes est conservée.
+- Aucune certification des objets observationnels n'est déduite des résultats sur le noyau.
+- L'inventaire n'est pas élargi ; aucune formalisation n'est engagée.
+- G0.8-c clôturée. G0.8-d non engagée.
+
+## 12. Fiche d'application A-G02-15 (lot scientifique A15) — rédactions validées (§ 12.1)
+
+**Fiche :**
+- `notations/G08/lot_A15_redactionnel.yaml`, générée vers `notations/G08/lot_A15.yaml` par `apply_G07.py --lot A15 --fiche`. Le lot est isolé : série distincte de L1–L6, répertoire `notations/G08`, aucune application.
+- Base : `29e1daa` (manuscrits identiques à `23acd16`).
+- **7 sites pour les 6 passages** : le résumé des statuts de l'annexe D porte deux emplacements (A15-E06, E07).
+- Chaque site documente : texte historique, texte cible, résultat Lean, hypothèses et domaine, conséquences, contrôles.
+
+| Site | Passage | Résultat Lean | Contrôle |
+|---|---|---|---|
+| A15-E01 | annexe D l. 783–791 : table des contributions, rattachées à a_{xx}c_1², a_{xg}c_1, a_{gg} ; 27,40 → 27,41 ; −52,31 → −52,29 | aucun (valeurs numériques) | recalcul D2 : 27,412303 ; −52,294847 ; 26,147424 |
+| A15-E02 | annexe D l. 793–801 : « Elles s'annulent presque » → identité A c₁ + B = 0, carré nul des termes en m₂, numérateur ζc₁²/3, forme close encadrée c₂ = −ζc₁²/(3m₁A) ; table présentée comme illustration ; évaluation c₂ ≃ 0,3220 ; limite explicite (ni ordres supérieurs, ni jacobien) | `quad_cancel`, `c2`, `c2_eq_closed`, `c2_pos`, `hasDerivAt_xRes` | identité développée symboliquement ; A c₁ + B = 0,0 ; parts en m₂ de somme nulle ; m₁A = −3,928740 ; c₂ = 0,321955 |
+| A15-E03 | annexe D l. 819–821 : « compensation entre trois contributions » → c₂ modéré aux paramètres de référence parce que ζc₁²/(3\|m₁A\|) l'est ; valeur dépendant des paramètres | `c2_eq_closed`, `c2_pos` | aucune affirmation générale de petitesse |
+| A15-E04 | livre II l. 490–492 : « quasi-annulation … origine non établie » → annulation exacte des contributions de m''(r_c), en vertu de la relation d'ordre un ; forme close établie à la section D.9 | `quad_cancel`, `c2_eq_closed` | renvoi résolu |
+| A15-E05 | annexe F l. 337–340 : « compensation de ses différentes contributions » → valeur modérée aux paramètres de référence ; forme close (section D.9), contributions de m''(r_c) annulées exactement | `c2_eq_closed` | renvoi résolu ; table de l'annexe F inchangée |
+| A15-E06 | annexe D, résumé des statuts (analytique) : « formule du terme quadratique » → « …, annulation exacte de ses contributions en m₂ et forme close » | `quad_cancel`, `c2_eq_closed` | — |
+| A15-E07 | annexe D, résumé des statuts (numérique) : « coefficient quadratique 0,3220 » → « évaluation numérique du coefficient quadratique (forme close ci-dessus) c₂ ≃ 0,3220 » | `c2` (valeur `[PROP-NUM]`) | — |
+
+**Hypothèses et domaine** (communs, § 5 du dossier) :
+- identité : A c₁ + B = 0 seulement ;
+- forme close : α, β > 0, m₁A ≠ 0 ;
+- branche : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β, w > 0 ; les paramètres de référence sont dans ce domaine.
+
+**Contrôles de l'essai (copie hors dépôt, manuscrits non modifiés) :**
+- fiche construite : textes « avant » uniques, variations de lignes conformes ; rétro-substitution exacte ;
+- contrôle positif :
+  - « s'annulent presque », « quasi-annulation », 27,40 et −52,31 : 0 ;
+  - forme close encadrée : 1 ;
+- compilation du volume I : codes 0 0 0 0, 308 pages, 0 erreur, 0 renvoi non résolu, overfull / underfull 2 / 8 (inchangés) ; 525 labels aux numéros identiques, 4 changent de page.
+
+**Non engagé :** application aux manuscrits, en attente de validation des rédactions.
+
+### 12.1 Validation des rédactions (01/12/2026)
+
+- Sites E01 à E07 validés.
+- **E01 [CTRL]** : la table donne les contributions **complètes** (a_{xx}c₁² ≃ 27,41 comprend le terme résiduel ζc₁²/3) ; E02 sépare explicitement les **parts en m₂** (26,15 ; −52,29 ; 26,15), de somme exactement nulle, et le **reste** ζc₁²/3 ≃ 1,2649. Réconciliation : 27,412303 = 26,147424 + 1,264879 ; −52,294847 = a_{xg}c₁ (entièrement en m₂) ; 26,147424 = a_{gg} (entièrement en m₂) ; somme des trois = 1,264879 = ζc₁²/3. Aucune somme comprenant le terme résiduel n'est présentée comme nulle : rédaction conservée.
+- **Seul ajustement** (E02, +1 ligne) : la déduction A c₁ + B = 0 à partir de m₁(Ac₁ + B) = 0 explicite la condition a_x = m₁A ≠ 0, sous laquelle c₂ est défini (hypothèse `GxCrit ≠ 0` de `c2_eq_closed`). Ce n'est pas une hypothèse nouvelle : le manuscrit divise déjà par a_x.
+- Contrôles positifs ajoutés : « compensation entre trois contributions » (annexe D), « compensation de ses différentes » (annexe F), « pas encore établie » (livre II) à 0 ; condition `m_1A\neq0` à 1.
+- Validés : regroupement (m₂/2)(Ac₁ + B)² = 0 ; c₂ « modéré aux paramètres de référence », sans petitesse générale ; renvois à la section D.9 ; forme close parmi les résultats analytiques, évaluation parmi les résultats numériques ; restrictions (ordres supérieurs, jacobien) maintenues.

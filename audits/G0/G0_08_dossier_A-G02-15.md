@@ -116,3 +116,9 @@ Consignée dans le journal (`notations/decisions_G05.yaml`, entrée `A-G02-15-AR
 - **Formulations à actualiser :** l'origine du phénomène et le statut de c₂, dans le périmètre démontré dans Lean.
 - **Corrections numériques** 27,40 → 27,41 et −52,31 → −52,29 validées dans leur principe, après réconciliation : 27,41230 = a_{xx}c₁² ; −52,29485 = a_{xg}c₁.
 - **Application :** lot scientifique distinct, rédactions présentées avant application ; aucun manuscrit modifié à ce stade.
+
+## 9. Fiche d'application (préparée, non appliquée)
+
+Lot scientifique distinct **A15** : `notations/G08/lot_A15_redactionnel.yaml` (7 sites pour les 6 passages ; texte historique, texte cible, résultat Lean, hypothèses et domaine, conséquences, contrôles), fiche générée `notations/G08/lot_A15.yaml`. Présentation détaillée : `G0_08_lean_report.md` § 12. Essai de compilation sur copie hors dépôt conforme ; manuscrits non modifiés ; A-G02-15 « arbitrée, à appliquer ».
+
+**Rédactions validées le 01/12/2026** (rapport § 12.1). Seul ajustement : en A15-E02, la condition a_x = m₁A ≠ 0 (hypothèse `GxCrit ≠ 0` de `c2_eq_closed`) est explicitée dans la déduction de A c₁ + B = 0.

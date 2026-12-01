@@ -1,0 +1,274 @@
+# G0.8 — lot scientifique A15 (A-G02-15, option A15-2). Fiche préparée et NON appliquée : rédactions soumises.
+# Base : état courant des manuscrits (identique à 23acd16 pour Volume_I). Champs supplémentaires par site : lean,
+# hypotheses_domaine, consequences, controles.
+base: 29e1daa
+sites:
+- id: A15-E01
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe D l. 783–791 : valeurs des trois contributions'
+  avant: 'Les trois contributions au numérateur valent approximativement
+
+
+    \[
+
+    27{,}40,
+
+    \qquad
+
+    -52{,}31,
+
+    \qquad
+
+    26{,}15.
+
+    \]'
+  apres: 'Les trois contributions au numérateur valent
+
+
+    \[
+
+    a_{xx}c_1^2\simeq27{,}41,
+
+    \qquad
+
+    a_{xg}c_1\simeq-52{,}29,
+
+    \qquad
+
+    a_{gg}\simeq26{,}15.
+
+    \]'
+  lignes: 0
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : aucun (valeurs numériques) ; expressions a_xx, a_xg, a_gg identiques au commentaire du module'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: table conservée comme illustration (A15-2) ; chaque valeur rattachée à son expression
+  controles: 'recalcul : a_xx c₁² = 27,412303 ; a_xg c₁ = −52,294847 ; a_gg = 26,147424 (D2 rejoué ; § 3 du dossier)'
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E02
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe D l. 793–801 : « Elles s’annulent presque » et valeur de c₂'
+  avant: 'Elles s''annulent presque. On obtient
+
+
+    \[
+
+    c_2
+
+    \simeq
+
+    0{,}3220
+
+    \]
+
+
+    à la précision retenue dans les calculs numériques.'
+  apres: 'Leur somme résulte d''une identité exacte, et non d''une compensation numérique
+
+    approchée. À l''ordre un, \(a_{g}+a_{x}c_1=0\) s''écrit \(m_1(Ac_1+B)=0\) ;
+
+    comme \(a_{x}=m_1A\neq0\), condition sous laquelle \(c_2\) est défini, il vient
+
+
+    \[
+
+    Ac_1+B=0.
+
+    \]
+
+
+    Les termes en \(m_2\) du numérateur forment alors un carré nul :
+
+
+    \[
+
+    \frac12m_2A^2c_1^2+m_2ABc_1+\frac12m_2B^2
+
+    =
+
+    \frac12m_2\,(Ac_1+B)^2
+
+    =
+
+    0,
+
+    \]
+
+
+    de sorte que
+
+
+    \[
+
+    a_{xx}c_1^2+a_{xg}c_1+a_{gg}
+
+    =
+
+    \frac{\zeta}{3}c_1^2
+
+    \qquad\text{et}\qquad
+
+    \boxed{
+
+    c_2=-\frac{\zeta c_1^2}{3m_1A}.
+
+    }
+
+    \]
+
+
+    Ces deux égalités sont exactes. Dans les valeurs ci-dessus, les parts en
+
+    \(m_2\) valent environ \(26{,}15\), \(-52{,}29\) et \(26{,}15\) et se
+
+    compensent exactement ; il reste \(\zeta c_1^2/3\simeq1{,}2649\). Pour
+
+    les paramètres de référence, \(m_1A\simeq-3{,}9287\), d''où l''évaluation
+
+    numérique
+
+
+    \[
+
+    c_2
+
+    \simeq
+
+    0{,}3220.
+
+    \]
+
+
+    Cette annulation ne porte que sur le coefficient d''ordre deux de la
+
+    branche en \(g_c\) : la fonction \(G\) et ses coefficients dépendent de
+
+    \(m_2\), et rien n''est affirmé ici sur les ordres supérieurs ni sur le
+
+    jacobien.'
+  lignes: 37
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : quad_cancel (l. 62), c2 (l. 69), c2_eq_closed (l. 72), c2_pos ; ResistantBranch.lean : hasDerivAt_xRes (x_res''(g_c)
+    = −w/α)'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: définit la forme close employée par A15-E03 à E07 ; boxed final (l. 805–817) inchangé
+  controles: hypothèse m₁A ≠ 0 explicitée (c2_eq_closed, GxCrit ≠ 0) ; identité vérifiée symboliquement (développement du carré) et numériquement (A c₁ + B = 0,0 ; parts en m₂ 26,147424 − 52,294847 + 26,147424 = 0) ; ζc₁²/3 = 1,264879 ; m₁A = −3,928740 ; c₂ =
+    0,321955
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E03
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe D l. 819–821 : origine de la quasi-linéarité'
+  avant: 'La quasi-linéarité de la branche ne vient donc pas d''un oubli du terme
+
+    quadratique. Elle vient d''une compensation entre trois contributions
+
+    distinctes.'
+  apres: 'La quasi-linéarité de la branche ne vient donc pas d''un oubli du terme
+
+    quadratique. Aux paramètres de référence, le coefficient \(c_2\) est modéré
+
+    parce que le quotient \(\zeta c_1^2/(3|m_1A|)\) l''est ; sa valeur dépend
+
+    des paramètres.'
+  lignes: 1
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : c2_eq_closed, c2_pos (c₂ > 0 sous ζ > 0, w ≠ 0, α > 0, m₁A < 0)'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: aucune affirmation générale de petitesse de c₂
+  controles: 'aux paramètres de référence : ζc₁²/(3|m₁A|) = 0,321955'
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E04
+  fichier: Volume_I/IWS_PART_II.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'livre II l. 490–492 : « quasi-annulation », « origine non établie »'
+  avant: 'La faible valeur du coefficient quadratique résulte d''une
+
+    quasi-annulation entre trois contributions du développement. L''origine
+
+    générale de cette compensation n''est pas encore établie.'
+  apres: 'Les contributions de la dérivée seconde \(m''''(r_c)\) au coefficient
+
+    quadratique s''annulent exactement, en vertu de la relation d''ordre un ;
+
+    le coefficient admet une forme close, établie à la
+
+    section~\ref{annexe-resistance-second-ordre}, dont la valeur aux
+
+    paramètres de référence est celle indiquée ci-dessus.'
+  lignes: 2
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : quad_cancel, c2_eq_closed'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: renvoi à l'annexe D (étiquette existante annexe-resistance-second-ordre) ; boxed du livre II (l. 478–487) inchangé
+  controles: renvoi résolu à la compilation
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E05
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe F l. 337–340 : « compensation de ses différentes contributions »'
+  avant: 'L''accord confirme que la quasi-linéarité observée sur la branche ne
+
+    vient pas d''un simple ajustement visuel. Elle résulte de la faible
+
+    valeur du terme quadratique après compensation de ses différentes
+
+    contributions.'
+  apres: 'L''accord confirme que la quasi-linéarité observée sur la branche ne
+
+    vient pas d''un simple ajustement visuel. Elle reflète la valeur modérée,
+
+    aux paramètres de référence, du terme quadratique, dont la forme close
+
+    est établie à la section~\ref{annexe-resistance-second-ordre} : les
+
+    contributions de \(m''''(r_c)\) s''y annulent exactement.'
+  lignes: 1
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : c2_eq_closed'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: table de l'annexe F (2g_c, 3g_c) inchangée
+  controles: renvoi résolu à la compilation
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E06
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe D, résumé des statuts : résultats analytiques'
+  avant: '  formule du terme quadratique ;'
+  apres: "  formule du terme quadratique, annulation exacte de ses contributions\n  en \\(m_2\\) et forme close \\(c_2=-\\zeta c_1^2/(3m_1A)\\) ;"
+  lignes: 1
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : quad_cancel, c2_eq_closed'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: statut analytique de la forme close aligné sur A15-E02
+  controles: —
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2
+- id: A15-E07
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  decisions:
+  - A-G02-15-ARB
+  categorie: correction scientifique
+  nature: 'annexe D, résumé des statuts : résultats complétés numériquement'
+  avant: "  coefficient quadratique\n  \\[\n  0{,}3220;\n  \\]"
+  apres: "  évaluation numérique du coefficient quadratique (forme close ci-dessus)\n  \\[\n  c_2\\simeq0{,}3220;\n  \\]"
+  lignes: 0
+  lean: 'iws-lean e9fb1a6728e458ab14aee37560633c27c5dbea03, IWS/AnnexD/QuadraticTerm.lean : c2 (valeur 0,3220 [PROP-NUM] dans Lean)'
+  hypotheses_domaine: 'identité algébrique : A c₁ + B = 0 seulement (quad_cancel) ; forme close : α > 0, β > 0, m₁A ≠ 0 (c2_eq_closed) ; branche et développement O(δ³) : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β,
+    w > 0 (xRes, isBigO_xRes) ; paramètres de référence ζ = 0,8, λ = 2 dans ce domaine'
+  consequences: seule la décimale relève du numérique
+  controles: c₂ = 0,321955
+  source: dossier G0_08_dossier_A-G02-15.md § 6–8 ; option A15-2

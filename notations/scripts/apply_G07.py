@@ -195,6 +195,29 @@ LOTS = {
         },
         intacts={'g0-baseline': ['Volume_I/fig', 'Volume_II/fig']},
     ),
+    'A15': dict(
+        # lot scientifique distinct (G0.8, arbitrage A-G02-15, option A15-2) : fiche préparée, NON appliquée
+        repertoire='notations/G08',
+        substitutions=[],
+        lignes_reservees=[],
+        attendu_par_motif={},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II',
+                       'P-B9-K7'],
+        motifs_reduits={},
+        positif={
+            "s'annulent presque": ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 0),
+            'quasi-annulation': ('Volume_I/IWS_PART_II.tex', 0),
+            '27{,}40': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 0),
+            '-52{,}31': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 0),
+            'compensation entre trois contributions': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 0),
+            'compensation de ses différentes': ('Volume_I/Annexes/IWS_ANNEXE_F.tex', 0),
+            'pas encore établie': ('Volume_I/IWS_PART_II.tex', 0),
+            'm_1A\\neq0': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 1),
+            '-\\frac{\\zeta c_1^2}{3m_1A}': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 1),
+        },
+    ),
 }
 
 
@@ -211,13 +234,17 @@ def git_show(base, path):
 
 def cloture(lot):
     """État de clôture d'un lot : base du lot suivant si sa fiche existe, sinon None (arbre de travail)."""
-    ordre = sorted(LOTS)
+    ordre = sorted(k for k in LOTS if k[0] == lot[0])   # série de lots (L1…L6 ; A15 isolé)
     i = ordre.index(lot)
     if i + 1 < len(ordre):
-        p = 'notations/G07/lot_%s_redactionnel.yaml' % ordre[i + 1]
+        p = '%s/lot_%s_redactionnel.yaml' % (repertoire(ordre[i + 1]), ordre[i + 1])
         if os.path.exists(p):
             return yaml.safe_load(open(p, encoding='utf-8'))['base']
     return None
+
+
+def repertoire(lot):
+    return LOTS[lot].get('repertoire', 'notations/G07')
 
 
 def lecteur(ref):
@@ -238,7 +265,7 @@ def ligne_de(txt, pos):
 
 def construire(lot):
     conf = LOTS[lot]
-    red = yaml.safe_load(open('notations/G07/lot_%s_redactionnel.yaml' % lot, encoding='utf-8'))
+    red = yaml.safe_load(open('%s/lot_%s_redactionnel.yaml' % (repertoire(lot), lot), encoding='utf-8'))
     base = red['base']
     motifs = {m['id']: m for m in yaml.safe_load(open(PAT, encoding='utf-8'))['motifs']}
     motifs.update({m['id']: m for m in conf.get('motifs_locaux', [])})
@@ -392,7 +419,7 @@ def fiche(lot, base, par_f, red):
         for s in par_f[f]:
             d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
             for k in ('motif', 'groupe', 'colonne', 'contexte', 'categorie', 'nature', 'rho', 'iwsres_ajoutes', 'lignes',
-                      'ajouts', 'labels_ajoutes', 'source'):
+                      'ajouts', 'labels_ajoutes', 'lean', 'hypotheses_domaine', 'consequences', 'controles', 'source'):
                 if k in s:
                     d[k] = s[k]
             sites.append(d)
@@ -528,7 +555,7 @@ def main():
     a = ap.parse_args()
     try:
         base, fichiers, par_f, red = construire(a.lot)
-        sortie = 'notations/G07/lot_%s.yaml' % a.lot
+        sortie = '%s/lot_%s.yaml' % (repertoire(a.lot), a.lot)
         if a.fiche:
             open(sortie, 'w', encoding='utf-8').write(fiche(a.lot, base, par_f, red))
             print('fiche écrite : %s (%d sites)' % (sortie, sum(len(v) for v in par_f.values())))
