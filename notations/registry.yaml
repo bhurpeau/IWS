@@ -34,6 +34,9 @@ _meta:
     classement DERIVED indicatif (E5)'
   consolidation_G05e: 'G0.5e (30/11/2026) : bloc consolidation_G05 sur 177 objets, tiré de notations/consolidation_G05e.yaml
     ; champs historiques inchangés ; notation_canonique vide jusqu''à G0.6 ; relations_intra requalifiées par S2'
+  consolidation_G09: 'G0.9-b (01/12/2026) : bloc etat_final_G09 tiré de notations/consolidation_G09.yaml (état effectivement
+    appliqué : catégorie, éléments et sources, site final, statut définitionnel final, caractère actif) ; objets
+    créés en phase G0.9 ; champs historiques et consolidation_G05 inchangés'
 objets:
 - id: II.HYB.BASE_SYSTEM
   phase: G0.2a
@@ -1617,6 +1620,25 @@ objets:
         ; relation de restriction ; « fibre d'opacité » générique en portée locale non ambiguë
       decisions:
       - B1
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: designation
+      contenu: désignation de référence « fibre d'opacité complète » ρ_X^{-1}(y) (mention « provisoire » retirée
+        de l'état final) ; distincte de II.OPAC.OPACITY_FIBRE
+      sources:
+        decisions:
+        - B1
+        sites:
+        - L4-E16
+        - L4-E17
+      site_final:
+        fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+        lignes:
+        - 185
 - id: II.OPAC.OPACITY_FIBRE
   phase: G0.2a
   designation: Fibre d'opacité admissible au flot \mathcal O_y (désignation provisoire, décision C2)
@@ -1684,6 +1706,28 @@ objets:
       contenu: X060 DER (etablie) avec I.CORE.STATE_SPACE
       source: table (crosswalk_relations.yaml)
       decisions: []
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: designation
+      contenu: désignation de référence « fibre d'opacité admissible au flot » \mathcal O_y = ρ_X^{-1}(y) ∩ C (mention
+        « provisoire » retirée de l'état final) ; distincte de II.PRES.OPACITY_FIBRE_READOUT
+      sources:
+        decisions:
+        - B1
+        sites:
+        - L4-E19
+        - L4-E20
+        - L4-E21
+      site_final:
+        fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+        lignes:
+        - 320
+        - 885
+        - 1157
 - id: II.HIST.EFFECTIVE_HISTORICITY
   phase: G0.2a
   designation: Historicité effective générale
@@ -1915,6 +1959,24 @@ objets:
       source: table (crosswalk_relations.yaml)
       decisions:
       - C5
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: trace
+      contenu: désignation déjà conforme (« Historicité structurelle ordinale ») ; titre de résultat qualifié en
+        G0.7 (B9.1)
+      sources:
+        decisions:
+        - B9
+        sites:
+        - L4-E27
+      site_final:
+        fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+        lignes:
+        - 259
 - id: II.EFF.INTERNAL_RESPONSE
   phase: G0.2a
   designation: Application partielle de réponse interne
@@ -2062,6 +2124,22 @@ objets:
     motif: 'support et ensembles atteints individualisés ; l''anomalie A-G02-02 se répartit (\Supp : usage avant
       définition ; \Reach^{flow} : non défini)'
   provenance_definition: LOCAL
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: qualification
+    statut_definition_final: AMBIGUOUS
+    actif: false
+    elements:
+    - nature: qualification
+      contenu: entrée historique (famille, G0.2a) décomposée en G0.2bis en II.EFF.SUPPORT et II.EFF.REACH ; sans
+        contenu propre ; identifiant et historique conservés ; statut définitionnel historique (AMBIGUOUS) inchangé
+        ; exclue des tables finales des objets actifs
+      sources:
+        decisions:
+        - S5
+        anomalies:
+        - A-G02-02
+        origine: révision G0.2bis (décomposition)
 - id: II.CLASS.IWS_CANDIDATE
   phase: G0.2a
   designation: Classe IWS — candidat courant (C0, C1, C23^pot, C4)
@@ -4679,6 +4757,49 @@ objets:
       decisions:
       - S4
       - D-A1
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    requalification:
+      de: AMBIGUOUS
+      vers: EXPLICIT
+      motif: définition introduite dans l'annexe G (S4, D-A1) ; requalification du statut définitionnel seulement,
+        R-G0-17 et R-G0-23 restent ouvertes
+    actif: true
+    elements:
+    - nature: designation
+      contenu: application globale de réponse sur 𝔅
+      sources:
+        decisions:
+        - S4
+        - D-A1
+        sites:
+        - L5-E01
+        anomalies:
+        - A-G02-05
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+        lignes:
+        - 303
+    - nature: definition
+      contenu: '\mathcal R^{𝔅,𝔯} : 𝔛 → (\mathcal Y_𝔯)^𝔅, X ↦ (\mathcal R_X^𝔯(\mathcal H))_{\mathcal H∈𝔅}, sous l''hypothèse
+        d''exécutabilité et de lecture bien définie de chaque histoire de 𝔅 (H-EXEC, H-COMP) ; annexe K : renvoi
+        à cette définition'
+      sources:
+        decisions:
+        - S4
+        - D-A1
+        sites:
+        - L5-E01
+        - L5-E03
+        - L5-E04
+        anomalies:
+        - A-G02-05
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+        lignes:
+        - 305
 - id: I.K.AUGMENTED_STATE
   phase: G0.2d
   designation: État augmenté d'une présentation plastique et exécutions plastique / figée
@@ -5251,6 +5372,25 @@ objets:
       - C1
       - C8-C10
       application: G0.7
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: representation
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: representation
+      contenu: abréviation \mathcal Q_{𝒫,𝔯}(s) = \mathcal Q_{𝒫,𝔯}(s𝐮_1), s ∈ Λ (famille alignée)
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      notation:
+        historique: null
+        finale: \mathcal Q_{\mathcal P,\mathfrak r}(s)=\mathcal Q_{\mathcal P,\mathfrak r}(s\mathbf u_1)
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 590
 - id: I.L.SEPARATION_GEOMETRY
   phase: G0.2d
   designation: Profondeur de séparabilité et pseudo-ultramétrique d'observation
@@ -9824,6 +9964,29 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: valeur
+      contenu: x_res(g) = −2,1779(g − g_c) + 0,3220(g − g_c)² + O((g − g_c)³) ; c₂ ≃ 0,3220 est l'évaluation numérique
+        de la forme close c₂ = −ζc₁²/(3m₁A) (I.D.BRANCH_EXPANSION_COEFFS)
+      sources:
+        decisions:
+        - A-G02-15-ARB
+        sites:
+        - L5-E12
+        - L5-E13
+        - A15-E07
+        anomalies:
+        - A-G02-14
+        - A-G02-15
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+        lignes:
+        - 846
 - id: I.D.BRANCH_EXPANSION_COEFFS
   phase: G0.2bis
   designation: Coefficients du développement de la branche (r_c, m_1, m_2, A, B, δ, a_1, a_2, a_xx, a_xg, a_gg,
@@ -9930,6 +10093,47 @@ objets:
       decisions:
       - D-B4
       - D-B4-COMPL
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: definition
+      contenu: 'identité d''ordre un A c₁ + B = 0 (c₁ = −B/A = −w/α), sous a_x = m₁A ≠ 0 ; annulation exacte des
+        termes en m₂ : (m₂/2)(Ac₁ + B)² = 0 ; numérateur ζc₁²/3 ; forme close c₂ = −ζc₁²/(3m₁A) ; raccord Lean LX-22
+        (quad_cancel, c2_eq_closed)'
+      sources:
+        decisions:
+        - A-G02-15-ARB
+        sites:
+        - A15-E02
+        - A15-E06
+        anomalies:
+        - A-G02-15
+      notation:
+        historique: null
+        finale: c_2=-\frac{\zeta c_1^2}{3m_1A}
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+        lignes:
+        - 819
+    - nature: valeur
+      contenu: c₁ = −2,1779 aux paramètres de référence (évaluation numérique) ; contributions a_{xx}c₁² ≃ 27,41,
+        a_{xg}c₁ ≃ −52,29, a_{gg} ≃ 26,15
+      sources:
+        decisions:
+        - A-G02-15-ARB
+        sites:
+        - L5-E13
+        - A15-E01
+        anomalies:
+        - A-G02-14
+        - A-G02-15
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+        lignes:
+        - 786
 - id: I.D.HOPF_THRESHOLD
   phase: G0.2bis
   designation: Seuil de Hopf g_H et pulsation ω_H de la branche résistante (R0)
@@ -10172,6 +10376,46 @@ objets:
     collisions:
     - COL-K-01
     elements: []
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: notation
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: notation
+      contenu: ζ_min(k) → ζ_inf(k)
+      sources:
+        sites:
+        - L5-E17
+        - L5-E18
+        - L5-E19
+        anomalies:
+        - A-G02-16
+      notation:
+        historique: \zeta_{\min}(k)
+        finale: \zeta_{\inf}(k)
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+        lignes:
+        - 1957
+        - 1967
+        - 1970
+    - nature: definition
+      contenu: 'correction définitionnelle : seuil défini par un infimum, ζ_inf(k) = inf_{x>0} x/(Λ_q(x;k) tanh
+        x), et non par un minimum ; conditions arbitrées en A-G02-16 préservées : état actif si ζ > ζ_inf(k), aucun
+        si ζ < ζ_inf(k) ; infimum atteint lorsque ζ_inf(k) < 1 ; pour ζ < 1, existence ⇔ ζ ≥ ζ_inf(k) ; l''infimum
+        n''est pas toujours un minimum (k = 0) ; raccord Lean LX-30 (zetaInf)'
+      sources:
+        decisions:
+        - CLOTURE-G05a
+        sites:
+        - L5-E16
+        anomalies:
+        - A-G02-16
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+        lignes:
+        - 1973
 - id: I.R1.CLOSURE_RATE
   phase: G0.2bis
   designation: Coefficient de fermeture de la perméabilité η (R1)
@@ -12226,6 +12470,38 @@ objets:
       decisions:
       - C1
       application: G0.7
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: statut
+      contenu: '∂A_{𝒫,𝔯} : désignation descriptive, sans topologie posée sur l''espace des contenus \mathcal C ;
+        le corollaire de localisation des bascules est restreint aux familles alignées et aux lectures binaires
+        (T-1, G0.7 § 18.9)'
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 603
+    - nature: representation
+      contenu: trace \mathcal Q_{𝒫,𝔯}^{-1}(1) ⊆ Λ de A_{𝒫,𝔯} sur la droite des contenus alignés ; frontière relative
+        ∂_Λ \mathcal Q_{𝒫,𝔯}^{-1}(1)
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      notation:
+        historique: null
+        finale: \partial_\Lambda\mathcal Q_{\mathcal P,\mathfrak r}^{-1}(1)
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 605
 - id: I.H.PREFIX
   phase: G0.2bis
   designation: Préfixe complet \mathcal A=\mathcal A_act·\mathcal D·\mathcal G
@@ -12315,6 +12591,37 @@ objets:
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
   provenance_definition: LOCAL
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: codomaine
+      contenu: 'déclaration générale conservée : S_𝒜 : I → ℝ (annexe H, carte totale d''écriture) ; dans le cadre
+        aligné de T-1 (famille préfixée alignée, lecture binaire), corestriction S_𝒜 : I → Λ, les valeurs étant
+        des contenus survivants alignés ; aucune restriction des usages généraux'
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      notation:
+        historique: null
+        finale: S_{\mathcal A}:I\to\Lambda
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 596
+    - nature: definition
+      contenu: réponse préfixée de la famille alignée f = \mathcal Q_{𝒫,𝔯} ∘ S_𝒜
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 593
 - id: I.H.SWITCH_POINT
   phase: G0.2bis
   designation: Commutation de la sonde nue s^⋆ et points de bascule b
@@ -12361,6 +12668,80 @@ objets:
     collisions:
     - COL-S-01
     elements: []
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: definition
+      contenu: 'point de bascule de la famille préfixée : s_0 ∈ I tel que f n''est constante sur aucun voisinage
+        de s_0 relatif à I ; le cas S_𝒜(b) = s^⋆ (commutation unique de la sonde nue) est conservé'
+      sources:
+        sites:
+        - L5-E20
+        origine: T-1
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 594
+- id: I.H.ALIGNED_SCALAR_DOMAIN
+  phase: G0.9
+  designation: Domaine scalaire des contenus alignés Λ
+  notations:
+  - forme: \Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\mathcal C\}
+    portee: annexe H (cadre aligné du corollaire de localisation des bascules)
+  nature: partie de ℝ
+  type: Λ ⊆ ℝ, muni de la topologie induite par ℝ
+  domaine: null
+  codomaine: null
+  definition:
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    lignes:
+    - 582
+    - 606
+    label: cor:H-localisation-bascules
+    environnement: encadre (corollaire)
+  hypotheses:
+  - famille préfixée alignée (s𝐮_1) ; lecture binaire (portée du corollaire T-1)
+  portee: annexe H, corollaire de localisation des bascules et table de notation (portée locale)
+  dependances:
+  - I.H.CONTENT_SPACE
+  - I.H.WRITING_MAP
+  - I.H.RESPONSE_MAP
+  selecteurs:
+  - vol: volI
+    glyphe: \Lambda
+    fichier: ANNEXE_H
+  statut_definition: EXPLICIT
+  motif_statut: définition explicite dans l'encadré du corollaire (T-1, L5-E20) ; entrée de la table de notation
+    (L5-E21)
+  confiance: haute
+  notation_canonique: ''
+  granularite: element
+  revisions:
+  - phase: G0.9
+    nature: ajout
+    motif: objet introduit par T-1 (G0.7, L5), créé en G0.9-b (option (a), homonymie avec I.C.AMPLITUDE_FACTOR documentée
+      par COL-POST-G07-01)
+  provenance_definition: LOCAL
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: creation
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: creation
+      contenu: Domaine scalaire des contenus alignés Λ
+      sources:
+        sites:
+        - L5-E20
+        - L5-E21
+        origine: T-1 (G0.7, L5, clôture 02edfd9) ; décision G0.9-a, option (a)
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+        lignes:
+        - 587
 - id: I.I.ALIGNED_SLOW_STATE
   phase: G0.2bis
   designation: État lent aligné z=(p,χ,θ,s)∈Z
@@ -13252,6 +13633,27 @@ objets:
       contenu: 'R-G0-17 : (P4) et lemme d''identité des exécutions (annexe K)'
       decisions:
       - S4
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: designation
+      contenu: 'désignation de référence « présentation état–loi » (annexe K) ; trois usages distingués : présentation
+        au sens général, présentation état–loi, présentation formelle du volume II (C4-COMPL)'
+      sources:
+        decisions:
+        - C4
+        - C4-COMPL
+        sites:
+        - L4-E01
+        - L4-E02
+        - L4-E03
+      site_final:
+        fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+        lignes:
+        - 69
 - id: I.K.EQUIVALENCE_HYPOTHESES
   phase: G0.2bis
   designation: Hypothèses (P1)–(P6) de l'équivalence de présentation
@@ -14357,6 +14759,29 @@ objets:
       contenu: 'R-G0-20 : vérification de compatibilité de l''invariance d''admissibilité'
       decisions:
       - S5
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    requalification:
+      de: AMBIGUOUS
+      vers: EXPLICIT
+      motif: définition de \Supp^{G_1} introduite (S5) ; statut définitionnel seulement, R-G0-20 reste ouverte
+    actif: true
+    elements:
+    - nature: definition
+      contenu: \Supp^{G_1}_{\mathcal B}(I) = I ∪ \Reach^{G_1}_{\mathcal B}(I), défini à granularité G_1
+      sources:
+        decisions:
+        - S5
+        sites:
+        - L5-E22
+        anomalies:
+        - A-G02-02
+      site_final:
+        fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+        lignes:
+        - 504
 - id: II.EFF.REACH
   phase: G0.2bis
   designation: Ensembles atteints \Reach^{G_1}_{\mathcal B}(I) et \Reach^{\mathrm{flow}}_{\mathcal B}(I)
@@ -14413,6 +14838,34 @@ objets:
       contenu: trois objets et leurs notations indexées documentés ; forme abrégée de portée locale fixée
       decisions:
       - B2
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    requalification:
+      de: AMBIGUOUS
+      vers: EXPLICIT
+      motif: définitions de \Reach^{flow} et \Reach^{G_1} introduites (S5) ; statut définitionnel seulement, R-G0-20
+        reste ouverte
+    actif: true
+    elements:
+    - nature: definition
+      contenu: 'accessibilité définie existentiellement : union sur les exécutions admissibles issues de I sous
+        les histoires de \mathcal B (\mathcal B ∩ \Madm_x) ; \Reach^{flow} : états visités pendant les phases de
+        flot ; \Reach^{G_1} à granularité G_1 seulement ; \Reach^{flow} reste une notation de cet objet (aucune
+        entrée distincte)'
+      sources:
+        decisions:
+        - S5
+        sites:
+        - L5-E22
+        anomalies:
+        - A-G02-02
+      site_final:
+        fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+        lignes:
+        - 486
+        - 497
 - id: I.L.SEPARABILITY_DEPTH
   phase: G0.2bis
   designation: Profondeur de séparabilité ℓ_{c,𝔅,ρ}(X,Y)
@@ -15378,6 +15831,24 @@ objets:
       source: table (crosswalk_relations.yaml)
       decisions:
       - C5
+  etat_final_G09:
+    phase: G0.9-b
+    categorie: precision
+    statut_definition_final: EXPLICIT
+    actif: true
+    elements:
+    - nature: designation
+      contenu: désignation de référence « non-commutativité des Kairos » ; désignations du volume II inchangées
+      sources:
+        decisions:
+        - C5
+        sites:
+        - L4-E14
+        - L4-E15
+      site_final:
+        fichier: Volume_I/IWS_PART_I.tex
+        lignes:
+        - 1380
 - id: I.II.INTERACTION_OUTCOMES
   phase: G0.2bis
   designation: Inertie, résistance et appropriation (trois réponses à une influence)

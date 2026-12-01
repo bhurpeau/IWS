@@ -1,11 +1,11 @@
 <!-- GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer. -->
-# Référentiel des notations IWS (G0.6)
+# Référentiel des notations IWS (G0.6 ; état final G0.9)
 
-Référentiel canonique généré à partir du registre consolidé (G0.5e) et de la politique `notations/policy_G06.yaml`. Une notation **cible arbitrée** n'est pas encore appliquée aux manuscrits (G0.7).
+Référentiel canonique généré à partir du registre consolidé (G0.5e, état final G0.9) et de la politique `notations/policy_G06.yaml`. Les notations **cibles arbitrées** ont été appliquées aux manuscrits en G0.7 ; l'état final effectivement appliqué (G0.9) figure dans les tables d'objets et dans la section « État final appliqué ».
 
 **Champ `notation_canonique` du registre.** Le champ notation_canonique du registre reste vide par décision de validation de G0.6 (30/11/2026), afin de ne pas dédoubler l'information. Ce champ vide ne signifie pas l'absence de notation canonique : le référentiel canonique est notations/canonical.yaml, généré à partir du registre consolidé et de la présente politique.
 
-**Statut `conservee_sans_arbitrage`.** Aucune décision n'a porté sur l'objet ; sa notation historique est conservée sans être présentée comme individuellement arbitrée.
+**Statut `conservee_sans_arbitrage`.** Aucune décision n'a porté sur l'objet ; sa notation historique est conservée sans être présentée comme individuellement arbitrée. **Statut `creation_G09`.** Objet créé en G0.9-b à partir d'une décision appliquée.
 
 **Rôle des macros.** Rôle strictement notationnel : une macro abrège une notation arbitrée et n'introduit aucune hypothèse, identification ni relation scientifique nouvelle. Deux objets rendus par la même macro ou par des macros voisines ne sont pas identifiés pour autant ; les relations entre objets sont celles de la table (crosswalk_relations.yaml) et du journal.
 
@@ -14,6 +14,7 @@ Référentiel canonique généré à partir du registre consolidé (G0.5e) et de
 | cible_arbitree | 42 |
 | conservee_arbitree | 135 |
 | conservee_sans_arbitrage | 128 |
+| creation_G09 | 1 |
 
 ## Conventions
 
@@ -53,7 +54,7 @@ Référentiel canonique généré à partir du registre consolidé (G0.5e) et de
 
 Macros existantes conservées (volume II) : `\IWS`, `\Hyb`, `\X`, `\Sstruct`, `\M`, `\Madm`, `\Supp`, `\Reach`, `\End`, `\Word`, `\Rep`, `\Exec`, `\Id`.
 
-## Alias historiques (à remplacer en G0.7)
+## Alias historiques (remplacés en G0.7)
 
 | Objet | Historique | Cible | Décisions |
 |---|---|---|---|
@@ -141,6 +142,40 @@ Macros existantes conservées (volume II) : `\IWS`, `\Hyb`, `\X`, `\Sstruct`, `\
 | I.C.EQUILIBRIUM_JACOBIAN | jeu de Routh–Hurwitz de l'annexe D : AnnexD/ForcedBranch.lean (a₂, a₁, a₀), charCoeffs, routhHurwitz_gap_eq | D-B4 |
 | I.C.SCALAR_DIAGONAL_REDUCTION | ϑ en Lean pour la réduction diagonale (Reduction.lean), le système scalaire (ScalarSystem.lean), les points d'axe (PlanarSystem.lean) et le système forcé de l'annexe D (écrit θ au manuscrit) | C9-COMPL, D-A2 |
 
+## État final appliqué (G0.9)
+
+Bloc `etat_final_G09` du registre (source `notations/consolidation_G09.yaml`). Les champs historiques et l'arbitrage G0.5e ne sont pas modifiés ; une requalification porte sur le statut définitionnel, non sur la résolution des réserves scientifiques associées.
+
+| Objet | Catégorie | Statut définitionnel final | Éléments | Sources |
+|---|---|---|---|---|
+| II.PRES.OPACITY_FIBRE_READOUT | precision | EXPLICIT | designation | B1, L4-E16, L4-E17 |
+| II.OPAC.OPACITY_FIBRE | precision | EXPLICIT | designation | B1, L4-E19, L4-E20, L4-E21 |
+| II.HIST.ORDINAL_HISTORICITY | precision | EXPLICIT | trace | B9, L4-E27 |
+| II.EFF.SUPPORT_REACH | qualification | AMBIGUOUS | qualification | A-G02-02, S5 |
+| I.K.CLASS_RESPONSE | precision | EXPLICIT (requalifié depuis AMBIGUOUS) | designation ; definition | A-G02-05, D-A1, L5-E01, L5-E03, L5-E04, S4 |
+| I.H.RESPONSE_MAP | representation | EXPLICIT | representation | L5-E20 |
+| I.D.RESISTANT_BRANCH | precision | EXPLICIT | valeur | A-G02-14, A-G02-15, A-G02-15-ARB, A15-E07, L5-E12, L5-E13 |
+| I.D.BRANCH_EXPANSION_COEFFS | precision | EXPLICIT | definition ; valeur | A-G02-14, A-G02-15, A-G02-15-ARB, A15-E01, A15-E02, A15-E06, L5-E13 |
+| I.D.EFFECTIVE_WRITE_RATE | notation | EXPLICIT | notation ; definition | A-G02-16, CLOTURE-G05a, L5-E16, L5-E17, L5-E18, L5-E19 |
+| I.H.APPROPRIATION_SET | precision | EXPLICIT | statut ; representation | L5-E20 |
+| I.H.WRITING_MAP | precision | EXPLICIT | codomaine ; definition | L5-E20 |
+| I.H.SWITCH_POINT | precision | EXPLICIT | definition | L5-E20 |
+| I.H.ALIGNED_SCALAR_DOMAIN | creation | EXPLICIT | creation | L5-E20, L5-E21 |
+| I.K.PRESENTATIONS | precision | EXPLICIT | designation | C4, C4-COMPL, L4-E01, L4-E02, L4-E03 |
+| II.EFF.SUPPORT | precision | EXPLICIT (requalifié depuis AMBIGUOUS) | definition | A-G02-02, L5-E22, S5 |
+| II.EFF.REACH | precision | EXPLICIT (requalifié depuis AMBIGUOUS) | definition | A-G02-02, L5-E22, S5 |
+| I.CORE.STRUCTURAL_HISTORICITY | precision | EXPLICIT | designation | C5, L4-E14, L4-E15 |
+
+Entrées historiques inactives (identifiant conservé, exclues des tables d'objets actifs) : II.EFF.SUPPORT_REACH (entrée historique (famille, G0.2a) décomposée en G0.2bis en II.EFF.SUPPORT et II.EFF.REACH ; sans contenu propre ; identifiant et historique conservés ; statut définitionnel historique (AMBIGUOUS) inchangé ; exclue des tables finales des objets actifs).
+
+## Collisions documentées après G0.7
+
+Distinctes des 65 collisions historiques du catalogue (section `collisions_post_G07` de `notations/collisions.yaml`) ; aucune notation nouvelle.
+
+| Collision | Symboles | Objets | Portées | Décision |
+|---|---|---|---|---|
+| COL-POST-G07-01 | \Lambda (annexe H : domaine scalaire des contenus alignés) ; \Lambda(h), \Lambda_q(x), \Lambda_q(x;k) (annexes C–D : facteurs d'amplitude) | I.H.ALIGNED_SCALAR_DOMAIN, I.C.AMPLITUDE_FACTOR | annexe H : Λ, partie de ℝ (11 occurrences, corollaire de localisation des bascules et table de notation) ; annexes C–D : Λ(h), Λ_q (toujours avec argument ou indice ; annexe C 9 occurrences, annexe D 4) ; aucune occurrence croisée | G0.9-a, option (a) (01/12/2026) : collision documentaire à portées disjointes ; Λ conservé dans l'annexe H et dans les annexes C–D ; aucun renommage, aucune macro, T-1 non rouvert |
+
 ## Contrôles lexicaux (`notations/forbidden_patterns.yaml`)
 
 | Motif | Fichiers | Cible | Attendu avant G0.7 | Décisions |
@@ -206,7 +241,7 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | I.CORE.LYAPUNOV | Fonction de Lyapunov pour le flot et sa variation au saut | $\mathcal L, \Delta\mathcal L$ | conservee_arbitree |  |
 | I.II.TWO_SYSTEM_COUPLING | Couplage unidirectionnel d'un système source A vers un système B ; intensité du couplage | $g\ge0$ ; $h_X, v_X, \tau_X, X\in\{A,B\}$ | conservee_sans_arbitrage |  |
 | I.II.CRITICAL_COUPLING | Seuil critique de couplage (perte de stabilité du repos) | $g_c=\frac{\beta\tau_{\mathrm{ign}}}{\sqrt2\,w}$ | conservee_sans_arbitrage |  |
-| I.H.RESPONSE_MAP | Carte de réponse d'une sonde en fonction du contenu survivant | $\mathcal Q_{\mathcal P,\mathfrak r}$ ; $\mathbf s_{\mathrm r}$ | cible_arbitree | `\IWSRespMap` |
+| I.H.RESPONSE_MAP | Carte de réponse d'une sonde en fonction du contenu survivant | $\mathcal Q_{\mathcal P,\mathfrak r}$ ; $\mathbf s_{\mathrm r}$ ; $\mathcal Q_{\mathcal P,\mathfrak r}(s)=\mathcal Q_{\mathcal P,\mathfrak r}(s\mathbf u_1)$ | cible_arbitree | `\IWSRespMap` |
 | I.L.SEPARATION_GEOMETRY | Profondeur de séparabilité et pseudo-ultramétrique d'observation | $\ell_{c,\mathfrak B,\mathfrak r}(X,Y)$ ; $d_{c,\mathfrak B,\mathfrak r}(X,Y)=\exp[-\ell_{c,\mathfrak B,\mathfrak r}(X,Y)]$ | cible_arbitree |  |
 | I.CORE.FAST_STATE | État rapide H_i | $H_i\in\mathbb R^d$ | conservee_sans_arbitrage |  |
 | I.CORE.VELOCITY | Vitesse V_i (non nécessairement physique) | $V_i\in\mathbb R^d$ | conservee_sans_arbitrage |  |
@@ -282,12 +317,12 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | I.D.REST_LOAD | Charge de trace au repos forcé θ_0(g), r_0(g) | $\theta_0(g)=gw/\beta$ ; $r_0(g)=\sqrt2\,gw/\beta$ ; $\theta_\infty=gw/\beta$ | conservee_arbitree |  |
 | I.D.EQUILIBRIUM_RESIDUAL | Résidu de la branche F(x,g), F_g(x) et quotient G(x,g) | $F(x,g)=m(r(x,g))x-\zeta\tanh x$ ; $G(x,g)$ ; $F_g(x)$ | conservee_arbitree |  |
 | I.D.RESISTANT_BRANCH | Branche résistante x_res(g) | $x_{\mathrm{res}}(g)=-\frac{w}{\alpha}(g-g_c)+0{,}3220(g-g_c)^2+O(\cdot)$ | conservee_sans_arbitrage |  |
-| I.D.BRANCH_EXPANSION_COEFFS | Coefficients du développement de la branche (r_c, m_1, m_2, A, B, δ, a_1, a_2, a_xx, a_xg, a_gg, c_1, c_2) | $r_c=\tau_{\mathrm{ign}}, m_1, m_2$ ; $A=\sqrt2\alpha/\beta, B=\sqrt2 w/\beta, \delta=g-g_c$ ; $a_g, a_x, a_{xx}, a_{xg}, a_{gg}, c_1, c_2$ ; $F_g(x)=x[a_{g}(g-g_c)+a_{x}x+a_3x^2+\cdots], a_{g}<0, a_{x}<0$ | cible_arbitree |  |
+| I.D.BRANCH_EXPANSION_COEFFS | Coefficients du développement de la branche (r_c, m_1, m_2, A, B, δ, a_1, a_2, a_xx, a_xg, a_gg, c_1, c_2) | $r_c=\tau_{\mathrm{ign}}, m_1, m_2$ ; $A=\sqrt2\alpha/\beta, B=\sqrt2 w/\beta, \delta=g-g_c$ ; $a_g, a_x, a_{xx}, a_{xg}, a_{gg}, c_1, c_2$ ; $F_g(x)=x[a_{g}(g-g_c)+a_{x}x+a_3x^2+\cdots], a_{g}<0, a_{x}<0$ ; $c_2=-\frac{\zeta c_1^2}{3m_1A}$ | cible_arbitree |  |
 | I.D.HOPF_THRESHOLD | Seuil de Hopf g_H et pulsation ω_H de la branche résistante (R0) | $g_H=0{,}1285$ ; $\omega_H=\sqrt{a_1}\simeq0{,}334$ ; $g_H^0 (notation R0, annexe E)$ | conservee_sans_arbitrage |  |
 | I.D.CAPTURE_THRESHOLD | Seuil de capture g_ign(x_0,v_0,θ_0;\mathcal P) | $g_{\mathrm{ign}}(x_0,v_0,\theta_0;\mathcal P)\simeq0{,}0556$ | conservee_sans_arbitrage |  |
 | I.D.MIN_EXPOSURE_TIME | Durée minimale d'exposition T^*(g;z_0,\mathcal P) | $T^\ast(g;z_0,\mathcal P)=\inf\{T>0:(g,T,\mathcal P)\text{ appropriée}\}$ ; $T^\ast(g)$ | conservee_arbitree |  |
 | I.D.LINEAR_PREDICTOR | Prédicteur linéaire de T^* : charge θ^{(0)}_{g,T}, matrice A_{g,T}(t), selle x_u, T^*_lin | $\theta^{(0)}_{g,T}, r^{(0)}_{g,T}$ ; $A_{g,T}(t)$ ; $x_u=0{,}0717$ ; $T^\ast_{\mathrm{lin}}(g)$ | conservee_arbitree |  |
-| I.D.EFFECTIVE_WRITE_RATE | Taux d'écriture effectif α_eff=α±g et seuil de compétition g_comp | $\alpha_{\mathrm{eff}}=\alpha\pm g$ ; $k_{\mathrm{eff}}$ ; $\zeta_{\min}(k)$ ; $g_{\mathrm{comp}}=0{,}3757$ | conservee_arbitree |  |
+| I.D.EFFECTIVE_WRITE_RATE | Taux d'écriture effectif α_eff=α±g et seuil de compétition g_comp | $\alpha_{\mathrm{eff}}=\alpha\pm g$ ; $k_{\mathrm{eff}}$ ; $\zeta_{\inf}(k)$ ; $g_{\mathrm{comp}}=0{,}3757$ | conservee_arbitree |  |
 | I.R1.CLOSURE_RATE | Coefficient de fermeture de la perméabilité η (R1) | $\eta>0$ | conservee_arbitree |  |
 | I.R1.EFFECTIVE_COUPLING | Couplage effectif g_eff(t;g)=gq(t), plafond g_eff^∞ | $g_{\mathrm{eff}}(t;g)=gq(t)$ ; $g_{\mathrm{eff}}^\infty(g)=\frac{\rho g}{\rho+\eta gw}$ | conservee_sans_arbitrage |  |
 | I.R1.TRANSPORTED_THRESHOLD | Seuil d'un modèle R0 transporté par R1 : g_⋆^0, g_⋆^{R1}, g_c^{R1} | $g_\star^0$ ; $g_\star^{R1}=\frac{\rho g_\star^0}{\rho-\eta wg_\star^0}$ ; $g_c^{R1}$ | conservee_sans_arbitrage |  |
@@ -327,10 +362,11 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | I.H.REDUCTION_HYPOTHESES | Hypothèses de réduction O1, (E1)–(E3), A-H1 | $O1$ ; $(E1), (E2), (E3)$ ; $A-H1$ | conservee_arbitree |  |
 | I.H.CONTENT_SPACE | espace des contenus survivants | $\mathcal C$ | cible_arbitree | `\IWSContents` |
 | I.H.PROBE | Sonde \mathcal P (annexes H–K) | $\mathcal P$ | conservee_arbitree |  |
-| I.H.APPROPRIATION_SET | Ensemble d'appropriation A_{\mathcal P,ρ}⊆\mathcal S et frontière ∂A_{\mathcal P,ρ} | $A_{\mathcal P,\mathfrak r}$ ; $\partial A_{\mathcal P,\mathfrak r}$ | cible_arbitree |  |
+| I.H.APPROPRIATION_SET | Ensemble d'appropriation A_{\mathcal P,ρ}⊆\mathcal S et frontière ∂A_{\mathcal P,ρ} | $A_{\mathcal P,\mathfrak r}$ ; $\partial A_{\mathcal P,\mathfrak r}$ ; $\partial_\Lambda\mathcal Q_{\mathcal P,\mathfrak r}^{-1}(1)$ | cible_arbitree |  |
 | I.H.PREFIX | Préfixe complet \mathcal A=\mathcal A_act·\mathcal D·\mathcal G | $\mathcal A$ ; $\mathcal A_{\mathrm{act}}\cdot\mathcal D\cdot\mathcal G$ | conservee_arbitree |  |
-| I.H.WRITING_MAP | Carte totale d'écriture S_{\mathcal A} et écriture nette δ_{\mathcal A} | $S_{\mathcal A}:I\to\mathbb R$ ; $S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)$ | conservee_sans_arbitrage |  |
+| I.H.WRITING_MAP | Carte totale d'écriture S_{\mathcal A} et écriture nette δ_{\mathcal A} | $S_{\mathcal A}:I\to\mathbb R$ ; $S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)$ ; $S_{\mathcal A}:I\to\Lambda$ | conservee_sans_arbitrage |  |
 | I.H.SWITCH_POINT | Commutation de la sonde nue s^⋆ et points de bascule b | $s^\star$ ; $S_{\mathcal A}(b)=s^\star$ | conservee_arbitree |  |
+| I.H.ALIGNED_SCALAR_DOMAIN | Domaine scalaire des contenus alignés Λ | $\Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\mathcal C\}$ | creation_G09 |  |
 | I.I.ALIGNED_SLOW_STATE | État lent aligné z=(p,χ,θ,s)∈Z | $z=(p,\chi,\theta,s)\in Z\subseteq\mathbb R^4$ ; $Z_{\mathrm{ext}}=\{(0,0,0,s)\}$ ; $z_4$ | conservee_arbitree |  |
 | I.I.ALIGNED_SUBSPACE | Sous-espace aligné \mathcal M_al et direction \mathbf u_1 | $\mathcal M_{\mathrm{al}}$ ; $\mathbf u_1=(1,1)/\sqrt2$ | conservee_arbitree |  |
 | I.I.INJECTION | Injection canonique ι(z;ssc) et variable additionnelle ssc | $\iota(z;ssc)=(y_0,p,\chi\mathbf u_1,\theta\mathbf u_1,s\mathbf u_1,ssc)$ | conservee_sans_arbitrage |  |
@@ -421,7 +457,6 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | II.HIST.ORDINAL_HISTORICITY | Historicité structurelle ordinale | $H_\rho^{s,\mathrm{ord}}, H_\rho^{s,\mathrm{ord},\max}, H^{s,\mathrm{ord}}$ | conservee_arbitree |  |
 | II.EFF.INTERNAL_RESPONSE | Application partielle de réponse interne | $R_x^{\rho_{\mathrm{int}}}$ | conservee_arbitree |  |
 | II.EFF.MAX_REPERTOIRE | Répertoire comportemental maximal d'une structure | $\Rep^{\max}(s)$ ; $\Rep_{I,\mathcal B}(s)$ | conservee_sans_arbitrage |  |
-| II.EFF.SUPPORT_REACH | Support et ensembles atteints (régime, granularité G1) | $\Supp, \Supp^{G_1}_{\mathcal B}(I)$ ; $\Reach^{G_1}_{\mathcal B}(I), \Reach^{\mathrm{flow}}_{\mathcal B}(I)$ | conservee_sans_arbitrage |  |
 | II.CLASS.IWS_CANDIDATE | Classe IWS — candidat courant (C0, C1, C23^pot, C4) | $\IWS (macro → \mathfrak{IWS})$ ; $C0, C1, C23^{\mathrm{pot}}, C4$ | conservee_arbitree |  |
 | II.CLASS.C23_ACT | Renforcement actualisé de C23 | $C23^{\mathrm{act}}$ | conservee_sans_arbitrage |  |
 | II.TAX.MECHANISM_WITNESSES | Témoins mécanistiques I1_ρ et I2 (F, D, K^*) | $I1_\rho^F, I1_\rho^D, I1_\rho^{K^*}, I2^F, I2^D, I2^{K^*}$ ; $\mathcal L_F$ | conservee_arbitree |  |

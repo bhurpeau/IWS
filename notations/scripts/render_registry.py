@@ -117,12 +117,47 @@ def canonical(reg, pol):
             if v:
                 rec[cle] = v
         rec['decisions'] = list(b['decisions']) if b else []
+        b9 = o.get('etat_final_G09')
+        if b9:
+            # G0.9-c : état final effectivement appliqué, distinct des champs historiques et de l'arbitrage G0.5e.
+            finales = list(forms)
+            for e in b9['elements']:
+                n = e.get('notation')
+                if not n:
+                    continue
+                if n['historique'] is not None and n['historique'] in finales:
+                    finales[finales.index(n['historique'])] = n['finale']
+                elif n['finale'] not in finales:
+                    finales.append(n['finale'])
+            if finales != forms:
+                rec['notations_finales'] = finales
+            if b9['categorie'] == 'creation':
+                rec['statut'] = 'creation_G09'
+            if not b9['actif']:
+                rec['actif'] = False
+            ef = dict(phase=b9['phase'], categorie=b9['categorie'], statut_definition=b9['statut_definition_final'])
+            if b9.get('requalification'):
+                ef['requalification'] = dict(b9['requalification'])
+            ef['elements'] = [dict(nature=e['nature'], contenu=e['contenu'], sources=dict(e['sources']),
+                                   **({'site_final': dict(e['site_final'])} if e.get('site_final') else {}))
+                              for e in b9['elements']]
+            rec['etat_final'] = ef
         recs.append(rec)
-    n = {s: sum(1 for r in recs if r['statut'] == s) for s in ('cible_arbitree', 'conservee_arbitree', 'conservee_sans_arbitrage')}
-    meta = dict(phase='G0.6', sources=[REG, POL], objets=len(recs), statuts=n,
-                regle="statut : cible_arbitree (notation remplacée par une décision, à appliquer en G0.7) ; "
-                      "conservee_arbitree (objet examiné, notation conservée) ; conservee_sans_arbitrage (aucune "
-                      "décision ; notation historique, non présentée comme arbitrée)",
+    n = {s: sum(1 for r in recs if r['statut'] == s)
+         for s in ('cible_arbitree', 'conservee_arbitree', 'conservee_sans_arbitrage', 'creation_G09')}
+    fin = [r for r in recs if r.get('etat_final')]
+    meta = dict(phase='G0.6 ; état final G0.9-c', sources=[REG, POL], objets=len(recs), statuts=n,
+                etat_final_G09=dict(objets=len(fin), elements=sum(len(r['etat_final']['elements']) for r in fin),
+                                    requalifications=sorted(r['id'] for r in fin if r['etat_final'].get('requalification')),
+                                    inactifs=sorted(r['id'] for r in recs if r.get('actif') is False),
+                                    notations_finales=sorted(r['id'] for r in recs if 'notations_finales' in r)),
+                regle="statut (arbitrage notationnel G0.5e–G0.6) : cible_arbitree (notation remplacée par une décision, "
+                      "appliquée en G0.7) ; conservee_arbitree (objet examiné, notation conservée) ; "
+                      "conservee_sans_arbitrage (aucune décision ; notation historique, non présentée comme arbitrée) ; "
+                      "creation_G09 (objet créé en G0.9-b à partir d'une décision appliquée). État final (G0.9) : bloc "
+                      "etat_final (catégorie, statut définitionnel final, éléments, sources, site final), notations_finales "
+                      "lorsque l'écriture appliquée diffère des notations canoniques, actif: false pour une entrée "
+                      "historique sans contenu propre ; champs historiques du registre inchangés",
                 notation_canonique_registre=pol['meta']['notation_canonique_registre'],
                 validation=pol['meta']['validation'])
     return dict(meta=meta, objets=recs)
@@ -130,7 +165,8 @@ def canonical(reg, pol):
 
 def conventions(pol, cat):
     return dict(meta=dict(phase='G0.6', source=POL), conventions=pol['conventions'],
-                regles_macros=pol['meta']['regles'], reservations_V5_16=cat.get('reservations_V5_16', []))
+                regles_macros=pol['meta']['regles'], reservations_V5_16=cat.get('reservations_V5_16', []),
+                collisions_post_G07=cat.get('collisions_post_G07', []))
 
 
 def patterns(pol):
@@ -222,12 +258,14 @@ def md_esc(s):
 
 def doc(can, conv, pat, pol):
     O = can['objets']
-    L = ['<!-- GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer. -->', '# Référentiel des notations IWS (G0.6)', '',
-         "Référentiel canonique généré à partir du registre consolidé (G0.5e) et de la politique `notations/policy_G06.yaml`. "
-         "Une notation **cible arbitrée** n'est pas encore appliquée aux manuscrits (G0.7).", '',
+    L = ['<!-- GÉNÉRÉ par notations/scripts/render_registry.py — ne pas éditer. -->', '# Référentiel des notations IWS (G0.6 ; état final G0.9)', '',
+         "Référentiel canonique généré à partir du registre consolidé (G0.5e, état final G0.9) et de la politique "
+         "`notations/policy_G06.yaml`. Les notations **cibles arbitrées** ont été appliquées aux manuscrits en G0.7 ; "
+         "l'état final effectivement appliqué (G0.9) figure dans les tables d'objets et dans la section « État final appliqué ».", '',
          '**Champ `notation_canonique` du registre.** ' + can['meta']['notation_canonique_registre'], '',
          "**Statut `conservee_sans_arbitrage`.** Aucune décision n'a porté sur l'objet ; sa notation historique est conservée "
-         "sans être présentée comme individuellement arbitrée.", '',
+         "sans être présentée comme individuellement arbitrée. **Statut `creation_G09`.** Objet créé en G0.9-b à partir "
+         "d'une décision appliquée.", '',
          '**Rôle des macros.** ' + pol['meta']['regles'][-1], '',
          '| Statut | Objets |', '|---|---|']
     L += ['| %s | %d |' % (k, v) for k, v in can['meta']['statuts'].items()]
@@ -238,7 +276,7 @@ def doc(can, conv, pat, pol):
         sig = '\\%s' % m['nom'] + ('[…]' + '{…}' * (m['arguments'] - 1) if m.get('arguments') else '')
         L.append('| `%s` | $%s$ | %s | %s | %s | %s |' % (sig, m['cible'], m['categorie'], ', '.join(m['objets']), ', '.join(m['decisions']), md_esc(m['usage'])))
     L += ['', 'Macros existantes conservées (volume II) : `\\IWS`, `\\Hyb`, `\\X`, `\\Sstruct`, `\\M`, `\\Madm`, `\\Supp`, `\\Reach`, `\\End`, `\\Word`, `\\Rep`, `\\Exec`, `\\Id`.', '']
-    L += ['## Alias historiques (à remplacer en G0.7)', '', '| Objet | Historique | Cible | Décisions |', '|---|---|---|---|']
+    L += ['## Alias historiques (remplacés en G0.7)', '', '| Objet | Historique | Cible | Décisions |', '|---|---|---|---|']
     for r in O:
         for a in r.get('alias_historiques', []):
             L.append('| %s | $%s$ | $%s$ | %s |' % (r['id'], md_esc(a['historique']) if a['historique'] else '—', md_esc(a['cible']), ', '.join(a['decisions'])))
@@ -250,6 +288,30 @@ def doc(can, conv, pat, pol):
     for r in O:
         for d in r.get('lean', []):
             L.append('| %s | %s | %s |' % (r['id'], md_esc(d['contenu']), ', '.join(d['decisions'])))
+    fin = [r for r in O if r.get('etat_final')]
+    L += ['', '## État final appliqué (G0.9)', '',
+          "Bloc `etat_final_G09` du registre (source `notations/consolidation_G09.yaml`). Les champs historiques et "
+          "l'arbitrage G0.5e ne sont pas modifiés ; une requalification porte sur le statut définitionnel, non sur la "
+          "résolution des réserves scientifiques associées.", '',
+          '| Objet | Catégorie | Statut définitionnel final | Éléments | Sources |', '|---|---|---|---|---|']
+    for r in fin:
+        e = r['etat_final']
+        src = sorted({x for el in e['elements'] for k in ('decisions', 'sites', 'anomalies')
+                      for x in el['sources'].get(k, [])})
+        L.append('| %s | %s | %s%s | %s | %s |' % (
+            r['id'], e['categorie'], e['statut_definition'],
+            ' (requalifié depuis %s)' % e['requalification']['de'] if e.get('requalification') else '',
+            md_esc(' ; '.join(el['nature'] for el in e['elements'])), md_esc(', '.join(src))))
+    L += ['', 'Entrées historiques inactives (identifiant conservé, exclues des tables d\'objets actifs) : ' +
+          (', '.join('%s (%s)' % (r['id'], md_esc(r['etat_final']['elements'][0]['contenu']))
+                     for r in O if r.get('actif') is False) or 'aucune') + '.', '']
+    L += ['## Collisions documentées après G0.7', '',
+          "Distinctes des 65 collisions historiques du catalogue (section `collisions_post_G07` de "
+          "`notations/collisions.yaml`) ; aucune notation nouvelle.", '',
+          '| Collision | Symboles | Objets | Portées | Décision |', '|---|---|---|---|---|']
+    for c in conv.get('collisions_post_G07', []):
+        L.append('| %s | %s | %s | %s | %s |' % (c['id'], md_esc(' ; '.join(c['symboles'])), ', '.join(c['objets']),
+                                                 md_esc(c['portees_respectives']), md_esc(c['decision'])))
     L += ['', '## Contrôles lexicaux (`notations/forbidden_patterns.yaml`)', '', '| Motif | Fichiers | Cible | Attendu avant G0.7 | Décisions |', '|---|---|---|---|---|']
     for c in pat['motifs']:
         L.append('| %s | %s | %s | %d | %s |' % (c['id'], md_esc(', '.join(c['fichiers'])), md_esc(c['cible']), c['attendu'], ', '.join(c['decisions'])))
@@ -257,10 +319,10 @@ def doc(can, conv, pat, pol):
     for vol, titre in (('I', 'Volume I'), ('II', 'Volume II'), ('C', 'Preuves compagnons')):
         L += ['## Objets — %s' % titre, '', '| Identifiant | Désignation | Notations canoniques | Statut | Macros |', '|---|---|---|---|---|']
         for r in O:
-            if r['volume'] != vol:
+            if r['volume'] != vol or r.get('actif') is False:
                 continue
             des = r['designation_reference']['valeur'] if 'designation_reference' in r else r['designation']
-            forms = ' ; '.join('$%s$' % md_esc(f) for f in r['notations_canoniques'])
+            forms = ' ; '.join('$%s$' % md_esc(f) for f in r.get('notations_finales', r['notations_canoniques']))
             L.append('| %s | %s | %s | %s%s | %s |' % (r['id'], md_esc(des), forms, r['statut'],
                                                      ' (notation provisoire)' if r.get('notation_provisoire') else '',
                                                      ' '.join('`%s`' % x for x in r['macros'])))

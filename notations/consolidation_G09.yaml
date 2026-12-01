@@ -1,0 +1,247 @@
+# G0.9-b — source de la consolidation finale du registre (rédigée). Appliquée par
+# notations/scripts/consolidate_G09.py, qui ajoute un bloc « etat_final_G09 » aux objets listés, crée les objets
+# de la section « creations » et inscrit les collisions de « collisions_post_G07 » dans une section distincte du
+# catalogue. Les champs historiques, le bloc consolidation_G05 et les 65 collisions historiques ne sont pas modifiés.
+#
+# Catégories (G0_09_closure_report.md § 3 et § 6) :
+#   creation        création effective d'un objet ;
+#   precision       précision ou correction d'une définition existante (y compris désignation de référence) ;
+#   notation        changement de notation ;
+#   representation  nouvelle représentation d'un objet déjà recensé ;
+#   qualification   état final d'une entrée historique (sans changement de contenu).
+# Sources d'un élément : décisions du journal (decisions), sites de lots appliqués (sites, fiches notations/G07 et
+# notations/G08), anomalies (anomalies, RESERVES.md). Ancre : texte présent dans le manuscrit final (site final).
+# Champ facultatif « notation » d'un élément : écriture finale exploitée par render_registry.py (G0.9-c) ;
+#   historique: forme remplacée (présente au registre ou parmi les notations cibles G0.5e) ou null (ajout) ;
+#   finale: forme du manuscrit final (aucune notation nouvelle).
+meta:
+  phase: G0.9-b
+  date: '2026-12-01'
+  base: 3bf09f4
+  validation_liste: G0_09_closure_report.md § 6 (01/12/2026)
+  registre_reference: audits/G0/G0_02_semantic/reference_305/registry_G0_03_iter3.yaml
+creations:
+- id: I.H.ALIGNED_SCALAR_DOMAIN
+  phase: G0.9
+  designation: Domaine scalaire des contenus alignés Λ
+  notations:
+  - forme: \Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\mathcal C\}
+    portee: annexe H (cadre aligné du corollaire de localisation des bascules)
+  nature: partie de ℝ
+  type: Λ ⊆ ℝ, muni de la topologie induite par ℝ
+  domaine: null
+  codomaine: null
+  definition:
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    ancre: \Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+    label: cor:H-localisation-bascules
+    environnement: encadre (corollaire)
+  hypotheses:
+  - famille préfixée alignée (s𝐮_1) ; lecture binaire (portée du corollaire T-1)
+  portee: annexe H, corollaire de localisation des bascules et table de notation (portée locale)
+  dependances:
+  - I.H.CONTENT_SPACE
+  - I.H.WRITING_MAP
+  - I.H.RESPONSE_MAP
+  selecteurs:
+  - vol: volI
+    glyphe: \Lambda
+    fichier: ANNEXE_H
+  statut_definition: EXPLICIT
+  motif_statut: définition explicite dans l'encadré du corollaire (T-1, L5-E20) ; entrée de la table de notation (L5-E21)
+  confiance: haute
+  notation_canonique: ''
+  granularite: element
+  revisions:
+  - phase: G0.9
+    nature: ajout
+    motif: objet introduit par T-1 (G0.7, L5), créé en G0.9-b (option (a), homonymie avec I.C.AMPLITUDE_FACTOR documentée par COL-POST-G07-01)
+  provenance_definition: LOCAL
+  sources:
+    decisions: []
+    sites: [L5-E20, L5-E21]
+    anomalies: []
+    origine: T-1 (G0.7, L5, clôture 02edfd9) ; décision G0.9-a, option (a)
+  bilan_crosswalk:
+    motif: 'bilan NEW (volume I) du groupe « Mémoire, compression et conditionnalité (livre III ch. 2–4, annexe H) » : le
+      volume II n''introduit ni contenu survivant ni carte d''écriture'
+    ancre: 'I.H.SLOW_CLOCK, I.H.MEMORY_CONTENT]'
+    remplacement: 'I.H.SLOW_CLOCK, I.H.MEMORY_CONTENT, I.H.ALIGNED_SCALAR_DOMAIN]'
+objets:
+- id: I.H.WRITING_MAP
+  categorie: precision
+  elements:
+  - nature: codomaine
+    contenu: 'déclaration générale conservée : S_𝒜 : I → ℝ (annexe H, carte totale d''écriture) ; dans le cadre aligné
+      de T-1 (famille préfixée alignée, lecture binaire), corestriction S_𝒜 : I → Λ, les valeurs étant des contenus
+      survivants alignés ; aucune restriction des usages généraux'
+    notation: {historique: null, finale: 'S_{\mathcal A}:I\to\Lambda'}
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: 'Si $S_{\mathcal A}:I\to\Lambda$ est continue'}
+  - nature: definition
+    contenu: réponse préfixée de la famille alignée f = \mathcal Q_{𝒫,𝔯} ∘ S_𝒜
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: 'préfixée est $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$'}
+- id: I.H.SWITCH_POINT
+  categorie: precision
+  elements:
+  - nature: definition
+    contenu: 'point de bascule de la famille préfixée : s_0 ∈ I tel que f n''est constante sur aucun voisinage de s_0
+      relatif à I ; le cas S_𝒜(b) = s^⋆ (commutation unique de la sonde nue) est conservé'
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: 'Un paramètre $s_0\in I$ est un \emph{point de bascule} de la famille préfixée'}
+- id: I.H.APPROPRIATION_SET
+  categorie: precision
+  elements:
+  - nature: statut
+    contenu: '∂A_{𝒫,𝔯} : désignation descriptive, sans topologie posée sur l''espace des contenus \mathcal C ; le corollaire
+      de localisation des bascules est restreint aux familles alignées et aux lectures binaires (T-1, G0.7 § 18.9)'
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: 'où $\partial_\Lambda$ désigne la frontière relative à $\Lambda$'}
+  - nature: representation
+    contenu: trace \mathcal Q_{𝒫,𝔯}^{-1}(1) ⊆ Λ de A_{𝒫,𝔯} sur la droite des contenus alignés ; frontière relative ∂_Λ \mathcal Q_{𝒫,𝔯}^{-1}(1)
+    notation: {historique: null, finale: '\partial_\Lambda\mathcal Q_{\mathcal P,\mathfrak r}^{-1}(1)'}
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: '$A_{\mathcal P,\IWSRes}$ sur la droite des contenus alignés'}
+- id: I.H.RESPONSE_MAP
+  categorie: representation
+  elements:
+  - nature: representation
+    contenu: abréviation \mathcal Q_{𝒫,𝔯}(s) = \mathcal Q_{𝒫,𝔯}(s𝐮_1), s ∈ Λ (famille alignée)
+    notation: {historique: null, finale: '\mathcal Q_{\mathcal P,\mathfrak r}(s)=\mathcal Q_{\mathcal P,\mathfrak r}(s\mathbf u_1)'}
+    sources: {decisions: [], sites: [L5-E20], anomalies: [], origine: T-1}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex, texte: 'l''abréviation de'}
+- id: I.K.CLASS_RESPONSE
+  categorie: precision
+  statut_definition_final: {de: AMBIGUOUS, vers: EXPLICIT, motif: 'définition introduite dans l''annexe G (S4, D-A1) ; requalification du statut définitionnel seulement, R-G0-17 et R-G0-23 restent ouvertes'}
+  elements:
+  - nature: designation
+    contenu: application globale de réponse sur 𝔅
+    sources: {decisions: [S4, D-A1], sites: [L5-E01], anomalies: [A-G02-05], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex, texte: 'on appelle \emph{application globale de réponse}'}
+  - nature: definition
+    contenu: '\mathcal R^{𝔅,𝔯} : 𝔛 → (\mathcal Y_𝔯)^𝔅, X ↦ (\mathcal R_X^𝔯(\mathcal H))_{\mathcal H∈𝔅}, sous l''hypothèse
+      d''exécutabilité et de lecture bien définie de chaque histoire de 𝔅 (H-EXEC, H-COMP) ; annexe K : renvoi à cette définition'
+    sources: {decisions: [S4, D-A1], sites: [L5-E01, L5-E03, L5-E04], anomalies: [A-G02-05], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex, texte: '\IWSGlobResp:\mathfrak X\longrightarrow(\IWSObs)^{\mathfrak B},'}
+- id: II.EFF.REACH
+  categorie: precision
+  statut_definition_final: {de: AMBIGUOUS, vers: EXPLICIT, motif: 'définitions de \Reach^{flow} et \Reach^{G_1} introduites (S5) ; statut définitionnel seulement, R-G0-20 reste ouverte'}
+  elements:
+  - nature: definition
+    contenu: 'accessibilité définie existentiellement : union sur les exécutions admissibles issues de I sous les histoires
+      de \mathcal B (\mathcal B ∩ \Madm_x) ; \Reach^{flow} : états visités pendant les phases de flot ; \Reach^{G_1} à
+      granularité G_1 seulement ; \Reach^{flow} reste une notation de cet objet (aucune entrée distincte)'
+    sources: {decisions: [S5], sites: [L5-E22], anomalies: [A-G02-02], origine: null}
+    ancre: {fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex, texte: '\Reach^{\mathrm{flow}}_{\mathcal B}(I)'}
+- id: II.EFF.SUPPORT
+  categorie: precision
+  statut_definition_final: {de: AMBIGUOUS, vers: EXPLICIT, motif: 'définition de \Supp^{G_1} introduite (S5) ; statut définitionnel seulement, R-G0-20 reste ouverte'}
+  elements:
+  - nature: definition
+    contenu: \Supp^{G_1}_{\mathcal B}(I) = I ∪ \Reach^{G_1}_{\mathcal B}(I), défini à granularité G_1
+    sources: {decisions: [S5], sites: [L5-E22], anomalies: [A-G02-02], origine: null}
+    ancre: {fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex, texte: '\Supp^{G_1}_{\mathcal B}(I)=I\cup\Reach^{G_1}_{\mathcal B}(I).'}
+- id: I.D.BRANCH_EXPANSION_COEFFS
+  categorie: precision
+  elements:
+  - nature: definition
+    contenu: 'identité d''ordre un A c₁ + B = 0 (c₁ = −B/A = −w/α), sous a_x = m₁A ≠ 0 ; annulation exacte des termes
+      en m₂ : (m₂/2)(Ac₁ + B)² = 0 ; numérateur ζc₁²/3 ; forme close c₂ = −ζc₁²/(3m₁A) ; raccord Lean LX-22 (quad_cancel,
+      c2_eq_closed)'
+    notation: {historique: null, finale: 'c_2=-\frac{\zeta c_1^2}{3m_1A}'}
+    sources: {decisions: [A-G02-15-ARB], sites: [A15-E02, A15-E06], anomalies: [A-G02-15], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex, texte: 'c_2=-\frac{\zeta c_1^2}{3m_1A}.'}
+  - nature: valeur
+    contenu: 'c₁ = −2,1779 aux paramètres de référence (évaluation numérique) ; contributions a_{xx}c₁² ≃ 27,41, a_{xg}c₁ ≃ −52,29, a_{gg} ≃ 26,15'
+    sources: {decisions: [A-G02-15-ARB], sites: [L5-E13, A15-E01], anomalies: [A-G02-14, A-G02-15], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex, texte: 'a_{xx}c_1^2\simeq27{,}41'}
+- id: I.D.RESISTANT_BRANCH
+  categorie: precision
+  elements:
+  - nature: valeur
+    contenu: 'x_res(g) = −2,1779(g − g_c) + 0,3220(g − g_c)² + O((g − g_c)³) ; c₂ ≃ 0,3220 est l''évaluation numérique de la
+      forme close c₂ = −ζc₁²/(3m₁A) (I.D.BRANCH_EXPANSION_COEFFS)'
+    sources: {decisions: [A-G02-15-ARB], sites: [L5-E12, L5-E13, A15-E07], anomalies: [A-G02-14, A-G02-15], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex, texte: '-2{,}1779(g-g_c)'}
+- id: I.D.EFFECTIVE_WRITE_RATE
+  categorie: notation
+  elements:
+  - nature: notation
+    contenu: ζ_min(k) → ζ_inf(k)
+    notation: {historique: '\zeta_{\min}(k)', finale: '\zeta_{\inf}(k)'}
+    sources: {decisions: [], sites: [L5-E17, L5-E18, L5-E19], anomalies: [A-G02-16], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex, texte: '\zeta_{\inf}(k)'}
+  - nature: definition
+    contenu: 'correction définitionnelle : seuil défini par un infimum, ζ_inf(k) = inf_{x>0} x/(Λ_q(x;k) tanh x), et non par
+      un minimum ; conditions arbitrées en A-G02-16 préservées : état actif si ζ > ζ_inf(k), aucun si ζ < ζ_inf(k) ; infimum
+      atteint lorsque ζ_inf(k) < 1 ; pour ζ < 1, existence ⇔ ζ ≥ ζ_inf(k) ; l''infimum n''est pas toujours un minimum
+      (k = 0) ; raccord Lean LX-30 (zetaInf)'
+    sources: {decisions: [CLOTURE-G05a], sites: [L5-E16], anomalies: [A-G02-16], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex, texte: 'L''infimum n''est pas toujours un minimum'}
+- id: I.K.PRESENTATIONS
+  categorie: precision
+  elements:
+  - nature: designation
+    contenu: 'désignation de référence « présentation état–loi » (annexe K) ; trois usages distingués : présentation au sens
+      général, présentation état–loi, présentation formelle du volume II (C4-COMPL)'
+    sources: {decisions: [C4, C4-COMPL], sites: [L4-E01, L4-E02, L4-E03], anomalies: [], origine: null}
+    ancre: {fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex, texte: 'Convention de présentation état--loi'}
+- id: I.CORE.STRUCTURAL_HISTORICITY
+  categorie: precision
+  elements:
+  - nature: designation
+    contenu: désignation de référence « non-commutativité des Kairos » ; désignations du volume II inchangées
+    sources: {decisions: [C5], sites: [L4-E14, L4-E15], anomalies: [], origine: null}
+    ancre: {fichier: Volume_I/IWS_PART_I.tex, texte: 'non-commutativité des Kairos'}
+- id: II.PRES.OPACITY_FIBRE_READOUT
+  categorie: precision
+  elements:
+  - nature: designation
+    contenu: désignation de référence « fibre d'opacité complète » ρ_X^{-1}(y) (mention « provisoire » retirée de l'état final) ; distincte de II.OPAC.OPACITY_FIBRE
+    sources: {decisions: [B1], sites: [L4-E16, L4-E17], anomalies: [], origine: null}
+    ancre: {fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex, texte: 'fibre d''opacité complète'}
+- id: II.OPAC.OPACITY_FIBRE
+  categorie: precision
+  elements:
+  - nature: designation
+    contenu: désignation de référence « fibre d'opacité admissible au flot » \mathcal O_y = ρ_X^{-1}(y) ∩ C (mention « provisoire » retirée de l'état final) ; distincte de II.PRES.OPACITY_FIBRE_READOUT
+    sources: {decisions: [B1], sites: [L4-E19, L4-E20, L4-E21], anomalies: [], origine: null}
+    ancre: {fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex, texte: 'fibre d''opacité admissible au flot'}
+- id: II.HIST.ORDINAL_HISTORICITY
+  categorie: precision
+  elements:
+  - nature: trace
+    contenu: désignation déjà conforme (« Historicité structurelle ordinale ») ; titre de résultat qualifié en G0.7 (B9.1)
+    sources: {decisions: [B9], sites: [L4-E27], anomalies: [], origine: null}
+    ancre: {fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex, texte: '\begin{definition}[Historicité structurelle ordinale]'}
+- id: II.EFF.SUPPORT_REACH
+  categorie: qualification
+  actif: false
+  elements:
+  - nature: qualification
+    contenu: 'entrée historique (famille, G0.2a) décomposée en G0.2bis en II.EFF.SUPPORT et II.EFF.REACH ; sans contenu propre ;
+      identifiant et historique conservés ; statut définitionnel historique (AMBIGUOUS) inchangé ; exclue des tables finales
+      des objets actifs'
+    sources: {decisions: [S5], sites: [], anomalies: [A-G02-02], origine: 'révision G0.2bis (décomposition)'}
+    ancre: null
+collisions_post_G07:
+- id: COL-POST-G07-01
+  apparition: après application de G0.7 (T-1, L5, clôture 02edfd9) ; relevée en G0.9-a
+  symboles:
+  - '\Lambda (annexe H : domaine scalaire des contenus alignés)'
+  - '\Lambda(h), \Lambda_q(x), \Lambda_q(x;k) (annexes C–D : facteurs d''amplitude)'
+  objets:
+  - I.H.ALIGNED_SCALAR_DOMAIN
+  - I.C.AMPLITUDE_FACTOR
+  nature: [HOMONYMIE]
+  portee: intra (volume I), portées disjointes
+  portees_respectives: 'annexe H : Λ, partie de ℝ (11 occurrences, corollaire de localisation des bascules et table de notation)
+    ; annexes C–D : Λ(h), Λ_q (toujours avec argument ou indice ; annexe C 9 occurrences, annexe D 4) ; aucune occurrence croisée'
+  intervention: DOCUMENTER
+  decision: 'G0.9-a, option (a) (01/12/2026) : collision documentaire à portées disjointes ; Λ conservé dans l''annexe H et
+    dans les annexes C–D ; aucun renommage, aucune macro, T-1 non rouvert'
+  selecteurs: 'le sélecteur historique de I.C.AMPLITUDE_FACTOR (glyphe \Lambda, volume I, sans restriction de fichier)
+    capte aussi les occurrences de l''annexe H ; il n''est pas modifié (champ historique) ; le sélecteur de
+    I.H.ALIGNED_SCALAR_DOMAIN est restreint à l''annexe H'
+  etat_G09: documentaire ; aucune édition des manuscrits

@@ -1669,3 +1669,28 @@ synonymies_ID_examinees:
   - {relation: X086, verdict: "D : même notation ; rôles de D : COL-D-01"}
   - {relation: R001, verdict: "COL-SYN-09"}
   - {relation: R002, verdict: "COL-SYN-08"}
+
+# G0.9-b — collisions apparues après application de G0.7 (distinctes des 65 collisions historiques ci-dessus ;
+# non comptées par build_collisions.py ni par etat_G07.py ; reference_F inchangée). Source : notations/consolidation_G09.yaml.
+collisions_post_G07:
+- id: COL-POST-G07-01
+  apparition: après application de G0.7 (T-1, L5, clôture 02edfd9) ; relevée en G0.9-a
+  symboles:
+  - '\Lambda (annexe H : domaine scalaire des contenus alignés)'
+  - '\Lambda(h), \Lambda_q(x), \Lambda_q(x;k) (annexes C–D : facteurs d''amplitude)'
+  objets:
+  - I.H.ALIGNED_SCALAR_DOMAIN
+  - I.C.AMPLITUDE_FACTOR
+  nature:
+  - HOMONYMIE
+  portee: intra (volume I), portées disjointes
+  portees_respectives: 'annexe H : Λ, partie de ℝ (11 occurrences, corollaire de localisation des bascules et table
+    de notation) ; annexes C–D : Λ(h), Λ_q (toujours avec argument ou indice ; annexe C 9 occurrences, annexe D
+    4) ; aucune occurrence croisée'
+  intervention: DOCUMENTER
+  decision: 'G0.9-a, option (a) (01/12/2026) : collision documentaire à portées disjointes ; Λ conservé dans l''annexe
+    H et dans les annexes C–D ; aucun renommage, aucune macro, T-1 non rouvert'
+  selecteurs: le sélecteur historique de I.C.AMPLITUDE_FACTOR (glyphe \Lambda, volume I, sans restriction de fichier)
+    capte aussi les occurrences de l'annexe H ; il n'est pas modifié (champ historique) ; le sélecteur de I.H.ALIGNED_SCALAR_DOMAIN
+    est restreint à l'annexe H
+  etat_G09: documentaire ; aucune édition des manuscrits

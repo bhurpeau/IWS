@@ -204,3 +204,262 @@ Ce constat sera instruit en G0.9-d (texte cible présenté avant application). I
 - **G0.9-d :** contrôle conjoint de la synthèse de l'annexe H l. 816 et de l'entrée ∂A_{𝒫,𝔯} de sa table de notation ; rédactions cibles présentées avant toute modification du manuscrit.
 - G0.9-a clôturée ; G0.9-b engagée (préparation : source, script, modifications calculées et décomptes présentés avant application). G0.9-c non engagée.
 
+## 7. G0.9-b — consolidation finale du registre (préparée, non appliquée)
+
+### 7.1 Livrables
+
+- `notations/consolidation_G09.yaml` : source rédigée (1 création, 16 objets existants, 1 collision post-G0.7).
+- `notations/scripts/consolidate_G09.py`, en trois modes :
+  - `--calculer DIR` écrit les fichiers calculés hors du dépôt ;
+  - `--apply` applique (refuse si déjà consolidé) ;
+  - `--check` contrôle l'état présent.
+- `notations/scripts/tests/test_G09.py` : 8 tests, dont 5 négatifs (source inconnue, doublon, requalification invalide, ancre absente, champ historique modifié).
+- `notations/scripts/consolidate_G05e.py` (adaptation du contrôle, § 7.4).
+
+### 7.2 Modifications calculées (`--calculer`, hors dépôt) [CTRL]
+
+Le différentiel compte **0 ligne retirée** dans le registre et le catalogue. La table intervolumes a **1 ligne remplacée**, et 481 lignes sont ajoutées au total.
+
+| Fichier | Modification |
+|---|---|
+| `notations/registry.yaml` | bloc `etat_final_G09` ajouté à 16 objets ; objet `I.H.ALIGNED_SCALAR_DOMAIN` créé (position 235, après `I.H.SWITCH_POINT`) ; clé `_meta.consolidation_G09` |
+| `notations/collisions.yaml` | section `collisions_post_G07` ajoutée en fin de fichier : COL-POST-G07-01 (Λ, portées disjointes, documentaire) ; 65 collisions et autres sections inchangées |
+| `notations/crosswalk_relations.yaml` | `I.H.ALIGNED_SCALAR_DOMAIN` inscrit dans le bilan NEW « Mémoire, compression et conditionnalité (… annexe H) » ; aucune relation modifiée |
+
+**Contenu de chaque bloc `etat_final_G09` :**
+- `phase`, `categorie`, `statut_definition_final`, `requalification` (le cas échéant) et `actif` ;
+- `elements` : nature, contenu, sources (décisions, sites de lots, anomalies, origine) et **site final** (fichier et lignes de l'ancre dans le manuscrit actuel).
+
+**Objet créé :**
+- définition dans l'annexe H, l. 582–606 (encadré `cor:H-localisation-bascules`), ancre l. 587 ;
+- sélecteur restreint à l'annexe H ;
+- provenance T-1 (L5-E20, L5-E21) ;
+- statut EXPLICIT, confiance haute, `provenance_definition` LOCAL.
+
+### 7.3 Décomptes
+
+| Catégorie (objets) | Nombre | Objets |
+|---|---|---|
+| création | 1 | `I.H.ALIGNED_SCALAR_DOMAIN` |
+| précision ou correction | 13 | les 10 du § 3.2, plus les traces de désignation B1 (`II.PRES.OPACITY_FIBRE_READOUT`, `II.OPAC.OPACITY_FIBRE`) et B9 (`II.HIST.ORDINAL_HISTORICITY`) |
+| changement de notation | 1 | `I.D.EFFECTIVE_WRITE_RATE` (ζ_inf, avec la correction minimum → infimum dans le même bloc) |
+| nouvelle représentation | 1 | `I.H.RESPONSE_MAP` |
+| qualification | 1 | `II.EFF.SUPPORT_REACH` (inactive) |
+| **Total** | **17 objets, 22 éléments** | registre : 305 → 306 objets |
+
+- **Représentations :** 2 au total. L'une est la catégorie de `I.H.RESPONSE_MAP`. L'autre est un élément de nature « representation » dans le bloc « précision » de `I.H.APPROPRIATION_SET` (trace \mathcal Q^{-1}(1) et ∂_Λ), comme au § 3.4.
+- **Requalifications AMBIGUOUS → EXPLICIT : 3**, à savoir `I.K.CLASS_RESPONSE`, `II.EFF.REACH` et `II.EFF.SUPPORT`. Elles figurent dans `statut_definition_final`, le champ historique `statut_definition` étant inchangé. Elles ne portent que sur le statut définitionnel : R-G0-17, 20 et 23 restent ouvertes.
+- **Qualification de l'entrée décomposée : 1**, distincte des requalifications. Le statut final de `II.EFF.SUPPORT_REACH` reste AMBIGUOUS (historique), avec `actif: false`.
+- Collisions : 65 historiques inchangées, plus 1 post-G0.7.
+
+### 7.4 Contrôles
+
+**Contrôles intégrés à `consolidate_G09.py`** — tous conformes :
+
+| Contrôle | Contenu |
+|---|---|
+| Traçabilité | chaque élément cite une source ; décisions du journal, sites des fiches de lots (G07, G08) et anomalies de `RESERVES.md` existent ; toutes les ancres sont retrouvées dans le manuscrit final ; l'ancre de définition de l'objet créé est unique |
+| Conservation | les 305 identifiants de `reference_305` sont présents, dans le même ordre ; champs historiques égaux à `reference_305` ; tout champ préexistant (dont `consolidation_G05`) inchangé ; sections historiques du catalogue inchangées ; table intervolumes modifiée seulement par l'inscription de l'objet créé |
+| Doublons | identifiants uniques (registre, source, catalogue, découvertes post-G0.4) ; objet créé absent du registre ; désignation nouvelle ; un seul bloc par objet |
+| Cohérence | catégories admises ; requalification seulement depuis le statut historique déclaré ; objets de la collision nouvelle présents au registre final |
+| Reproductibilité | deux constructions identiques octet pour octet (registre, catalogue, table) |
+
+**Test de compatibilité sur copie hors dépôt** (fichiers calculés substitués) :
+
+| Script | Résultat |
+|---|---|
+| `consolidate_G09.py --check` | « état consolidé : conforme » |
+| `consolidate_G05e.py --check` (adapté) | OK |
+| `etat_G07.py --check` | 65 / 29 inchangés |
+| `check_notations.py` | conforme |
+| `build_collisions.py` | code 0 ; sorties `G0_04_collisions/` inchangées |
+| `build_crosswalk.py` | code 0 ; `crosswalk.csv` inchangé ; `coverage_by_object.csv` reçoit 1 ligne (l'objet créé, bilan « sans correspondant identifié ») ; `crosswalk_summary.json` passe de 139 à 140 objets du volume I sans correspondant ; `reference_E` intacte |
+| `render_registry.py --check` | `canonical.yaml` et `NOTATIONS.md` diffèrent : **attendu**, leur régénération relève de G0.9-c |
+
+**Adaptation de `consolidate_G05e.py --check`** (présentée pour validation) :
+- jusqu'ici, ce contrôle exigeait exactement les 305 objets de `reference_305` ;
+- il exige désormais que les 305 objets soient présents dans leur ordre, et n'admet en plus que les objets de phase G0.9 portant un bloc `etat_final_G09` de catégorie « creation » (et sans `consolidation_G05`) ;
+- les autres contrôles historiques (champs, journal, 65 collisions) sont inchangés ;
+- il reste conforme sur l'état actuel.
+
+**Tests :** 114, OK (dont 8 de G0.9-b).
+
+### 7.5 Ordonnancement proposé
+
+Après application de G0.9-b, `render_registry.py --check` et deux tests de `test_canonical.py` (fichiers générés à jour, identifiants stables) échoueront jusqu'à la régénération de G0.9-c.
+
+Proposition :
+1. appliquer G0.9-b (`--apply`, puis `build_crosswalk.py`) sans committer ;
+2. préparer et présenter le différentiel du référentiel de G0.9-c ;
+3. committer G0.9-b et G0.9-c ensemble après validation, pour qu'aucun commit ne laisse les contrôles en échec.
+
+### 7.6 Décisions demandées
+
+1. Valider la source de consolidation, les modifications calculées et les décomptes (§§ 7.2–7.3).
+2. Valider l'adaptation de `consolidate_G05e.py --check` et l'inscription au bilan NEW de la table intervolumes, avec régénération de ses deux fichiers dérivés.
+3. Valider l'ordonnancement du § 7.5 : application de G0.9-b sans commit, puis commit conjoint avec G0.9-c.
+
+## 8. G0.9-b — validation et application (01/12/2026 ; appliquée dans l'arbre de travail, commit conjoint avec G0.9-c)
+
+### 8.1 Validation
+
+- Validés : `consolidation_G09.yaml`, `consolidate_G09.py`, les modifications calculées, la création de `I.H.ALIGNED_SCALAR_DOMAIN`, les 17 objets et 22 éléments, les 3 requalifications AMBIGUOUS → EXPLICIT, l'entrée décomposée `II.EFF.SUPPORT_REACH`, la collision COL-POST-G07-01, l'actualisation de la couverture intervolumes et les tests. Champs historiques et décisions antérieures préservés.
+- **Contrôle G0.5e** : l'adaptation est validée, puis restreinte selon la décision.
+  - Les 305 objets historiques restent contrôlés : présence, ordre et champs historiques.
+  - Une entrée hors `reference_305` n'est admise que si elle figure dans la section `creations` de `notations/consolidation_G09.yaml` ; la seule présence d'un bloc `etat_final_G09` ne suffit pas.
+  - Test négatif ajouté : un objet de phase G0.9 portant un bloc « creation » mais absent de la source est rejeté.
+
+### 8.2 Compléments à la source après validation (signalés)
+
+Trois compléments ont été apportés pendant la préparation de G0.9-c. Aucun ne change de catégorie, d'objet ni de décision.
+
+1. **Champ structuré `notation`** (forme historique remplacée, ou ajout ; forme finale) sur 5 éléments, pour que le générateur exploite l'écriture finale :
+
+   | Objet | Écriture finale |
+   |---|---|
+   | `I.D.EFFECTIVE_WRITE_RATE` | ζ_min(k) → ζ_inf(k) |
+   | `I.H.WRITING_MAP` | S_𝒜 : I → Λ (ajout) |
+   | `I.H.RESPONSE_MAP` | \mathcal Q(s) (ajout) |
+   | `I.H.APPROPRIATION_SET` | ∂_Λ \mathcal Q^{-1}(1) (ajout) |
+   | `I.D.BRANCH_EXPANSION_COEFFS` | c₂ = −ζc₁²/(3m₁A) (ajout) |
+
+   Ces écritures figurent toutes dans le manuscrit final ; aucune notation nouvelle. Contrôles ajoutés au script :
+   - forme historique connue de l'objet ;
+   - forme finale présente dans le manuscrit, macros sans argument de `iws-notations.sty` développées pour la comparaison.
+2. **Symboles de COL-POST-G07-01 mis entre guillemets.** Leur « : » interne était lu comme un dictionnaire, défaut révélé par le générateur. Contrôle ajouté : symboles, objets et natures doivent être des listes de chaînes.
+3. **Notation de l'objet créé** écrite sous sa forme rendue, `\mathcal C`, et non par la macro `\IWSContents`, comme toutes les formes du registre.
+
+G0.9-b a été réappliquée après chaque complément, à partir des fichiers de HEAD. Les trois fichiers sont restaurés puis consolidés : l'état intermédiaire n'est jamais committé.
+
+### 8.3 Résultat de l'application [CTRL]
+
+| Vérification | Résultat |
+|---|---|
+| Registre | **306 entrées** (305 + `I.H.ALIGNED_SCALAR_DOMAIN`) ; 17 blocs `etat_final_G09`, 22 éléments ; +471 lignes, 0 retirée |
+| Entrée historique décomposée | **1** (`II.EFF.SUPPORT_REACH`, `actif: false`) |
+| Collisions | **65 historiques inchangées** (`etat_G07` 65 / 29) ; **1** collision documentaire supplémentaire (COL-POST-G07-01, section distincte) |
+| Couverture intervolumes | `crosswalk_relations.yaml` : 1 ligne (inscription au bilan NEW) ; `coverage_by_object.csv` +1 ligne ; `crosswalk_summary.json` : **140** objets du volume I sans correspondant (139 auparavant) |
+| `crosswalk.csv`, références figées (`reference_95/301/305/E/F`), `G0_04_collisions/` | inchangés |
+| `consolidate_G09.py --check` / `--apply` relancé | conforme / refus (« déjà consolidé ») : **protection** contre une seconde application (et non idempotence ; voir § 9.4) |
+
+## 9. G0.9-c — référentiel canonique et `NOTATIONS.md` (régénérés, présentés pour validation)
+
+### 9.1 Adaptation du générateur (`render_registry.py`)
+
+Trois couches sont distinguées dans chaque enregistrement canonique :
+
+| Couche | Contenu | Évolution |
+|---|---|---|
+| Historique | `designation`, notations du registre | inchangée |
+| Arbitrage G0.5e–G0.6 | `statut`, `notations_canoniques`, `alias_historiques`, `designation_reference`, `decisions` | inchangé ; nouveau statut `creation_G09` pour l'objet créé |
+| **État final G0.9** | `etat_final` (catégorie, statut définitionnel final, requalification, éléments avec sources et site final) ; `notations_finales` quand l'écriture appliquée diffère ; `actif: false` pour l'entrée décomposée | ajouté |
+
+- `conventions.yaml` reçoit `collisions_post_G07` : les deux usages de Λ y sont documentés, sans notation nouvelle.
+- `NOTATIONS.md` :
+  - sections « État final appliqué (G0.9) » (17 objets) et « Collisions documentées après G0.7 » ;
+  - tables d'objets avec les notations finales, sans `II.EFF.SUPPORT_REACH`, signalée dans la liste des entrées inactives.
+- Macros et motifs : politique inchangée ; **16 macros, 20 motifs**.
+
+### 9.2 Différentiel du référentiel [CTRL]
+
+| Fichier | Différence | Nature |
+|---|---|---|
+| `canonical.yaml` | +455 / −5 | **attendue** : enregistrement de l'objet créé ; blocs `etat_final` (17) ; `notations_finales` (5 objets) ; `actif: false` (1) ; métadonnées (phase, 306 objets, statuts, décomptes de l'état final, règle) |
+| `conventions.yaml` | +22 / 0 | **attendue** : section `collisions_post_G07` |
+| `NOTATIONS.md` | +38 / −10 | **attendue** ; détail ci-dessous |
+| `forbidden_patterns.yaml`, `latex/iws-notations.sty`, `Volume_I/iws-notations.sty`, `latex/test_iws_notations.tex` | identiques | macros et motifs conservés |
+
+**Les 10 lignes retirées de `NOTATIONS.md`, toutes attendues :**
+- 4 textes devenus inexacts après G0.7 :
+  - titre ;
+  - introduction (« n'est pas encore appliquée ») ;
+  - explication des statuts ;
+  - en-tête « Alias historiques (à remplacer en G0.7) », devenu « (remplacés en G0.7) » ;
+- 5 lignes d'objets réécrites avec leur notation finale : `I.H.RESPONSE_MAP`, `I.D.BRANCH_EXPANSION_COEFFS`, `I.D.EFFECTIVE_WRITE_RATE` (ζ_inf), `I.H.APPROPRIATION_SET`, `I.H.WRITING_MAP` ;
+- 1 ligne retirée des tables actives : `II.EFF.SUPPORT_REACH`.
+
+**Effets de bord du générateur :** aucun constaté.
+- Les autres lignes d'objets, les alias, dérogations, correspondances Lean et contrôles lexicaux sont inchangés.
+- Les décomptes des statuts historiques sont identiques : 42 / 135 / 128, plus 1 `creation_G09`.
+
+### 9.3 Prise en compte des décisions appliquées
+
+| Décision | Référentiel final |
+|---|---|
+| T-1 | Λ (objet créé, portée annexe H) ; S_𝒜 : I → Λ ajouté sans retirer S_𝒜 : I → ℝ ; point de bascule (définition) ; ∂A descriptif et ∂_Λ \mathcal Q^{-1}(1) ; \mathcal Q(s) |
+| S4 | `I.K.CLASS_RESPONSE` : application globale de réponse (annexe G), statut final EXPLICIT |
+| S5 | `II.EFF.REACH`, `II.EFF.SUPPORT` : définitions existentielles, statut final EXPLICIT |
+| C4, C5, B1, B9 | désignations de référence (arbitrées en G0.5e, présentes) et état final « precision » avec leurs sites L4 |
+| A-G02-14 | c₁ = −2,1779 ; x_res avec 0,3220 comme évaluation |
+| A-G02-15 | identité, annulation exacte, forme close c₂ = −ζc₁²/(3m₁A) (notation finale) |
+| A-G02-16 | ζ_inf(k) (notation finale) ; correction minimum → infimum et conditions d'atteinte |
+
+Portées et hypothèses reprises des éléments, sans modification des définitions ni des résultats.
+
+### 9.4 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Reproductibilité de la génération | deux régénérations identiques (copie de travail contrôlée, puis arbre de travail) |
+| Idempotence des générateurs | relance de `build_crosswalk.py`, `build_collisions.py` et `render_registry.py` sur l'état appliqué : aucune différence |
+| Protection du script de consolidation | `consolidate_G09.py --apply` sur un état déjà consolidé : refus, rien n'est écrit (le script n'est pas rejoué, il est bloqué) ; `--check` confirme que l'état présent est exactement le résultat de la consolidation |
+| `render_registry --check`, `consolidate_G09 --check`, `consolidate_G05e --check`, `etat_G07 --check`, `check_macros_latex` (3 moteurs), `check_notations` (20 motifs à 0 ; `--inventaire --ref c74fa04` conforme), `build_lean_crosswalk --check` | conformes |
+| Contrôles historiques | `apply_G07 --controler` L1–L6 et A15 sur leurs références ; `audit_G07.py` ; `zeta_inf_check.py` ; `a15_check.py` et `lean_doc_check.py --applique` identiques à leurs sorties de référence |
+| Tests | **115**, OK (dont 9 de G0.9-b) |
+| Compilations | volume I 0 0 0 0, volume II 0 0 0, compagnons : **PDF et `.aux` identiques octet pour octet** à ceux du départ de G0.9 |
+| Intégrité | 0 fichier modifié dans `Volume_I/`, `Volume_II/` (figures et compagnons compris) ; 0 dans les références figées ; iws-lean propre |
+
+La régénération a été faite d'abord sur une copie de travail contrôlée, puis dans l'arbre de travail (non committée), pour rejouer les contrôles sur l'état complet.
+
+### 9.5 Commit conjoint proposé (après validation)
+
+- **G0.9-b :** `consolidation_G09.yaml`, `consolidate_G09.py`, `test_G09.py`, `consolidate_G05e.py`, `registry.yaml`, `collisions.yaml`, `crosswalk_relations.yaml`, `coverage_by_object.csv`, `crosswalk_summary.json`.
+- **G0.9-c :** `render_registry.py`, `canonical.yaml`, `conventions.yaml`, `NOTATIONS.md`.
+- **Suivi :** ce rapport, `STATUS.md`.
+
+Aucune modification de manuscrit, de figure, de compagnon ni de Lean. G0.9-d non engagée.
+
+## 10. Validation et clôture de G0.9-b et G0.9-c (01/12/2026)
+
+- **G0.9-b validée :**
+  - application de la consolidation ;
+  - écritures structurées `notation`, correction du typage YAML, forme rendue des macros ;
+  - renforcement du contrôle G0.5e et son test négatif.
+
+  [CTRL] Confirmé sur l'état appliqué :
+
+  | Élément | Valeur |
+  |---|---|
+  | Entrées du registre | 306 |
+  | Objets actifs | 305 |
+  | Entrée historique décomposée | 1 |
+  | Objets consolidés | 17 |
+  | Collisions historiques préservées | 65 |
+  | Collision documentaire supplémentaire | 1 |
+  | Objets du volume I sans correspondant | 140 |
+
+  Références historiques et décisions antérieures préservées.
+- **G0.9-c validée :**
+  - régénération de `canonical.yaml`, `conventions.yaml` et `NOTATIONS.md` ;
+  - séparation des couches historique / arbitrage / état final ;
+  - différentiels du § 9.2 ;
+  - 16 macros, 20 motifs et deux copies de `iws-notations.sty` inchangés ;
+  - exploitation des champs finaux (T-1, S4, S5, désignations, A-G02-14 à 16) ;
+  - entrée décomposée hors des tables d'objets actifs.
+
+  Aucune modification fonctionnelle supplémentaire.
+- **Versionnement :** commit conjoint G0.9-b + G0.9-c (périmètre du § 9.5), poussé sur `harmonisation/g0` ; les deux sous-phases restent distinctes dans ce rapport (§§ 7–8 et 9). Tests et contrôles rejoués avant commit et sur l'état committé : § 10.1.
+- G0.9-b et G0.9-c clôturées ; G0.9-d engagée.
+
+### 10.1 Contrôles avant commit [CTRL]
+
+- **Tests : 115 exécutés, 115 réussis.**
+- Contrôles conformes :
+  - `consolidate_G09 --check`, `consolidate_G05e --check`, `render_registry --check`, `etat_G07 --check` (65 / 29) ;
+  - `check_macros_latex` ; `check_notations` (et `--inventaire --ref c74fa04`) ; `build_lean_crosswalk --check` ;
+  - `audit_G07.py`, `zeta_inf_check.py` ;
+  - `a15_check.py` et `lean_doc_check.py --applique`, identiques à leurs sorties de référence ;
+  - lots L1–L6 et A15 sur leurs références.
+- Générateurs idempotents.
+- Le même jeu est rejoué sur l'état committé (§ 11.0).
+

@@ -12,7 +12,9 @@ Effets (mode --apply) :
     crosswalk.csv est ensuite régénéré par build_crosswalk.py.
   - catalogue : corrections documentaires validées, appliquées en place et tracées dans « corrections_G05e ».
 Contrôles (mode --check, et après --apply) : traçabilité de chaque élément vers une décision existante ;
-couverture des entrées du journal et des 65 collisions ; champs historiques inchangés par rapport à reference_305.
+couverture des entrées du journal et des 65 collisions ; champs historiques inchangés par rapport à reference_305 ;
+tous les objets de reference_305 présents dans leur ordre ; seules les créations prévues par notations/consolidation_G09.yaml
+(phase G0.9, bloc etat_final_G09 de catégorie « creation ») sont admises en plus.
 Usage : .venv-g0/bin/python -I notations/scripts/consolidate_G05e.py --apply | --check
 Code de sortie : 0 si les contrôles passent, 1 sinon.
 """
@@ -45,6 +47,16 @@ STAT2CAT = {'etablie': 'correspondance_etablie', 'candidate': 'correspondance_ca
 
 def load(path):
     return yaml.safe_load(open(path, encoding='utf-8'))
+
+
+SPEC_G09 = 'notations/consolidation_G09.yaml'
+
+
+def creations_G09():
+    """Identifiants des créations prévues par la source de consolidation G0.9 (vide si la source est absente)."""
+    if not os.path.exists(SPEC_G09):
+        return set()
+    return {c['id'] for c in (load(SPEC_G09).get('creations') or [])}
 
 
 def substitute(form, motif, repl):
@@ -195,7 +207,14 @@ def check(spec, journal, reg, cat, blocks=None):
     for o in reg['objets']:
         r = ref.get(o['id'])
         if r is None:
-            errs.append('objet absent de reference_305 : %s' % o['id'])
+            # G0.9-b : seules les créations explicitement prévues par la source de consolidation G0.9
+            # (notations/consolidation_G09.yaml, section « creations ») sont admises hors de reference_305 ; la seule
+            # présence d'un bloc etat_final_G09 ne suffit pas. Elles portent la phase G0.9, un bloc de catégorie
+            # « creation » et aucun bloc consolidation_G05.
+            b9 = o.get('etat_final_G09') or {}
+            if (o['id'] not in creations_G09() or o.get('phase') != 'G0.9' or b9.get('categorie') != 'creation'
+                    or o.get('consolidation_G05')):
+                errs.append('objet absent de reference_305 : %s' % o['id'])
             continue
         for f in HIST:
             if o.get(f) != r.get(f):
@@ -208,8 +227,8 @@ def check(spec, journal, reg, cat, blocks=None):
                 if it['categorie'] == 'notation_cible':
                     for f in it['contenu']:
                         errs += ['%s : notation cible %s' % (o['id'], e) for e in latex_defauts(f)]
-    if len(ref) != len(reg['objets']):
-        errs.append('nombre d\'objets différent de reference_305')
+    if [o['id'] for o in reg['objets'] if o['id'] in ref] != list(ref):
+        errs.append('objets de reference_305 absents ou réordonnés')
     return errs
 
 
