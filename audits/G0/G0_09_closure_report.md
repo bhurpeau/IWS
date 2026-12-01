@@ -931,3 +931,50 @@ Les écarts portent sur les fichiers édités par les lots (macros sémantiques,
   - message du tag `iws-notations-v1.0` validé ; release dans IWS seulement, avec les 4 PDF et `SHA256SUMS`.
 - **Contrôles adaptés** (`lean_doc_check.py --applique`, `lean_doc_check_G09e.py`) : `main` d'iws-lean n'admet que les deux positions autorisées, `e9fb1a6` (avant) et `ed3c5bd` (après), vérifiées en local et sur `origin` par le contrôle G0.9-e. Les contrôles du contenu formel et de la référence de certification sont inchangés. Sorties de référence régénérées.
 
+## 18. Procès-verbal final de publication et clôture du chantier G0 (01/12/2026)
+
+Procédure exécutée dans l'ordre validé (plan d'intégration, option A). Chaque étape n'a été engagée qu'après la conformité de la précédente. **Aucun incident** ; aucune réécriture forcée, aucune suppression ; toutes les branches de travail sont conservées.
+
+| Étape | Opération | Résultat [CTRL] |
+|---|---|---|
+| 1 | Conditions initiales | arbres propres ; local = `origin` dans les deux dépôts ; avances rapides possibles (`c74fa04` ancêtre de `6ec4905` ; `e9fb1a6` ancêtre de `ed3c5bd`) ; tag de certification sur `e9fb1a6` ; aucun tag `iws-notations` préexistant ; `main` sans protection de branche |
+| 2 | iws-lean : `git merge --ff-only ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31` sur `main`, push | `main` local = `origin` = `ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31` ; tag `annex-d-certified-v4.36.0` → `e9fb1a6728e458ab14aee37560633c27c5dbea03` (local et `origin`), non déplacé ; seuls `README.md` et les commentaires de `IWS/AnnexD/QuadraticTerm.lean` diffèrent de `e9fb1a6` ; `lean_doc_check.py --applique`, `lean_doc_check_G09e.py --applique` (positions autorisées de `main`, local et `origin`), `build_lean_crosswalk --check`, `lean_sites_check --check` conformes, sorties identiques aux références |
+| 3 | IWS : `git merge --ff-only 6ec49050040ff3d23cb7ca583a7059e736164cd2` sur `main`, push | `main` local = `origin` = `6ec49050040ff3d23cb7ca583a7059e736164cd2` (commit de clôture G0.9-i) ; `g0-baseline` inchangé ; contrôles complets, 8 lots sur leurs clôtures, **120 tests** conformes sur `main` ; manifeste régénéré sur `main` : seule la ligne du commit de référence change, toutes les empreintes sont identiques |
+| 4 | Compilations depuis `6ec4905` (copie hors dépôt) | volume I 0 0 0 0, volume II 0 0 0, compagnons sans erreur ; **4 PDF aux empreintes du manifeste final** |
+| 5 | Tag annoté `iws-notations-v1.0` (message validé), push | objet de tag `72a2054ea313ac8b8727dfbf66153f0dc90afd29` → commit `6ec49050040ff3d23cb7ca583a7059e736164cd2` (local et `origin`) |
+| 6 | Release `iws-notations-v1.0` (IWS seulement) | **https://github.com/bhurpeau/IWS/releases/tag/iws-notations-v1.0** ; publiée (ni brouillon ni préversion) ; notes avec renvois vers la synthèse finale, le manifeste, `RESERVES.md` et le référentiel ; mention explicite : pas de certification mathématique intégrale d'IWS |
+| 7 | Vérification des fichiers publiés (empreintes SHA-256 calculées par GitHub) | 5 / 5 identiques aux fichiers locaux ; 4 PDF égaux au manifeste final |
+
+**Empreintes vérifiées des PDF publiés (SHA-256)** :
+
+| Fichier publié | Pages | SHA-256 |
+|---|---|---|
+| `IWS_volume_I_iws-notations-v1.0.pdf` | 309 | `9e19cdf1d0d302591e469c6a3ee5fe9694d96a29ac12a34b5019f0446c78a362` |
+| `IWS_volume_II_v5_17_iws-notations-v1.0.pdf` | 42 | `d4510bec5d2ddbcc7bfed309d46c601900a6048f65fa2fdfcdbae7f6fc124946` |
+| `certification_huit_episodes_V2_iws-notations-v1.0.pdf` | 5 | `ba7c2df61a4d3fad0ec8ec2bb681ffb4fbcb5360d9ee6d9fd228fb3df79f09b7` |
+| `transmission_profondeur_finie_V2_iws-notations-v1.0.pdf` | 4 | `bb045b47d517551a23cde169f9875edba0b6f9700dacacc9da327671f1fc746a` |
+| `SHA256SUMS` | — | `c6f630f04722491917ddd12829cc4dced11b92e1877e36d63fcea052ce6ba32d` |
+
+**Position finale des branches principales et des références :**
+
+| Dépôt | Référence | Commit |
+|---|---|---|
+| IWS | `main` | `6ec4905` (clôture G0.9-i), puis ce complément par avance rapide |
+| IWS | `harmonisation/g0` (conservée) | identique à `main` après intégration de ce complément |
+| IWS | tag `iws-notations-v1.0` | `6ec49050040ff3d23cb7ca583a7059e736164cd2` (non déplacé par ce complément) |
+| IWS | tags `g0-baseline`, `g0.1-inventaire-ref` | `c74fa04`, `05afddd` (inchangés, local et `origin`) |
+| iws-lean | `main` | `ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31` |
+| iws-lean | `g0.8-d/documentation`, `g0.9/documentation` (conservées) | `5aac567`, `ed3c5bd` |
+| iws-lean | tags `annex-d-certified-v4.36.0`, `annex-c-certified-v4.36.0` | `e9fb1a6`, `a9b7fc1` (inchangés, local et `origin`) |
+| iws-lean | tag `annex-a-certified-v4.33.1` | local seulement (`e1dcb10`), constat historique, non publié |
+| IWS_minimality_package | `main` | `b1a9738`, propre, non modifié |
+| IWS_1 | `main` | `4240233`, propre, non modifié |
+
+**Intégrité des références historiques** : `reference_95/301/305/E/F`, inventaire G0.1, release `g0-baseline`, figures et sources des compagnons inchangés (G0.9-h, reconfirmé).
+
+**Derniers contrôles** : ensemble des contrôles conforme, lots L1–L6, A15 et H816 conformes sur leurs clôtures, persistance 98 / 98, générateurs idempotents, **120 tests**.
+
+**Le chantier G0 est clos.** Aucune nouvelle phase G0 ni campagne d'harmonisation n'est ouverte. Les suites relèvent du programme de recherche :
+- questions ouvertes : synthèse finale § 7 ;
+- signalements en entrée de G : `RESERVES.md`, « État final G0.9 ».
+
