@@ -204,3 +204,81 @@ Aucune modification de preuve ni d'identifiant n'est proposée. Ces propositions
   - les copies `tex/` sont conservées intégralement, comme instantané de référence de la formalisation ;
   - aucun renommage, aucune modification de définition ni de preuve.
 - **Annexe G :** périmètre de couverture validé ; couverture partielle des constructions sous-jacentes distinguée de la formalisation directe des objets observationnels ; aucune certification déduite ; aucune formalisation engagée.
+
+## 10. G0.8-b — classement détaillé des écarts (01/12/2026 ; validé et clôturé, § 10.7)
+
+Classement établi à partir de `lean_crosswalk.csv` (commit Lean `e9fb1a6728e4…`) et des constats documentaires. **Aucune intervention corrective** n'est engagée. G0.8-d n'est pas engagée.
+
+### 10.1 Différences notationnelles (même objet, écritures différentes)
+
+| Id | Correspondances | Manuscrit harmonisé | Lean | Traitement |
+|---|---|---|---|---|
+| EC-N1 | LX-10, LX-11, LX-12, LX-13, LX-20 | θ_D (diagonale, réduction scalaire), θ (dimension un ; annexe D), θ_1^* (points d'axe) | ϑ dans chacun de ces fichiers | documenté fichier par fichier (C9, D-A2) ; même nom ≠ même objet ; aucun renommage |
+| EC-N2 | LX-15 | Λ_q(x;k), k = α/β | `LambdaQ lam k q x` | dérogation k conservée (D-B2) |
+| EC-N3 | LX-02 | r_P P⁻ (général), r_P Θ (au seuil) | `rP * Θ` dans `jumpStep` | coïncidence sous P⁻ = Θ, acquise sur C ; statut conditionnel |
+| EC-N4 | LX-22 | a_x (coefficient du développement) | commentaire `a₂ = m₁ A` (`QuadraticTerm.lean`) ; `GxCrit` | précision du commentaire en G0.8-d (EC-D3) |
+| EC-N5 | LX-27 | \mathcal A_1 (livre II, depuis L2) | `IsAppropriated … (A₀ A₁)` | écriture alignée ; équivalence conditionnelle (R001, E6) |
+
+### 10.2 Restrictions de portée (Lean démontre sous des conditions explicites ou un énoncé plus étroit)
+
+| Id | Correspondance | Restriction |
+|---|---|---|
+| EC-P1 | LX-01 | garde par égalité P_i = Θ ; coïncidence avec P_i ≥ Θ sur C seulement (§ 3.1) |
+| EC-P2 | LX-03 | cascade du noyau (`cascadeState`) contre application de cascade du volume II à granularité G_1 : correspondance **indéterminée** (X008 candidate) |
+| EC-P3 | LX-05 | unicité pour les exécutions de Carathéodory, sur le domaine hybride valide |
+| EC-P4 | LX-09 | invariance de Δ sous entrée uniforme, mesurable, bornée |
+| EC-P5 | LX-12, LX-13 | hypothèse ϑ > 0 (variante ϑ < 0 séparée) ; restriction ϑ* > 0 avec forçage |
+| EC-P6 | LX-17 | blocs à trace gelée (r fixé), pas une bifurcation du système complet |
+| EC-P7 | LX-18 | extinction globale pour λ = 0 et ζ < 1 |
+| EC-P8 | LX-21, LX-22 | branche résistante définie sous 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β, w > 0 ; décimales `[PROP-NUM]` |
+| EC-P9 | LX-23 | « transcritique » au sens de la structure locale et de l'échange de stabilité, sans variété centrale |
+| EC-P10 | LX-25 | condition spectrale de Hopf seule ; g_H, ω_H, transversalité et coefficient de Lyapunov non formalisés |
+| EC-P11 | LX-29 | couplage mutuel avec p.u = 0, modèle à deux copies défini dans Lean |
+
+Ces restrictions sont **déjà déclarées** dans le README de `iws-lean` ou visibles dans les signatures. Le manuscrit énonce les mêmes résultats sous ses propres hypothèses. Aucune extension du périmètre certifié n'est proposée.
+
+### 10.3 Écarts documentaires (documentation, sans effet sur les énoncés)
+
+| Id | Lieu | Constat | Traitement |
+|---|---|---|---|
+| EC-D1 | `iws-lean/tex/` | instantané de référence de la formalisation (commit `4bebae9`, 23/09/2026), antérieur à l'historique d'IWS et différent de `g0-baseline` | **conservé intégralement** ; note datée reliant l'instantané au manuscrit harmonisé, en G0.8-d |
+| EC-D2 | README `iws-lean` l. 239, 242–244 | décrit le manuscrit comme écrivant `min_{x>0}` ; corrigé en L5 (A-G02-16) | actualisation documentaire en G0.8-d, en gardant l'historique |
+| EC-D3 | `QuadraticTerm.lean` l. 10–11 (docstring) | `a₂` pour a_x, homonyme du a₂ de Routh–Hurwitz | précision du commentaire en G0.8-d ; aucun renommage, aucune preuve touchée |
+| EC-D4 | README `iws-lean` (tableaux A, C, D) | renvois aux sections des copies `tex/`, et non au manuscrit harmonisé | couvert par la note EC-D1 ; le tableau `lean_crosswalk.csv` donne les sites harmonisés |
+| EC-D5 | manuscrit, annexe D l. 2017–2019 | c₂ classé « complété numériquement », alors qu'il a une forme close démontrée (Lean) | relève du dossier A-G02-15 (§ 6) ; non modifié |
+
+### 10.4 Divergences scientifiques
+
+| Id | Correspondance | Objet | État |
+|---|---|---|---|
+| EC-S1 | LX-22 | A-G02-15 : annulation exacte des termes en m₂ (`quad_cancel`) contre « s'annulent presque », « origine non établie » ; décimales 27,40 et −52,31 | **ouverte** ; dossier `G0_08_dossier_A-G02-15.md` pour arbitrage distinct ; formule et valeur de c₂ exactes des deux côtés |
+| EC-S2 | LX-30 | A-G02-16 : ζ_min défini par un minimum contre infimum `zetaInf` | **résolue en G0.7** (L5) : le manuscrit suit Lean ; ne subsiste que l'écart documentaire EC-D2 |
+
+### 10.5 Non formalisé (sans écart, absence constatée)
+
+- 6 objets : LX-31 à LX-36 ;
+- les constructions observationnelles de l'annexe G (§ 6).
+
+Pas d'écart à corriger : la formalisation éventuelle relève de travaux ultérieurs, hors G0.
+
+### 10.6 Bilan G0.8-b
+
+| Catégorie | Nombre | Correctif envisagé |
+|---|---|---|
+| Notationnelles | 5 | aucun (documentées) ; EC-N4 par la précision EC-D3 |
+| Restrictions de portée | 11 | aucun (déclarées) |
+| Documentaires | 5 | EC-D1 à EC-D3 en G0.8-d (validation distincte) ; EC-D4 couvert ; EC-D5 dans le dossier A-G02-15 |
+| Scientifiques | 2 | EC-S1 : arbitrage distinct ; EC-S2 : résolue |
+
+**Points soumis à validation :**
+1. le classement des § 10.1 à 10.4 ;
+2. le dossier A-G02-15, pour arbitrage scientifique distinct ;
+3. l'engagement de G0.8-c (objets de l'annexe G) et la préparation de G0.8-d (EC-D1 à EC-D3), chacune après validation.
+
+### 10.7 Validation et clôture de G0.8-b (01/12/2026)
+
+- **Classement validé :** 23 écarts (5 notationnels, 11 de portée, 5 documentaires, 2 scientifiques).
+  - Une **restriction du périmètre certifié** (Lean démontre moins ou sous des hypothèses explicites) est distinguée d'une **insuffisance éventuelle** d'un résultat du manuscrit. Les 11 écarts de portée relèvent de la première catégorie et ne mettent en cause aucun énoncé du manuscrit.
+- **Ajustements de clôture de G0.8-a validés :** contrôles Git, conventions de décompte (53 couples et 51 éléments), séparation de LX-01 et LX-02.
+- **LX-03** reste indéterminée.
+- **A-G02-15 :** option **A15-2** retenue, consignée dans le journal et le dossier (§ 8). Statut « arbitrée, à appliquer » ; fiche d'application préparée en lot scientifique distinct (§ 11).

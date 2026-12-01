@@ -1329,3 +1329,22 @@ decisions:
     - "Table intervolumes : seule X037 modifiée (S6, C6) ; références figées, réserves scientifiques et diagnostics historiques préservés ; R-G0-23 ouverte et non bloquante."
     - "Commit et push autorisés sur harmonisation/g0 ; pas de fusion dans main ; ouverture de G0.6 (référentiel canonique et macros) après clôture effective, sans application aux manuscrits."
   intervention_manuscrits: "aucune"
+- id: A-G02-15-ARB
+  date: '2026-12-01'
+  phase: G0.8-b
+  dossier: audits/G0/G0_08_dossier_A-G02-15.md#8
+  option: A15-2
+  types: [SCI, EDI]
+  collisions: []
+  objets: [I.D.BRANCH_EXPANSION_COEFFS, I.D.RESISTANT_BRANCH]
+  anomalies: [A-G02-15]
+  reserves: []
+  enonce:
+    - "Réécriture complète des passages recensés (annexe D, livre II, annexe F), avec conservation de la table des contributions numériques comme illustration d'une identité démontrée."
+    - "Présenter l'identité d'ordre un A c₁ + B = 0, l'annulation algébrique exacte des contributions en m₂ au coefficient quadratique et la forme close c₂ = −ζc₁²/(3m₁A) (iws-lean e9fb1a6 : quad_cancel, c2_eq_closed)."
+    - "Distinguer les expressions exactes de leurs évaluations numériques ; corrections 27,40 → 27,41 et −52,31 → −52,29 après réconciliation."
+  contraintes:
+    - "Aucune indépendance générale de la branche résistante vis-à-vis de m₂ ; aucune extrapolation aux ordres supérieurs ni au jacobien."
+    - "Ne pas affirmer que c₂ est généralement petit : sa valeur dépend des paramètres et du quotient ζc₁²/(3|m₁A|)."
+    - "Correction isolée dans un lot scientifique distinct ; rédactions présentées avant application ; A-G02-15 arbitrée, à appliquer."
+  intervention_manuscrits: "à appliquer (lot scientifique distinct), après validation des rédactions"
