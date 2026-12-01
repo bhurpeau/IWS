@@ -1,0 +1,158 @@
+# G0.7, lot L1 (cadre observationnel) : sites rédactionnels (source rédigée).
+# Les sites ρ → \IWSRes sont générés par notations/scripts/apply_G07.py (fiche complète : lot_L1.yaml).
+# Chaque site : texte exact « avant » unique dans le fichier (état L0, commit 6a637c8), texte « apres »,
+# même nombre de lignes (les numéros de ligne des lots suivants restent valides).
+# rho : nombre de \rho (C1) remplacés à l'intérieur du site (un seul passage par ligne) ;
+# iwsres_ajoutes : occurrences de \IWSRes introduites sans remplacer un \rho (écriture nouvelle).
+# nature : precision (ajout d'une qualification ou d'une condition existante), designation (changement de
+#          désignation), reformulation (remplacement d'un libellé) ; aucune n'est une substitution pure :
+#          contrôle différentiel du sens (rapport L1).
+lot: L1
+base: 6a637c8
+sites:
+  - id: L1-E01
+    fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+    decisions: [C2, S1]
+    nature: reformulation
+    avant: |-
+      Soit \(\mathfrak X\) l'ensemble des états complets ou, plus
+      généralement, des présentations de systèmes admises dans le Tome III.
+    apres: |-
+      Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparaison
+      observationnelle. La comparaison des états complets d'un système fixé en est un cas particulier, sous les conditions d'exécutabilité et de comparabilité applicables.
+    rho: 0
+    source: "G0_05c § 15.2, proposition validée (C2) : définition de référence ; mention des présentations suspendue à C4"
+  - id: L1-E02
+    fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+    decisions: [C2]
+    nature: reformulation
+    avant: '& Ensemble des états complets ou des présentations de systèmes. \\'
+    apres: '& Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l''annexe). \\'
+    rho: 0
+    source: "G0_05c § 15.2 (table de notation de l'annexe G)"
+  - id: L1-E03
+    fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+    decisions: [D-A4]
+    nature: precision
+    avant: 'congruence comportementale. Le système effectif du Tome III est la'
+    apres: 'congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la'
+    rho: 0
+    source: "D-A4 : l'encadré « Vocabulaire » restitue la condition existante sur la résolution pour la congruence (proposition G, congruence de Nerode)"
+  - id: L1-E04
+    fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+    decisions: [D-A4]
+    nature: precision
+    avant: |-
+      isolé supposé définitif.
+      \end{encadre}
+    apres: |-
+      isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
+      \end{encadre}
+    rho: 0
+    source: "D-A4 (N-1b) : renvoi rendant visible la clause d'égalité des domaines ; H-EXEC non assimilée à cette égalité ; X028, X029 candidates"
+  - id: L1-E05
+    fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+    decisions: [C2]
+    nature: reformulation
+    avant: '\item un ensemble de systèmes ou de conditions initiales \(\mathfrak X\) ;'
+    apres: '\item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initiales ;'
+    rho: 0
+    source: "G0_05c § 15.2 : rappel de la définition de référence ; spécialisation locale conservée comme illustration"
+  - id: L1-E06
+    fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+    decisions: [C1]
+    nature: designation
+    avant: '\item une résolution de lecture \(\rho\) ;'
+    apres: '\item une résolution d''observation \(\IWSRes\) ;'
+    rho: 1
+    source: "complément C1 (G0_05c § 15.2) : « résolution d'observation », désignation de référence"
+  - id: L1-E07
+    fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+    decisions: [C2]
+    nature: reformulation
+    avant: '\(\mathfrak X\) & systèmes ou conditions initiales comparés \\'
+    apres: '\(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\'
+    rho: 0
+    source: "G0_05c § 15.2 (table de notation de l'annexe L)"
+  - id: L1-E08
+    fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+    decisions: [C1]
+    nature: designation
+    avant: '\(\rho\) & résolution de lecture \\'
+    apres: '\(\IWSRes\) & résolution d''observation \\'
+    rho: 1
+    source: "complément C1 (table de notation de l'annexe L)"
+  - id: L1-E09
+    fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+    decisions: [C6, C4]
+    nature: precision
+    avant: 'Soient deux présentations \(P\) et \(P''\) telles que, pour toute histoire'
+    apres: 'Soient deux présentations \(P\) et \(P''\) d''un système, comparées comme réalisations du domaine \(\mathfrak X\), telles que, pour toute histoire'
+    rho: 0
+    source: "complément C4 validé en C6 : rédaction indicative de l'annexe L (G0_05c § 17.2) ; aucune définition constitutive"
+  - id: L1-E10
+    fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+    decisions: [S3, C1]
+    nature: precision
+    avant: 'les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, une borne de la'
+    apres: 'les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, si l''espace de lecture \(\mathcal Y_{\IWSRes}\) est muni d''une distance déclarée \(d_{\IWSRes}\), une borne de la'
+    rho: 0
+    iwsres_ajoutes: 2
+    source: "S3 (placement) : distance déclarée sur l'espace de lecture, locale, non canonique ; caractère conditionnel de la borne inchangé"
+  - id: L1-E11
+    fichier: Volume_I/IWS_PART_III.tex
+    decisions: [C1, C2]
+    nature: designation
+    avant: 'On note $\rho$ le choix de ce qui est ainsi retenu. Dans la suite, $\rho$ désignera donc une \emph{lecture}, ou de manière équivalente une résolution d''observation.'
+    apres: 'On note $\IWSRes$ le choix de ce qui est ainsi retenu. Dans la suite, $\IWSRes$ désignera donc une \emph{résolution d''observation} ; on parle aussi de la lecture $\IWSRes$, en la distinguant des applications de lecture, terminales ou de chemin, de l''Annexe~\ref{annexe-histoires-equivalences}.'
+    rho: 2
+    iwsres_ajoutes: 1
+    source: "complément C1 (G0_05c § 15.2) : livre III l. 300 à harmoniser ; résolution distinguée des applications de lecture ; emploi « la lecture 𝔯 » conservé (l. 335, 383, 1740)"
+  - id: L1-E12
+    fichier: Volume_I/IWS_PART_III.tex
+    decisions: [C1]
+    nature: designation
+    avant: 'relativement à la classe de sondes \(\mathfrak B\) et à la lecture \(\rho\) lorsque'
+    apres: 'relativement à la classe de sondes \(\mathfrak B\) et à la résolution \(\IWSRes\) lorsque'
+    rho: 1
+    source: "complément C1 formulé avec la décision C3 (G0_05c § 16.1) : définition du livre III l. 356 incluse dans le contrôle éditorial ; libellé aligné sur la définition de la l. 300"
+  - id: L1-E13
+    fichier: Volume_I/IWS_PART_III.tex
+    decisions: [C1]
+    nature: designation
+    avant: 'Pour une classe de sondes $\mathfrak B$ et une lecture $\rho$, on note'
+    apres: 'Pour une classe de sondes $\mathfrak B$ et une résolution $\IWSRes$, on note'
+    rho: 1
+    source: "complément C1 formulé avec la décision C3 (G0_05c § 16.1) : définition du livre III l. 1385 incluse dans le contrôle éditorial ; libellé aligné sur la définition de la l. 300"
+  - id: L1-E14
+    fichier: Volume_I/main.tex
+    decisions: [C6]
+    nature: designation
+    avant: 'jusqu’à quelle profondeur expérimentale deux systèmes'
+    apres: 'jusqu’à quelle profondeur de séparabilité deux systèmes'
+    rho: 0
+    source: "complément C6 (G0_05c § 21.3) : la hauteur du dendrogramme est celle de l'ultramétrique définie par la profondeur de séparabilité"
+  - id: L1-E15
+    fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+    decisions: [C6]
+    nature: designation
+    avant: '\subsection{Profondeur comportementale et raffinement des fibres}'
+    apres: '\subsection{Profondeur événementielle et raffinement des fibres}'
+    rho: 0
+    source: "C6 (G0_05c § 20.2) : titre ; terminologie de l'équivalence comportementale préservée ailleurs"
+  - id: L1-E16
+    fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+    decisions: [C6]
+    nature: designation
+    avant: 'La profondeur $k\in\mathbb N$ compte le nombre de Kairos successifs'
+    apres: 'La profondeur événementielle $k\in\mathbb N$ compte le nombre de Kairos successifs'
+    rho: 0
+    source: "C6 (G0_05c § 20.2) : seul le nom change ; décompte non élargi à d'autres événements"
+  - id: L1-E17
+    fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+    decisions: [D-A4]
+    nature: precision
+    avant: "Dans le noyau découplé, l'équivalence de Nerode impose"
+    apres: "Dans le noyau découplé, l'équivalence de Nerode dans une fibre impose"
+    rho: 0
+    source: "D-A4 (N-1b) : qualification « dans une fibre » au volume II"

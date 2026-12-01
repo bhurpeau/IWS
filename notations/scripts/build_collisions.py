@@ -3,7 +3,8 @@
 
 Entrées : notations/collisions.yaml (catalogue) ; notations/registry.yaml ; notations/crosswalk_relations.yaml ;
           inventaire G0.1 (audits/G0/G0_01_inventory/occurrences_*.csv) ;
-          audits/G0/G0_02bis/unresolved_classification.csv (50 clés USAGE_AMBIGU) ; sources manuscrites (motifs texte).
+          audits/G0/G0_02bis/unresolved_classification.csv (50 clés USAGE_AMBIGU) ; sources manuscrites figées
+          (motifs texte, lues au tag g0-baseline : le catalogue reste un diagnostic historique après G0.7).
 Sorties (audits/G0/G0_04_collisions/) :
   collisions.csv             une ligne par collision, avec décomptes d'occurrences ;
   collision_occurrences.csv  décompte par collision, sélecteur, rôle et fichier (propagation) ;
@@ -27,6 +28,7 @@ import csv
 import json
 import os
 import re
+import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -79,12 +81,22 @@ def match(sel, r):
     return r['contexte'] != 'definition_macro'
 
 
+# Le catalogue est un diagnostic historique des sources figées de G0 : les motifs texte sont comptés sur
+# l'état de référence (tag g0-baseline, commit c74fa04), et non sur l'arbre de travail modifié en G0.7.
+SOURCES_REF = 'g0-baseline'
+
+
+def source_ref(f):
+    r = subprocess.run(['git', 'show', '%s:%s' % (SOURCES_REF, f)], capture_output=True, check=True)
+    return r.stdout.decode('utf-8')
+
+
 def text_hits(sel):
-    """Occurrences d'un motif texte (expression régulière) dans les sources, lignes de commentaire exclues."""
+    """Occurrences d'un motif texte (expression régulière) dans les sources de référence, lignes de commentaire exclues."""
     hits = collections.Counter()
     pat = re.compile(sel['texte'])
     for f in SOURCES[sel['vol']]:
-        for line in open(f, encoding='utf-8'):
+        for line in source_ref(f).splitlines(True):
             if line.lstrip().startswith('%'):
                 continue
             n = len(pat.findall(line))

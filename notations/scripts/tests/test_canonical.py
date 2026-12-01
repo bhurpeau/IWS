@@ -93,9 +93,11 @@ class ControleLexical(unittest.TestCase):
         with self.assertRaises(cn.ConfigError):
             cn.scan(dict(id='T', fichiers=[p], motif='(', entre=None))
 
-    def test_inventaire_courant(self):
+    def test_inventaire_de_reference(self):
+        # décomptes « attendu » = état avant G0.7 (commit de clôture de L0) ; l'état courant est contrôlé
+        # par lot (apply_G07.py --controler)
         os.chdir(ROOT)
-        self.assertEqual(cn.main(['--inventaire']), 0)
+        self.assertEqual(cn.main(['--inventaire', '--ref', '6a637c8']), 0)
 
 
 @unittest.skipUnless(shutil.which('pdflatex'), 'pdflatex absent')

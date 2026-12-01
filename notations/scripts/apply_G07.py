@@ -1,0 +1,342 @@
+#!/usr/bin/env python3
+"""G0.7 — application site par site d'un lot aux manuscrits, avec contrôles.
+
+Fiche d'un lot : sites rédactionnels rédigés (notations/G07/lot_<L>_redactionnel.yaml) et sites de
+substitution générés depuis l'état de base du lot (commit « base » : les textes sont lus par `git show`,
+jamais dans l'arbre de travail). La fiche complète générée est notations/G07/lot_<L>.yaml.
+
+Règles :
+- chaque site rédactionnel a un texte « avant » unique dans son fichier et le même nombre de lignes avant
+  et après ; un site ne chevauche aucun autre ;
+- les substitutions sont sélectionnées par motif, dans la portée du lot (fichiers, lignes conjointes
+  réservées à un lot ultérieur exclues), jamais par remplacement global ;
+- un seul passage par ligne : les \\rho situés dans un site rédactionnel sont traités par ce site.
+
+Modes (depuis la racine du dépôt) :
+  --fiche        écrit la fiche complète générée
+  --appliquer    applique le lot (refus si un fichier diffère de l'état de base)
+  --controler    contrôles après application (code 0 conforme, 1 sinon)
+  --retro DIR    écrit dans DIR une copie de Volume_I/ et Volume_II/ où les sites rédactionnels sont
+                 rétablis (les substitutions sont conservées) : sert au contrôle de rendu
+Références (trois niveaux, à ne pas confondre) :
+- g0-baseline (c74fa04) : référence historique immuable. Inventaires figés G0.1, catalogue G0.4 et
+  ses fichiers dérivés sont calculés sur elle (build_collisions.py lit les sources à ce tag) ;
+- commit de départ d'un lot (« base » de lot_<L>_redactionnel.yaml) : référence intermédiaire
+  d'application. La fiche est construite sur lui, la rétro-substitution le redonne, et les décomptes
+  « attendu » de forbidden_patterns.yaml valent pour l'état de départ de G0.7 (6a637c8) ;
+- état courant : corpus en cours d'harmonisation (arbre de travail).
+Un lot clos est contrôlé sur son état de clôture, c'est-à-dire la base du lot suivant quand la fiche
+de celui-ci existe ; sinon sur l'arbre de travail.
+Usage : .venv-g0/bin/python -I notations/scripts/apply_G07.py --lot L1 --controler
+"""
+import argparse
+import os
+import re
+import shutil
+import subprocess
+import sys
+
+import yaml
+
+PAT = 'notations/forbidden_patterns.yaml'
+
+LOTS = {
+    'L1': dict(
+        substitutions=[dict(motif='P-C1-RHO', avant='\\rho', apres='\\IWSRes', decisions=['C1'])],
+        # lignes réservées à L2 (expressions conjointes, un seul passage) : lignes portant un motif de L2
+        lignes_reservees=['P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II', 'P-C7-SIGMA',
+                          'P-C7-SIGMA-EXT', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A'],
+        attendu_substitutions=306,
+        motifs_soldes=['P-C6-PROF'],          # motifs entièrement traités par le lot
+        motifs_reduits={'P-C1-RHO': 89},      # décompte résiduel attendu (traitement en L2)
+        positif={'\\IWSRes': ('Volume_I/main.tex Volume_I/IWS_PART_III.tex Volume_I/Annexes/IWS_ANNEXE_[G-L].tex', 309)},
+    ),
+}
+
+
+class Erreur(Exception):
+    pass
+
+
+def git_show(base, path):
+    r = subprocess.run(['git', 'show', '%s:%s' % (base, path)], capture_output=True)
+    if r.returncode:
+        raise Erreur('fichier absent de %s : %s' % (base, path))
+    return r.stdout.decode('utf-8')
+
+
+def cloture(lot):
+    """État de clôture d'un lot : base du lot suivant si sa fiche existe, sinon None (arbre de travail)."""
+    ordre = sorted(LOTS)
+    i = ordre.index(lot)
+    if i + 1 < len(ordre):
+        p = 'notations/G07/lot_%s_redactionnel.yaml' % ordre[i + 1]
+        if os.path.exists(p):
+            return yaml.safe_load(open(p, encoding='utf-8'))['base']
+    return None
+
+
+def lecteur(ref):
+    if ref is None:
+        return lambda p: open(p, encoding='utf-8').read()
+    return lambda p: git_show(ref, p)
+
+
+def ligne_de(txt, pos):
+    return txt.count('\n', 0, pos) + 1
+
+
+def construire(lot):
+    conf = LOTS[lot]
+    red = yaml.safe_load(open('notations/G07/lot_%s_redactionnel.yaml' % lot, encoding='utf-8'))
+    base = red['base']
+    motifs = {m['id']: m for m in yaml.safe_load(open(PAT, encoding='utf-8'))['motifs']}
+    import glob
+    fichiers = {}
+
+    def texte(f):
+        if f not in fichiers:
+            fichiers[f] = git_show(base, f)
+        return fichiers[f]
+
+    sites = []
+    spans = {}
+    for s in red['sites']:
+        t = texte(s['fichier'])
+        if t.count(s['avant']) != 1:
+            raise Erreur('%s : texte « avant » trouvé %d fois' % (s['id'], t.count(s['avant'])))
+        if s['avant'].count('\n') != s['apres'].count('\n'):
+            raise Erreur('%s : nombre de lignes modifié' % s['id'])
+        if s['avant'].count('\\rho') - s['apres'].count('\\rho') != s.get('rho', 0):
+            raise Erreur('%s : décompte rho incohérent' % s['id'])
+        if s['apres'].count('\\IWSRes') - s['avant'].count('\\IWSRes') - s.get('rho', 0) != s.get('iwsres_ajoutes', 0):
+            raise Erreur('%s : décompte iwsres_ajoutes incohérent' % s['id'])
+        a = t.find(s['avant'])
+        d = dict(s, debut=a, fin=a + len(s['avant']), ligne=ligne_de(t, a), type='redactionnel')
+        sites.append(d)
+        spans.setdefault(s['fichier'], []).append((a, d['fin']))
+
+    def hits(mid):
+        m = motifs[mid]
+        out = []
+        for f in sorted({f for g in m['fichiers'] for f in glob.glob(g)}):
+            t = texte(f)
+            a, b = 0, len(t)
+            if m.get('entre'):
+                deb, fin = m['entre']
+                a = t.find(deb)
+                if fin:
+                    b = t.find(fin, a + len(deb))
+            for mt in re.finditer(m['motif'], t[:b]):
+                if mt.start() >= a:
+                    out.append((f, mt.start(), mt.end()))
+        return out
+
+    reservees = {(f, ligne_de(texte(f), p)) for mid in conf['lignes_reservees'] for f, p, _ in hits(mid)}
+    n = 0
+    for sub in conf['substitutions']:
+        for f, p, q in hits(sub['motif']):
+            t = texte(f)
+            if t[p:q] != sub['avant']:
+                raise Erreur('%s:%d : occurrence inattendue %r' % (f, ligne_de(t, p), t[p:q]))
+            if (f, ligne_de(t, p)) in reservees:
+                continue
+            if any(a <= p < b for a, b in spans.get(f, [])):
+                continue
+            n += 1
+            debl = t.rfind('\n', 0, p) + 1
+            finl = t.find('\n', p)
+            sites.append(dict(id='%s-R%03d' % (lot, n), fichier=f, type='substitution', avant=sub['avant'],
+                              apres=sub['apres'], decisions=sub['decisions'], debut=p, fin=q,
+                              ligne=ligne_de(t, p), colonne=p - debl,
+                              contexte=t[max(debl, p - 60):min(finl if finl >= 0 else len(t), q + 60)]))
+    total = n + sum(s.get('rho', 0) for s in red['sites'])
+    if total != conf['attendu_substitutions']:
+        raise Erreur('substitutions : %d (sites %d + sites rédactionnels %d), attendu %d' % (
+            total, n, total - n, conf['attendu_substitutions']))
+    par_f = {}
+    for s in sites:
+        par_f.setdefault(s['fichier'], []).append(s)
+    for f, ss in par_f.items():
+        ss.sort(key=lambda s: s['debut'])
+        for x, y in zip(ss, ss[1:]):
+            if y['debut'] < x['fin']:
+                raise Erreur('chevauchement : %s et %s' % (x['id'], y['id']))
+    return base, fichiers, par_f, red
+
+
+def appliquer_textes(fichiers, par_f):
+    """Retourne les textes après application et, par site, la position du texte « apres »."""
+    nouveaux, pos = {}, {}
+    for f, ss in par_f.items():
+        t = fichiers[f]
+        out, k, dec = [], 0, 0
+        for s in ss:
+            out.append(t[k:s['debut']])
+            nd = s['debut'] + dec
+            out.append(s['apres'])
+            pos[s['id']] = (nd, nd + len(s['apres']))
+            dec += len(s['apres']) - len(s['avant'])
+            k = s['fin']
+        out.append(t[k:])
+        nouveaux[f] = ''.join(out)
+    return nouveaux, pos
+
+
+def retablir(texte, ss, pos, garder=lambda s: False):
+    out, k = [], 0
+    for s in sorted(ss, key=lambda s: pos[s['id']][0]):
+        a, b = pos[s['id']]
+        if texte[a:b] != s['apres']:
+            raise Erreur('%s : texte « apres » absent à sa position' % s['id'])
+        out.append(texte[k:a])
+        out.append(s['apres'] if garder(s) else s['avant'])
+        k = b
+    out.append(texte[k:])
+    return ''.join(out)
+
+
+def fiche(lot, base, par_f, red):
+    sites = []
+    for f in sorted(par_f):
+        for s in par_f[f]:
+            d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
+            for k in ('colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'source'):
+                if k in s:
+                    d[k] = s[k]
+            sites.append(d)
+    n = {t: sum(1 for s in sites if s['type'] == t) for t in ('substitution', 'redactionnel')}
+    meta = dict(lot=lot, base=base, genere_par='notations/scripts/apply_G07.py --fiche',
+                sites=len(sites), par_type=n, conf={k: v for k, v in LOTS[lot].items()})
+    return '# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_%s_redactionnel.yaml.\n' % lot + \
+        yaml.safe_dump(dict(meta=meta, sites=sites), allow_unicode=True, sort_keys=False, width=200)
+
+
+def labels(txt):
+    return sorted(re.findall(r'\\label\{([^}]*)\}', txt))
+
+
+def controler(lot, base, fichiers, par_f, ref='auto'):
+    """Contrôles d'un lot sur son état de clôture (ref='auto'), un commit donné, ou l'arbre (ref=None)."""
+    import glob
+    if ref == 'auto':
+        ref = cloture(lot)
+    lire = lecteur(ref)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import check_notations as cn
+    conf = LOTS[lot]
+    err, rapport = [], []
+    nouveaux, pos = appliquer_textes(fichiers, par_f)
+    for f in sorted(par_f):
+        cur = lire(f)
+        if cur != nouveaux[f]:
+            err.append('%s : diffère de l\'application de la fiche' % f)
+            continue
+        if retablir(cur, par_f[f], pos) != fichiers[f]:
+            err.append('%s : la rétro-substitution par site ne redonne pas l\'état de base' % f)
+        if cur.count('\n') != fichiers[f].count('\n'):
+            err.append('%s : nombre de lignes modifié' % f)
+        lignes_sites = set()
+        for s in par_f[f]:
+            l0 = s['ligne']
+            lignes_sites.update(range(l0, l0 + s['avant'].count('\n') + 1))
+        modifiees = {i + 1 for i, (x, y) in enumerate(zip(fichiers[f].split('\n'), cur.split('\n'))) if x != y}
+        if modifiees - lignes_sites:
+            err.append('%s : lignes modifiées hors sites : %s' % (f, sorted(modifiees - lignes_sites)[:10]))
+        if labels(cur) != labels(fichiers[f]):
+            err.append('%s : étiquettes LaTeX modifiées' % f)
+        rapport.append('%-70s sites %3d ; lignes modifiées %3d' % (f, len(par_f[f]), len(modifiees)))
+    # fichiers du dépôt hors fiche : inchangés depuis la base
+    r = subprocess.run(['git', 'diff', '--name-only', base] + ([ref] if ref else []) + ['--', 'Volume_I', 'Volume_II'],
+                       capture_output=True, text=True)
+    hors = sorted(set(r.stdout.split()) - set(par_f))
+    if hors:
+        err.append('fichiers modifiés hors fiche : %s' % hors)
+    # motifs
+    motifs = yaml.safe_load(open(PAT, encoding='utf-8'))['motifs']
+    reservees = set()
+    for m in motifs:
+        if m['id'] in conf['lignes_reservees']:
+            reservees |= {(f, l) for f, l, _ in cn.scan(m, read=lire)}
+    for m in motifs:
+        h = cn.scan(m, read=lire)
+        if m['id'] in conf['motifs_soldes']:
+            att = 0
+        elif m['id'] in conf['motifs_reduits']:
+            att = conf['motifs_reduits'][m['id']]
+            hors_res = [(f, l) for f, l, _ in h if (f, l) not in reservees]
+            if hors_res:
+                err.append('%s : occurrences résiduelles hors lignes réservées : %s' % (m['id'], hors_res[:5]))
+        else:
+            att = m['attendu']
+        ok = len(h) == att
+        rapport.append('%-16s %4d  attendu %4d  %s' % (m['id'], len(h), att, 'OK' if ok else 'ÉCART'))
+        if not ok:
+            err.append('%s : %d, attendu %d' % (m['id'], len(h), att))
+    # contrôle positif
+    for macro, (globs, att) in conf['positif'].items():
+        n = sum(lire(f).count(macro) for g in globs.split() for f in glob.glob(g))
+        rapport.append('positif %-10s %4d  attendu %4d  %s' % (macro, n, att, 'OK' if n == att else 'ÉCART'))
+        if n != att:
+            err.append('positif %s : %d, attendu %d' % (macro, n, att))
+    for f, ss in par_f.items():
+        cur = lire(f)
+        for s in ss:
+            if s['type'] == 'redactionnel' and cur.count(s['apres']) != 1:
+                err.append('%s : texte « apres » non unique ou absent' % s['id'])
+    rapport.insert(0, 'état contrôlé : %s' % (ref or 'arbre de travail'))
+    return err, rapport
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--lot', required=True, choices=sorted(LOTS))
+    g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument('--fiche', action='store_true')
+    g.add_argument('--appliquer', action='store_true')
+    g.add_argument('--controler', action='store_true')
+    g.add_argument('--retro')
+    a = ap.parse_args()
+    try:
+        base, fichiers, par_f, red = construire(a.lot)
+        sortie = 'notations/G07/lot_%s.yaml' % a.lot
+        if a.fiche:
+            open(sortie, 'w', encoding='utf-8').write(fiche(a.lot, base, par_f, red))
+            print('fiche écrite : %s (%d sites)' % (sortie, sum(len(v) for v in par_f.values())))
+            return 0
+        if a.appliquer:
+            if os.path.exists(sortie) and open(sortie, encoding='utf-8').read() != fiche(a.lot, base, par_f, red):
+                raise Erreur('fiche %s différente de la génération' % sortie)
+            for f in par_f:
+                if open(f, encoding='utf-8').read() != fichiers[f]:
+                    raise Erreur('%s diffère de l\'état de base %s : application refusée' % (f, base))
+            nouveaux, _ = appliquer_textes(fichiers, par_f)
+            for f, t in nouveaux.items():
+                open(f, 'w', encoding='utf-8').write(t)
+            print('lot %s appliqué : %d fichiers, %d sites' % (a.lot, len(nouveaux), sum(len(v) for v in par_f.values())))
+            return 0
+        if a.retro:
+            nouveaux, pos = appliquer_textes(fichiers, par_f)
+            for v in ('Volume_I', 'Volume_II'):
+                shutil.copytree(v, os.path.join(a.retro, v))
+            for f, ss in par_f.items():
+                cur = open(f, encoding='utf-8').read()
+                t = retablir(cur, ss, pos, garder=lambda s: s['type'] == 'substitution')
+                open(os.path.join(a.retro, f), 'w', encoding='utf-8').write(t)
+            print('copie de rendu écrite dans %s' % a.retro)
+            return 0
+        err, rapport = controler(a.lot, base, fichiers, par_f)
+        if os.path.exists(sortie) and open(sortie, encoding='utf-8').read() != fiche(a.lot, base, par_f, red):
+            err.append('fiche %s différente de la génération' % sortie)
+        print('\n'.join(rapport))
+        for e in err:
+            print('  ERREUR', e)
+        print('résultat : %s' % ('conforme' if not err else '%d erreur(s)' % len(err)))
+        return 1 if err else 0
+    except Erreur as e:
+        print('ERREUR :', e)
+        return 2
+
+
+if __name__ == '__main__':
+    sys.exit(main())

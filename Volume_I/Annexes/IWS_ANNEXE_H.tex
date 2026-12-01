@@ -15,9 +15,9 @@ seulement une factorisation de la réponse par l'état survivant. Les
 classification des motifs non monotones apparaissent ensuite comme des
 conséquences supplémentaires, valables sous des hypothèses explicites.
 
-Dans tout l'appendice, le couple d'observation $(\mathfrak B,\rho)$ est
+Dans tout l'appendice, le couple d'observation $(\mathfrak B,\IWSRes)$ est
 déclaré. La classe $\mathfrak B$ peut être minimale : aucune stabilité
-par continuation n'est utilisée. La résolution $\rho$ est supposée
+par continuation n'est utilisée. La résolution $\IWSRes$ est supposée
 compatible avec la sonde considérée au sens de l'Appendice~G.
 
 \begin{encadre}[title={Résultat directeur}]
@@ -29,7 +29,7 @@ $\mathbf s_{\mathrm r}$. Il existe donc une application
 \]
 telle que
 \[
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
 \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
 \]
@@ -150,7 +150,7 @@ existe une exécution unique
 \[
 \operatorname{Exec}_{\mathcal P}(X).
 \]
-La lecture $\omega_\rho$ appliquée à cette exécution est donc elle aussi
+La lecture $\omega_\IWSRes$ appliquée à cette exécution est donc elle aussi
 univoque.
 
 \paragraph{(E1) --- Regraine canonique.}
@@ -195,7 +195,7 @@ Ces propriétés n'interviennent que dans certains corollaires.
 
 \resultstep{thm:H-contenu-survivant}
 \begin{encadre}[title={Théorème \theproposition{} --- Réduction au contenu survivant}]
-Soient $\mathcal P$ une sonde admissible et $\rho$ une résolution
+Soient $\mathcal P$ une sonde admissible et $\IWSRes$ une résolution
 d'observation. Sous O1 et (E1)--(E3), pour tout système dont l'état au moment
 de la regraine appartient à $\Sigma_{\mathrm{ext}}$, il existe une
 fonction
@@ -206,7 +206,7 @@ telle que
 \begin{equation}
 \label{eq:annexe-H-theoreme-reduction}
 \boxed{
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
 \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),
 }
@@ -239,19 +239,19 @@ pour déterminer la dynamique future. Par O1, l'exécution
 \bigl(X_{\mathrm r}(\mathbf s_{\mathrm r})\bigr)
 \]
 est une fonction univoque de $\mathbf s_{\mathrm r}$. En composant cette
-application avec la lecture $\omega_\rho$, on définit
+application avec la lecture $\omega_\IWSRes$, on définit
 \begin{equation}
 \label{eq:annexe-H-definition-omega}
 \Omega_{\mathcal P,\rho}(\mathbf s)
 :=
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
 (y_0,0,0,0,\mathbf s)
 \right).
 \end{equation}
 Il vient immédiatement
 \[
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
 \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
 \]
@@ -273,7 +273,7 @@ en appliquant la sonde :
 \longmapsto
 \operatorname{Exec}_{\mathcal P}
 \longmapsto
-\mathcal Y_\rho.
+\mathcal Y_\IWSRes.
 \]
 Elle peut être calculée analytiquement, mesurée numériquement ou estimée
 expérimentalement. Le théorème affirme que cette carte nue suffit ensuite
@@ -283,11 +283,11 @@ Pour une lecture binaire d'appropriation, on peut écrire
 \[
 \Omega_{\mathcal P,\rho}(\mathbf s)
 =
-\mathbf 1_{A_{\mathcal P,\rho}}(\mathbf s),
+\mathbf 1_{A_{\mathcal P,\IWSRes}}(\mathbf s),
 \]
 où
 \[
-A_{\mathcal P,\rho}
+A_{\mathcal P,\IWSRes}
 =
 \left\{
 \mathbf s\in\mathcal S
@@ -298,7 +298,7 @@ A_{\mathcal P,\rho}
 est l'ensemble d'appropriation de la sonde sur la section éteinte. Sa
 frontière
 \[
-\partial A_{\mathcal P,\rho}
+\partial A_{\mathcal P,\IWSRes}
 \]
 peut posséder plusieurs composantes. Le théorème~\ref{thm:H-contenu-survivant} ne la suppose ni
 connexe ni réduite à un point.
@@ -367,7 +367,7 @@ $S_{\mathcal A}(s_0)\mathbf u_1$, alors
 \begin{equation}
 \label{eq:annexe-H-composition}
 \boxed{
-\mathcal R_{X_0(s_0)}^{\rho}
+\mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
 \Omega_{\mathcal P,\rho}
@@ -376,7 +376,7 @@ $S_{\mathcal A}(s_0)\mathbf u_1$, alors
 \end{equation}
 Lorsque $S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)$,
 \[
-\mathcal R_{X_0(s_0)}^{\rho}
+\mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
 \Omega_{\mathcal P,\rho}
@@ -466,7 +466,7 @@ Même si $\Omega$ possède une unique commutation, l'équation
 $S_{\mathcal A}(s_0)=s^{\star}$ peut avoir plusieurs solutions lorsque
 $S_{\mathcal A}$ n'est pas injective. Réciproquement, même si
 $S_{\mathcal A}$ est strictement monotone, plusieurs composantes de la
-frontière de $A_{\mathcal P,\rho}$ peuvent engendrer plusieurs
+frontière de $A_{\mathcal P,\IWSRes}$ peuvent engendrer plusieurs
 commutations de la famille préfixée.
 
 Ainsi, l'unicité du seuil final exige au moins deux contrôles distincts :
@@ -517,10 +517,10 @@ toute sonde admissible $\mathcal P$ placée après extinction et regraine,
 =
 \mathbf s_{\mathrm r}(\mathcal H')
 \quad\Longrightarrow\quad
-\mathcal R^{\rho}_{X_0}
+\mathcal R^{\IWSRes}_{X_0}
 (\mathcal H\cdot\mathcal P)
 =
-\mathcal R^{\rho}_{X_0}
+\mathcal R^{\IWSRes}_{X_0}
 (\mathcal H'\cdot\mathcal P).
 \end{equation}
 En particulier, injecter le contenu
@@ -560,7 +560,7 @@ f(s_0)
 \]
 Toute alternance de la réponse est donc produite par l'intersection de
 la courbe $S_{\mathcal A}(I)$ avec la frontière de l'ensemble
-$A_{\mathcal P,\rho}$.
+$A_{\mathcal P,\IWSRes}$.
 
 Pour une lecture binaire, deux mécanismes suffisent à engendrer des
 motifs complexes :
@@ -587,7 +587,7 @@ de la famille préfixée est contenu dans
 \begin{equation}
 \label{eq:annexe-H-preimage-frontiere}
 S_{\mathcal A}^{-1}
-\bigl(\partial A_{\mathcal P,\rho}\bigr).
+\bigl(\partial A_{\mathcal P,\IWSRes}\bigr).
 \end{equation}
 Si $\Omega_{\mathcal P,\rho}$ est localement constante sur chaque
 composante de
@@ -612,7 +612,7 @@ changer la valeur binaire, et certaines composantes de frontière peuvent
 \label{annexe-H-iles}
 
 Une \emph{île d'appropriation} est une composante bornée de
-$A_{\mathcal P,\rho}$ sur l'axe ou la section étudiée. Une \emph{île de
+$A_{\mathcal P,\IWSRes}$ sur l'axe ou la section étudiée. Une \emph{île de
 repos} est une composante bornée de son complément. Ces objets
 appartiennent déjà à la géométrie de la sonde nue. Ils ne sont donc pas,
 en général, des artefacts produits par la composition avec une amorce.
@@ -792,7 +792,7 @@ S_{\mathcal A}(b)=s^{\star},
 &\text{si la sonde a une commutation unique},\\
 \text{compression par }\mathbf s,
 &\text{pour les histoires sous-critiques séparées},\\
-S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\rho}),
+S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes}),
 &\text{pour localiser les bascules générales}.
 \end{cases}
 \end{array}
@@ -836,10 +836,10 @@ $\mathbf s_{\mathrm r}$
 $\mathcal P$
 & sonde appliquée après extinction et regraine \\
 $\Omega_{\mathcal P,\rho}$
-& carte de réponse de la sonde nue à la résolution $\rho$ \\
-$A_{\mathcal P,\rho}$
+& carte de réponse de la sonde nue à la résolution $\IWSRes$ \\
+$A_{\mathcal P,\IWSRes}$
 & ensemble des contenus donnant l'appropriation pour la sonde nue \\
-$\partial A_{\mathcal P,\rho}$
+$\partial A_{\mathcal P,\IWSRes}$
 & frontière de commutation sur l'espace des contenus \\
 $\mathcal A$
 & préfixe d'histoire étudié avant la sonde \\

@@ -32,7 +32,7 @@ Il existe une carte
 \]
 telle que
 \[
-\mathcal R_z^\rho(\mathcal P)
+\mathcal R_z^\IWSRes(\mathcal P)
 =
 \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
 \]
@@ -108,15 +108,15 @@ des états et suffisance comportementale du résumé $z$.
 \subsection{Lecture et segmentation}
 \label{annexe-I-lecture}
 
-Le couple d'observation $(\mathfrak B,\rho)$ et la sonde $\mathcal P$
+Le couple d'observation $(\mathfrak B,\IWSRes)$ et la sonde $\mathcal P$
 sont déclarés. Pour une lecture terminale, aucune condition
 supplémentaire n'est nécessaire. Pour une lecture de chemin, on suppose
 la compatibilité à la segmentation et au suffixe définie dans
 l'Appendice~G. La réponse est
 \[
-\mathcal R_X^\rho(\mathcal P)
+\mathcal R_X^\IWSRes(\mathcal P)
 =
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}(X)
 \right).
 \]
@@ -140,9 +140,9 @@ interne omise du résumé est comportementalement inerte sous la sonde et
 la loi déclarées. Formellement, pour tous $ssc_1,ssc_2$ admissibles,
 \begin{equation}
 \label{eq:annexe-I-inertie}
-\mathcal R_{\iota(z;ssc_1)}^\rho(\mathcal P)
+\mathcal R_{\iota(z;ssc_1)}^\IWSRes(\mathcal P)
 =
-\mathcal R_{\iota(z;ssc_2)}^\rho(\mathcal P).
+\mathcal R_{\iota(z;ssc_2)}^\IWSRes(\mathcal P).
 \end{equation}
 
 \paragraph{(A4) --- Regraine commune.}
@@ -197,7 +197,7 @@ voisinage de $\mathcal M_{\mathrm{al}}$ est une question distincte.
 \resultstep{prop:I-etat-lent-aligne}
 \begin{encadre}[title={Proposition \theproposition{} --- Paramétrage exact par l'état lent aligné}]
 Sous (A1)--(A4), pour toute sonde admissible $\mathcal P$ et toute
-résolution $\rho$, il existe une application unique sur le domaine
+résolution $\IWSRes$, il existe une application unique sur le domaine
 atteignable
 \[
 \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
@@ -207,13 +207,13 @@ $z=(p,\chi,\theta,s)$,
 \begin{equation}
 \label{eq:annexe-I-proposition}
 \boxed{
-\mathcal R_z^\rho(\mathcal P)
+\mathcal R_z^\IWSRes(\mathcal P)
 =
 \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
 }
 \end{equation}
 Deux histoires qui déposent le même $z$ avant la sonde sont donc
-indiscernables par cette sonde à la résolution $\rho$.
+indiscernables par cette sonde à la résolution $\IWSRes$.
 \end{encadre}
 
 \paragraph{Démonstration.}
@@ -227,7 +227,7 @@ $ssc_0$ et posons
 \label{eq:annexe-I-definition-Omega}
 \widehat\Omega_{\mathcal P,\rho}(z)
 :=
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
 \bigl(\iota(z;ssc_0)\bigr)
 \right).
@@ -287,7 +287,7 @@ protocole et à la résolution.
 
 Pour une lecture binaire, définissons
 \[
-A_{\mathcal P,\rho}
+A_{\mathcal P,\IWSRes}
 =
 \left\{
 z\in Z
@@ -300,7 +300,7 @@ Sa frontière relative dans $Z$ est
 \label{eq:annexe-I-Sigma}
 \Sigma_{\mathcal P,\rho}
 =
-\partial_Z A_{\mathcal P,\rho}.
+\partial_Z A_{\mathcal P,\IWSRes}.
 \end{equation}
 Elle rassemble les états lents pour lesquels une variation arbitrairement
 petite, à la résolution déclarée, peut modifier l'issue.
@@ -329,7 +329,7 @@ d'une composante de réponse à une autre traverse cette frontière.
 
 La section étudiée dans l'Appendice~H vérifie
 \[
-\partial A^{\mathrm{ext}}_{\mathcal P,\rho}
+\partial A^{\mathrm{ext}}_{\mathcal P,\IWSRes}
 =
 \Sigma_{\mathcal P,\rho}
 \cap Z_{\mathrm{ext}}
@@ -446,7 +446,7 @@ bien le sous-modèle démontré.
 La Proposition~\ref{prop:I-etat-lent-aligne} ne requiert pas :
 \begin{itemize}
 \item que $\widehat\Omega_{\mathcal P,\rho}$ soit continue ;
-\item que $A_{\mathcal P,\rho}$ soit connexe ;
+\item que $A_{\mathcal P,\IWSRes}$ soit connexe ;
 \item que $\Sigma_{\mathcal P,\rho}$ soit une variété lisse ;
 \item que la réponse soit monotone en $s$, $\theta$, $\chi$ ou $p$ ;
 \item que toutes les coordonnées de $z$ soient actives ;
@@ -491,10 +491,10 @@ requiert la compatibilité au suffixe de l'Appendice~G.
 
 \paragraph{Extinction approchée.}
 Lorsque certaines coordonnées sont petites mais non nulles, on ne peut
-les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, une borne de la
+les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, si l'espace de lecture \(\mathcal Y_{\IWSRes}\) est muni d'une distance déclarée \(d_{\IWSRes}\), une borne de la
 forme
 \[
-d_\rho\!\left(
+d_\IWSRes\!\left(
 \widehat\Omega(p,\chi,\theta,s),
 \Omega(s)
 \right)
@@ -509,7 +509,7 @@ comme dans Proposition~\ref{prop:H-extinction-approchee}.
 \paragraph{Changement de résolution.}
 Une coordonnée inactive à une résolution grossière peut devenir active
 à une résolution plus fine. La suffisance et l'activité sont toujours
-relatives à $(\mathfrak B,\rho)$.
+relatives à $(\mathfrak B,\IWSRes)$.
 
 \section{Dépendances logiques et usages}
 \label{annexe-I-dependances}
@@ -552,7 +552,7 @@ $\mathcal M_{\mathrm{al}}$ & sous-espace invariant des états alignés \\
 $\iota(z;ssc)$ & injection de l'état lent dans l'état complet regrainé \\
 $\widehat\Omega_{\mathcal P,\rho}$ & carte de réponse sur l'état lent aligné \\
 $\Omega_{\mathcal P,\rho}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
-$A_{\mathcal P,\rho}$ & ensemble d'appropriation dans $Z$ \\
+$A_{\mathcal P,\IWSRes}$ & ensemble d'appropriation dans $Z$ \\
 $\Sigma_{\mathcal P,\rho}$ & frontière relative de l'ensemble d'appropriation \\
 $H$ & carte de dépôt d'une famille historique dans $Z$ \\
 \bottomrule

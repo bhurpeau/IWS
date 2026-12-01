@@ -9,13 +9,15 @@ Un motif borne une portée ; il ne prouve pas l'identité de chaque occurrence.
 Usage (depuis la racine) :
   .venv-g0/bin/python -I notations/scripts/check_notations.py              occurrences restantes
   .venv-g0/bin/python -I notations/scripts/check_notations.py --inventaire compare aux inventaires « attendu »
-  options : --motif ID (un seul motif) ; --detail (liste des occurrences)
+  options : --motif ID (un seul motif) ; --detail (liste des occurrences) ;
+            --ref COMMIT (lit les manuscrits à ce commit, par git show : inventaire de référence avant un lot G0.7)
 Codes de sortie : 0 conforme (aucune occurrence ; ou, avec --inventaire, comptes égaux aux inventaires) ;
 1 occurrences restantes ou écart d'inventaire ; 2 erreur de configuration (motif invalide, fichier ou borne absents).
 """
 import argparse
 import glob
 import re
+import subprocess
 import sys
 
 import yaml
@@ -60,13 +62,16 @@ def main(argv=None):
     ap.add_argument('--motif')
     ap.add_argument('--detail', action='store_true')
     ap.add_argument('--patterns', default=PAT)
+    ap.add_argument('--ref')
     a = ap.parse_args(argv)
+    lire = (lambda p: subprocess.run(['git', 'show', '%s:%s' % (a.ref, p)], capture_output=True, check=True).stdout.decode('utf-8')) \
+        if a.ref else (lambda p: open(p, encoding='utf-8').read())
     try:
         conf = yaml.safe_load(open(a.patterns, encoding='utf-8'))
         motifs = [m for m in conf['motifs'] if not a.motif or m['id'] == a.motif]
         if not motifs:
             raise ConfigError('motif inconnu : %s' % a.motif)
-        res = [(m, scan(m)) for m in motifs]
+        res = [(m, scan(m, read=lire)) for m in motifs]
     except ConfigError as e:
         print('ERREUR DE CONFIGURATION :', e)
         return 2

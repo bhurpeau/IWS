@@ -10,14 +10,14 @@ alors détecter qu'un résumé d'état est incomplet, mais elle ne peut pas
 trancher l'emplacement ontologique de la variable manquante.
 
 Le résultat est relatif à une classe d'histoires $\mathfrak B$, à une
-résolution $\rho$ et à un domaine réalisable. Il ne dit pas que toute
+résolution $\IWSRes$ et à un domaine réalisable. Il ne dit pas que toute
 mémoire est de dimension finie, ni que toute dépendance historique est
 markovianisable. Sa frontière exacte est la réalisabilité causale et
 markovienne de la plasticité considérée.
 
 \begin{encadre}[title={Résultat directeur}]
 Soit une présentation plastique dans laquelle une variable interne $\gamma$ modifie la loi d'action. Si $\gamma$ possède une dynamique causale, markovienne et réalisable, alors cette présentation est équivalente, pour toute observation fondée sur les exécutions, à une
-présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions ; elles sont donc équivalentes en réponse pour \((\mathfrak B,\rho)\).
+présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions ; elles sont donc équivalentes en réponse pour \((\mathfrak B,\IWSRes)\).
 \end{encadre}
 
 \section{Deux présentations d'un même mécanisme}
@@ -98,7 +98,7 @@ exécution déterministe. Dans une extension stochastique, elles doivent
 être couplées par la même réalisation du bruit.
 
 \item[(P5) Observation par les exécutions.] La lecture
-$\omega_\rho$ et la réponse $\mathcal R^{\mathfrak B,\rho}$ dépendent de
+$\omega_\IWSRes$ et la réponse $\mathcal R^{\mathfrak B,\IWSRes}$ dépendent de
 l'exécution produite, non de l'étiquette ``état'' ou ``loi'' attachée à
 ses coordonnées.
 
@@ -174,24 +174,24 @@ et la présentation à état augmenté et loi figée
 (\Psi\oplus\gamma,\mathcal G_{\mathrm{fig}})
 \]
 sont $\mathcal R$-équivalentes pour toute classe d'histoires
-$\mathfrak B$ et toute résolution $\rho$ compatibles avec le domaine
+$\mathfrak B$ et toute résolution $\IWSRes$ compatibles avec le domaine
 déclaré :
 \[
 (\Psi,\mathcal G_{\mathrm{pl}})
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 (\Psi\oplus\gamma,\mathcal G_{\mathrm{fig}}).
 \]
 Plus précisément, pour toute $\mathcal H\in\mathfrak B$,
 \[
-\mathcal R_{\mathrm{pl}}^{\rho}(\mathcal H)
+\mathcal R_{\mathrm{pl}}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{\mathrm{fig}}^{\rho}(\mathcal H).
+\mathcal R_{\mathrm{fig}}^{\IWSRes}(\mathcal H).
 \]
 \end{encadre}
 
 \paragraph{Démonstration.}
 Le Lemme~\ref{lem:K-identite-executions} donne l'identité des exécutions pour toute histoire
-admissible. Par (P5), la lecture à résolution $\rho$ prend donc la même
+admissible. Par (P5), la lecture à résolution $\IWSRes$ prend donc la même
 valeur dans les deux présentations. L'égalité vaut point par point sur
 $\mathfrak B$, donc les cartes de réponse et les quotients d'observation
 coïncident. \hfill$\square$
@@ -238,7 +238,7 @@ paramètre plastique de la loi ou comme une variable d'état.
 
 \resultstep{cor:K-horloge-ontologie}
 \begin{encadre}[title={Corollaire \theproposition{} --- Détectable comme horloge, indécidable comme ontologie}]
-À $(\mathfrak B,\rho)$ fixés, l'observation peut établir :
+À $(\mathfrak B,\IWSRes)$ fixés, l'observation peut établir :
 \begin{enumerate}
 \item l'insuffisance d'un résumé déclaré ;
 \item l'activité décisionnelle d'une coordonnée supplémentaire ;
@@ -255,13 +255,13 @@ Sous les hypothèses de l'Appendice I appliquées à l'état augmenté, il
 existe une carte
 \[
 \widehat\Omega^{(5)}_{\mathcal P,\rho}:
-Z_5\longrightarrow\mathcal Y_\rho,
+Z_5\longrightarrow\mathcal Y_\IWSRes,
 \qquad
 Z_5\subseteq\mathbb R^5,
 \]
 telle que
 \[
-\mathcal R^{\rho}_{z_5}(\mathcal P)
+\mathcal R^{\IWSRes}_{z_5}(\mathcal P)
 =
 \widehat\Omega^{(5)}_{\mathcal P,\rho}(p,\chi,\theta,s,\gamma).
 \]
@@ -304,13 +304,13 @@ issues observées. \hfill$\square$
 
 Pour une sortie binaire, posons
 \[
-A^{(5)}_{\mathcal P,\rho}
+A^{(5)}_{\mathcal P,\IWSRes}
 =
 \{z_5\in Z_5:\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)=1\},
 \qquad
 \Sigma^{(5)}_{\mathcal P,\rho}
 =
-\partial_{Z_5}A^{(5)}_{\mathcal P,\rho}.
+\partial_{Z_5}A^{(5)}_{\mathcal P,\IWSRes}.
 \]
 À $\gamma$ fixé, la section
 \[
@@ -345,7 +345,7 @@ La distinction entre une loi d'espèce plastique et un individu doté
 d'un état lent supplémentaire est relative à la présentation déclarée.
 Cette convention est contrainte par l'équivalence dynamique : elle est un
 choix de factorisation, jamais une licence pour modifier les exécutions.
-Elle ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\rho}$.
+Elle ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\IWSRes}$.
 L'invariant accessible par le protocole est la structure des coordonnées
 actives nécessaires à la fermeture du comportement sur le domaine et à
 la résolution considérés.
@@ -369,7 +369,7 @@ de réponse sur le domaine déclaré ;
 \item leur niveau d'activité ponctuelle, locale ou globale au sens de
 l'Appendice I.
 \end{enumerate}
-Ce spectre est relatif à $(\mathfrak B,\rho)$ : une coordonnée inactive
+Ce spectre est relatif à $(\mathfrak B,\IWSRes)$ : une coordonnée inactive
 pour une classe pauvre de sondes peut devenir nécessaire lorsque le
 budget ou la résolution augmentent. La preuve de l'existence et de
 l'unicité d'un spectre minimal dépasse la portée du présent appendice.
@@ -434,7 +434,7 @@ Le théorème construit une réalisation, non une réalisation minimale. Plusieu
 \paragraph{Changement de résolution.}
 L'activité de $\gamma$ peut disparaître à résolution grossière et
 réapparaître à résolution fine. Toutes les affirmations de nécessité et
-de suffisance restent indexées par $(\mathfrak B,\rho)$.
+de suffisance restent indexées par $(\mathfrak B,\IWSRes)$.
 
 \section{Dépendances logiques}
 \label{annexe-K-dependances}

@@ -258,3 +258,147 @@ Aucune expression mathématique, aucun autre préambule, aucune figure ni preuve
 - Les dépôts connexes sont propres (iws-lean `e9fb1a6`, IWS_minimality_package `b1a9738`, IWS_1 `4240233`).
 
 **Commit envisagé (après validation) :** `Volume_I/main.tex`, `Volume_I/iws-notations.sty`, `notations/scripts/render_registry.py`, `notations/scripts/tests/test_canonical.py`, `audits/G0/G0_07_application_plan.md`, `audits/G0/RESERVES.md`, `audits/G0/STATUS.md`. Aucune sortie de compilation (elles sont toutes hors dépôt).
+
+## 10. Lot L1 — cadre observationnel (30/11/2026 ; validé le 01/12/2026)
+
+**Base :** état compilé de L0 (`6a637c8`). Résultat validé par l'auteur (§ 10.5), committé et poussé.
+
+### 10.1 Fiche et application
+
+**Fiche** (`notations/G07/`) :
+- 17 sites rédactionnels rédigés (`lot_L1_redactionnel.yaml`) ;
+- 300 sites de substitution générés depuis l'état de base ;
+- au total, la fiche complète générée `lot_L1.yaml` compte 317 sites.
+
+**Script** `notations/scripts/apply_G07.py` :
+- il lit l'état de base par `git show`, construit et vérifie la fiche, puis applique le lot ;
+- il refuse :
+  - un texte « avant » absent ou non unique ;
+  - un site rédactionnel qui change le nombre de lignes ;
+  - un chevauchement de sites ;
+  - un fichier différent de l'état de base ;
+- options : `--controler` pour les contrôles, `--retro` pour la copie de rendu.
+
+**Sélection des ρ :**
+- **Motif :** P-C1-RHO.
+- **Exclusions :**
+  - les 84 lignes réservées à L2, c'est-à-dire les lignes portant un motif de L2 ;
+  - les ρ situés dans un site rédactionnel, qui sont traités par ce site (un seul passage par ligne).
+- **Réconciliation [CTRL] :** 300 sites de substitution et 6 ρ inclus dans 5 sites rédactionnels, soit les **306** ρ de L1.
+
+| Fichier | Substitutions ρ | Sites rédactionnels (ρ inclus) |
+|---|---|---|
+| annexe G | 109 | 4 (0) |
+| annexe L | 56 | 5 (2) |
+| livre III | 73 | 3 (4) |
+| annexe H | 25 | — |
+| annexe I | 17 | 1 (0) |
+| annexe K | 17 | — |
+| annexe J | 2 | — |
+| `main.tex` | 1 | 1 (0) |
+| volume II | — | 3 (0) |
+
+### 10.2 Sites rédactionnels (contrôle différentiel du sens)
+
+Aucun de ces sites n'est une substitution pure. Pour chacun, le texte provient d'une proposition ou d'une décision du journal ; aucune hypothèse, définition ni relation nouvelle n'est introduite.
+
+| Site | Décisions | Avant → après | Contrôle du sens |
+|---|---|---|---|
+| E01 annexe G l. 46–47 | C2, S1 | « l'ensemble des états complets ou, plus généralement, des présentations de systèmes admises dans le Tome III » → « le domaine déclaré de réalisations soumises à comparaison observationnelle. La comparaison des états complets d'un système fixé en est un cas particulier, sous les conditions d'exécutabilité et de comparabilité applicables. » | proposition G0.5c § 15.2 ; généralité S1 ; mention des présentations suspendue à C4 ; ni fibration, ni partition, ni identification 𝔛 ↔ \mathcal X |
+| E02 table de l'annexe G | C2 | « Ensemble des états complets ou des présentations de systèmes » → « Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l'annexe) » | proposition § 15.2 |
+| E03 encadré « Vocabulaire » | D-A4 | « … devient une congruence comportementale. » → « … congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition G.2). » | restitue la condition existante de la proposition G.2, sans la modifier |
+| E04 encadré « Vocabulaire » | D-A4 | phrase ajoutée : le volume II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de 𝔅 | renvoi N-1b ; H-EXEC non assimilée ; X028, X029 candidates |
+| E05 annexe L l. 22 | C2 | « un ensemble de systèmes ou de conditions initiales 𝔛 » → « un domaine déclaré de réalisations 𝔛 (Appendice G), par exemple des systèmes ou des conditions initiales » | proposition § 15.2 ; spécialisation conservée comme illustration |
+| E06 annexe L l. 24 | C1 | « une résolution de lecture ρ » → « une résolution d'observation 𝔯 » | désignation de référence (complément C1) |
+| E07 table de l'annexe L | C2 | « systèmes ou conditions initiales comparés » → « réalisations comparées (domaine déclaré, Appendice G) » | proposition § 15.2 |
+| E08 table de l'annexe L | C1 | « résolution de lecture » → « résolution d'observation » | complément C1 |
+| E09 annexe L l. 348 | C6 (complément C4) | « deux présentations P et P′ telles que » → « deux présentations P et P′ d'un système, comparées comme réalisations du domaine 𝔛, telles que » | rédaction indicative validée (G0.5c § 17.2) ; aucune définition constitutive |
+| E10 annexe I, « Extinction approchée » | S3, C1 | « Pour une observable pré-binaire, une borne… » → « Pour une observable pré-binaire, si l'espace de lecture \mathcal Y_𝔯 est muni d'une distance déclarée d_𝔯, une borne… » | placement S3 : distance déclarée, locale, non canonique ; borne toujours conditionnelle et soumise à « une régularité locale » |
+| E11 livre III l. 300 | C1, C2 | « ρ désignera donc une *lecture*, ou de manière équivalente une résolution d'observation » → « 𝔯 désignera donc une *résolution d'observation* ; on parle aussi de la lecture 𝔯, en la distinguant des applications de lecture, terminales ou de chemin, de l'Annexe G » | harmonisation demandée (§ 15.2) ; les emplois « la lecture 𝔯 » des l. 335, 383 et 1740 restent licites |
+| E12 livre III l. 356 | C1 (complément C3) | « et à la lecture ρ » → « et à la résolution 𝔯 » | définition alignée sur E11 |
+| E13 livre III l. 1385 | C1 (complément C3) | « une lecture ρ » → « une résolution 𝔯 » | définition alignée sur E11 |
+| E14 `main.tex` | C6 (complément) | « profondeur expérimentale » → « profondeur de séparabilité » | hauteur de l'ultramétrique de l'annexe L (§ 21.3) |
+| E15 volume II, titre l. 318 | C6 | « Profondeur comportementale… » → « Profondeur événementielle et raffinement des fibres » | seul le nom change |
+| E16 volume II l. 320 | C6 | « La profondeur k » → « La profondeur événementielle k » | définition inchangée ; décompte non élargi |
+| E17 volume II l. 1150 | D-A4 | « l'équivalence de Nerode impose » → « l'équivalence de Nerode dans une fibre impose » | qualification N-1b |
+
+**Non modifiés, conformément aux décisions :**
+- livre III l. 132 (C2) ;
+- emplois « la lecture 𝔯 » (l. 335, 383, 1740) ;
+- `main.tex` l. 171, « une résolution de lecture (𝔯) » : introduction non formelle, hors périmètre selon le complément C1 ; seul ρ y est remplacé. **Signalé** pour décision éventuelle.
+
+### 10.3 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Réconciliation | 317 sites appliqués sur 317 ; 306 ρ remplacés ; aucune ligne modifiée hors des sites ; nombre de lignes de chaque fichier inchangé ; aucun autre fichier de `Volume_I/` ou `Volume_II/` modifié |
+| Rétro-substitution par site | rétablir chaque site (texte « après » → texte « avant », à sa position) redonne l'état de base octet pour octet, dans les 9 fichiers |
+| Contrôle de rendu des substitutions | copie où les sites rédactionnels sont rétablis et où `\IWSRes` est rendu par `{\rho}` : PDF du volume I **identique octet pour octet** à celui de L0. Les 300 substitutions sont donc purement notationnelles, et le groupement de la macro n'a aucun effet de composition |
+| Contrôle positif | `\IWSRes` dans la portée de C1 : **309** = 306 remplacements + 3 écritures nouvelles (E10 : \mathcal Y_𝔯 et d_𝔯 ; E11 : « la lecture 𝔯 ») ; chaque texte « après » rédactionnel présent une fois |
+| Motifs, résidus | P-C1-RHO : **89**, tous sur des lignes réservées à L2 ; P-C6-PROF : **0** ; les 18 autres motifs gardent exactement leur décompte de référence |
+| Inventaire de référence | `check_notations.py --inventaire --ref 6a637c8` : 20 / 20 conformes |
+| Étiquettes | ensemble des `\label` de chaque fichier inchangé |
+
+**Compilations** (séquences de référence G0.0, pdflatex, `SOURCE_DATE_EPOCH` fixé, copies hors dépôt) :
+
+| | Volume I L0 → L1 | Volume II L0 → L1 |
+|---|---|---|
+| Codes de sortie | 0 0 0 0 → 0 0 0 0 | 0 0 0 → 0 0 0 |
+| Pages | 306 → 306 | **41 → 42** |
+| Erreurs ; références ou citations non définies ; « Rerun » | 0 ; 0 ; 0 → identique | 0 ; 0 ; 0 → identique |
+| Overfull / underfull | 2 / 7 → 2 / 7 | 0 / 0 → 0 / 0 |
+| Avertissements | 0 → 0 | 8 hyperref (R-G0-07) → 8 |
+| Labels | 525 → 525, **identiques avec leurs numéros de page** | 19 → 19 ; 14 changent de page |
+
+**Écarts de composition (documentés, attendus) :**
+- **Volume I :** une fois ρ et 𝔯 rendus identiques, le texte de 18 pages diffère (sites rédactionnels et largeurs de glyphe). Le début de page ne change qu'aux pages 281 et 303 (reflux local) ; aucune référence ne change de page.
+- **Volume II :**
+  - le paragraphe de la l. 320 (E16, « profondeur événementielle ») gagne une ligne en page 6 ;
+  - la formule centrée qui terminait la page passe à la page suivante ;
+  - le décalage se propage jusqu'à la fin et crée une 42ᵉ page ;
+  - 14 des 19 labels changent de page.
+  
+  Aucun réglage de mise en page n'a été fait pour compenser : il sortirait du périmètre.
+
+**Contrôles de non-régression :**
+- `render_registry.py --check`, `consolidate_G05e.py --check`, `build_crosswalk.py`, `check_regression.py` (inventaires figés G0.1 : 0 différence), `check_macros_latex.py` (trois moteurs) : conformes.
+- 65 tests passent.
+- Lean, figures, preuves compagnons et dépôts connexes ne sont pas modifiés.
+
+**Adaptations des outils au passage à l'état appliqué** (la référence reste l'état figé) :
+- `build_collisions.py` compte désormais ses motifs texte sur les sources au tag `g0-baseline`. Lancé sur les manuscrits modifiés, il réécrivait trois fichiers dérivés du catalogue G0.4 : `propagation_cote_a_examiner` passait de 3769 à 3767. Ces fichiers ont été rétablis : le catalogue reste un diagnostic historique.
+- `check_notations.py` accepte `--ref COMMIT`.
+- Le test d'inventaire compare l'état de référence `6a637c8` aux décomptes « attendu » ; l'état courant est contrôlé par lot (`apply_G07.py --controler` et `tests/test_G07.py`).
+
+### 10.4 Commit envisagé (après validation)
+
+- 9 manuscrits :
+  - `Volume_I/main.tex`, `IWS_PART_III.tex` ;
+  - `Annexes/IWS_ANNEXE_G.tex` à `IWS_ANNEXE_L.tex` (G, H, I, J, K, L) ;
+  - le volume II, V5.17.
+- `notations/G07/lot_L1_redactionnel.yaml`, `notations/G07/lot_L1.yaml`.
+- Scripts : `notations/scripts/apply_G07.py`, `check_notations.py`, `build_collisions.py`.
+- Tests : `tests/test_G07.py`, `tests/test_canonical.py`.
+- Audit : `audits/G0/G0_07_application_plan.md`, `audits/G0/STATUS.md`.
+
+Aucune sortie de compilation.
+
+### 10.5 Validation (01/12/2026) et vérifications finales
+
+**Validation de l'auteur.** Résultat et contrôles du § 10 acceptés : les 317 sites réconciliés, les 306 remplacements de ρ, les trois écritures nouvelles de la résolution, les 17 interventions rédactionnelles, la conservation des 89 occurrences réservées à L2, le passage du volume II de 41 à 42 pages et les déplacements de pagination des labels. Aucune compensation de mise en page. `main.tex` l. 171 conserve « résolution de lecture ». Correction du générateur du catalogue G0.4 validée. Périmètre du § 10.4 validé ; commit et push autorisés sur `harmonisation/g0`, sans fusion dans `main`.
+
+**Vérification de E11 à E13 [CTRL]** (résolution d'observation contre applications de lecture ; C1 non rouvert, aucune hypothèse modifiée) :
+- annexe G l. 220–247 : une résolution 𝔯 associe à une exécution une observation dans \mathcal Y_𝔯 ; les lectures terminale et de chemin sont réalisées par les **applications** τ_𝔯 : 𝔛 → \mathcal Y_𝔯 et ω_𝔯 : Exec → \mathcal Y_𝔯, indexées par la résolution. La table de l'annexe G (l. 900, 904) donne le modèle : « Résolution d'observation » pour 𝔯, « Lecture d'une exécution à la résolution 𝔯 » pour ω_𝔯 ;
+- E11 désigne 𝔯 comme résolution d'observation et la distingue des applications de lecture de l'annexe G, sans nier qu'une résolution soit de type terminal ou de chemin (l. 316–320 du livre III, inchangées ; annexe G l. 353 et 466 « Soit 𝔯 une lecture terminale ou une lecture de chemin compatible… », inchangées) : **conforme** ;
+- E12 (l. 356) et E13 (l. 1385) : seule la désignation du paramètre des définitions de \sim_{𝔅,𝔯} et de Acc_{𝔅,𝔯} change, alignée sur E11 ; le contenu des définitions est inchangé : **conformes** ;
+- correction documentaire : la source de E12 et E13 est le complément C1 formulé avec la décision C3 (G0.5c § 16.1) ; libellé de la fiche corrigé, sans effet sur les manuscrits.
+
+**Références [CONSTAT]** — trois niveaux distincts, désormais documentés dans `apply_G07.py` :
+
+| Référence | Rôle | Ce qui en dépend |
+|---|---|---|
+| `g0-baseline` (`c74fa04`) | référence historique **immuable** | inventaires figés G0.1 (`check_regression.py`) ; catalogue G0.4 et ses fichiers dérivés (`build_collisions.py` lit les sources à ce tag) ; diagnostics historiques |
+| commit de départ du lot (`base` de `lot_<L>_redactionnel.yaml`) | référence **intermédiaire d'application** | construction de la fiche ; rétro-substitution par site ; état de comparaison des compilations du lot. Les décomptes « attendu » de `forbidden_patterns.yaml` valent pour le départ de G0.7 (`6a637c8`, `check_notations.py --inventaire --ref 6a637c8`) |
+| état courant | corpus **en cours d'harmonisation** | contrôles du lot en cours (`apply_G07.py --controler`) |
+
+Un lot clos est contrôlé sur son **état de clôture** : la base du lot suivant dès que la fiche de celui-ci existe (sinon l'arbre de travail). Ainsi le contrôle de L1 reste reproductible après l'application de L2, et les inventaires historiques comme les fichiers dérivés figés ne sont jamais recalculés sur un état modifié.

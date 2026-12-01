@@ -1,0 +1,2941 @@
+# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_L1_redactionnel.yaml.
+meta:
+  lot: L1
+  base: 6a637c8
+  genere_par: notations/scripts/apply_G07.py --fiche
+  sites: 317
+  par_type:
+    substitution: 300
+    redactionnel: 17
+  conf:
+    substitutions:
+    - motif: P-C1-RHO
+      avant: \rho
+      apres: \IWSRes
+      decisions: &id001
+      - C1
+    lignes_reservees:
+    - P-C8-OMEGA-III
+    - P-C8-OMEGA-HK
+    - P-C8-U-III
+    - P-C8-U-II
+    - P-C7-SIGMA
+    - P-C7-SIGMA-EXT
+    - P-DA3-BOLDS
+    - P-DA3-CALS
+    - P-DB1-D
+    - P-DC-A
+    attendu_substitutions: 306
+    motifs_soldes:
+    - P-C6-PROF
+    motifs_reduits:
+      P-C1-RHO: 89
+    positif:
+      \IWSRes:
+      - Volume_I/main.tex Volume_I/IWS_PART_III.tex Volume_I/Annexes/IWS_ANNEXE_[G-L].tex
+      - 309
+sites:
+- id: L1-R001
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 37
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: (\mathfrak B,\rho),
+- id: L1-R002
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 40
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 2
+  contexte: \(\rho\) ce que l'on choisit d'observer.
+- id: L1-E01
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 46
+  decisions:
+  - C2
+  - S1
+  avant: 'Soit \(\mathfrak X\) l''ensemble des états complets ou, plus
+
+    généralement, des présentations de systèmes admises dans le Tome III.'
+  apres: 'Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparaison
+
+    observationnelle. La comparaison des états complets d''un système fixé en est un cas particulier, sous les conditions d''exécutabilité et de comparabilité applicables.'
+  nature: reformulation
+  rho: 0
+  source: 'G0_05c § 15.2, proposition validée (C2) : définition de référence ; mention des présentations suspendue à C4'
+- id: L1-R003
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 220
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: Une résolution \(\rho\) associe à une exécution une observation dans un
+- id: L1-R004
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 221
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: espace \(\mathcal Y_\rho\). Deux types de lectures doivent être
+- id: L1-R005
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 228
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 5
+  contexte: \tau_\rho:\mathfrak X\longrightarrow\mathcal Y_\rho,
+- id: L1-R006
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 228
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 47
+  contexte: \tau_\rho:\mathfrak X\longrightarrow\mathcal Y_\rho,
+- id: L1-R007
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 230
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R008
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 232
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 5
+  contexte: \tau_\rho\!\left(\Phi_{\mathcal H}(X)\right).
+- id: L1-R009
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 243
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho:\operatorname{Exec}\longrightarrow\mathcal Y_\rho,
+- id: L1-R010
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 243
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 57
+  contexte: \omega_\rho:\operatorname{Exec}\longrightarrow\mathcal Y_\rho,
+- id: L1-R011
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 245
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R012
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 247
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).
+- id: L1-R013
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 257
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho^{\mathrm{fin}}(E_0\frown E)
+- id: L1-R014
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 259
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho(E).
+- id: L1-R015
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 273
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: '  \(\mathcal R_X^\rho(\mathcal H)\) sont déterminées.'
+- id: L1-R016
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 281
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: '  Si \(\rho_2\) raffine \(\rho_1\), il existe une application'
+- id: L1-R017
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 281
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 26
+  contexte: '  Si \(\rho_2\) raffine \(\rho_1\), il existe une application'
+- id: L1-R018
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 282
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 25
+  contexte: '  \(\pi_{21}:\mathcal Y_{\rho_2}\to\mathcal Y_{\rho_1}\) telle que la'
+- id: L1-R019
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 282
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 47
+  contexte: '  \(\pi_{21}:\mathcal Y_{\rho_2}\to\mathcal Y_{\rho_1}\) telle que la'
+- id: L1-R020
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 286
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 26
+  contexte: '  sont compatibles : si \(\rho_3\) raffine \(\rho_2\), qui raffine'
+- id: L1-R021
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 286
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 45
+  contexte: '  sont compatibles : si \(\rho_3\) raffine \(\rho_2\), qui raffine'
+- id: L1-R022
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 287
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 4
+  contexte: '  \(\rho_1\), alors'
+- id: L1-R023
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 303
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 2
+  contexte: \(\rho\). Deux systèmes \(X,Y\in\mathfrak X\) sont
+- id: L1-R024
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 305
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: \((\mathfrak B,\rho)\)} si leurs réponses coïncident sur toute la
+- id: L1-R025
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 309
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R026
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 313
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R027
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 315
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H).
+- id: L1-R028
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 322
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: \mathfrak X/{\sim_{\mathfrak B,\rho}}.
+- id: L1-R029
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 326
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: '[X]_{\mathfrak B,\rho}.'
+- id: L1-R030
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 331
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 51
+  contexte: histoire de \(\mathfrak B\), lue à la résolution \(\rho\), ne les
+- id: L1-E03
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 339
+  decisions:
+  - D-A4
+  avant: congruence comportementale. Le système effectif du Tome III est la
+  apres: congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la
+  nature: precision
+  rho: 0
+  source: 'D-A4 : l''encadré « Vocabulaire » restitue la condition existante sur la résolution pour la congruence (proposition G, congruence de Nerode)'
+- id: L1-E04
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 341
+  decisions:
+  - D-A4
+  avant: 'isolé supposé définitif.
+
+    \end{encadre}'
+  apres: 'isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d''opacité, sous la condition explicite d''égalité des domaines d''histoires admissibles ; cette
+    clause n''est pas identifiée ici à l''exécutabilité des histoires de \(\mathfrak B\).
+
+    \end{encadre}'
+  nature: precision
+  rho: 0
+  source: 'D-A4 (N-1b) : renvoi rendant visible la clause d''égalité des domaines ; H-EXEC non assimilée à cette égalité ; X028, X029 candidates'
+- id: L1-R031
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 353
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible
+- id: L1-R032
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 361
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 36
+  contexte: \mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+- id: L1-R033
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 363
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho,\mathrm{fin}}
+- id: L1-R034
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 370
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 5
+  contexte: \tau_\rho\!\left(
+- id: L1-R035
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 374
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 5
+  contexte: \tau_\rho\!\left(
+- id: L1-R036
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 382
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R037
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 385
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 35
+  contexte: \sim_{\mathcal H_0^{-1}\mathfrak B,\rho}
+- id: L1-R038
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 399
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 27
+  contexte: et l'application de \(\tau_\rho\) établit immédiatement
+- id: L1-R039
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 417
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 42
+  contexte: Supposons maintenant \(X\sim_{\mathfrak B,\rho}Y\), et prenons
+- id: L1-R040
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 423
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 36
+  contexte: \mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+- id: L1-R041
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 425
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 36
+  contexte: \mathcal R_{\Phi_{\mathcal H_0}(Y)}^\rho(\mathcal H).
+- id: L1-R042
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 445
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak B,\rho}
+- id: L1-R043
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 466
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible
+- id: L1-R044
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 469
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak M,\rho}Y
+- id: L1-R045
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 473
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R046
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 475
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R047
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 481
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak M,\rho}Y
+- id: L1-R048
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 484
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak M,\rho}
+- id: L1-R049
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 500
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: \mathfrak X/{\sim_{\mathfrak M,\rho}}
+- id: L1-R050
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 502
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 57
+  contexte: est le quotient comportemental complet à la résolution \(\rho\). Deux
+- id: L1-R051
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 577
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 52
+  contexte: Pour une classe \(\mathfrak B\) et une résolution \(\rho\) fixées, la
+- id: L1-R052
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 578
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 29
+  contexte: relation \(\sim_{\mathfrak B,\rho}\) ne dépend d'aucune fonction de
+- id: L1-R053
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 593
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R054
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 603
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)
+- id: L1-R055
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 609
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 16
+  contexte: ' \ \mathcal R_X^\rho(\mathcal H)'
+- id: L1-R056
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 611
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: ' \mathcal R_Y^\rho(\mathcal H)'
+- id: L1-R057
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 624
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.
+- id: L1-R058
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 627
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: \((X,Y,\mathfrak B,\rho)\), puis à la graduation \(c\). Elle n'est pas
+- id: L1-R059
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 633
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 51
+  contexte: On ordonne les budgets par inclusion. On dit que \(\rho_2\) raffine
+- id: L1-R060
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 634
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 2
+  contexte: \(\rho_1\), et l'on note
+- id: L1-R061
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 636
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho_1\preceq\rho_2,
+- id: L1-R062
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 636
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \rho_1\preceq\rho_2,
+- id: L1-R063
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 646
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho_1\preceq\rho_2,
+- id: L1-R064
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 646
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \rho_1\preceq\rho_2,
+- id: L1-R065
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 652
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_2,\rho_2}
+- id: L1-R066
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 654
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_1,\rho_1}.
+- id: L1-R067
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 663
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: \(X\sim_{\mathfrak B_2,\rho_2}Y\). Pour toute
+- id: L1-R068
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 667
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho_2}(\mathcal H)
+- id: L1-R069
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 669
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_Y^{\rho_2}(\mathcal H).
+- id: L1-R070
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 671
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 8
+  contexte: Comme \(\rho_2\) raffine \(\rho_1\), il existe \(\pi_{21}\) telle que
+- id: L1-R071
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 671
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 27
+  contexte: Comme \(\rho_2\) raffine \(\rho_1\), il existe \(\pi_{21}\) telle que
+- id: L1-R072
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 673
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_Z^{\rho_1}(\mathcal H)
+- id: L1-R073
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 676
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_Z^{\rho_2}(\mathcal H)
+- id: L1-R074
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 682
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho_1}(\mathcal H)
+- id: L1-R075
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 684
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_Y^{\rho_1}(\mathcal H).
+- id: L1-R076
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 687
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: \(X\sim_{\mathfrak B_1,\rho_1}Y\).
+- id: L1-R077
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 694
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_2,\rho}
+- id: L1-R078
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 696
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_1,\rho},
+- id: L1-R079
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 700
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho_1\preceq\rho_2
+- id: L1-R080
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 700
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \rho_1\preceq\rho_2
+- id: L1-R081
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 702
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak B,\rho_2}
+- id: L1-R082
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 704
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak B,\rho_1}.
+- id: L1-R083
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 712
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 58
+  contexte: Considérons l'ensemble ordonné des couples \((\mathfrak B,\rho)\), avec
+- id: L1-R084
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 715
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: (\mathfrak B_1,\rho_1)
+- id: L1-R085
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 717
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: (\mathfrak B_2,\rho_2)
+- id: L1-R086
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 721
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho_1\preceq\rho_2.
+- id: L1-R087
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 721
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \rho_1\preceq\rho_2.
+- id: L1-R088
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 728
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 33
+  contexte: \mathfrak X/{\sim_{\mathfrak B_2,\rho_2}}
+- id: L1-R089
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 730
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 33
+  contexte: \mathfrak X/{\sim_{\mathfrak B_1,\rho_1}},
+- id: L1-R090
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 732
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 33
+  contexte: q_{21}\!\left([X]_{\mathfrak B_2,\rho_2}\right)
+- id: L1-R091
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 734
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: '[X]_{\mathfrak B_1,\rho_1}.'
+- id: L1-R092
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 749
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 21
+  contexte: \left(C_{\mathfrak B,\rho}\right)_{(\mathfrak B,\rho)}
+- id: L1-R093
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 749
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 48
+  contexte: \left(C_{\mathfrak B,\rho}\right)_{(\mathfrak B,\rho)}
+- id: L1-R094
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 773
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: Z_{\mathfrak B,\rho}:\mathfrak X\longrightarrow\mathcal Z
+- id: L1-R095
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 779
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: Z_{\mathfrak B,\rho}(X)
+- id: L1-R096
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 781
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: Z_{\mathfrak B,\rho}(Y)
+- id: L1-R097
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 783
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y.
+- id: L1-R098
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 792
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: \((\mathfrak B,\rho)\) dès que leur définition repose sur les réponses
+- id: L1-R099
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 796
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: \(\ell_{c,\mathfrak B,\rho}\), toutes deux correctes dans leur domaine.
+- id: L1-R100
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 819
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \(\sim_{\mathfrak B,\rho}\)
+- id: L1-E02
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 869
+  decisions:
+  - C2
+  avant: '& Ensemble des états complets ou des présentations de systèmes. \\'
+  apres: '& Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l''annexe). \\'
+  nature: reformulation
+  rho: 0
+  source: G0_05c § 15.2 (table de notation de l'annexe G)
+- id: L1-R101
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 900
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 2
+  contexte: \(\rho\)
+- id: L1-R102
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 903
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 9
+  contexte: \(\omega_\rho\)
+- id: L1-R103
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 904
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 44
+  contexte: '& Lecture d''une exécution à la résolution \(\rho\). \\'
+- id: L1-R104
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 906
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: \(\mathcal R_X^\rho(\mathcal H)\)
+- id: L1-R105
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 909
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 21
+  contexte: \(X\sim_{\mathfrak B,\rho}Y\)
+- id: L1-R106
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 911
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 37
+  contexte: '  \(\mathfrak B\), à la résolution \(\rho\). \\'
+- id: L1-R107
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 913
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: \([X]_{\mathfrak B,\rho}\)
+- id: L1-R108
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 919
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: \(\ell_{c,\mathfrak B,\rho}(X,Y)\)
+- id: L1-R109
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+  ligne: 960
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: couple \((\mathfrak B,\rho)\) déclaré. Ces précautions formelles sont
+- id: L1-R110
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 18
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 61
+  contexte: ans tout l'appendice, le couple d'observation $(\mathfrak B,\rho)$ est
+- id: L1-R111
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 20
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 48
+  contexte: par continuation n'est utilisée. La résolution $\rho$ est supposée
+- id: L1-R112
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 32
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho}(\mathcal P)
+- id: L1-R113
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 153
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: La lecture $\omega_\rho$ appliquée à cette exécution est donc elle aussi
+- id: L1-R114
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 198
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 45
+  contexte: Soient $\mathcal P$ une sonde admissible et $\rho$ une résolution
+- id: L1-R115
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 209
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho}(\mathcal P)
+- id: L1-R116
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 242
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 36
+  contexte: application avec la lecture $\omega_\rho$, on définit
+- id: L1-R117
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 247
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho\!\left(
+- id: L1-R118
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 254
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: \mathcal R_X^{\rho}(\mathcal P)
+- id: L1-R119
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 276
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 11
+  contexte: \mathcal Y_\rho.
+- id: L1-R120
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 286
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 25
+  contexte: \mathbf 1_{A_{\mathcal P,\rho}}(\mathbf s),
+- id: L1-R121
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 290
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: A_{\mathcal P,\rho}
+- id: L1-R122
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 301
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: \partial A_{\mathcal P,\rho}
+- id: L1-R123
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 370
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: \mathcal R_{X_0(s_0)}^{\rho}
+- id: L1-R124
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 379
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: \mathcal R_{X_0(s_0)}^{\rho}
+- id: L1-R125
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 469
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 28
+  contexte: frontière de $A_{\mathcal P,\rho}$ peuvent engendrer plusieurs
+- id: L1-R126
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 520
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: \mathcal R^{\rho}_{X_0}
+- id: L1-R127
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 523
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: \mathcal R^{\rho}_{X_0}
+- id: L1-R128
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 563
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: $A_{\mathcal P,\rho}$.
+- id: L1-R129
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 590
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 29
+  contexte: \bigl(\partial A_{\mathcal P,\rho}\bigr).
+- id: L1-R130
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 615
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: $A_{\mathcal P,\rho}$ sur l'axe ou la section étudiée. Une \emph{île de
+- id: L1-R131
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 795
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 43
+  contexte: S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\rho}),
+- id: L1-R132
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 839
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 52
+  contexte: '& carte de réponse de la sonde nue à la résolution $\rho$ \\'
+- id: L1-R133
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 840
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: $A_{\mathcal P,\rho}$
+- id: L1-R134
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 842
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 24
+  contexte: $\partial A_{\mathcal P,\rho}$
+- id: L1-R135
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 35
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_z^\rho(\mathcal P)
+- id: L1-R136
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 111
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 38
+  contexte: Le couple d'observation $(\mathfrak B,\rho)$ et la sonde $\mathcal P$
+- id: L1-R137
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 117
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal P)
+- id: L1-R138
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 119
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho\!\left(
+- id: L1-R139
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 143
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 28
+  contexte: \mathcal R_{\iota(z;ssc_1)}^\rho(\mathcal P)
+- id: L1-R140
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 145
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 28
+  contexte: \mathcal R_{\iota(z;ssc_2)}^\rho(\mathcal P).
+- id: L1-R141
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 200
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: résolution $\rho$, il existe une application unique sur le domaine
+- id: L1-R142
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 210
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_z^\rho(\mathcal P)
+- id: L1-R143
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 216
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 48
+  contexte: indiscernables par cette sonde à la résolution $\rho$.
+- id: L1-R144
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 230
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 7
+  contexte: \omega_\rho\!\left(
+- id: L1-R145
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 290
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 14
+  contexte: A_{\mathcal P,\rho}
+- id: L1-R146
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 303
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 25
+  contexte: \partial_Z A_{\mathcal P,\rho}.
+- id: L1-R147
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 332
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 38
+  contexte: \partial A^{\mathrm{ext}}_{\mathcal P,\rho}
+- id: L1-R148
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 449
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 25
+  contexte: \item que $A_{\mathcal P,\rho}$ soit connexe ;
+- id: L1-E10
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 494
+  decisions:
+  - S3
+  - C1
+  avant: les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, une borne de la
+  apres: les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, si l'espace de lecture \(\mathcal Y_{\IWSRes}\) est muni d'une distance déclarée \(d_{\IWSRes}\), une borne
+    de la
+  nature: precision
+  rho: 0
+  iwsres_ajoutes: 2
+  source: 'S3 (placement) : distance déclarée sur l''espace de lecture, locale, non canonique ; caractère conditionnel de la borne inchangé'
+- id: L1-R149
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 497
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 2
+  contexte: d_\rho\!\left(
+- id: L1-R150
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 512
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 26
+  contexte: relatives à $(\mathfrak B,\rho)$.
+- id: L1-R151
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 555
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: $A_{\mathcal P,\rho}$ & ensemble d'appropriation dans $Z$ \\
+- id: L1-R152
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 112
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 50
+  contexte: être observationnellement neutre à la résolution $\rho$, et une bascule
+- id: L1-R153
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 140
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 42
+  contexte: L_C:\mathcal X_C\longrightarrow\mathcal Y_\rho
+- id: L1-R154
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 13
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: résolution $\rho$ et à un domaine réalisable. Il ne dit pas que toute
+- id: L1-R155
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 20
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 204
+  contexte: elles sont donc équivalentes en réponse pour \((\mathfrak B,\rho)\).
+- id: L1-R156
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 101
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 8
+  contexte: $\omega_\rho$ et la réponse $\mathcal R^{\mathfrak B,\rho}$ dépendent de
+- id: L1-R157
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 101
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 53
+  contexte: $\omega_\rho$ et la réponse $\mathcal R^{\mathfrak B,\rho}$ dépendent de
+- id: L1-R158
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 177
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 35
+  contexte: $\mathfrak B$ et toute résolution $\rho$ compatibles avec le domaine
+- id: L1-R159
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 181
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak B,\rho}
+- id: L1-R160
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 186
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 26
+  contexte: \mathcal R_{\mathrm{pl}}^{\rho}(\mathcal H)
+- id: L1-R161
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 188
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 27
+  contexte: \mathcal R_{\mathrm{fig}}^{\rho}(\mathcal H).
+- id: L1-R162
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 194
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 47
+  contexte: admissible. Par (P5), la lecture à résolution $\rho$ prend donc la même
+- id: L1-R163
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 241
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 16
+  contexte: 'À $(\mathfrak B,\rho)$ fixés, l''observation peut établir :'
+- id: L1-R164
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 258
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 29
+  contexte: Z_5\longrightarrow\mathcal Y_\rho,
+- id: L1-R165
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 264
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: \mathcal R^{\rho}_{z_5}(\mathcal P)
+- id: L1-R166
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 307
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: A^{(5)}_{\mathcal P,\rho}
+- id: L1-R167
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 313
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 34
+  contexte: \partial_{Z_5}A^{(5)}_{\mathcal P,\rho}.
+- id: L1-R168
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 348
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 63
+  contexte: e ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\rho}$.
+- id: L1-R169
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 372
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 39
+  contexte: 'Ce spectre est relatif à $(\mathfrak B,\rho)$ : une coordonnée inactive'
+- id: L1-R170
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 437
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 49
+  contexte: de suffisance restent indexées par $(\mathfrak B,\rho)$.
+- id: L1-R171
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 13
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}
+- id: L1-E05
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 22
+  decisions:
+  - C2
+  avant: \item un ensemble de systèmes ou de conditions initiales \(\mathfrak X\) ;
+  apres: \item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initiales ;
+  nature: reformulation
+  rho: 0
+  source: 'G0_05c § 15.2 : rappel de la définition de référence ; spécialisation locale conservée comme illustration'
+- id: L1-E06
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 24
+  decisions:
+  - C1
+  avant: \item une résolution de lecture \(\rho\) ;
+  apres: \item une résolution d'observation \(\IWSRes\) ;
+  nature: designation
+  rho: 1
+  source: 'complément C1 (G0_05c § 15.2) : « résolution d''observation », désignation de référence'
+- id: L1-R172
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 39
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 61
+  contexte: our \(X\in\mathfrak X\), la carte de réponse à résolution \(\rho\) est
+- id: L1-R173
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 41
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho:\mathfrak B\longrightarrow\mathcal Y_\rho.
+- id: L1-R174
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 41
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 55
+  contexte: \mathcal R_X^\rho:\mathfrak B\longrightarrow\mathcal Y_\rho.
+- id: L1-R175
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 45
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R176
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 47
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R177
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 49
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R178
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 57
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)
+- id: L1-R179
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 62
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R180
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 64
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R181
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 68
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 21
+  contexte: \(X\sim_{\mathfrak B,\rho}Y\).
+- id: L1-R182
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 76
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)
+- id: L1-R183
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 82
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 33
+  contexte: ' \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)'
+- id: L1-R184
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 90
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R185
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 92
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.
+- id: L1-R186
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 95
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 43
+  contexte: histoires qui la rompent. À \((\mathfrak B,\rho)\) fixés, changer \(c\)
+- id: L1-R187
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 107
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Z)
+- id: L1-R188
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 110
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y),
+- id: L1-R189
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 111
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(Y,Z)
+- id: L1-R190
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 130
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R191
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 132
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R192
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 134
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R193
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 136
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Z^\rho(\mathcal H).
+- id: L1-R194
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 140
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R195
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 142
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Z^\rho(\mathcal H).
+- id: L1-R196
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 176
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: d_{c,\mathfrak B,\rho}(X,Y)
+- id: L1-R197
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 178
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 33
+  contexte: \exp\!\left[-\ell_{c,\mathfrak B,\rho}(X,Y)\right].
+- id: L1-R198
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 184
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: La fonction \(d_{c,\mathfrak B,\rho}\) est une pseudo-ultramétrique sur
+- id: L1-R199
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 193
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \mathfrak X/\!\sim_{\mathfrak B,\rho}.
+- id: L1-R200
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 207
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y.
+- id: L1-R201
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 237
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 28
+  contexte: X\sim_{\mathfrak B_{<b}^{c},\rho}Y.
+- id: L1-R202
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 248
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)\geq b
+- id: L1-R203
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 250
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: d_{c,\mathfrak B,\rho}(X,Y)\leq e^{-b}.
+- id: L1-R204
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 299
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: \((\mathfrak B,\rho,c)\).
+- id: L1-R205
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 313
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho_1\preceq\rho_2.
+- id: L1-R206
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 313
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \rho_1\preceq\rho_2.
+- id: L1-R207
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 317
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_2,\rho_2}
+- id: L1-R208
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 319
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \sim_{\mathfrak B_1,\rho_1}.
+- id: L1-R209
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 327
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: \ell_{c,\mathfrak B_2,\rho_2}(X,Y)
+- id: L1-R210
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 329
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: \ell_{c,\mathfrak B_1,\rho_1}(X,Y),
+- id: L1-R211
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 332
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: après projection de \(\rho_2\) vers \(\rho_1\). Par conséquent,
+- id: L1-R212
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 332
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 38
+  contexte: après projection de \(\rho_2\) vers \(\rho_1\). Par conséquent,
+- id: L1-R213
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 334
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: d_{c,\mathfrak B_2,\rho_2}(X,Y)
+- id: L1-R214
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 336
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: ' d_{c,\mathfrak B_1,\rho_1}(X,Y).'
+- id: L1-E09
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 348
+  decisions:
+  - C6
+  - C4
+  avant: Soient deux présentations \(P\) et \(P'\) telles que, pour toute histoire
+  apres: Soient deux présentations \(P\) et \(P'\) d'un système, comparées comme réalisations du domaine \(\mathfrak X\), telles que, pour toute histoire
+  nature: precision
+  rho: 0
+  source: 'complément C4 validé en C6 : rédaction indicative de l''annexe L (G0_05c § 17.2) ; aucune définition constitutive'
+- id: L1-R215
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 351
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_P^\rho(\mathcal H)
+- id: L1-R216
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 353
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 16
+  contexte: \mathcal R_{P'}^\rho(\mathcal H).
+- id: L1-R217
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 362
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: conserve \(\ell_{c,\mathfrak B,\rho}\), donc
+- id: L1-R218
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 363
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: \(d_{c,\mathfrak B,\rho}\). En particulier, les deux présentations du
+- id: L1-R219
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 371
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)\neq
+- id: L1-R220
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 372
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H)
+- id: L1-R221
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 389
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 45
+  contexte: soit suffisant pour la classe \((\mathfrak B,\rho)\), c'est-à-dire qu'il
+- id: L1-R222
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 390
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 44
+  contexte: existe des cartes \(\overline{\mathcal R}_z^\rho\) telles que
+- id: L1-R223
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 392
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho
+- id: L1-R224
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 394
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 29
+  contexte: \overline{\mathcal R}_{z(X)}^\rho.
+- id: L1-R225
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 444
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 51
+  contexte: La relation d'équivalence dépend de \((\mathfrak B,\rho)\), mais la
+- id: L1-E07
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 500
+  decisions:
+  - C2
+  avant: \(\mathfrak X\) & systèmes ou conditions initiales comparés \\
+  apres: \(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\
+  nature: reformulation
+  rho: 0
+  source: G0_05c § 15.2 (table de notation de l'annexe L)
+- id: L1-E08
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 502
+  decisions:
+  - C1
+  avant: \(\rho\) & résolution de lecture \\
+  apres: \(\IWSRes\) & résolution d'observation \\
+  nature: designation
+  rho: 1
+  source: complément C1 (table de notation de l'annexe L)
+- id: L1-R226
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_L.tex
+  ligne: 504
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 15
+  contexte: \(\mathcal R_X^\rho\) & carte de réponse du système \(X\) \\
+- id: L1-E11
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 300
+  decisions:
+  - C1
+  - C2
+  avant: On note $\rho$ le choix de ce qui est ainsi retenu. Dans la suite, $\rho$ désignera donc une \emph{lecture}, ou de manière équivalente une résolution d'observation.
+  apres: On note $\IWSRes$ le choix de ce qui est ainsi retenu. Dans la suite, $\IWSRes$ désignera donc une \emph{résolution d'observation} ; on parle aussi de la lecture $\IWSRes$, en la distinguant des
+    applications de lecture, terminales ou de chemin, de l'Annexe~\ref{annexe-histoires-equivalences}.
+  nature: designation
+  rho: 2
+  iwsres_ajoutes: 1
+  source: 'complément C1 (G0_05c § 15.2) : livre III l. 300 à harmoniser ; résolution distinguée des applications de lecture ; emploi « la lecture 𝔯 » conservé (l. 335, 383, 1740)'
+- id: L1-R227
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 302
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 12
+  contexte: Le symbole $\rho$ ne décrit pas une variable interne du système. Il appartie
+- id: L1-R228
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 306
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H).
+- id: L1-R229
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 312
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: \;\xrightarrow{\;\rho\;}\;
+- id: L1-R230
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 313
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H).
+- id: L1-R231
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 343
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 38
+  contexte: \mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\rho
+- id: L1-E12
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 356
+  decisions:
+  - C1
+  avant: relativement à la classe de sondes \(\mathfrak B\) et à la lecture \(\rho\) lorsque
+  apres: relativement à la classe de sondes \(\mathfrak B\) et à la résolution \(\IWSRes\) lorsque
+  nature: designation
+  rho: 1
+  source: 'complément C1 formulé avec la décision C3 (G0_05c § 16.1) : définition du livre III l. 356 incluse dans le contrôle éditorial ; libellé aligné sur la définition de la l. 300'
+- id: L1-R232
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 360
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R233
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 364
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R234
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 366
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H).
+- id: L1-R235
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 378
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R236
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 380
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H).
+- id: L1-R237
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 383
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 78
+  contexte: ' sera dite \emph{séparatrice} pour $X$ et $Y$ à la lecture $\rho$.'
+- id: L1-R238
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 387
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 23
+  contexte: X\not\sim_{\mathfrak B,\rho}Y
+- id: L1-R239
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 391
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R240
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 393
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H).
+- id: L1-R241
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 407
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 0
+  contexte: \rho.
+- id: L1-R242
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 420
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R243
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 455
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \sim_{\mathfrak B,\rho}
+- id: L1-R244
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 480
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: (\mathfrak B,\rho).
+- id: L1-R245
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 707
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: '    \sim_{\mathfrak B,\rho}'
+- id: L1-R246
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1006
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(\mathcal L)
+- id: L1-R247
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1008
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(\mathcal L).
+- id: L1-R248
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1015
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+- id: L1-R249
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1017
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(e\cdot\mathcal L),
+- id: L1-R250
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1026
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(\mathcal L)
+- id: L1-R251
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1028
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(\mathcal L),
+- id: L1-R252
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1030
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+- id: L1-R253
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1032
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(e\cdot\mathcal L).
+- id: L1-R254
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1082
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_P}^{\rho}(\varepsilon)
+- id: L1-R255
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1084
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 34
+  contexte: \mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\varepsilon).
+- id: L1-R256
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1091
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_P}^{\rho}(C\cdot\mathcal L)
+- id: L1-R257
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1093
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 34
+  contexte: \mathcal R_{X_{\text{t\'emoin}}}^{\rho}(C\cdot\mathcal L),
+- id: L1-R258
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1118
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_0}^{\rho}
+- id: L1-R259
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1123
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_0}^{\rho}
+- id: L1-R260
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1223
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 11
+  contexte: \mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+- id: L1-R261
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1225
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 11
+  contexte: \mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+- id: L1-R262
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1235
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 11
+  contexte: \mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+- id: L1-R263
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1237
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 11
+  contexte: \mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+- id: L1-R264
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1252
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 26
+  contexte: \mathcal R_{X_{P,\Delta}}^\rho
+- id: L1-R265
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1255
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 40
+  contexte: \mathcal R_{X_{\text{t\'emoin},\Delta}}^\rho
+- id: L1-E13
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1385
+  decisions:
+  - C1
+  avant: Pour une classe de sondes $\mathfrak B$ et une lecture $\rho$, on note
+  apres: Pour une classe de sondes $\mathfrak B$ et une résolution $\IWSRes$, on note
+  nature: designation
+  rho: 1
+  source: 'complément C1 formulé avec la décision C3 (G0_05c § 16.1) : définition du livre III l. 1385 incluse dans le contrôle éditorial ; libellé aligné sur la définition de la l. 300'
+- id: L1-R266
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1387
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X)
+- id: L1-R267
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1392
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X)
+- id: L1-R268
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1395
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R269
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1417
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 120
+  contexte: ssibilité déclarée. De même, une différence invisible pour $\rho$ ne crée pas deux réponses distinctes dans cet ensemble.
+- id: L1-R270
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1427
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+- id: L1-R271
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1429
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+- id: L1-R272
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1446
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+- id: L1-R273
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1448
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+- id: L1-R274
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1452
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: \mathcal R_{X_1}^\rho(\mathcal H)
+- id: L1-R275
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1454
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 17
+  contexte: \mathcal R_{X_2}^\rho(\mathcal H).
+- id: L1-R276
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1479
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_{\mathcal H_0})
+- id: L1-R277
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1481
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_0).
+- id: L1-R278
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1514
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 27
+  contexte: Une fois $\mathfrak B$ et $\rho$ fixés, la comparaison devient précise.
+- id: L1-R279
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1542
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+- id: L1-R280
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1544
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+- id: L1-R281
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1557
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+- id: L1-R282
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1559
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+- id: L1-R283
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1567
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(\mathcal H)
+- id: L1-R284
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1569
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(\mathcal H).
+- id: L1-R285
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1579
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_1}^{\rho}(\mathcal H)
+- id: L1-R286
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1581
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 18
+  contexte: \mathcal R_{X_2}^{\rho}(\mathcal H).
+- id: L1-R287
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1628
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: \mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+- id: L1-R288
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1630
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 34
+  contexte: \mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),
+- id: L1-R289
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1640
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 31
+  contexte: \mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+- id: L1-R290
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1642
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 34
+  contexte: \mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),
+- id: L1-R291
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1740
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 22
+  contexte: avec la même lecture $\rho$.
+- id: L1-R292
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1910
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+- id: L1-R293
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1912
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 32
+  contexte: \operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+- id: L1-R294
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2239
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 55
+  contexte: Soit un protocole d'observation déclaré \((\mathfrak B,\rho)\), dans
+- id: L1-R295
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2270
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 124
+  contexte: ifférentes lorsque le protocole d'observation $(\mathfrak B,\rho)$ est modifié. La géométrie de réponse n'est donc jamais un
+- id: L1-R296
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2357
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 19
+  contexte: X\sim_{\mathfrak B,\rho}Y
+- id: L1-R297
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2361
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H)
+- id: L1-R298
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2363
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 13
+  contexte: \mathcal R_Y^\rho(\mathcal H).
+- id: L1-R299
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2386
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 20
+  contexte: \ell_{c,\mathfrak B,\rho}(X,Y)
+- id: L1-R300
+  type: substitution
+  fichier: Volume_I/main.tex
+  ligne: 171
+  decisions: *id001
+  avant: \rho
+  apres: \IWSRes
+  colonne: 632
+  contexte: ' admissibles \(\mathfrak B\) et une résolution de lecture \(\rho\), deux systèmes y sont déclarés équivalents lorsque leurs '
+- id: L1-E14
+  type: redactionnel
+  fichier: Volume_I/main.tex
+  ligne: 177
+  decisions:
+  - C6
+  avant: jusqu’à quelle profondeur expérimentale deux systèmes
+  apres: jusqu’à quelle profondeur de séparabilité deux systèmes
+  nature: designation
+  rho: 0
+  source: 'complément C6 (G0_05c § 21.3) : la hauteur du dendrogramme est celle de l''ultramétrique définie par la profondeur de séparabilité'
+- id: L1-E15
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 318
+  decisions:
+  - C6
+  avant: \subsection{Profondeur comportementale et raffinement des fibres}
+  apres: \subsection{Profondeur événementielle et raffinement des fibres}
+  nature: designation
+  rho: 0
+  source: 'C6 (G0_05c § 20.2) : titre ; terminologie de l''équivalence comportementale préservée ailleurs'
+- id: L1-E16
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 320
+  decisions:
+  - C6
+  avant: La profondeur $k\in\mathbb N$ compte le nombre de Kairos successifs
+  apres: La profondeur événementielle $k\in\mathbb N$ compte le nombre de Kairos successifs
+  nature: designation
+  rho: 0
+  source: 'C6 (G0_05c § 20.2) : seul le nom change ; décompte non élargi à d''autres événements'
+- id: L1-E17
+  type: redactionnel
+  fichier: Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex
+  ligne: 1150
+  decisions:
+  - D-A4
+  avant: Dans le noyau découplé, l'équivalence de Nerode impose
+  apres: Dans le noyau découplé, l'équivalence de Nerode dans une fibre impose
+  nature: precision
+  rho: 0
+  source: 'D-A4 (N-1b) : qualification « dans une fibre » au volume II'

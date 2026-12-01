@@ -297,20 +297,20 @@ Elle peut, par exemple, observer seulement :
   ou une portion particulière de la trajectoire.
 \end{itemize}
 
-On note $\rho$ le choix de ce qui est ainsi retenu. Dans la suite, $\rho$ désignera donc une \emph{lecture}, ou de manière équivalente une résolution d'observation.
+On note $\IWSRes$ le choix de ce qui est ainsi retenu. Dans la suite, $\IWSRes$ désignera donc une \emph{résolution d'observation} ; on parle aussi de la lecture $\IWSRes$, en la distinguant des applications de lecture, terminales ou de chemin, de l'Annexe~\ref{annexe-histoires-equivalences}.
 
-Le symbole $\rho$ ne décrit pas une variable interne du système. Il appartient au protocole utilisé pour l'interroger.
+Le symbole $\IWSRes$ ne décrit pas une variable interne du système. Il appartient au protocole utilisé pour l'interroger.
 
 Pour une lecture fixée, la réponse observée est notée
 \[
-\mathcal R_X^\rho(\mathcal H).
+\mathcal R_X^\IWSRes(\mathcal H).
 \]
 
 Le passage de l'exécution à la réponse peut être représenté par
 \[
 \operatorname{Exec}_{\mathcal H}(X)
-\;\xrightarrow{\;\rho\;}\;
-\mathcal R_X^\rho(\mathcal H).
+\;\xrightarrow{\;\IWSRes\;}\;
+\mathcal R_X^\IWSRes(\mathcal H).
 \]
 
 Une lecture terminale ne conserve que ce qui peut être déterminé à partir de l'état atteint à la fin de la sonde. Elle peut notamment indiquer le bassin terminal ou l'attracteur rejoint.
@@ -340,7 +340,7 @@ désigne la réponse obtenue après qu'une réalisation initiale a vécu l'histo
 
 En développant les éléments restés implicites, cette réponse s'écrit
 \[
-\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\rho
+\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\IWSRes
 \bigl(\mathcal H_u\bigr).
 \]
 \subsection{Une équivalence déclarée}
@@ -353,17 +353,17 @@ Soient deux réalisations
 X,Y\in\mathfrak X.
 \]
 
-Elles sont dites \emph{équivalentes en réponse} relativement à la classe de sondes \(\mathfrak B\) et à la lecture \(\rho\) lorsque toute histoire admissible produit la même réponse à partir de $X$ et de $Y$ :
+Elles sont dites \emph{équivalentes en réponse} relativement à la classe de sondes \(\mathfrak B\) et à la résolution \(\IWSRes\) lorsque toute histoire admissible produit la même réponse à partir de $X$ et de $Y$ :
 \begin{equation}
 \label{eq:t3-equivalence-observationnelle}
 \boxed{
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 }
 \end{equation}
 
@@ -375,22 +375,22 @@ Cette définition ne compare donc pas directement les états internes de $X$ et 
 \]
 telle que
 \[
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
-Une telle histoire sera dite \emph{séparatrice} pour $X$ et $Y$ à la lecture $\rho$.
+Une telle histoire sera dite \emph{séparatrice} pour $X$ et $Y$ à la lecture $\IWSRes$.
 
 La séparabilité possède ainsi un témoin explicite :
 \[
-X\not\sim_{\mathfrak B,\rho}Y
+X\not\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \exists\mathcal H\in\mathfrak B
 \ \text{telle que}\
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
 L'absence de sonde séparatrice ne permet toutefois pas de conclure que les deux réalisations sont identiques.
@@ -404,7 +404,7 @@ L'équivalence dépend donc conjointement de deux choix :
 \[
 \mathfrak B,
 \qquad
-\rho.
+\IWSRes.
 \]
 
 Le premier détermine ce qu'il est permis de faire vivre au système. Le second détermine ce qui est retenu de ses réponses.
@@ -417,7 +417,7 @@ Cette relativité n'affaiblit pas la comparaison. Elle en précise la portée.
 
 Affirmer
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \]
 revient à dire exactement que, pour les sondes et la lecture déclarées, $X$ et $Y$ possèdent le même profil de réponse.
 
@@ -452,7 +452,7 @@ La différence entre $\mathcal H_1$ et $\mathcal H_2$ demeure accessible au prot
 À l'inverse, si
 \[
 \Phi_{\mathcal H_1}(X_0)
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_2}(X_0),
 \]
 alors toutes les sondes admissibles produisent, selon la lecture retenue, la même réponse à partir des deux réalisations.
@@ -477,7 +477,7 @@ Une différence peut ainsi subsister dans une variable interne sans être foncti
 
 L'oubli est donc lui aussi relatif à
 \[
-(\mathfrak B,\rho).
+(\mathfrak B,\IWSRes).
 \]
 
 Une distinction perdue pour une lecture terminale peut subsister pour une lecture de chemin. Une distinction invisible sous des sondes courtes peut réapparaître lorsqu'une histoire plus longue est autorisée.
@@ -704,7 +704,7 @@ Alors :
     la réalisation issue de l'histoire est indiscernable, pour le protocole déclaré, d'une réalisation placée au repos avec la seule mémoire $\vec s_{\mathcal H}$ :
     \[
     \Phi_{\mathcal H}(X_0)
-    \sim_{\mathfrak B,\rho}
+    \sim_{\mathfrak B,\IWSRes}
     X_{\mathrm{repos}}[\vec s_{\mathcal H}] ;
     \]
 
@@ -1003,18 +1003,18 @@ X_1,X_2\in\mathfrak X.
 
 On suppose qu'elles sont indiscernables pour la lecture terminale retenue. Soumises au même protocole de relaxation $\mathcal L$, elles produisent donc la même réponse :
 \[
-\mathcal R_{X_1}^{\rho}(\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal L)
 =
-\mathcal R_{X_2}^{\rho}(\mathcal L).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal L).
 \]
 
 Cette égalité ne signifie pas que leurs états internes sont identiques. Elle indique seulement que leur différence ne suffit pas, à elle seule, à modifier l'issue observée.
 
 On leur applique maintenant le même épisode $e$, suivi du même protocole de relaxation. Si
 \[
-\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)
 \neq
-\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L),
+\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L),
 \]
 alors l'épisode révèle une différence qui demeurait jusque-là silencieuse.
 
@@ -1023,13 +1023,13 @@ Le critère peut être résumé par
 \label{eq:t3-episode-change-issue}
 \boxed{
 \begin{aligned}
-\mathcal R_{X_1}^{\rho}(\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal L)
 &=
-\mathcal R_{X_2}^{\rho}(\mathcal L),
+\mathcal R_{X_2}^{\IWSRes}(\mathcal L),
 \\
-\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)
 &\neq
-\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L).
+\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L).
 \end{aligned}
 }
 \end{equation}
@@ -1079,18 +1079,18 @@ X_{\text{t\'emoin}}
 
 On suppose que l'amorce demeure silencieuse pour la lecture terminale retenue :
 \[
-\mathcal R_{X_P}^{\rho}(\varepsilon)
+\mathcal R_{X_P}^{\IWSRes}(\varepsilon)
 =
-\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\varepsilon).
+\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\varepsilon).
 \]
 
 Les deux réalisations paraissent donc avoir rejoint la même situation autonome.
 
 Elles sont ensuite soumises au même épisode $C$, suivi de la même relaxation. Si
 \[
-\mathcal R_{X_P}^{\rho}(C\cdot\mathcal L)
+\mathcal R_{X_P}^{\IWSRes}(C\cdot\mathcal L)
 \neq
-\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(C\cdot\mathcal L),
+\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(C\cdot\mathcal L),
 \]
 alors l'amorce a transformé la manière dont l'épisode $C$ agit.
 
@@ -1115,12 +1115,12 @@ Cette structure constitue une forme élémentaire de dépendance à l'histoire. 
 
 Lorsque $P$ prépare une réalisation sur laquelle $C$ change d'issue, l'échange des deux épisodes peut conduire à des réponses différentes :
 \[
-\mathcal R_{X_0}^{\rho}
+\mathcal R_{X_0}^{\IWSRes}
 \left(
 P\cdot\mathcal L\cdot C\cdot\mathcal L
 \right)
 \neq
-\mathcal R_{X_0}^{\rho}
+\mathcal R_{X_0}^{\IWSRes}
 \left(
 C\cdot\mathcal L\cdot P\cdot\mathcal L
 \right).
@@ -1220,9 +1220,9 @@ relaxation.
 Si
 
 \[
-\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)
 \neq
-\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
 \]
 
 alors la mémoire lente ne suffit pas, à ce délai, à déterminer l'effet
@@ -1232,9 +1232,9 @@ transitoires encore actifs.
 À l'inverse, si
 
 \[
-\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)
 =
-\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
 \]
 
 alors les composantes transitoires restantes ne modifient pas la
@@ -1249,10 +1249,10 @@ Le rôle du chevauchement peut également être étudié en faisant varier le d�
 
 Pour des délais courts, l'effet de $P$ sur la réponse à $C$ peut être fort :
 \[
-\mathcal R_{X_{P,\Delta}}^\rho
+\mathcal R_{X_{P,\Delta}}^\IWSRes
 \left(C\cdot\mathcal L\right)
 \neq
-\mathcal R_{X_{\text{t\'emoin},\Delta}}^\rho
+\mathcal R_{X_{\text{t\'emoin},\Delta}}^\IWSRes
 \left(C\cdot\mathcal L\right).
 \]
 
@@ -1382,17 +1382,17 @@ Soit une réalisation
 X\in\mathfrak X.
 \]
 
-Pour une classe de sondes $\mathfrak B$ et une lecture $\rho$, on note
+Pour une classe de sondes $\mathfrak B$ et une résolution $\IWSRes$, on note
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)
 \]
 l'ensemble des réponses accessibles depuis $X$ :
 \begin{equation}
 \label{eq:t3-accessibilite}
-\operatorname{Acc}_{\mathfrak B,\rho}(X)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)
 =
 \left\{
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \; ; \;
 \mathcal H\in\mathfrak B
 \right\}.
@@ -1414,7 +1414,7 @@ L'accessibilité dépend donc de trois éléments :
   la lecture retenue.
 \end{itemize}
 
-Une sonde absente de $\mathfrak B$ ne contribue pas à l'accessibilité déclarée. De même, une différence invisible pour $\rho$ ne crée pas deux réponses distinctes dans cet ensemble.
+Une sonde absente de $\mathfrak B$ ne contribue pas à l'accessibilité déclarée. De même, une différence invisible pour $\IWSRes$ ne crée pas deux réponses distinctes dans cet ensemble.
 
 \subsection{Même état observé, accessibilités différentes}
 
@@ -1424,9 +1424,9 @@ Elles peuvent se trouver dans le même bassin. Elles peuvent aussi porter les m�
 
 Elles peuvent pourtant ne pas avoir la même accessibilité :
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 \neq
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 Il existe alors au moins une réponse accessible depuis l'une des réalisations qui ne l'est pas depuis l'autre.
@@ -1443,15 +1443,15 @@ Deux réalisations peuvent permettre les mêmes réponses, mais ne pas les produ
 
 On peut avoir
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),
 \]
 tout en ayant, pour une sonde $\mathcal H$,
 \[
-\mathcal R_{X_1}^\rho(\mathcal H)
+\mathcal R_{X_1}^\IWSRes(\mathcal H)
 \neq
-\mathcal R_{X_2}^\rho(\mathcal H).
+\mathcal R_{X_2}^\IWSRes(\mathcal H).
 \]
 
 L'ensemble des réponses accessibles indique ce qui peut être atteint.
@@ -1476,9 +1476,9 @@ X_{\mathcal H_0}
 
 L'histoire a modifié l'accessibilité lorsque
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_{\mathcal H_0})
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_{\mathcal H_0})
 \neq
-\operatorname{Acc}_{\mathfrak B,\rho}(X_0).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_0).
 \]
 
 Elle peut avoir ouvert une réponse qui ne l'était pas auparavant.
@@ -1511,7 +1511,7 @@ Une réponse peut être inaccessible avec des sondes courtes et devenir accessib
 
 Cette relativité ne rend pas la notion arbitraire.
 
-Une fois $\mathfrak B$ et $\rho$ fixés, la comparaison devient précise.
+Une fois $\mathfrak B$ et $\IWSRes$ fixés, la comparaison devient précise.
 
 La modification est persistante si elle demeure après l'extinction des transitoires. Elle ne dépend alors plus d'un épisode encore actif.
 
@@ -1539,9 +1539,9 @@ Cette égalité ne garantit pas qu'elles répondront de la même manière aux so
 
 On peut d'abord comparer les réponses qui leur sont accessibles dans le protocole déclaré :
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 \qquad\text{et}\qquad
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 Si ces ensembles diffèrent, certaines réponses sont accessibles depuis une réalisation et ne le sont pas depuis l'autre.
@@ -1554,9 +1554,9 @@ Deux réalisations peuvent rendre accessibles les mêmes réponses sans que les 
 
 On peut ainsi avoir
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),
 \]
 alors qu'il existe une histoire
 \[
@@ -1564,9 +1564,9 @@ alors qu'il existe une histoire
 \]
 telle que
 \[
-\mathcal R_{X_1}^{\rho}(\mathcal H)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal H)
 \neq
-\mathcal R_{X_2}^{\rho}(\mathcal H).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal H).
 \]
 
 Les réponses possibles restent alors les mêmes, mais leur organisation dans l'espace des sondes a changé.
@@ -1576,9 +1576,9 @@ réponse :
 \[
 \forall \mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_{X_1}^{\rho}(\mathcal H)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{X_2}^{\rho}(\mathcal H).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal H).
 \]
 
 Lorsque cette relation est satisfaite, les deux réalisations sont
@@ -1625,9 +1625,9 @@ Si
 \[
 \forall \mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),
+\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\mathcal H),
 \]
 aucune différence fonctionnelle n'est détectée par le protocole déclaré.
 
@@ -1637,9 +1637,9 @@ Si, au contraire, il existe une sonde
 \]
 telle que
 \[
-\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)
 \neq
-\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),
+\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\mathcal H),
 \]
 alors une différence a survécu à la relaxation et à l'alignement.
 
@@ -1737,7 +1737,7 @@ u\in\Omega
 \longmapsto
 \mathcal H_u,
 \]
-avec la même lecture $\rho$.
+avec la même lecture $\IWSRes$.
 
 Pour une réponse $A$, elles définissent deux régions
 \[
@@ -1907,9 +1907,9 @@ l'apparition d'une nouvelle réponse.
 Supposons que deux réalisations possèdent le même ensemble de réponses
 accessibles :
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 Cette égalité ne dit pas quelles sondes produisent chacune de ces
@@ -2236,7 +2236,7 @@ Certaines frontières peuvent rester invisibles dans une première exploration. 
 
 \paragraph*{Géométrie de réponse}
 
-Soit un protocole d'observation déclaré \((\mathfrak B,\rho)\), dans
+Soit un protocole d'observation déclaré \((\mathfrak B,\IWSRes)\), dans
 lequel la famille de sondes est paramétrée par
 
 \[
@@ -2267,7 +2267,7 @@ Une même géométrie de réponse peut être compatible avec plusieurs organisat
 
 \item \textbf{Non-absoluité.}
 
-Une même réalisation peut conduire à des géométries de réponse différentes lorsque le protocole d'observation $(\mathfrak B,\rho)$ est modifié. La géométrie de réponse n'est donc jamais une propriété absolue du système. Elle est toujours relative au protocole déclaré.
+Une même réalisation peut conduire à des géométries de réponse différentes lorsque le protocole d'observation $(\mathfrak B,\IWSRes)$ est modifié. La géométrie de réponse n'est donc jamais une propriété absolue du système. Elle est toujours relative au protocole déclaré.
 \end{enumerate}
 
 Toute interprétation d'une géométrie de réponse doit donc distinguer avec soin ce qui est effectivement observé de ce qui est inféré sur l'organisation interne du système.
@@ -2354,13 +2354,13 @@ Ces niveaux ne constituent pas une hiérarchie absolue. Ils décrivent simplemen
 La géométrie de réponse ne demande pas d'introduire une nouvelle notion d'équivalence. On reprend l'équivalence en réponse définie à la section~\ref{t3-equivalence-declaree} :
 
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
 Dans le cas d'une famille paramétrée
@@ -2383,7 +2383,7 @@ Lorsque les histoires admissibles sont en outre munies d'une mesure de complexit
 
 La profondeur de séparabilité
 \[
-\ell_{c,\mathfrak B,\rho}(X,Y)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)
 \]
 et l'ultramétrique qu'elle induit sur le quotient d'observation sont construites à l'Annexe~\ref{annexe-ultrametrique-separabilite}. Cette géométrie reste relative à la classe d'histoires, à la lecture et à la complexité déclarées ; elle ne définit pas une distance physique entre états.
 

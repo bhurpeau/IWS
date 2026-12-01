@@ -315,9 +315,9 @@ Le choix du régime maximal pour les répertoires est \emph{constitutif}, mais i
 
 La version présente ne définit pas encore définitivement $\IWS$. Elle fixe un candidat suffisamment précis pour être soumis à de nouveaux contre-exemples.
 
-\subsection{Profondeur comportementale et raffinement des fibres}
+\subsection{Profondeur événementielle et raffinement des fibres}
 
-La profondeur $k\in\mathbb N$ compte le nombre de Kairos successifs pris en considération dans la comparaison comportementale. Elle ne constitue pas une nouvelle variable temporelle du système : pour toute branche atteignant cette profondeur, $k$ coïncide avec le nombre de Kairos traversés. La différence est de point de vue : le comptage événementiel décrit une exécution particulière, tandis que $\mathcal P_k$ décrit simultanément le raffinement de l'ensemble des états d'une fibre d'opacité selon les chemins structurels produits au cours de leurs $k$ premiers Kairos. À la granularité $G_1$, $k$ compte donc les Kairos pris comme événements macroscopiques et ne doit pas être confondu avec l'indice discret $j$ d'une exécution hybride à granularité plus fine.
+La profondeur événementielle $k\in\mathbb N$ compte le nombre de Kairos successifs pris en considération dans la comparaison comportementale. Elle ne constitue pas une nouvelle variable temporelle du système : pour toute branche atteignant cette profondeur, $k$ coïncide avec le nombre de Kairos traversés. La différence est de point de vue : le comptage événementiel décrit une exécution particulière, tandis que $\mathcal P_k$ décrit simultanément le raffinement de l'ensemble des états d'une fibre d'opacité selon les chemins structurels produits au cours de leurs $k$ premiers Kairos. À la granularité $G_1$, $k$ compte donc les Kairos pris comme événements macroscopiques et ne doit pas être confondu avec l'indice discret $j$ d'une exécution hybride à granularité plus fine.
 
 
 \begin{candidate}[Classe IWS -- candidat courant]
@@ -1147,7 +1147,7 @@ Pour $x,x'\in \mathcal O_y$, on pose
 où l'égalité des applications de réponse est une égalité de fonctions, domaine compris.
 \end{definition}
 
-Dans le noyau découplé, l'équivalence de Nerode impose aussi l'accord des chemins structurels. En effet, si une histoire commune produisait une première divergence $A\neq A'$ au sortir d'un Kairos, la proposition d'identifiabilité structurelle montrerait que les deux états postérieurs ne peuvent pas avoir la même application de réponse $R^{\rho_{\mathrm{int}}}$. Par compatibilité préfixe--état, une continuation admissible distinguerait alors les deux réponses depuis les états initiaux, en contradiction avec $x\sim_Nx'$. Ainsi, dans ce régime, pour toute famille de protocoles $\mathcal U$,
+Dans le noyau découplé, l'équivalence de Nerode dans une fibre impose aussi l'accord des chemins structurels. En effet, si une histoire commune produisait une première divergence $A\neq A'$ au sortir d'un Kairos, la proposition d'identifiabilité structurelle montrerait que les deux états postérieurs ne peuvent pas avoir la même application de réponse $R^{\rho_{\mathrm{int}}}$. Par compatibilité préfixe--état, une continuation admissible distinguerait alors les deux réponses depuis les états initiaux, en contradiction avec $x\sim_Nx'$. Ainsi, dans ce régime, pour toute famille de protocoles $\mathcal U$,
 \[
 \boxed{
 \sim_N\ \subseteq\

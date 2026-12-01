@@ -34,17 +34,17 @@ Aucune classe, aucune profondeur de séparabilité et aucun résumé suffisant
 n'est attaché à un système isolément. Ces objets sont toujours relatifs
 au couple
 \[
-(\mathfrak B,\rho),
+(\mathfrak B,\IWSRes),
 \]
 où \(\mathfrak B\) déclare ce que l'on peut faire vivre au système et
-\(\rho\) ce que l'on choisit d'observer.
+\(\IWSRes\) ce que l'on choisit d'observer.
 \end{encadre}
 
 \section{Systèmes, épisodes et histoires}
 \label{annexe-histoires-monoide}
 
-Soit \(\mathfrak X\) l'ensemble des états complets ou, plus
-généralement, des présentations de systèmes admises dans le Tome III.
+Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparaison
+observationnelle. La comparaison des états complets d'un système fixé en est un cas particulier, sous les conditions d'exécutabilité et de comparabilité applicables.
 On note \(\mathcal E\) l'ensemble des épisodes élémentaires. Conformément
 à la décision D-06, cet alphabet comprend les épisodes actifs et les
 délais :
@@ -217,19 +217,19 @@ atteint après \(\mathcal H_1\) est donc le suffixe terminal de
 l'exécution composée ; elle n'est pas, en général, identique à
 l'exécution complète de \(\mathcal H_1\cdot\mathcal H_2\).
 
-Une résolution \(\rho\) associe à une exécution une observation dans un
-espace \(\mathcal Y_\rho\). Deux types de lectures doivent être
+Une résolution \(\IWSRes\) associe à une exécution une observation dans un
+espace \(\mathcal Y_\IWSRes\). Deux types de lectures doivent être
 distingués.
 
 \paragraph{Lecture terminale.}
 Une lecture terminale dépend seulement de l'état terminal, par une
 application
 \[
-\tau_\rho:\mathfrak X\longrightarrow\mathcal Y_\rho,
+\tau_\IWSRes:\mathfrak X\longrightarrow\mathcal Y_\IWSRes,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\tau_\rho\!\left(\Phi_{\mathcal H}(X)\right).
+\tau_\IWSRes\!\left(\Phi_{\mathcal H}(X)\right).
 \]
 Elle est supposée invariante par prolongation de la relaxation : dès que
 le régime terminal déclaré est atteint, prolonger une phase de
@@ -240,11 +240,11 @@ terminal.
 \paragraph{Lecture de chemin.}
 Une lecture de chemin est une application
 \[
-\omega_\rho:\operatorname{Exec}\longrightarrow\mathcal Y_\rho,
+\omega_\IWSRes:\operatorname{Exec}\longrightarrow\mathcal Y_\IWSRes,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\omega_\rho\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).
+\omega_\IWSRes\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).
 \]
 Pour le transport par préfixe, une telle lecture doit être
 \emph{compatible au suffixe}. Cela signifie que la lecture utilisée
@@ -254,9 +254,9 @@ pour tout segment initial \(E_0\) et tout segment terminal \(E\) admis,
 la lecture ancrée sur ce segment satisfait
 \begin{equation}
 \label{eq:annexe-G-compatibilite-suffixe}
-\omega_\rho^{\mathrm{fin}}(E_0\frown E)
+\omega_\IWSRes^{\mathrm{fin}}(E_0\frown E)
 =
-\omega_\rho(E).
+\omega_\IWSRes(E).
 \end{equation}
 Cette condition est satisfaite par les lectures effectivement utilisées
 dans la suite, telles que le nombre de Kairos produits par la sonde
@@ -270,7 +270,7 @@ suivantes.
 \item[\textnormal{(O1)}]
   Pour tout \(X\) et toute histoire admissible \(\mathcal H\),
   l'exécution \(\operatorname{Exec}_{\mathcal H}(X)\) et sa lecture
-  \(\mathcal R_X^\rho(\mathcal H)\) sont déterminées.
+  \(\mathcal R_X^\IWSRes(\mathcal H)\) sont déterminées.
 \item[\textnormal{(O2)}]
   La lecture est non invasive : elle compare les exécutions sans modifier
   la dynamique qu'elle lit.
@@ -278,13 +278,13 @@ suivantes.
   Toute lecture terminale est invariante par prolongation admissible de
   la relaxation après l'atteinte du régime terminal déclaré.
 \item[\textnormal{(O3)}]
-  Si \(\rho_2\) raffine \(\rho_1\), il existe une application
-  \(\pi_{21}:\mathcal Y_{\rho_2}\to\mathcal Y_{\rho_1}\) telle que la
+  Si \(\IWSRes_2\) raffine \(\IWSRes_1\), il existe une application
+  \(\pi_{21}:\mathcal Y_{\IWSRes_2}\to\mathcal Y_{\IWSRes_1}\) telle que la
   lecture grossière s'obtienne par projection de la lecture fine.
 \item[\textnormal{(O4)}]
   Les projections de lecture associées à trois résolutions emboîtées
-  sont compatibles : si \(\rho_3\) raffine \(\rho_2\), qui raffine
-  \(\rho_1\), alors
+  sont compatibles : si \(\IWSRes_3\) raffine \(\IWSRes_2\), qui raffine
+  \(\IWSRes_1\), alors
   \[
   \pi_{31}=\pi_{21}\circ\pi_{32}.
   \]
@@ -300,35 +300,35 @@ sonde ou une signature de son calendrier.
 \label{annexe-histoires-equivalence}
 
 Soient une classe admissible \(\mathfrak B\) et une résolution
-\(\rho\). Deux systèmes \(X,Y\in\mathfrak X\) sont
+\(\IWSRes\). Deux systèmes \(X,Y\in\mathfrak X\) sont
 \emph{observationnellement équivalents relativement à
-\((\mathfrak B,\rho)\)} si leurs réponses coïncident sur toute la
+\((\mathfrak B,\IWSRes)\)} si leurs réponses coïncident sur toute la
 classe :
 \begin{equation}
 \label{eq:annexe-G-equivalence}
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \end{equation}
 
 Cette relation est réflexive, symétrique et transitive, puisqu'elle est
 l'égalité de deux fonctions sur un même domaine. Elle définit donc le
 quotient d'observation
 \[
-\mathfrak X/{\sim_{\mathfrak B,\rho}}.
+\mathfrak X/{\sim_{\mathfrak B,\IWSRes}}.
 \]
 La classe de \(X\) est notée
 \[
-[X]_{\mathfrak B,\rho}.
+[X]_{\mathfrak B,\IWSRes}.
 \]
 
 Le qualificatif \emph{observationnel} est essentiel. Deux états
 physiquement distincts peuvent appartenir à la même classe si aucune
-histoire de \(\mathfrak B\), lue à la résolution \(\rho\), ne les
+histoire de \(\mathfrak B\), lue à la résolution \(\IWSRes\), ne les
 sépare. Inversement, une même paire peut être confondue à une
 résolution et séparée à une autre.
 
@@ -336,9 +336,9 @@ résolution et séparée à une autre.
 À budget fini, on parle de \emph{quotient d'observation}. Le terme
 \emph{quotient de Nerode} est réservé à la classe complète des
 continuations admissibles, pour laquelle l'équivalence devient une
-congruence comportementale. Le système effectif du Tome III est la
+congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la
 famille ordonnée des quotients d'observation, non un quotient fini
-isolé supposé définitif.
+isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
 \end{encadre}
 
 \section{Transport par préfixe}
@@ -350,7 +350,7 @@ exécutions jointe à la compatibilité au suffixe.
 
 \resultstep{lem:G-transport-prefixe}
 \paragraph{Lemme \theproposition{} --- transport par préfixe.}
-Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible
+Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible
 au suffixe. Pour tous \(X\in\mathfrak X\) et
 \(\mathcal H_0,\mathcal H\in\mathfrak M\), la réponse à la
 continuation \(\mathcal H\) depuis l'état atteint après
@@ -358,20 +358,20 @@ continuation \(\mathcal H\) depuis l'état atteint après
 correspondant dans l'exécution composée. On note cette identité
 \begin{equation}
 \label{eq:annexe-G-identite-transport}
-\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
-\mathcal R_X^{\rho,\mathrm{fin}}
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
   (\mathcal H_0\cdot\mathcal H\,;\mathcal H),
 \end{equation}
 où le membre de droite désigne la lecture ancrée sur le suffixe produit
 par \(\mathcal H\). Dans le cas terminal, cette annotation est inutile
 et l'identité se réduit à
 \[
-\tau_\rho\!\left(
+\tau_\IWSRes\!\left(
 \Phi_{\mathcal H}(\Phi_{\mathcal H_0}(X))
 \right)
 =
-\tau_\rho\!\left(
+\tau_\IWSRes\!\left(
 \Phi_{\mathcal H_0\cdot\mathcal H}(X)
 \right).
 \]
@@ -379,10 +379,10 @@ et l'identité se réduit à
 Par conséquent,
 \begin{equation}
 \label{eq:annexe-G-transport}
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathcal H_0^{-1}\mathfrak B,\rho}
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_0}(Y),
 \end{equation}
 à condition que, lorsqu'il s'agit d'une lecture de chemin,
@@ -396,7 +396,7 @@ Pour une lecture terminale, la convention de composition donne
 =
 \Phi_{\mathcal H_0\cdot\mathcal H}(X),
 \]
-et l'application de \(\tau_\rho\) établit immédiatement
+et l'application de \(\tau_\IWSRes\) établit immédiatement
 \eqref{eq:annexe-G-identite-transport}.
 
 Pour une lecture de chemin, l'axiome
@@ -414,15 +414,15 @@ La compatibilité au suffixe
 segment terminal à celle de l'exécution de \(\mathcal H\) depuis
 \(\Phi_{\mathcal H_0}(X)\), ce qui établit la même identité.
 
-Supposons maintenant \(X\sim_{\mathfrak B,\rho}Y\), et prenons
+Supposons maintenant \(X\sim_{\mathfrak B,\IWSRes}Y\), et prenons
 \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). Par définition,
 \(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). L'égalité des réponses
 sur cette histoire, avec la convention terminale déclarée, puis
 l'identité précédente appliquée à \(X\) et à \(Y\), donnent
 \[
-\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
-\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\rho(\mathcal H).
+\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
 \]
 Cette égalité valant pour toute continuation de
 \(\mathcal H_0^{-1}\mathfrak B\),
@@ -442,7 +442,7 @@ même budget après l'application d'un préfixe. Elle est transportée vers
 la classe exacte des continuations encore testables. Pour obtenir
 \[
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_0}(Y),
 \]
 il suffit naturellement que
@@ -463,25 +463,25 @@ de sa définition.
 
 \resultstep{prop:G-congruence-nerode}
 \paragraph{Proposition \theproposition{} --- congruence de Nerode.}
-Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible
+Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible
 au suffixe. La relation
 \[
-X\sim_{\mathfrak M,\rho}Y
+X\sim_{\mathfrak M,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak M,
 \quad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \]
 est une congruence pour l'action des histoires : pour tout
 \(\mathcal H_0\in\mathfrak M\),
 \begin{equation}
 \label{eq:annexe-G-nerode-congruence}
-X\sim_{\mathfrak M,\rho}Y
+X\sim_{\mathfrak M,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak M,\rho}
+\sim_{\mathfrak M,\IWSRes}
 \Phi_{\mathcal H_0}(Y).
 \end{equation}
 
@@ -497,9 +497,9 @@ Le lemme de transport par préfixe
 
 Le quotient
 \[
-\mathfrak X/{\sim_{\mathfrak M,\rho}}
+\mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
 \]
-est le quotient comportemental complet à la résolution \(\rho\). Deux
+est le quotient comportemental complet à la résolution \(\IWSRes\). Deux
 classes distinctes possèdent nécessairement une histoire séparatrice ;
 deux représentants d'une même classe restent indiscernables après
 toute histoire préalable et sous toute continuation admissible.
@@ -574,8 +574,8 @@ l'équivalence sur une classe déjà déclarée.
 
 \resultstep{prop:G-c-independance-quotient}
 \paragraph{Proposition \theproposition{} --- \(c\)-indépendance du quotient.}
-Pour une classe \(\mathfrak B\) et une résolution \(\rho\) fixées, la
-relation \(\sim_{\mathfrak B,\rho}\) ne dépend d'aucune fonction de
+Pour une classe \(\mathfrak B\) et une résolution \(\IWSRes\) fixées, la
+relation \(\sim_{\mathfrak B,\IWSRes}\) ne dépend d'aucune fonction de
 complexité \(c\). En revanche, la profondeur à laquelle une paire est
 séparée dépend de \(c\).
 
@@ -590,7 +590,7 @@ la définition de l'équivalence sur une classe donnée.
 \paragraph{Démonstration.}
 Par définition,
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \]
 si et seulement si les réponses de \(X\) et \(Y\) coïncident pour
 toutes les histoires de \(\mathfrak B\). La fonction \(c\) n'apparaît
@@ -600,15 +600,15 @@ pas dans cette condition. Elle ne peut donc modifier ni les paires
 Pour une paire non équivalente, on peut en revanche définir
 \begin{equation}
 \label{eq:annexe-G-longueur-separation}
-\ell_{c,\mathfrak B,\rho}(X,Y)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)
 =
 \inf\left\{
  c(\mathcal H)
  \;\middle|\;
  \mathcal H\in\mathfrak B,
- \ \mathcal R_X^\rho(\mathcal H)
+ \ \mathcal R_X^\IWSRes(\mathcal H)
  \neq
- \mathcal R_Y^\rho(\mathcal H)
+ \mathcal R_Y^\IWSRes(\mathcal H)
 \right\}.
 \end{equation}
 Cette valeur change lorsque \(c\) change, même si l'ensemble des
@@ -621,19 +621,19 @@ choisie rend-elle cette différence visible ?}.
 Si aucune histoire de \(\mathfrak B\) ne sépare la paire, on adopte la
 convention
 \[
-\ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
 La quantité \(\ell\) est ainsi toujours relative au quadruplet
-\((X,Y,\mathfrak B,\rho)\), puis à la graduation \(c\). Elle n'est pas
+\((X,Y,\mathfrak B,\IWSRes)\), puis à la graduation \(c\). Elle n'est pas
 un invariant absolu du couple de systèmes.
 
 \section{Monotonie bidimensionnelle de l'observabilité}
 \label{annexe-histoires-monotonie}
 
-On ordonne les budgets par inclusion. On dit que \(\rho_2\) raffine
-\(\rho_1\), et l'on note
+On ordonne les budgets par inclusion. On dit que \(\IWSRes_2\) raffine
+\(\IWSRes_1\), et l'on note
 \[
-\rho_1\preceq\rho_2,
+\IWSRes_1\preceq\IWSRes_2,
 \]
 lorsque la condition (O3) est satisfaite.
 
@@ -643,15 +643,15 @@ Si
 \[
 \mathfrak B_1\subseteq\mathfrak B_2
 \qquad\text{et}\qquad
-\rho_1\preceq\rho_2,
+\IWSRes_1\preceq\IWSRes_2,
 \]
 alors
 \begin{equation}
 \label{eq:annexe-G-monotonie}
 \boxed{
-\sim_{\mathfrak B_2,\rho_2}
+\sim_{\mathfrak B_2,\IWSRes_2}
 \ \subseteq\ 
-\sim_{\mathfrak B_1,\rho_1}.
+\sim_{\mathfrak B_1,\IWSRes_1}.
 }
 \end{equation}
 Toute augmentation de ce que l'on peut faire vivre ou de ce que l'on
@@ -660,48 +660,48 @@ fusionner.
 
 \paragraph{Démonstration.}
 Soient \(X,Y\in\mathfrak X\) tels que
-\(X\sim_{\mathfrak B_2,\rho_2}Y\). Pour toute
+\(X\sim_{\mathfrak B_2,\IWSRes_2}Y\). Pour toute
 \(\mathcal H\in\mathfrak B_1\), l'inclusion des budgets donne
 \(\mathcal H\in\mathfrak B_2\), donc
 \[
-\mathcal R_X^{\rho_2}(\mathcal H)
+\mathcal R_X^{\IWSRes_2}(\mathcal H)
 =
-\mathcal R_Y^{\rho_2}(\mathcal H).
+\mathcal R_Y^{\IWSRes_2}(\mathcal H).
 \]
-Comme \(\rho_2\) raffine \(\rho_1\), il existe \(\pi_{21}\) telle que
+Comme \(\IWSRes_2\) raffine \(\IWSRes_1\), il existe \(\pi_{21}\) telle que
 \[
-\mathcal R_Z^{\rho_1}(\mathcal H)
+\mathcal R_Z^{\IWSRes_1}(\mathcal H)
 =
 \pi_{21}\!\left(
-\mathcal R_Z^{\rho_2}(\mathcal H)
+\mathcal R_Z^{\IWSRes_2}(\mathcal H)
 \right)
 \]
 pour tout système \(Z\). En appliquant \(\pi_{21}\) à l'égalité
 précédente, on obtient
 \[
-\mathcal R_X^{\rho_1}(\mathcal H)
+\mathcal R_X^{\IWSRes_1}(\mathcal H)
 =
-\mathcal R_Y^{\rho_1}(\mathcal H).
+\mathcal R_Y^{\IWSRes_1}(\mathcal H).
 \]
 Cette égalité valant pour toute histoire de \(\mathfrak B_1\), on a
-\(X\sim_{\mathfrak B_1,\rho_1}Y\).
+\(X\sim_{\mathfrak B_1,\IWSRes_1}Y\).
 \hfill\(\square\)
 
 Deux cas particuliers sont utiles :
 \[
 \mathfrak B_1\subseteq\mathfrak B_2
 \quad\Longrightarrow\quad
-\sim_{\mathfrak B_2,\rho}
+\sim_{\mathfrak B_2,\IWSRes}
 \subseteq
-\sim_{\mathfrak B_1,\rho},
+\sim_{\mathfrak B_1,\IWSRes},
 \]
 et
 \[
-\rho_1\preceq\rho_2
+\IWSRes_1\preceq\IWSRes_2
 \quad\Longrightarrow\quad
-\sim_{\mathfrak B,\rho_2}
+\sim_{\mathfrak B,\IWSRes_2}
 \subseteq
-\sim_{\mathfrak B,\rho_1}.
+\sim_{\mathfrak B,\IWSRes_1}.
 \]
 Le premier raffinement agit en sollicitant davantage le système ; le
 second en lisant plus finement une même sollicitation.
@@ -709,29 +709,29 @@ second en lisant plus finement une même sollicitation.
 \section{Système inverse des quotients d'observation}
 \label{annexe-histoires-systeme-inverse}
 
-Considérons l'ensemble ordonné des couples \((\mathfrak B,\rho)\), avec
+Considérons l'ensemble ordonné des couples \((\mathfrak B,\IWSRes)\), avec
 \begin{equation}
 \label{eq:annexe-G-ordre-produit}
-(\mathfrak B_1,\rho_1)
+(\mathfrak B_1,\IWSRes_1)
 \preceq
-(\mathfrak B_2,\rho_2)
+(\mathfrak B_2,\IWSRes_2)
 \quad\Longleftrightarrow\quad
 \mathfrak B_1\subseteq\mathfrak B_2
 \ \text{et}\ 
-\rho_1\preceq\rho_2.
+\IWSRes_1\preceq\IWSRes_2.
 \end{equation}
 La proposition~\ref{prop:G-monotonie-observabilite} fournit, pour chaque paire ordonnée, une
 application naturelle
 \begin{equation}
 \label{eq:annexe-G-projection-quotients}
 q_{21}:
-\mathfrak X/{\sim_{\mathfrak B_2,\rho_2}}
+\mathfrak X/{\sim_{\mathfrak B_2,\IWSRes_2}}
 \longrightarrow
-\mathfrak X/{\sim_{\mathfrak B_1,\rho_1}},
+\mathfrak X/{\sim_{\mathfrak B_1,\IWSRes_1}},
 \qquad
-q_{21}\!\left([X]_{\mathfrak B_2,\rho_2}\right)
+q_{21}\!\left([X]_{\mathfrak B_2,\IWSRes_2}\right)
 =
-[X]_{\mathfrak B_1,\rho_1}.
+[X]_{\mathfrak B_1,\IWSRes_1}.
 \end{equation}
 Cette application est bien définie grâce à
 \eqref{eq:annexe-G-monotonie}. Pour trois niveaux emboîtés, la
@@ -746,7 +746,7 @@ cohérentes. Les quotients forment donc un système inverse.
 Un élément de la limite projective, lorsqu'on considère formellement
 tous les niveaux, est une famille cohérente
 \[
-\left(C_{\mathfrak B,\rho}\right)_{(\mathfrak B,\rho)}
+\left(C_{\mathfrak B,\IWSRes}\right)_{(\mathfrak B,\IWSRes)}
 \]
 de classes telle que chaque projection d'une classe fine redonne la
 classe plus grossière correspondante. Cette limite ne suppose pas que
@@ -770,17 +770,17 @@ protocole ou la lecture sont enrichis.
 
 Soit
 \[
-Z_{\mathfrak B,\rho}:\mathfrak X\longrightarrow\mathcal Z
+Z_{\mathfrak B,\IWSRes}:\mathfrak X\longrightarrow\mathcal Z
 \]
 un résumé déclaré suffisant à un niveau d'observation. Cette
 suffisance signifie
 \begin{equation}
 \label{eq:annexe-G-resume-suffisant}
-Z_{\mathfrak B,\rho}(X)
+Z_{\mathfrak B,\IWSRes}(X)
 =
-Z_{\mathfrak B,\rho}(Y)
+Z_{\mathfrak B,\IWSRes}(Y)
 \quad\Longrightarrow\quad
-X\sim_{\mathfrak B,\rho}Y.
+X\sim_{\mathfrak B,\IWSRes}Y.
 \end{equation}
 Elle ne vaut pas automatiquement après enrichissement du budget ou de
 la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
@@ -789,11 +789,11 @@ suffisant après projection vers un niveau moins exigeant.
 
 De même, un ensemble de commutation \(\Theta\), une surface de frontière
 ou une horloge déclarée active doivent porter les indices
-\((\mathfrak B,\rho)\) dès que leur définition repose sur les réponses
+\((\mathfrak B,\IWSRes)\) dès que leur définition repose sur les réponses
 observées. Deux résolutions peuvent faire apparaître des séparations à
 des niveaux d'histoire différents. Deux budgets peuvent donner des
 valeurs différentes de la profondeur de séparabilité
-\(\ell_{c,\mathfrak B,\rho}\), toutes deux correctes dans leur domaine.
+\(\ell_{c,\mathfrak B,\IWSRes}\), toutes deux correctes dans leur domaine.
 
 Cette dépendance n'est pas une faiblesse du formalisme. Elle constitue
 son contenu : l'individualité comportementale est ce qui résiste à une
@@ -816,7 +816,7 @@ Résultat & Niveau requis & Raison \\
 \midrule
 \endhead
 Définition de
-\(\sim_{\mathfrak B,\rho}\)
+\(\sim_{\mathfrak B,\IWSRes}\)
 & Classe minimale
 & Il suffit que les réponses soient définies sur
   \(\mathfrak B\). \\
@@ -866,7 +866,7 @@ Notation & Signification \\
 \midrule
 \endhead
 \(\mathfrak X\)
-& Ensemble des états complets ou des présentations de systèmes. \\
+& Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l'annexe). \\
 \addlinespace
 \(\mathcal E\)
 & Alphabet des épisodes élémentaires, comprenant épisodes actifs et délais. \\
@@ -897,26 +897,26 @@ Notation & Signification \\
 & Continuations \(\mathcal H\) telles que
   \(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). \\
 \addlinespace
-\(\rho\)
+\(\IWSRes\)
 & Résolution d'observation. \\
 \addlinespace
-\(\omega_\rho\)
-& Lecture d'une exécution à la résolution \(\rho\). \\
+\(\omega_\IWSRes\)
+& Lecture d'une exécution à la résolution \(\IWSRes\). \\
 \addlinespace
-\(\mathcal R_X^\rho(\mathcal H)\)
+\(\mathcal R_X^\IWSRes(\mathcal H)\)
 & Réponse du système \(X\) à l'histoire \(\mathcal H\). \\
 \addlinespace
-\(X\sim_{\mathfrak B,\rho}Y\)
+\(X\sim_{\mathfrak B,\IWSRes}Y\)
 & Égalité des réponses de \(X\) et \(Y\) sur tout
-  \(\mathfrak B\), à la résolution \(\rho\). \\
+  \(\mathfrak B\), à la résolution \(\IWSRes\). \\
 \addlinespace
-\([X]_{\mathfrak B,\rho}\)
+\([X]_{\mathfrak B,\IWSRes}\)
 & Classe d'équivalence observationnelle de \(X\). \\
 \addlinespace
 \(c,\mathbf c\)
 & Complexité scalaire ou vectorielle d'une histoire. \\
 \addlinespace
-\(\ell_{c,\mathfrak B,\rho}(X,Y)\)
+\(\ell_{c,\mathfrak B,\IWSRes}(X,Y)\)
 & Profondeur de séparabilité de \(X\) et \(Y\) : infimum des complexités
   des histoires séparatrices, ou \(+\infty\) si aucune histoire de
   \(\mathfrak B\) ne les sépare. \\
@@ -957,6 +957,6 @@ La suite du Tome III peut dès lors s'appuyer sur un langage unique. Une
 histoire n'est jamais séparatrice en soi, mais relativement à une
 résolution. Une classe n'est jamais définitive, mais située dans une
 filtration. Un résumé n'est jamais suffisant absolument, mais pour un
-couple \((\mathfrak B,\rho)\) déclaré. Ces précautions formelles sont
+couple \((\mathfrak B,\IWSRes)\) déclaré. Ces précautions formelles sont
 ce qui permet ensuite de parler rigoureusement de contenu survivant,
 d'état lent, de frontière d'appropriation et de plasticité.
