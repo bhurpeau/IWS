@@ -1,0 +1,33 @@
+tag annex-d-certified-v4.36.0 → commit gelé                            OK  
+fichiers du différentiel : README.md, IWS/AnnexD/QuadraticTerm.lean
+périmètre : README.md et fichiers .lean seulement                      OK  
+périmètre : aucun fichier de tex/                                      OK  
+périmètre : aucune création ni suppression                             OK  
+application au commit gelé sans décalage                               OK  
+README.md : lignes retirées = remplacements déclarés (2)               OK  
+IWS/AnnexD/QuadraticTerm.lean : lignes retirées = remplacements déclarés (4) OK  
+IWS/AnnexD/QuadraticTerm.lean : lexèmes hors commentaires identiques   OK  
+IWS/AnnexD/QuadraticTerm.lean : déclarations identiques (14)           OK  
+IWS/AnnexD/QuadraticTerm.lean : signatures identiques                  OK  
+aucun délimiteur de commentaire ajouté                                 OK  
+signature c2_pos au commit gelé : {'hζ': '0 < ζ', 'hw': 'w ≠ 0', 'hα': '0 < α', 'hGx': 'GxCrit lam α β ζ < 0'}
+c2_pos : hypothèses au commit gelé = {ζ > 0, w ≠ 0, α > 0, GxCrit < 0} OK  
+c2_pos : signature inchangée dans la proposition                       OK  
+README.md : mention de c₂ > 0 avec les quatre hypothèses               OK  | Terme quadratique : annulation des termes en `m''` (`quad_
+README.md : aucune affirmation inconditionnelle « 3m₁A\)\s*>\s*0 »     OK  
+README.md : aucune affirmation inconditionnelle « strictement positive \(`c2_pos`\) » OK  
+README.md : aucune affirmation inconditionnelle « \(pour `ζ > 0`, `w ≠ 0` et `∂ₓG < 0`\) » OK  
+IWS/AnnexD/QuadraticTerm.lean : mention de c₂ > 0 avec les quatre hypothèses OK  * `c2_pos` : `c₂ > 0` sous `ζ > 0`, `w ≠ 0`, `α > 0` et `GxC
+IWS/AnnexD/QuadraticTerm.lean : mention de c₂ > 0 avec les quatre hypothèses OK  /-- `c₂ > 0` sous `ζ > 0`, `w ≠ 0`, `α > 0` et `GxCrit < 0` 
+IWS/AnnexD/QuadraticTerm.lean : aucune affirmation inconditionnelle « 3m₁A\)\s*>\s*0 » OK  
+IWS/AnnexD/QuadraticTerm.lean : aucune affirmation inconditionnelle « strictement positive \(`c2_pos`\) » OK  
+IWS/AnnexD/QuadraticTerm.lean : aucune affirmation inconditionnelle « \(pour `ζ > 0`, `w ≠ 0` et `∂ₓG < 0`\) » OK  
+commit documentaire : parent unique = commit gelé                      OK  
+commit documentaire : tête de g0.8-d/documentation (locale)            OK  
+commit documentaire : tête de g0.8-d/documentation (origin)            OK  
+main inchangé (local) = commit gelé                                    OK  
+fichiers modifiés par le commit documentaire = différentiel            OK  IWS/AnnexD/QuadraticTerm.lean, README.md
+README.md au commit documentaire = résultat exact du différentiel      OK  
+IWS/AnnexD/QuadraticTerm.lean au commit documentaire = résultat exact du différentiel OK  
+tex/ : arbre git identique au commit gelé (empreinte)                  OK  
+résultat : conforme

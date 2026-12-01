@@ -1,0 +1,5 @@
+'IWS.AnnexD.quad_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IWS.AnnexD.c2_eq_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IWS.AnnexD.c2_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IWS.AnnexD.isBigO_xRes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IWS.AnnexD.hasDerivAt_deriv_xRes' depends on axioms: [propext, Classical.choice, Quot.sound]

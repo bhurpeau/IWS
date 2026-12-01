@@ -1,0 +1,2 @@
+Build completed successfully (6650 jobs).
+avertissements rejoués : 604 ; dans IWS/AnnexD/QuadraticTerm.lean : 0 ; messages de QuadraticTerm.lean identiques à l'état gelé (hors positions)

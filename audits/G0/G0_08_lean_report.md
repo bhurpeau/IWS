@@ -1,6 +1,6 @@
 # G0.8 — Rapport de raccord documentaire avec Lean
 
-**Phase G0.8-a : inventaire (01/12/2026, lecture seule) — validée et clôturée (§ 9).** G0.8-b : § 10 (clôturée) et dossier A-G02-15 séparé. G0.8-c : § 11 (clôturée). Lot A15 : §§ 12–13 (clôturé, `3bb8103` ; A-G02-15 corrigée, manuscrit modifié par ce seul lot). G0.8-d : § 14 (préparation, rien d'appliqué).
+**Phase G0.8-a : inventaire (01/12/2026, lecture seule) — validée et clôturée (§ 9).** G0.8-b : § 10 (clôturée) et dossier A-G02-15 séparé. G0.8-c : § 11 (clôturée). Lot A15 : §§ 12–13 (clôturé, `3bb8103` ; A-G02-15 corrigée, manuscrit modifié par ce seul lot). G0.8-d : §§ 14–15 (clôturée ; commit documentaire iws-lean `5aac567`, branche `g0.8-d/documentation`). **G0.8 clôturée** : synthèse § 16, validée (§ 16.1).
 
 | Référence | Identifiant complet |
 |---|---|
@@ -426,4 +426,125 @@ Sources Lean lues au commit `e9fb1a6728e4…`. Aucune formalisation n'est engag�
 - Variation de pagination du volume I acceptée sans compensation. Correctif du contrôle de L6 (état de clôture `23acd16`) validé ; références historiques et fiches de G0.7 inchangées.
 - Commit scientifique indépendant : `3bb8103`. **A-G02-15 : corrigée** (`RESERVES.md`, journal `A-G02-15-ARB`, champ `application`).
 - **LX-22** : le diagnostic historique (« établie / divergence scientifique potentielle », à l'état IWS `23acd16`) est conservé dans les dimensions du tableau ; la nouvelle colonne `resolution` de `lean_crosswalk.csv` indique sa résolution dans le manuscrit courant (écart scientifique courant : aucun ; reste la notation a₂ ↔ a_x, EC-N4 et EC-D3). EC-S1 (§ 10.4) est de même résolu par A15, le constat restant inchangé ci-dessus.
+
+## 14. G0.8-d — actualisations documentaires iws-lean (01/12/2026 ; différentiel validé, complété par la précision sur `c2_pos`, § 15)
+
+**Cadre :**
+- actualisations validées en G0.8-a (§ 5, § 9) et G0.8-b (EC-D1 à EC-D3), complétées par la mention de l'intégration d'A15 ;
+- différentiel rédigé sur une copie exportée du commit gelé (`git archive`) ; `iws-lean` n'est pas modifié (arbre propre à `e9fb1a6`) ;
+- le commit `e9fb1a6` et le tag `annex-d-certified-v4.36.0` restent la référence de la certification historique ; une application future serait un commit documentaire distinct, postérieur, sans déplacement du tag ;
+- les actualisations sont documentaires : elles ne changent pas le périmètre des résultats certifiés.
+
+**Différentiel proposé :** `audits/G0/G0_08_lean_doc/iws-lean_G08d.patch` (2 fichiers, ajouts seulement).
+
+| Point | Fichier | Contenu |
+|---|---|---|
+| Note datée sur les copies `tex/` (EC-D1, EC-D4) | `README.md`, nouvelle section après l'introduction | instantané de référence (commit `4bebae9`, 23/09/2026), conservé et non synchronisé ; sans équivalent versionné dans IWS, différent de `g0-baseline` |
+| Référence de certification | même section | `e9fb1a6` / tag inchangés ; la note ne modifie aucun énoncé ni le périmètre certifié |
+| Raccord historique ↔ harmonisé | même section | renvoi à `notations/lean_crosswalk.csv` (état IWS `23acd16` contre `e9fb1a6`, colonne `resolution`) plutôt qu'aux lignes des copies `tex/` |
+| ζ_min / ζ_inf (EC-D2) | `README.md`, « Écarts et corrections signalés » | constat historique conservé ; ajout : corrigé dans le manuscrit harmonisé (G0.7, L5, `02edfd9`) |
+| a₂ / a_x (EC-D3, EC-N4) | `QuadraticTerm.lean`, docstring de module | a₂ = m₁A = `GxCrit`, noté a_x dans le manuscrit harmonisé ; distinct du a₂ de Routh–Hurwitz ; aucun renommage |
+| Intégration d'A15 | `README.md`, « Écarts et corrections signalés » | la copie `tex/` présente l'annulation comme approchée (« They almost cancel ») ; `quad_cancel` / `c2_eq_closed` ; intégration au manuscrit harmonisé (G0.8, A15, `3bb8103`) ; 0.3220 reste `[PROP-NUM]` |
+
+**Contrôle d'invariance formelle** (`audits/G0/G0_08_controls/lean_doc_check.py` ; sortie `lean_doc_check_output.txt` ; tests `test_G08.DocumentationLeanG08d`) — conforme :
+- références : HEAD = `e9fb1a6`, tag correct, arbre propre ;
+- périmètre : `README.md` et `IWS/AnnexD/QuadraticTerm.lean` seulement ; rien dans `tex/` ; aucune création ni suppression ; application au commit gelé sans décalage ;
+- ajout pur : aucun contenu retiré (le seul paragraphe modifié du README est prolongé, non réécrit) ;
+- `QuadraticTerm.lean` : lexèmes hors commentaires identiques ; 14 déclarations identiques (nature, nom, ordre) ; aucun délimiteur de commentaire ajouté ;
+- les détecteurs sont eux-mêmes testés (un changement de code est détecté, un changement de commentaire ne l'est pas).
+- **À rejouer lors de l'application effective** (non fait ici, `iws-lean` n'étant pas modifié) : `lake build` et bilan des axiomes (905 théorèmes, 3 axiomes standard, sans `sorryAx`), inchangés attendus.
+
+**Constats soumis à décision (non inclus dans le différentiel) :**
+- La docstring de `QuadraticTerm.lean` (« Elle est strictement positive (`c2_pos`) ») et la ligne D10 du README (« c₂ = −ζc₁²/(3m₁A) > 0 ») n'indiquent pas les hypothèses de `c2_pos` (ζ > 0, w ≠ 0, α > 0, `GxCrit` < 0). Une précision documentaire du même type est possible ; elle n'entre pas dans les actualisations validées et n'est donc pas proposée d'office.
+- Les commits IWS cités (`02edfd9`, `3bb8103`, `23acd16`) appartiennent à la branche `harmonisation/g0`, non fusionnée dans `main` ; la note l'indique.
+
+**Non engagé :** application à `iws-lean` (en attente de validation), G0.9.
+
+## 15. G0.8-d — validation, précision sur `c2_pos` et application (01/12/2026 ; validée et clôturée, § 15.1)
+
+**Validation :** différentiel du § 14 validé ; copies `tex/` (provenance, fonction d'instantané) préservées ; `e9fb1a6` et le tag `annex-d-certified-v4.36.0` maintenus comme références de certification ; raccords ζ_inf, a_x et A15 validés ; 0.3220 reste `[PROP-NUM]`, distinct du résultat analytique.
+
+**Correction documentaire supplémentaire : hypothèses de `c2_pos`.** Signature lue au commit gelé (`QuadraticTerm.lean` l. 88) : `c2_pos (hζ : 0 < ζ) (hw : w ≠ 0) (hα : 0 < α) (hGx : GxCrit lam α β ζ < 0)`. Trois mentions documentaires étaient incomplètes ou inconditionnelles :
+
+| Lieu (commit gelé) | Texte historique | Texte actualisé |
+|---|---|---|
+| README l. 230 (D10) | « forme close `c₂ = -ζc₁²/(3m₁A) > 0` » | `quad_cancel` (identité sous la seule hypothèse `A c₁ + B = 0`) ; `c2_eq_closed` (sous `α > 0`, `β > 0`, `GxCrit ≠ 0`) ; `c₂ > 0` sous `ζ > 0`, `w ≠ 0`, `α > 0`, `GxCrit < 0` (`c2_pos`) |
+| `QuadraticTerm.lean` l. 15–17 (docstring de module) | « Elle est strictement positive (`c2_pos`) » | trois puces distinctes : portées de `quad_cancel`, `c2_eq_closed`, `c2_pos`, avec leurs hypothèses exactes |
+| `QuadraticTerm.lean` l. 87 (docstring de `c2_pos`) | « (pour `ζ > 0`, `w ≠ 0` et `∂ₓG < 0`) » : `α > 0` omis | « sous `ζ > 0`, `w ≠ 0`, `α > 0` et `GxCrit < 0` (`∂ₓG < 0` au point critique) » |
+
+C'est une correction **documentaire** : les hypothèses du théorème ne sont ni modifiées ni affaiblies, et le code Lean ne présente aucune nouvelle divergence scientifique (le théorème a toujours porté ses quatre hypothèses ; seule la documentation était incomplète).
+
+**Différentiel appliqué** (`audits/G0/G0_08_lean_doc/iws-lean_G08d.patch`) :
+- branche dédiée `g0.8-d/documentation` d'iws-lean, créée depuis `e9fb1a6` ; **non committée** ; `main` et le tag inchangés (tag → `e9fb1a6`) ;
+- 2 fichiers, 45 lignes ajoutées, 6 retirées : `README.md` (note datée, ζ_inf, A15, ligne D10) ; `IWS/AnnexD/QuadraticTerm.lean` (docstring de module et docstring de `c2_pos` uniquement) ;
+- les 6 lignes retirées sont exactement les remplacements déclarés dans `lean_doc_check.py` (README : ligne D10, fin de la puce ζ_min prolongée ; Lean : 3 lignes de docstring de module, docstring de `c2_pos`).
+
+**Contrôles exécutés en G0.8-d** [CTRL] (nouvellement exécutés) :
+
+| Contrôle | Résultat |
+|---|---|
+| `lean_doc_check.py` sur copie isolée (avant application) | conforme |
+| `lean_doc_check.py --applique` (état de la branche ; sortie `lean_doc_check_output.txt`) | conforme, 29 / 29 : fichiers modifiés = différentiel ; contenu = résultat exact du patch ; lexèmes hors commentaires, 14 déclarations et signatures de `QuadraticTerm.lean` identiques ; hypothèses de `c2_pos` transcrites conformément à la signature ; aucune affirmation inconditionnelle subsistante ; tag inchangé |
+| Intégrité de `tex/` | arbre git `tex/` identique au commit gelé (empreinte), aucun fichier modifié ni ajouté |
+| Compilation `lake build` (Lean v4.36.0, mathlib v4.36.0, environnement de référence de la certification) | réussie, 6650 tâches ; seuls `IWS.AnnexD.QuadraticTerm` et `IWS` recompilés ; messages de `QuadraticTerm.lean` identiques à ceux de l'état gelé (hors positions), 0 avertissement ; 604 avertissements rejoués des autres modules (imports hors système de modules, nom déprécié), non touchés (`build_G08d.txt`) |
+| Audit des axiomes, `scripts/AuditAxioms.lean` (même script et même périmètre que la certification) | **905 théorèmes IWS audités ; axiomes {Quot.sound, Classical.choice, propext} ; aucun `sorryAx`** ; ligne identique à `audits/AuditAxioms-lean-4.36.0.txt` (`audit_axiomes_G08d.txt`) |
+| Audit ciblé (`AuditCible.lean`) | `quad_cancel`, `c2_eq_closed`, `c2_pos`, `isBigO_xRes`, `hasDerivAt_deriv_xRes` : trois axiomes standard |
+| Recherche textuelle `sorry`, `admit`, `axiom`, `native_decide`, `implemented_by`, `@[extern]` dans `IWS/` | 0 |
+| Tableau de correspondance (`build_lean_crosswalk.py --check`) | à jour (lecture au commit gelé ; indépendant de la branche) |
+| Non-régression IWS | 106 tests ; lots L1–L6 et A15 conformes sur leurs références ; `etat_G07` 29 / 29 ; `audit_G07.py` ; `a15_check.py` identique à sa sortie de référence |
+
+**Résultats historiques reportés, non réexécutés :** certifications des annexes A et C (tags `annex-a-certified-v4.33.1`, `annex-c-certified-v4.36.0`) ; audit ciblé historique de l'extinction et des théorèmes principaux de l'annexe D (`audits/AuditAxioms-lean-4.36.0.txt`, au-delà des cinq théorèmes ci-dessus) ; audit LeanForControl (`AuditLeanForControl-lean-4.36.0.txt`).
+
+**Réconciliation des décomptes (R-G0-08)** [CTRL] — ventilation par module (`Ventilation.lean`, même filtre que l'audit ; `ventilation_G08d.txt`) :
+
+| Famille (README) | README | Recompté | Modules |
+|---|---|---|---|
+| Annexe A | 438 | 438 | `IWS.Core.*` (400) + `IWS.Vendor.*` (38) |
+| Interopérabilité | 14 | 14 | `IWS.Interop.LeanForControl` |
+| Analyse spectrale | 35 | 35 | `BlockDiagonalization` 9, `Companion2` 5, `RouthHurwitz` 12, `RouthHurwitzConverse` 9 |
+| Linéarisation et Chetaev locaux | 12 | 12 | `LocalLinearization` 8, `LocalChetaev` 4 |
+| Unicité et troncature génériques + Annexe C (`tanh` compris) | 2 + 276 = 278 | 278 | `IWS.AnnexC.*` 266, `Tanh` 9, `ODEUniqueness` 1, `SymmetricSpectrum` 2 (répartition interne des 3 derniers non déterminable depuis le README) |
+| Annexe D (`tanhc`, Hopf, Taylor compris) | **124** | **128** | `IWS.AnnexD.*` 112, `Tanhc` 12, `HopfSpectral` 3, `TaylorBigO` 1 |
+| **Total** | 901 (somme) / 905 (annoncé) | **905** | |
+
+**Cause** [CONSTAT] : le commit `e9fb1a6` a ajouté 4 théorèmes (`isBigO_tanhc`, `isBigO_pow_succ_of_hasDerivAt`, `marginality_expansion`, `isBigO_xRes`) et porté le total de 901 à 905, sans relever la part de l'annexe D (124 au lieu de 128). Le total certifié (905) est exact et reproduit ; seule la ventilation documentaire est en retard de 4. **Aucune correction n'est faite** (hors des actualisations validées) : proposition de report (README : 124 → 128), soumise à décision.
+
+**Non engagé :** fusion dans `main` (exclue), déplacement du tag (exclu), G0.9.
+
+### 15.1 Validation, versionnement et clôture de G0.8-d (01/12/2026)
+
+- Différentiel documentaire, explicitation des hypothèses de `quad_cancel`, `c2_eq_closed` et `c2_pos`, contrôles documentaires (29 / 29 sur l'arbre de travail), compilation et bilan des axiomes **validés**. Il est pris acte de 905 théorèmes audités, des trois axiomes standard et de l'absence de `sorryAx`. Les contrôles rejoués et les certifications historiques reportées restent distingués (ci-dessus). Les avertissements des modules non modifiés ne sont pas traités.
+- **Commit documentaire iws-lean : `5aac567b173f3f8cc7ce870b3553f19775cb4446`** (branche `g0.8-d/documentation`, poussée sur `origin`) ; parent unique `e9fb1a6` ; 2 fichiers (`README.md`, `IWS/AnnexD/QuadraticTerm.lean`). `main` (local et distant) et le tag `annex-d-certified-v4.36.0` (local et distant) désignent toujours `e9fb1a6`, qui reste la référence historique de certification. Aucun nouveau tag créé. Arbre de travail d'iws-lean propre.
+- `lean_doc_check.py --applique` rejoué sur le commit documentaire (lu par `git show`, indépendamment de l'arbre de travail) : **conforme, 30 / 30** (parent unique, tête de branche locale et distante, `main` inchangé, fichiers et contenus exacts, `tex/` identique ; sortie `lean_doc_check_output.txt`).
+- **R-G0-08** : explication validée ; le sous-total de l'annexe D doit passer de 124 à 128 ; correction documentaire reportée à G0.9 ; statut **« cause identifiée, correction à appliquer »** ; clôture après correction et contrôle des décomptes.
+- G0.8-d clôturée.
+
+## 16. Synthèse de clôture de G0.8 (validée, § 16.1)
+
+**Livrables :** plan (`G0_08_lean_plan.md`) ; inventaire et tableau de correspondance (`lean_crosswalk_source.yaml`, `lean_crosswalk.csv`, 36 correspondances, 59 lignes, colonne `resolution`) ; ce rapport ; dossier A-G02-15 ; lot A15 (`notations/G08/`) ; contrôles (`a15_check.py`, `lean_doc_check.py`) ; différentiel iws-lean et résultats (`G0_08_lean_doc/`).
+
+| Sous-phase | Résultat | Référence |
+|---|---|---|
+| G0.8-a | inventaire en lecture seule ; références Git vérifiées automatiquement | `88cfb75` |
+| G0.8-b | 23 écarts classés (5 notationnels, 11 de portée, 5 documentaires, 2 scientifiques) ; A-G02-15 arbitrée (A15-2) | `29e1daa` |
+| G0.8-c | annexe G : 0 formalisation directe, 4 couvertures partielles, le reste absent ; aucune certification déduite | `8c7ac39` |
+| Lot A15 | A-G02-15 corrigée (7 sites) ; LX-22 résolue, diagnostic historique conservé | `3bb8103`, `8f6d8d0` |
+| G0.8-d | actualisations documentaires iws-lean (5 points + `c2_pos`) ; compilation et audit des axiomes reproduits (905, 3 axiomes standard) | iws-lean `5aac567` (branche `g0.8-d/documentation`) ; IWS : commit de clôture de G0.8 |
+
+**État du raccord Lean :** la certification historique (`e9fb1a6`, tag) est inchangée ; aucun énoncé, définition, signature ni preuve modifiés ; périmètre certifié non étendu. Divergences scientifiques : 2 constatées, 2 résolues dans le manuscrit courant (EC-S1 / A-G02-15 par A15 ; EC-S2 / A-G02-16 en G0.7), constats historiques conservés ; LX-03 reste indéterminée (`cascadeState` non promu en identité avec K^\*). Restrictions de portée (11) documentées, sans insuffisance du manuscrit. Annexe G non formalisée (hors périmètre de G0).
+
+**Reports proposés vers G0.9** (à valider ; G0.9 non ouverte) :
+1. audit final prévu par le plan (§ 13 de `PLAN_G0.md`) : couverture, motifs interdits, références, intervolumes, compilation et figures sur les sources finales ;
+2. contrôle éditorial de l'annexe H l. 816 (report de G0.7) ;
+3. R-G0-08 : ventilation du README Lean (124 → 128), correction documentaire validée dans son principe, à appliquer (iws-lean) puis à contrôler ;
+4. raccord Lean : référencer l'état final du manuscrit (après G0.9) dans `lean_crosswalk.csv` et, au début de G, la version `iws-notations-v1.0` dans Lean ;
+5. réserves maintenues à classer (bloquantes / non bloquantes / hors périmètre) : R-G0-04 à 07, R-G0-14 à 24, LX-03 ;
+6. sort de la branche `g0.8-d/documentation` d'iws-lean et des branches `harmonisation/g0` (aucune fusion sans décision explicite).
+
+### 16.1 Validation de la clôture de G0.8 (01/12/2026)
+
+- Synthèse validée, références effectives intégrées : IWS `88cfb75`, `29e1daa`, `8c7ac39`, `3bb8103`, `8f6d8d0` et commit de clôture de G0.8 ; iws-lean `5aac567b173f3f8cc7ce870b3553f19775cb4446`.
+- Tableau de correspondance historique conservé (état IWS `23acd16` contre `e9fb1a6`), avec ses informations de résolution (colonne `resolution`).
+- Restrictions de portée (11) maintenues ; objets non formalisés et correspondances indéterminées (LX-03) dans leurs statuts ; périmètre certifié non étendu.
+- **G0.8 clôturée.** Les six reports ci-dessus sont repris dans le plan de G0.9 (`G0_09_plan.md`, soumis à validation). G0.9 n'est pas ouverte.
 
