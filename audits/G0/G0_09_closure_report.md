@@ -684,3 +684,98 @@ Le tableau historique `lean_crosswalk.csv` (état `23acd16`) n'est pas modifié.
 - `lean_sites_check.py --check` : à jour, 0 label absent.
 - `lean_doc_check.py --applique` (G0.8-d) et `lean_doc_check_G09e.py --applique` : conformes.
 
+## 13. G0.9-f — état final des collisions, anomalies et réserves (validé, appliqué et clôturé, § 13.6)
+
+### 13.1 Méthode
+
+- **Source :** `notations/etat_final_G09.yaml`.
+- **Calcul et contrôles :** `notations/scripts/etat_G09.py --proposer`.
+- **Tableau complet :** `audits/G0/G0_09_controls/etat_G09_proposition.md` (107 éléments).
+- Chaque élément reçoit trois dimensions distinctes :
+  - **état de résolution** ;
+  - **caractère bloquant pour la clôture de G0** ;
+  - **traitement futur éventuel**.
+- Les diagnostics historiques (`etat_G05e`, `etat_G07`, cellules de `RESERVES.md` et `STATUS.md`) ne sont pas modifiés. L'état final ira dans des champs `etat_G09` distincts.
+- Aucun arbitrage n'est rouvert. Une difficulté scientifique non résolue reste ouverte, et l'acceptation d'une réserve n'est pas sa résolution.
+
+**Contrôles de cohérence intégrés — conformes [CTRL] :**
+- 65 collisions historiques couvertes. « Appliquée » si et seulement si `etat_G07` l'est. Une surcharge pour chacune des 10 collisions à difficulté documentée (`etat_G05e`), et pour elles seules ; chaque difficulté est « maintenue », ou « levée » avec références.
+- La collision post-G0.7 (Λ) est traitée à part.
+- A-G02-01 à 16 couvertes. Une anomalie n'est « résolue » ou « corrigée » que si son statut historique mentionne l'application, ou si l'actualisation est déclarée et justifiée par des sites de lots existants.
+- R-G0-01 à 24 couvertes. R-G0-04 à 06 restent « non bloquantes acceptées », et aucune réserve de recherche n'est déclarée résolue.
+- Toutes les références (décisions, sites, réserves) existent.
+
+### 13.2 Décomptes proposés
+
+| Ensemble | Résolution | Bloquant G0 |
+|---|---|---|
+| 65 collisions historiques | 29 appliquées (G0.7), 36 documentaires ; 10 difficultés : **1 levée pour l'énoncé** (COL-SSTRUCT-01), **9 maintenues** | 0 |
+| 1 collision post-G0.7 (COL-POST-G07-01, Λ) | documentaire, portées disjointes | 0 |
+| 16 anomalies | 14 résolues ou corrigées ; **2 partiellement résolues** (A-G02-02 : R-G0-20 ; A-G02-07 : volet catégorique, R-G0-22, R-G0-15) | 0 |
+| 24 réserves | 9 résolues ; 3 partiellement résolues (R-G0-04, 09, 14) ; 12 ouvertes ou maintenues (dont 8 de recherche : R-G0-15 à 20, 22, 23) | 0 ; **7 non bloquantes acceptées** (R-G0-04, 05, 06, 07, 09, 14, 24) |
+| LX-03 | indéterminée | 0 |
+
+**Aucun élément n'est proposé comme bloquant pour la clôture de G0.**
+
+### 13.3 Points qui demandent une décision de l'auteur
+
+1. **Statuts historiques en retard, à actualiser dans les champs finaux** [CTRL]. Ces applications n'avaient pas été reportées dans `RESERVES.md` à la clôture de G0.7 (§ 20.4 ne traitait que six anomalies) :
+   - **A-G02-04** : S3 appliquée en L1 (L1-E10, annexe I l. 494 : distance déclarée d_𝔯 sur \mathcal Y_𝔯 ; clôture `c163919`) ;
+   - **A-G02-06** : B7 appliquée en L4 (L4-E31, L4-E32, `NOTES_V5_17.md`) ;
+   - **A-G02-10** : D-A2 Θ-2 appliquée en L3 (qualifications de θ, L3-E02 à E04) ; conventions documentées (`conventions.yaml`) ; identité exacte θ ↔ θ_D conditionnelle (COL-THETA-01) ;
+   - **A-G02-13** : D-A2 Θ0-1 n'appelait qu'une documentation de la synonymie θ_∞ ≡ θ_0(g), qui est faite ; aucune édition requise.
+
+   Les cellules historiques sont conservées ; l'actualisation figure dans l'état final avec sa justification.
+2. **COL-SSTRUCT-01**, difficulté « hypothèse topologique de l'annexe H » : proposée **levée pour l'énoncé**. Le corollaire est restreint au cadre aligné et binaire (T-1), la synthèse est alignée (H816), et aucune topologie n'est posée. La question d'une structure topologique de \mathcal C reste ouverte, hors G0.
+3. **R-G0-21** (références non résolues signalées sur une compilation locale) : proposée **résolue par constat**. Toutes les compilations de G0.9 donnent 0 référence ou citation non définie ; les fichiers locaux du 28/11/2026 ne sont pas reproduits.
+4. **R-G0-12** (50 clés ambiguës) : proposée **résolue**, puisque les 50 clés sont couvertes par le catalogue (`collisions_summary.json`).
+5. **R-G0-14** : partiellement résolue. X037 a été requalifiée ; 33 correspondances candidates et 2 indéterminées restent documentées, aucune convertie en identité. Proposée non bloquante acceptée.
+6. **Signalement en entrée de G** (objets de l'annexe G nécessaires à la formalisation G ; `PLAN_G0.md` § 13). Ces éléments sont non bloquants pour la clôture de G0 mais explicitement signalés :
+   - COL-RESP-03 et R-G0-23 (lectures et réponse) ;
+   - COL-EQ-01 (rapport H-EXEC / égalité des domaines, X028, X029) ;
+   - R-G0-17 (P4, application globale de réponse).
+
+### 13.4 Application envisagée (après validation)
+
+- **`collisions.yaml` :** champ `etat_G09` ajouté aux 65 collisions historiques, juste après `etat_G07` (insertion textuelle, comme `etat_G07.py`). `etat_G05e`, `etat_G07` et `reference_F` restent inchangés. COL-POST-G07-01 garde son champ `etat_G09` (G0.9-b).
+- **`RESERVES.md` :** nouvelle section « État final G0.9 », avec les 16 anomalies, les 24 réserves (y compris R-G0-01 à 09, aujourd'hui suivies dans `STATUS.md`) et LX-03, sur trois colonnes distinctes. Cellules historiques inchangées.
+- **`STATUS.md` :** renvoi vers cette section.
+- Script `etat_G09.py` complété de `--apply` et `--check`, avec tests ; `etat_G07.py --check` et `consolidate_G05e.py --check` doivent rester conformes.
+
+### 13.5 Décisions demandées
+
+1. Valider le tableau final proposé (`etat_G09_proposition.md`) et ses décomptes.
+2. Trancher les points du § 13.3 : actualisations, levée pour l'énoncé, R-G0-21, R-G0-12, R-G0-14, signalements pour G.
+3. Autoriser l'application selon le § 13.4.
+
+### 13.6 Validation, application et clôture de G0.9-f (01/12/2026)
+
+- **Clôture de G0.9-e actée** :
+  - iws-lean `ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31`, IWS `fd24435` ;
+  - R-G0-08 résolue ;
+  - référence LX-22 de l'annexe F étendue au paragraphe complet et au label `annexe-num-asymptotique-resistance` ;
+  - tableau historique et références de certification Lean préservés.
+- **Tableau final et décomptes du § 13 validés.** Les trois dimensions sont distinguées (résolution / effet sur la clôture de G0 / traitement futur). Les diagnostics historiques sont préservés ; une réserve non bloquante n'est pas assimilée à une réserve résolue.
+- **Les six points sont retenus** :
+  1. **Statuts actualisés** dans l'état final, avec sites et commits :
+     - A-G02-04 : L1-E10, `c163919` ;
+     - A-G02-06 : L4-E31, L4-E32, `e9cd7a7` ;
+     - A-G02-10 : L3-E02 à E04, `86589f0` ;
+     - A-G02-13 : documentation D-A2.
+  2. **COL-SSTRUCT-01** : « difficulté levée pour l'énoncé ». La question générale de la topologie de l'espace des contenus survivants reste ouverte, hors périmètre de G0.
+  3. **R-G0-21** : « résolue par constat », **à confirmer lors des compilations finales** (G0.9-g).
+  4. **R-G0-12** : « résolue » au sens de la couverture exhaustive des 50 clés ambiguës ; aucune unicité générale des notations n'en est déduite.
+  5. **R-G0-14** : partiellement résolue, non bloquante acceptée. Les 33 correspondances candidates et les 2 indéterminées sont préservées ; LX-03 reste indéterminée.
+  6. **Signalements documentaires en entrée de G** (COL-RESP-03, R-G0-23, COL-EQ-01, R-G0-17) : consignés dans `RESERVES.md` et dans la source, **sans modification du manuscrit**, qui n'est pas nécessaire.
+- **Application [CTRL]** :
+  - `etat_G09.py --apply` : champ `etat_G09` ajouté après `etat_G07` aux **65 collisions historiques** (+65 lignes, 0 retirée) ; COL-POST-G07-01 reste séparée, dans sa section ;
+  - section générée « État final G0.9 » en fin de `RESERVES.md` (+90 lignes, entre marqueurs) : 16 anomalies, 24 réserves, LX-03, synthèse des collisions et signalements pour G ;
+  - cellules historiques inchangées ;
+  - `etat_G09.py --check` conforme ; relance de `--apply` sans effet.
+- **Correctif du contrôle de cohérence**, révélé par le test négatif : le motif « corrigée » acceptait « non corrigée ». Les négations (« non corrigée », « à appliquer ») sont maintenant exclues. A-G02-04, 10 et 13 ne sont justifiées que par leur actualisation déclarée, et A-G02-07 reste partiellement résolue.
+- **Contrôles [CTRL]** :
+  - `etat_G07 --check` (65 / 29), `consolidate_G05e --check`, `consolidate_G09 --check`, `render_registry --check` (référentiel canonique inchangé), `build_collisions` (sorties inchangées), `check_notations`, lots sur leurs clôtures, `a15_check`, `lean_doc_check` (G0.8 et G0.9-e), `lean_sites_check` : conformes ;
+  - **119 tests réussis** (2 nouveaux : état final appliqué ; détection d'incohérences) ;
+  - 0 fichier modifié parmi les manuscrits, figures, compagnons, référentiel canonique et références figées.
+- Commit et push sur `harmonisation/g0`. **G0.9-f clôturée** ; G0.9-g et G0.9-h engagées conjointement.
+

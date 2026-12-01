@@ -51,3 +51,93 @@ Statuts des anomalies arbitrées en G0.5 : « arbitrée, à appliquer » signifi
 | R-G0-22 | Vol. II l. 459–506, 545–569 ; COL-HYB-01 ; A-G02-07 ; B3 | **Réserve de recherche (B3).** Nature exacte de la relation écrite « provisoirement » \Hyb_{G_0} ⊆ \Hyb_{G_1} (l. 506) : inclusion de catégories sur les mêmes objets, foncteur (fidèle ou non), projection ou construction quotient ; aucune n'est présumée. [CONSTAT] L'argument de la l. 504 (« Une flèche G_0 préserve chaque état de la cascade ; elle induit donc une flèche G_1 ») porte sur l'application d'états ; aucune définition explicite de « flèche G_0 » ne le précède (seules les conditions G_1 sont écrites, l. 492–502). [CONSTAT] Les morphismes (f,η) des l. 545–567 portent en outre un transport d'histoires η et la préservation des exécutions « avec les conventions propres à G_0 ou G_1 ». [HYP] Le passage de G_0 à G_1 de cette dernière condition est l'hypothèse implicite sur laquelle repose l'inclusion ; non vérifié. [CTRL] Aucun résultat ultérieur du volume II, des notes compagnons ni de iws-lean n'emploie \Hyb_{G_0}, \Hyb_{G_1} ou l'inclusion | Recherche ; aucune démonstration engagée en G0 | Auteur |
 | R-G0-23 | Vol. I livre II l. 640–695, 1521–1535, 1814–1835 ; livre III l. 1–20, 285–345 ; annexe D l. 1440–1500 ; annexe E l. 1366–1420 ; annexe F l. 905–925 ; annexe G l. 59–69, 190–300 ; COL-RESP-03 ; D-A1 (§ 7 de G0_05d) | **Réserve scientifique (D-A1).** Raccord entre les lectures d'exécution et les quantités expérimentales dérivées de familles de réponses. [CONSTAT] Typage incomplet du triplet historique (T^*_{\mathcal H}(𝔲), g_{app,\mathcal H}(𝔲), \mathcal A_{∞,\mathcal H}(𝔲)) : T^* (infimum sur la durée T) et g_app (seuil sur l'intensité g) sont construits sur des familles d'expériences et ne relèvent ni d'une lecture terminale ni d'une lecture de chemin au sens de l'annexe G. [CONSTAT] Absence de définition générale de g_app (seul g_app^{R2}(x_0;\mathcal P) = 0,1632 est donné) et de \mathcal A_∞ (deux occurrences, sans définition). [CONSTAT] Rôle du paramètre de sonde 𝔲 non entièrement typé dans le triplet (ni l'intensité pour g_app, ni une sonde unique pour T^*) ; renommage 𝔲 validé sans identité de rôle paramétrique entre les deux cadres. [CONSTAT] Le verdict d'appropriation compare ω_0(y_T) à ω_0(z_0) : il dépend d'un état de référence, distinct de la seule détermination de l'attracteur terminal ; le caractère terminal de la résolution binaire (annexe G l. 293–297) est justifié lorsque l'état de référence est fixé (repos). [HYP] Construction éventuelle de T^* et g_app à partir de restrictions de l'application globale \mathcal R^{𝔅,𝔯} à des sous-familles de sondes paramétrées : piste de recherche, ni définition nouvelle ni résultat établi. [HYP] Compatibilité éventuelle du contact soutenu et des limites de durée avec le cadre des histoires finies (𝔐 = \mathcal E^*) ; non vérifiée. [HYP] \mathcal A_∞ compatible avec une lecture terminale (bassin terminal, O2′) ; non vérifiée. Aucune extension des définitions de lecture, aucun nouveau type de résolution ; vérification en G0.7 que la présentation de la résolution binaire n'excède pas les hypothèses justifiant son caractère terminal | Ouverte ; recherche ; aucune démonstration engagée en G0 ; non bloquante pour la clôture de D-A1 et de G0.5d | Auteur |
 | R-G0-24 | `Volume_I/main.tex` (branche `\ifLuaTeX`, `selnolig`) ; `G0_07_application_plan.md` §§ 2, 6, 9 | **Réserve technique (G0.7).** Le point d'entrée LuaLaTeX du volume I échoue avant toute intervention de G0.7 : `selnolig` exige `fontspec`, qui n'est pas chargé (erreur à `\begin{document}` ; 306 pages produites en mode non interactif). Constaté à l'identique sur la copie non modifiée et après L0 : non-régression | Ouverte ; non bloquante ; non corrigée en L0 ; pdflatex reste le moteur de référence | Auteur (décision éventuelle hors G0.7) |
+
+<!-- DÉBUT État final G0.9 (généré par notations/scripts/etat_G09.py ; ne pas éditer) -->
+
+## État final G0.9 (G0.9-f, 01/12/2026)
+
+Section générée à partir de `notations/etat_final_G09.yaml`. Les cellules historiques des tableaux ci-dessus (et de `STATUS.md` pour R-G0-01 à 09) ne sont pas modifiées. Trois dimensions distinctes : état de résolution, effet sur la clôture de G0, traitement futur. Une réserve non bloquante acceptée n'est pas résolue ; les difficultés scientifiques non résolues restent ouvertes ; aucun arbitrage n'est rouvert.
+
+### Anomalies
+
+| Élément | État de résolution | Effet sur la clôture de G0 | Traitement futur | Justification |
+|---|---|---|---|---|
+| A-G02-01 | résolue (B1 appliquée | non | aucun | B1, L4-E16 |
+| A-G02-02 | partiellement résolue : volet documentaire appliqué (B2, L4 ; S5, L5) ; égalité Supp^{G_1}(C) = C conditionnelle | non | vérification (R-G0-20) | B2, S5, L5-E22, R-G0-20 |
+| A-G02-03 | résolue (D-C Ap-1 appliquée | non | aucun | D-C |
+| A-G02-04 | résolue (S3 appliquée, L1, clôture c163919 : distance déclarée d_𝔯 sur \mathcal Y_𝔯, annexe I l. 494) | non | aucun | S3, L1-E10; statut historique « manuscrits inchangés avant l'application » non actualisé en G0.7 : application L1-E10 constatée |
+| A-G02-05 | résolue (S4 appliquée | non | aucun ; R-G0-17 et R-G0-23 distinctes | S4, L5-E01 |
+| A-G02-06 | résolue (B7 appliquée, L4, clôture e9cd7a7 : familles d'hypothèses qualifiées dans NOTES_V5_17.md) | non | aucun | B7, L4-E31, L4-E32; application L4-E31, L4-E32 non reportée en G0.7 : constatée |
+| A-G02-07 | partiellement résolue : volet éditorial appliqué (B3, L4) ; volet catégorique (\Hyb_{G_0} / \Hyb_{G_1}) non tranché | non | recherche (R-G0-22 | B3, R-G0-22, R-G0-15 |
+| A-G02-08 | résolue (S7 appliquée | non | aucun ; R-G0-16 distincte | S7 |
+| A-G02-09 | résolue (D-B4 appliquée | non | aucun | D-B4, D-B4-COMPL |
+| A-G02-10 | résolue (D-A2 Θ-2 : qualifications de θ appliquées, L3, clôture 86589f0 ; conventions documentées, conventions.yaml) ; identité exacte θ ↔ θ_D conditionnelle (COL-THETA-01) | non | aucun | D-A2, L3-E02, L3-E03, L3-E04; statut historique « à appliquer ; non corrigée » non actualisé en G0.7 : application L3 constatée |
+| A-G02-11 | résolue (D-C Rb-1 appliquée | non | aucun | D-C |
+| A-G02-12 | résolue (D-C appliquée | non | aucun | D-C |
+| A-G02-13 | résolue documentairement (D-A2 Θ0-1 : synonymie θ_∞ ≡ θ_0(g) conservée et documentée dans le cadre vérifié ; aucune édition requise) | non | aucun | D-A2; statut historique « à appliquer ; non corrigée » : la décision n'appelait qu'une documentation, faite (conventions.yaml) |
+| A-G02-14 | corrigée (L5) | non | aucun | L5-E12, L5-E13 |
+| A-G02-15 | corrigée (A15 | non | aucun | A-G02-15-ARB, A15-E02 |
+| A-G02-16 | corrigée (L5) | non | aucun | L5-E16 |
+
+### Réserves
+
+| Élément | État de résolution | Effet sur la clôture de G0 | Traitement futur | Justification |
+|---|---|---|---|---|
+| R-G0-01 | résolue (erratum E1) | non | aucun | — |
+| R-G0-02 | résolue (clôturée en G0.0) | non | aucun | — |
+| R-G0-03 | résolue (chaîne TeX Live 2026 documentée) | non | aucun | — |
+| R-G0-04 | partiellement résolue : provenance retrouvée pour 3 figures du volume I ; reproductibilité non vérifiée ; autres figures sans source | non (acceptée) | hors G0 (provenance et régénération des figures) | — |
+| R-G0-05 | ouverte (générateurs de figures) | non (acceptée) | hors G0 | — |
+| R-G0-06 | ouverte (planche sans préambule) | non (acceptée) | hors G0 | — |
+| R-G0-07 | ouverte : 8 avertissements hyperref du volume II, cosmétiques | non (acceptée) | éventuel | — |
+| R-G0-08 | résolue (G0.9-e | non | aucun | — |
+| R-G0-09 | partiellement résolue : 2 labels ajoutés au volume II en G0.7 (21 au total) ; amélioration documentaire non poursuivie | non (acceptée) | éventuel | — |
+| R-G0-10 | résolue (levée en G0.2bis) | non | aucun | — |
+| R-G0-11 | résolue (corrigée) | non | aucun | — |
+| R-G0-12 | résolue au sens de la couverture : les 50 clés ambiguës sont toutes couvertes par le catalogue des collisions (G0.4, collisions_summary.json) ; aucune unicité générale des notations n'en est déduite | non | aucun | — |
+| R-G0-13 | résolue (traitée en G0.3 | non | aucun | — |
+| R-G0-14 | partiellement résolue : X037 requalifiée (S6, C6) ; 33 correspondances candidates et 2 indéterminées préservées, aucune convertie en identité | non (acceptée) | instruction ultérieure par l'auteur | — |
+| R-G0-15 | ouverte (recherche) | non | recherche | — |
+| R-G0-16 | maintenue (S7) | non | recherche | — |
+| R-G0-17 | ouverte (réserve scientifique ; théorème non modifié) | non | recherche ; signalement en entrée de G (application globale de réponse) | — |
+| R-G0-18 | ouverte (recherche) | non | recherche | — |
+| R-G0-19 | ouverte (recherche) | non | recherche | — |
+| R-G0-20 | ouverte (vérification de compatibilité) | non | vérification | — |
+| R-G0-21 | résolue par constat : compilations de G0.9 (volume I : 0 référence ni citation non définie) ; fichiers locaux du 28/11/2026 non reproduits ; constat à confirmer lors des compilations finales (G0.9-g) | non | confirmation en G0.9-g | — |
+| R-G0-22 | ouverte (recherche) | non | recherche | — |
+| R-G0-23 | ouverte (recherche) | non | recherche ; signalement en entrée de G (lectures de l'annexe G) | — |
+| R-G0-24 | ouverte (point d'entrée LuaLaTeX ; pdflatex moteur de référence) | non (acceptée) | éventuel | — |
+
+### Correspondance Lean indéterminée
+
+| Élément | État de résolution | Effet sur la clôture de G0 | Traitement futur | Justification |
+|---|---|---|---|---|
+| LX-03 | indéterminée (cascadeState non promu en identité avec K^*) | non | formalisation ultérieure éventuelle (G) | — |
+
+### Collisions
+
+65 collisions historiques (champ `etat_G09` de `notations/collisions.yaml`, après `etat_G07`) : 29 appliquées, 36 documentaires ; aucune bloquante. Difficultés documentées :
+
+- COL-SSTRUCT-01 : levée pour l'énoncé (T-1, H816) ; la question d'une structure topologique de \mathcal C reste ouverte, hors G0
+- COL-RESP-03 : maintenue
+- COL-EQ-01 : maintenue
+- COL-DEPTH-01 : maintenue
+- COL-CHI-01 : maintenue
+- COL-S-01 : maintenue
+- COL-THETA-01 : maintenue (conditionnelle à la trivialité de la réduction homogène)
+- COL-SYN-08 : maintenue
+- COL-HYB-01 : maintenue
+- COL-SUPP-01 : maintenue
+
+Collision post-G0.7, distincte des 65 : COL-POST-G07-01 (Λ, portées disjointes, documentaire ; section `collisions_post_G07`).
+
+### Signalements en entrée de G
+
+Non bloquants pour la clôture de G0 ; objets de l'annexe G nécessaires à la formalisation (PLAN_G0 § 13). Signalement documentaire seulement, sans modification du manuscrit.
+
+- COL-RESP-03 : lectures et réponse (annexes G (R-G0-23)
+- R-G0-23 : raccord entre les lectures d'une exécution et le triplet du livre II (recherche ouverte)
+- COL-EQ-01 : équivalence observationnelle (H-EXEC et égalité des domaines admissibles ; X028 (rapport non établi)
+- R-G0-17 : application globale de réponse (P4 (réserve scientifique ouverte)
+
+<!-- FIN État final G0.9 -->

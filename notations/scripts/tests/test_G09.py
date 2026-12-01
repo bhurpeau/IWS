@@ -115,5 +115,44 @@ class RaccordLeanG09e(unittest.TestCase):
         self.assertIn("sous-total de l'Annexe D : 128 (et non 124)", r.stdout)
 
 
+class EtatFinalG09f(unittest.TestCase):
+    def _module(self):
+        os.chdir(ROOT)
+        import etat_G09
+        return etat_G09
+
+    def test_etat_final_applique(self):
+        r = subprocess.run([sys.executable, '-I', 'notations/scripts/etat_G09.py', '--check'],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_coherence_detectee(self):
+        import tempfile
+        import yaml
+        m = self._module()
+        src = yaml.safe_load(open(m.SRC, encoding='utf-8'))
+        for r in src['reserves']:
+            if r['id'] == 'R-G0-18':
+                r['resolution'] = 'résolue'
+            if r['id'] == 'R-G0-05':
+                r['bloquant_G0'] = 'non'
+        for a in src['anomalies']:
+            if a['id'] == 'A-G02-13':
+                a.pop('actualisation')
+        del src['collisions']['difficultes']['COL-EQ-01']
+        with tempfile.NamedTemporaryFile('w', suffix='.yaml', delete=False, encoding='utf-8') as f:
+            yaml.safe_dump(src, f, allow_unicode=True)
+        ancien, m.SRC = m.SRC, f.name
+        try:
+            _, errs = m.calculer()
+        finally:
+            m.SRC = ancien
+            os.unlink(f.name)
+        self.assertTrue(any('R-G0-18' in e and 'recherche' in e for e in errs))
+        self.assertTrue(any('R-G0-05' in e for e in errs))
+        self.assertTrue(any('A-G02-13' in e for e in errs))
+        self.assertTrue(any('COL-EQ-01' in e for e in errs))
+
+
 if __name__ == '__main__':
     unittest.main()

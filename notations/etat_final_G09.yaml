@@ -1,0 +1,136 @@
+# G0.9-f — source des états finaux (proposition ; NON appliquée). Exploitée par notations/scripts/etat_G09.py.
+# Trois dimensions distinctes pour chaque élément :
+#   resolution       état de résolution (résolue, appliquée, documentaire, partiellement résolue, ouverte, maintenue) ;
+#   bloquant_G0      caractère bloquant pour la clôture de G0 : non | non (acceptée) | oui ;
+#   traitement_futur traitement éventuel après G0 (aucun, recherche, signalement en entrée de G, hors périmètre…).
+# Les diagnostics historiques (etat_G05e, etat_G07, cellules de RESERVES.md et STATUS.md) ne sont pas modifiés :
+# l'état final est ajouté dans des champs distincts (etat_G09). Aucun arbitrage n'est rouvert ; une difficulté
+# scientifique non résolue reste ouverte ; l'acceptation d'une réserve n'est pas sa résolution.
+meta:
+  phase: G0.9-f
+  date: '2026-12-01'
+  base: fd24435
+  signalement_G: 'objets de l''annexe G (réponse, lectures, équivalences) nécessaires à la formalisation G : les
+    difficultés qui les touchent sont non bloquantes pour la clôture de G0 mais signalées en entrée de G (PLAN_G0
+    § 13 : aucune ambiguïté touchant un objet nécessaire à G n''est reportée silencieusement)'
+collisions:
+  # 65 collisions historiques : état final déduit de etat_G07 (appliquée / documentaire), précisé pour les 10
+  # collisions à difficulté scientifique documentée (etat_G05e).
+  defaut:
+    appliquee: {resolution: 'appliquée en G0.7 ({lots}) ; notation résolue dans le corpus', bloquant_G0: non, traitement_futur: aucun}
+    documentaire: {resolution: 'documentaire (G0.5e–G0.6) ; aucune édition requise', bloquant_G0: non, traitement_futur: aucun}
+  difficultes:
+    COL-SSTRUCT-01:
+      resolution: 'notation appliquée en G0.7 ; difficulté levée pour l''énoncé : corollaire restreint au cadre aligné et
+        binaire (T-1, L5) et synthèse alignée (H816) ; aucune topologie posée sur l''espace des contenus'
+      difficulte: levée pour l'énoncé (T-1, H816) ; la question d'une structure topologique de \mathcal C reste ouverte, hors G0
+      bloquant_G0: non
+      traitement_futur: question générale de la topologie de l'espace des contenus survivants maintenue ouverte, hors périmètre de G0
+      references: [T-1, L5-E20, H816-E01, H816-E02, H816-E03]
+    COL-RESP-03:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (R-G0-23)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-23) ; signalement en entrée de G (lectures et réponse de l'annexe G)
+      references: [R-G0-23, D-A1]
+    COL-EQ-01:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (rapport H-EXEC / égalité des domaines admissibles, X028, X029 candidates)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche ; signalement en entrée de G (équivalence observationnelle de l'annexe G)
+      references: [D-A4, X028, X029]
+    COL-DEPTH-01:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (R-G0-18)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-18)
+      references: [R-G0-18]
+    COL-CHI-01:
+      resolution: documentaire (G0.5e–G0.6) ; difficulté scientifique maintenue (correspondance χ R2 ↔ χ H–K candidate, R-G0-19)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-19)
+      references: [R-G0-19, S2, D-A3]
+    COL-S-01:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (correspondance des mémoires candidate, R-G0-19)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-19)
+      references: [R-G0-19, S2, D-A3]
+    COL-THETA-01:
+      resolution: notation appliquée en G0.7 (qualifications de θ, L3) ; identité exacte θ (D–F) ↔ θ_D (C) conditionnelle, maintenue
+      difficulte: maintenue (conditionnelle à la trivialité de la réduction homogène)
+      bloquant_G0: non
+      traitement_futur: aucun en G0 ; condition documentée (D-A2)
+      references: [D-A2]
+    COL-SYN-08:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (R-G0-16)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-16)
+      references: [R-G0-16, S7]
+    COL-HYB-01:
+      resolution: notation appliquée en G0.7 ; difficulté scientifique maintenue (R-G0-15, R-G0-22)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: recherche (R-G0-15, R-G0-22)
+      references: [R-G0-15, R-G0-22, B3]
+    COL-SUPP-01:
+      resolution: notation appliquée en G0.7 ; vérification de compatibilité maintenue (R-G0-20)
+      difficulte: maintenue
+      bloquant_G0: non
+      traitement_futur: vérification (R-G0-20)
+      references: [R-G0-20, S5]
+  post_G07:
+    COL-POST-G07-01: {resolution: 'documentaire (G0.9-a, option (a)) ; portées disjointes ; aucune édition', bloquant_G0: non, traitement_futur: aucun, references: [G0.9-a]}
+anomalies:
+- {id: A-G02-01, resolution: résolue (B1 appliquée, L4, clôture e9cd7a7), bloquant_G0: non, traitement_futur: aucun, references: [B1, L4-E16]}
+- {id: A-G02-02, resolution: 'partiellement résolue : volet documentaire appliqué (B2, L4 ; S5, L5) ; égalité Supp^{G_1}(C) = C conditionnelle', bloquant_G0: non, traitement_futur: vérification (R-G0-20), references: [B2, S5, L5-E22, R-G0-20]}
+- {id: A-G02-03, resolution: résolue (D-C Ap-1 appliquée, L2, clôture ee610fc), bloquant_G0: non, traitement_futur: aucun, references: [D-C]}
+- {id: A-G02-04, resolution: 'résolue (S3 appliquée, L1, clôture c163919 : distance déclarée d_𝔯 sur \mathcal Y_𝔯, annexe I l. 494)', bloquant_G0: non, traitement_futur: aucun, references: [S3, L1-E10], actualisation: 'statut historique « manuscrits inchangés avant l''application » non actualisé en G0.7 : application L1-E10 constatée'}
+- {id: A-G02-05, resolution: résolue (S4 appliquée, L5 ; application globale de réponse définie en annexe G), bloquant_G0: non, traitement_futur: 'aucun ; R-G0-17 et R-G0-23 distinctes', references: [S4, L5-E01]}
+- {id: A-G02-06, resolution: 'résolue (B7 appliquée, L4, clôture e9cd7a7 : familles d''hypothèses qualifiées dans NOTES_V5_17.md)', bloquant_G0: non, traitement_futur: aucun, references: [B7, L4-E31, L4-E32], actualisation: 'application L4-E31, L4-E32 non reportée en G0.7 : constatée'}
+- {id: A-G02-07, resolution: 'partiellement résolue : volet éditorial appliqué (B3, L4) ; volet catégorique (\Hyb_{G_0} / \Hyb_{G_1}) non tranché', bloquant_G0: non, traitement_futur: recherche (R-G0-22, R-G0-15), references: [B3, R-G0-22, R-G0-15]}
+- {id: A-G02-08, resolution: résolue (S7 appliquée, L5), bloquant_G0: non, traitement_futur: 'aucun ; R-G0-16 distincte', references: [S7]}
+- {id: A-G02-09, resolution: résolue (D-B4 appliquée, L3, clôture 86589f0), bloquant_G0: non, traitement_futur: aucun, references: [D-B4, D-B4-COMPL]}
+- {id: A-G02-10, resolution: 'résolue (D-A2 Θ-2 : qualifications de θ appliquées, L3, clôture 86589f0 ; conventions documentées, conventions.yaml) ; identité exacte θ ↔ θ_D conditionnelle (COL-THETA-01)', bloquant_G0: non, traitement_futur: aucun, references: [D-A2, L3-E02, L3-E03, L3-E04], actualisation: 'statut historique « à appliquer ; non corrigée » non actualisé en G0.7 : application L3 constatée'}
+- {id: A-G02-11, resolution: résolue (D-C Rb-1 appliquée, L3), bloquant_G0: non, traitement_futur: aucun, references: [D-C]}
+- {id: A-G02-12, resolution: résolue (D-C appliquée, L3), bloquant_G0: non, traitement_futur: aucun, references: [D-C]}
+- {id: A-G02-13, resolution: 'résolue documentairement (D-A2 Θ0-1 : synonymie θ_∞ ≡ θ_0(g) conservée et documentée dans le cadre vérifié ; aucune édition requise)', bloquant_G0: non, traitement_futur: aucun, references: [D-A2], actualisation: 'statut historique « à appliquer ; non corrigée » : la décision n''appelait qu''une documentation, faite (conventions.yaml)'}
+- {id: A-G02-14, resolution: corrigée (L5), bloquant_G0: non, traitement_futur: aucun, references: [L5-E12, L5-E13]}
+- {id: A-G02-15, resolution: corrigée (A15, 3bb8103), bloquant_G0: non, traitement_futur: aucun, references: [A-G02-15-ARB, A15-E02]}
+- {id: A-G02-16, resolution: corrigée (L5), bloquant_G0: non, traitement_futur: aucun, references: [L5-E16]}
+reserves:
+- {id: R-G0-01, resolution: résolue (erratum E1), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-02, resolution: résolue (clôturée en G0.0), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-03, resolution: résolue (chaîne TeX Live 2026 documentée), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-04, resolution: 'partiellement résolue : provenance retrouvée pour 3 figures du volume I ; reproductibilité non vérifiée ; autres figures sans source', bloquant_G0: non (acceptée), traitement_futur: hors G0 (provenance et régénération des figures)}
+- {id: R-G0-05, resolution: ouverte (générateurs de figures), bloquant_G0: non (acceptée), traitement_futur: hors G0}
+- {id: R-G0-06, resolution: ouverte (planche sans préambule), bloquant_G0: non (acceptée), traitement_futur: hors G0}
+- {id: R-G0-07, resolution: 'ouverte : 8 avertissements hyperref du volume II, cosmétiques', bloquant_G0: non (acceptée), traitement_futur: éventuel, hors G0}
+- {id: R-G0-08, resolution: résolue (G0.9-e, iws-lean ed3c5bd), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-09, resolution: 'partiellement résolue : 2 labels ajoutés au volume II en G0.7 (21 au total) ; amélioration documentaire non poursuivie', bloquant_G0: non (acceptée), traitement_futur: éventuel, hors G0}
+- {id: R-G0-10, resolution: résolue (levée en G0.2bis), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-11, resolution: résolue (corrigée), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-12, resolution: 'résolue au sens de la couverture : les 50 clés ambiguës sont toutes couvertes par le catalogue des collisions (G0.4, collisions_summary.json) ; aucune unicité générale des notations n''en est déduite', bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-13, resolution: résolue (traitée en G0.3, E5), bloquant_G0: non, traitement_futur: aucun}
+- {id: R-G0-14, resolution: 'partiellement résolue : X037 requalifiée (S6, C6) ; 33 correspondances candidates et 2 indéterminées préservées, aucune convertie en identité', bloquant_G0: non (acceptée), traitement_futur: instruction ultérieure par l'auteur, hors G0}
+- {id: R-G0-15, resolution: ouverte (recherche), bloquant_G0: non, traitement_futur: recherche}
+- {id: R-G0-16, resolution: maintenue (S7), bloquant_G0: non, traitement_futur: recherche}
+- {id: R-G0-17, resolution: ouverte (réserve scientifique ; théorème non modifié), bloquant_G0: non, traitement_futur: recherche ; signalement en entrée de G (application globale de réponse)}
+- {id: R-G0-18, resolution: ouverte (recherche), bloquant_G0: non, traitement_futur: recherche}
+- {id: R-G0-19, resolution: ouverte (recherche), bloquant_G0: non, traitement_futur: recherche}
+- {id: R-G0-20, resolution: ouverte (vérification de compatibilité), bloquant_G0: non, traitement_futur: vérification}
+- {id: R-G0-21, resolution: 'résolue par constat : compilations de G0.9 (volume I : 0 référence ni citation non définie) ; fichiers locaux du 28/11/2026 non reproduits ; constat à confirmer lors des compilations finales (G0.9-g)', bloquant_G0: non, traitement_futur: confirmation en G0.9-g}
+- {id: R-G0-22, resolution: ouverte (recherche), bloquant_G0: non, traitement_futur: recherche}
+- {id: R-G0-23, resolution: ouverte (recherche), bloquant_G0: non, traitement_futur: recherche ; signalement en entrée de G (lectures de l'annexe G)}
+- {id: R-G0-24, resolution: ouverte (point d'entrée LuaLaTeX ; pdflatex moteur de référence), bloquant_G0: non (acceptée), traitement_futur: éventuel, hors G0}
+correspondances_lean:
+- {id: LX-03, resolution: indéterminée (cascadeState non promu en identité avec K^*), bloquant_G0: non, traitement_futur: formalisation ultérieure éventuelle (G)}
+signalements_G:
+  # Signalements documentaires en entrée de G (aucune modification du manuscrit) : objets de l'annexe G nécessaires
+  # à la formalisation ; non bloquants pour la clôture de G0.
+- {id: COL-RESP-03, objet: lectures et réponse (annexes G, K, livre III), difficulte: R-G0-23}
+- {id: R-G0-23, objet: raccord entre les lectures d'une exécution et le triplet du livre II, difficulte: recherche ouverte}
+- {id: COL-EQ-01, objet: équivalence observationnelle (H-EXEC et égalité des domaines admissibles ; X028, X029), difficulte: rapport non établi}
+- {id: R-G0-17, objet: application globale de réponse (P4, S4), difficulte: réserve scientifique ouverte}
