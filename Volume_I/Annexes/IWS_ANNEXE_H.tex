@@ -813,11 +813,19 @@ S_{\mathcal A}(b)=s^{\star},
 &\text{si la sonde a une commutation unique},\\
 \text{compression par }\mathbf s,
 &\text{pour les histoires sous-critiques séparées},\\
-S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes}),
-&\text{pour localiser les bascules générales}.
+S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{qui contient les bascules d'une famille alignée}.
 \end{cases}
 \end{array}
 \]
+
+La troisième ligne reprend le corollaire~\ref{cor:H-localisation-bascules} :
+pour une famille préfixée alignée et une lecture binaire, lorsque
+$S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule,
+définis par des voisinages relatifs à $I$, est contenu dans cette préimage de
+la frontière relative à $\Lambda$. C'est une inclusion, non une égalité. Hors
+de ce cadre, aucune topologie n'étant posée sur $\IWSContents$, la frontière
+$\partial A_{\mathcal P,\IWSRes}$ garde un rôle descriptif.
 
 Le Théorème~\ref{thm:H-contenu-survivant} est donc plus général que l'équation de seuil et plus
 fondamental que la superposition linéaire de la mémoire. Il sépare trois
@@ -861,7 +869,10 @@ $A_{\mathcal P,\IWSRes}$
 $\Lambda$
 & domaine scalaire des contenus alignés \\
 $\partial A_{\mathcal P,\IWSRes}$
-& frontière de commutation sur l'espace des contenus \\
+& frontière de commutation sur l'espace des contenus, au sens descriptif
+(aucune topologie n'est posée sur $\IWSContents$) ; pour une famille
+alignée, le corollaire~\ref{cor:H-localisation-bascules} emploie la
+frontière $\partial_\Lambda$ relative à $\Lambda$ \\
 $\mathcal A$
 & préfixe d'histoire étudié avant la sonde \\
 $S_{\mathcal A}$

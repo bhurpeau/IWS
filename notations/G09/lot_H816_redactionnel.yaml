@@ -1,0 +1,90 @@
+# G0.9-d — lot éditorial H816 (annexe H : synthèse des dépendances l. 816 et entrée ∂A de la table de notation).
+# Fiche préparée et NON appliquée : rédactions soumises. Alignement éditorial sur le corollaire T-1 (G0.7, L5,
+# clôture 02edfd9), sans réouverture de T-1, sans objet, macro ni notation nouveaux (Λ, ∂_Λ, \IWSRespMap^{-1}(1),
+# \IWSContents figurent déjà dans l'annexe H). Champs supplémentaires par site : lean, hypotheses_domaine,
+# consequences, controles.
+base: 1495d00
+sites:
+- id: H816-E01
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  decisions:
+  - T-1
+  categorie: alignement éditorial
+  nature: 'annexe H l. 816–817 : troisième ligne de la synthèse des dépendances'
+  avant: 'S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes}),
+
+    &\text{pour localiser les bascules générales}.'
+  apres: 'S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+
+    &\text{qui contient les bascules d''une famille alignée}.'
+  lignes: 0
+  lean: aucun (annexe H non formalisée ; G0.8-c)
+  hypotheses_domaine: 'portée du corollaire T-1 (cor:H-localisation-bascules) : famille préfixée alignée ; lecture binaire ;
+    S_𝒜 : I → Λ continue ; points de bascule définis par des voisinages relatifs à I ; frontière ∂_Λ relative à Λ ; inclusion,
+    non égalité'
+  consequences: la synthèse cesse de généraliser le corollaire aux « bascules générales » ; elle reprend sa forme exacte (préimage de la frontière relative à Λ) et son sens (inclusion)
+  controles: 'texte historique absent (« pour localiser les bascules générales », « S_{\mathcal A}^{-1}(\partial A ») ; renvoi et
+    compilation'
+  source: G0_07_application_plan.md § 18.9, § 19.4, § 20.1 ; G0_09_plan.md § 8 ; G0_09_closure_report.md § 4.2
+- id: H816-E02
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  decisions:
+  - T-1
+  categorie: alignement éditorial
+  nature: 'annexe H, après la synthèse : portée de la troisième ligne et statut descriptif de ∂A'
+  avant: '\end{array}
+
+    \]
+
+
+    Le Théorème~\ref{thm:H-contenu-survivant} est donc plus général que l''équation de seuil et plus'
+  apres: '\end{array}
+
+    \]
+
+
+    La troisième ligne reprend le corollaire~\ref{cor:H-localisation-bascules} :
+
+    pour une famille préfixée alignée et une lecture binaire, lorsque
+
+    $S_{\mathcal A}:I\to\Lambda$ est continue, l''ensemble des points de bascule,
+
+    définis par des voisinages relatifs à $I$, est contenu dans cette préimage de
+
+    la frontière relative à $\Lambda$. C''est une inclusion, non une égalité. Hors
+
+    de ce cadre, aucune topologie n''étant posée sur $\IWSContents$, la frontière
+
+    $\partial A_{\mathcal P,\IWSRes}$ garde un rôle descriptif.
+
+
+    Le Théorème~\ref{thm:H-contenu-survivant} est donc plus général que l''équation de seuil et plus'
+  lignes: 8
+  iwsres_ajoutes: 1
+  lean: aucun (annexe H non formalisée ; G0.8-c)
+  hypotheses_domaine: 'mêmes hypothèses que H816-E01, énoncées explicitement : famille alignée, lecture binaire, continuité de
+    S_𝒜 : I → Λ, voisinages relatifs à I, frontière relative à Λ, inclusion ; ∂A_{𝒫,𝔯} descriptif hors de ce cadre (aucune
+    topologie sur \mathcal C)'
+  consequences: les deux premières lignes de la synthèse et l'énumération qui suit sont inchangées ; aucun énoncé nouveau (reprise du corollaire existant)
+  controles: renvoi cor:H-localisation-bascules résolu ; « garde un rôle descriptif » présent une fois
+  source: G0_07_application_plan.md § 18.9 ; G0_09_closure_report.md § 4.2
+- id: H816-E03
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  decisions:
+  - T-1
+  categorie: alignement éditorial
+  nature: 'annexe H, table des notations : entrée \partial A_{\mathcal P,\IWSRes}'
+  avant: '& frontière de commutation sur l''espace des contenus \\'
+  apres: '& frontière de commutation sur l''espace des contenus, au sens descriptif
+
+    (aucune topologie n''est posée sur $\IWSContents$) ; pour une famille
+
+    alignée, le corollaire~\ref{cor:H-localisation-bascules} emploie la
+
+    frontière $\partial_\Lambda$ relative à $\Lambda$ \\'
+  lignes: 3
+  lean: aucun (annexe H non formalisée ; G0.8-c)
+  hypotheses_domaine: statut descriptif de ∂A_{𝒫,𝔯} ; ∂_Λ relative à Λ dans le seul cadre aligné du corollaire
+  consequences: entrée Λ de la table (L5-E21) inchangée ; aucune ligne de table ajoutée ; aucune notation nouvelle (∂_Λ déjà employée par le corollaire)
+  controles: « au sens descriptif » présent une fois ; renvoi résolu
+  source: G0_07_application_plan.md § 18.9 ; G0_09_closure_report.md § 4.2

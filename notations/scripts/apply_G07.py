@@ -198,7 +198,9 @@ LOTS = {
         intacts={'g0-baseline': ['Volume_I/fig', 'Volume_II/fig']},
     ),
     'A15': dict(
-        # lot scientifique distinct (G0.8, arbitrage A-G02-15, option A15-2) : fiche préparée, NON appliquée
+        # lot scientifique distinct (G0.8, arbitrage A-G02-15, option A15-2) ; appliqué et clos (3bb8103) :
+        # contrôlé sur son état de clôture, et non sur l'arbre de travail (G0.9-d)
+        cloture='3bb8103c2f3eca0d6b9f61b862b045b51958de43',
         repertoire='notations/G08',
         substitutions=[],
         lignes_reservees=[],
@@ -218,6 +220,25 @@ LOTS = {
             'pas encore établie': ('Volume_I/IWS_PART_II.tex', 0),
             'm_1A\\neq0': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 1),
             '-\\frac{\\zeta c_1^2}{3m_1A}': ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 1),
+        },
+    ),
+    'H816': dict(
+        # lot éditorial G0.9-d (annexe H : synthèse l. 816 et entrée ∂A de la table) : fiche préparée, NON appliquée
+        repertoire='notations/G09',
+        substitutions=[],
+        lignes_reservees=[],
+        attendu_par_motif={},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II',
+                       'P-B9-K7'],
+        motifs_reduits={},
+        positif={
+            'pour localiser les bascules générales': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 0),
+            'S_{\\mathcal A}^{-1}(\\partial A': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 0),
+            'qui contient les bascules d\'une famille alignée': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 1),
+            'garde un rôle descriptif': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 1),
+            'au sens descriptif': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 1),
         },
     ),
 }

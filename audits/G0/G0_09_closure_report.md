@@ -463,3 +463,109 @@ Aucune modification de manuscrit, de figure, de compagnon ni de Lean. G0.9-d non
 - Générateurs idempotents.
 - Le même jeu est rejoué sur l'état committé (§ 11.0).
 
+## 11. G0.9-d — contrôle éditorial de l'annexe H (validée, appliquée et clôturée, § 11.6)
+
+### 11.0 Contrôles sur l'état committé de G0.9-b–c [CTRL]
+
+Le jeu complet du § 10.1 a été rejoué sur `1495d002b52062abcf16e8378a45244e1bea5daf`, poussé (`origin/harmonisation/g0` = HEAD ; `main` = `c74fa04`) :
+- contrôles conformes ;
+- générateurs idempotents ;
+- **115 tests réussis** ;
+- arbre de travail propre avant et après.
+
+### 11.1 Texte historique et constat [CONSTAT]
+
+**Synthèse des dépendances**, l. 814–817, troisième ligne de l'accolade (au départ de G0.9-d, `1495d00`) :
+
+```latex
+S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes}),
+&\text{pour localiser les bascules générales}.
+```
+
+**Table des notations**, l. 863–864 :
+
+```latex
+$\partial A_{\mathcal P,\IWSRes}$
+& frontière de commutation sur l'espace des contenus \\
+```
+
+**Constat :**
+- Depuis T-1, le corollaire `cor:H-localisation-bascules` (l. 581–606) n'établit qu'une **inclusion** : l'ensemble des points de bascule est contenu dans S_𝒜⁻¹(∂_Λ \mathcal Q^{-1}(1)). Elle vaut pour une famille préfixée alignée et une lecture binaire, sous la continuité de S_𝒜 : I → Λ, les points de bascule étant définis par des voisinages relatifs à I et la frontière relative à Λ.
+- La synthèse en élargit la portée sur trois points :
+  1. elle parle de « bascules générales » ;
+  2. elle emploie ∂A_{𝒫,𝔯} dans l'espace des contenus, sur lequel aucune topologie n'est posée ;
+  3. elle ne marque pas l'inclusion.
+- La table décrit ∂A comme frontière, sans en préciser le statut descriptif (G0.7 § 18.9).
+- Les deux premières lignes de la synthèse et l'énumération qui suit restent exactes.
+
+### 11.2 Lot éditorial H816 (`notations/G09/lot_H816_redactionnel.yaml`, généré `lot_H816.yaml`)
+
+Lot dédié, série « H », répertoire `notations/G09`, base `1495d00`. Il compte trois sites, tous dans `Volume_I/Annexes/IWS_ANNEXE_H.tex`.
+
+| Site | Texte historique | Texte cible | Lignes |
+|---|---|---|---|
+| H816-E01 (synthèse, l. 816–817) | `S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes})`, « pour localiser les bascules générales » | `S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr)`, « qui contient les bascules d'une famille alignée » | 0 |
+| H816-E02 (après la synthèse) | — | paragraphe : « La troisième ligne reprend le corollaire~\ref{cor:H-localisation-bascules} : pour une famille préfixée alignée et une lecture binaire, lorsque $S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule, définis par des voisinages relatifs à $I$, est contenu dans cette préimage de la frontière relative à $\Lambda$. C'est une inclusion, non une égalité. Hors de ce cadre, aucune topologie n'étant posée sur $\IWSContents$, la frontière $\partial A_{\mathcal P,\IWSRes}$ garde un rôle descriptif. » | +8 |
+| H816-E03 (table, entrée ∂A) | « frontière de commutation sur l'espace des contenus » | « frontière de commutation sur l'espace des contenus, au sens descriptif (aucune topologie n'est posée sur $\IWSContents$) ; pour une famille alignée, le corollaire~\ref{cor:H-localisation-bascules} emploie la frontière $\partial_\Lambda$ relative à $\Lambda$ » | +3 |
+
+- **Hypothèses et portée de T-1 conservées** : famille alignée, lecture binaire, continuité de S_𝒜 : I → Λ, voisinages relatifs à I, frontière relative à Λ, inclusion et non égalité. Le statut descriptif de ∂A est conservé hors de ce cadre. T-1 n'est pas rouvert.
+- **Aucun objet, aucune macro, aucune notation nouveaux** : Λ, ∂_Λ, \IWSRespMap^{-1}(1), \IWSContents et le renvoi `cor:H-localisation-bascules` figurent déjà dans l'annexe H. Aucune ligne de table ajoutée ; l'entrée Λ (L5-E21) est inchangée. Aucun résultat Lean (annexe H non formalisée, G0.8-c).
+- **Contrôles positifs du lot** :
+  - formulations historiques à 0 : « pour localiser les bascules générales », `S_{\mathcal A}^{-1}(\partial A` ;
+  - nouveaux textes présents une fois : « qui contient les bascules d'une famille alignée », « garde un rôle descriptif », « au sens descriptif » ;
+  - 20 motifs historiques à 0 ;
+  - une occurrence de `\IWSRes` ajoutée, déclarée (E02).
+
+### 11.3 Essai sur copie hors dépôt [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| `apply_G07.py --lot H816 --appliquer` puis `--controler` | 3 sites, 1 fichier, 7 lignes modifiées (+14 / −3) ; application identique à la fiche ; rétro-substitution exacte ; contrôles positifs conformes |
+| Lots clos | L1–L6 et A15 conformes sur leurs états de clôture |
+| `check_notations.py` | conforme |
+| Volume I | codes 0 0 0 0 ; **309 pages (inchangé)** ; 0 erreur, 0 renvoi ou citation non définis, 0 label multiple ; overfull / underfull 2 / 8 (inchangés) ; **525 labels, aucun numéro ni aucune page modifiés** |
+| Rendu (texte du PDF) | accolade : « S_𝒜⁻¹(∂_Λ \mathcal Q⁻¹(1)), qui contient les bascules d'une famille alignée » ; paragraphe de portée avec « corollaire H.5 » ; entrée de table sur 4 lignes |
+| Dépôt | manuscrits non modifiés |
+
+### 11.4 Ajustement d'outillage (signalé)
+
+Comme L6 en G0.8-d, le lot A15 était contrôlé sur l'arbre de travail : il aurait signalé l'annexe H comme modifiée hors fiche après application de H816. Son état de clôture est désormais déclaré (`cloture` = `3bb8103c2f3eca0d6b9f61b862b045b51958de43`). Sa fiche est inchangée et il est conforme sur cet état. H816 est déclaré dans `apply_G07.py` (série distincte, répertoire `notations/G09`).
+
+### 11.5 Décisions demandées
+
+1. Valider le constat et les trois rédactions cibles de H816.
+2. Autoriser l'application de H816 au manuscrit, puis la compilation intégrale, les contrôles et le commit du lot.
+
+### 11.6 Validation, application et clôture de G0.9-d (01/12/2026)
+
+- **Rédactions validées :** sites E01, E02 et E03.
+  - La localisation reste une inclusion, et toutes les hypothèses de T-1 sont conservées (famille alignée, lecture binaire, continuité de S_𝒜 : I → Λ, voisinages relatifs à I, frontière relative à Λ).
+  - Hors de ce cadre, ∂A reste descriptif.
+  - L'énoncé et la démonstration du corollaire ne sont pas modifiés. **Le lot corrige la portée des formulations de synthèse ; il ne modifie pas le résultat T-1.**
+  - Aucune généralisation, hypothèse, notation ni macro nouvelle.
+- **Outillage :** l'ancrage du contrôle d'A15 sur `3bb8103` est validé, et sa fiche est inchangée.
+  - Pour G0.9-g, deux choses sont à distinguer dans les contrôles finaux :
+    - la **conformité historique** de chaque lot sur son état de clôture (`apply_G07.py --controler`) ;
+    - la **persistance** de ses corrections dans le corpus courant.
+  - Cette persistance est couverte par les contrôles existants : 20 motifs à 0 (`check_notations.py`), contrôles positifs des lots A15 et H816 relus sur l'arbre courant, `a15_check.py`, `consolidate_G09.py --check` (ancres dans le manuscrit final). Aucun dispositif nouveau n'est créé.
+- **Application au manuscrit [CTRL] :** 3 sites, `Volume_I/Annexes/IWS_ANNEXE_H.tex` (+14 / −3 lignes) ; `apply_G07.py --lot H816 --controler` conforme.
+- **Contrôles et tests [CTRL] :**
+  - lots L1–L6 et A15 conformes sur leurs clôtures ;
+  - `consolidate_G09`, `consolidate_G05e`, `render_registry --check` (référentiel canonique conforme après application) ;
+  - `etat_G07`, `check_macros_latex`, `check_notations` (et `--inventaire --ref c74fa04`), `build_lean_crosswalk --check`, `audit_G07`, `zeta_inf_check` ;
+  - `a15_check` et `lean_doc_check` identiques à leurs sorties de référence ;
+  - générateurs idempotents ;
+  - **115 tests réussis**.
+- **Compilations intégrales [CTRL] :**
+
+  | Document | Codes | Pages | Labels | Comparaison |
+  |---|---|---|---|---|
+  | Volume I | 0 0 0 0 | **309 (inchangé)** | 525, numéros et pages inchangés | 0 erreur, 0 renvoi ou citation non définis, 0 label multiple ; overfull / underfull 2 / 8 ; 0 avertissement |
+  | Volume II | 0 0 0 | 42 | 21 | PDF identique octet pour octet |
+  | Compagnons | — | 5 et 4 | — | PDF identiques |
+
+  Aucune compensation de mise en page.
+- **Préservé :** figures, macros (`iws-notations.sty`, deux copies), compagnons, références historiques.
+- **Commit indépendant du lot H816**, poussé sur `harmonisation/g0`.
+- **G0.9-d clôturée** ; G0.9-e engagée (préparation).
+
