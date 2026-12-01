@@ -33,5 +33,15 @@ class CrosswalkLean(unittest.TestCase):
         self.assertEqual(st.strip(), '')
 
 
+@unittest.skipUnless(os.path.isdir(os.path.join(LEAN, '.git')), 'dépôt iws-lean absent')
+class LotA15(unittest.TestCase):
+    def test_a15_check_conforme_et_reproductible(self):
+        os.chdir(ROOT)
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_08_controls/a15_check.py'], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        ref = open('audits/G0/G0_08_controls/a15_check_output.txt', encoding='utf-8').read()
+        self.assertEqual(r.stdout, ref)
+
+
 if __name__ == '__main__':
     unittest.main()

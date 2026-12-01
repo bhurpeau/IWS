@@ -122,3 +122,7 @@ Consignée dans le journal (`notations/decisions_G05.yaml`, entrée `A-G02-15-AR
 Lot scientifique distinct **A15** : `notations/G08/lot_A15_redactionnel.yaml` (7 sites pour les 6 passages ; texte historique, texte cible, résultat Lean, hypothèses et domaine, conséquences, contrôles), fiche générée `notations/G08/lot_A15.yaml`. Présentation détaillée : `G0_08_lean_report.md` § 12. Essai de compilation sur copie hors dépôt conforme ; manuscrits non modifiés ; A-G02-15 « arbitrée, à appliquer ».
 
 **Rédactions validées le 01/12/2026** (rapport § 12.1). Seul ajustement : en A15-E02, la condition a_x = m₁A ≠ 0 (hypothèse `GxCrit ≠ 0` de `c2_eq_closed`) est explicitée dans la déduction de A c₁ + B = 0.
+
+## 10. Application (01/12/2026 ; validée)
+
+Lot A15 appliqué dans l'arbre de travail (7 sites, 3 fichiers du volume I) ; contrôles du lot et `audits/G0/G0_08_controls/a15_check.py` conformes ; compilation intégrale sans erreur (volume I : 309 pages, décalage uniforme d'une page après D.9 ; volume II identique). Détail : rapport § 13. A-G02-15 reste « arbitrée, à appliquer » jusqu'à validation ; le libellé « corrigée » est préparé (rapport § 13).

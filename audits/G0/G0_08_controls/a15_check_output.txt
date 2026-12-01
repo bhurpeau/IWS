@@ -1,0 +1,49 @@
+a_xx c1^2 = 27.412303 (part m2 26.147424 + reste ζc1²/3 1.264879)
+a_xg c1   = -52.294847 (entièrement en m2)
+a_gg      = 26.147424 (entièrement en m2)
+parts m2  : 26.147424 + -52.294847 + 26.147424 = 0.000e+00
+m1 A = -3.928740 ; c2 = 0.321955
+27,41 = part m2 + reste                                        OK  
+somme des parts en m2 nulle (flottants)                        OK  
+somme des trois contributions = ζc1²/3                         OK  
+c2 (formule complète) = c2 (forme close)                       OK  
+annexe D contient « a_{xx}c_1^2\simeq27{,}41 »                 OK  
+annexe D contient « a_{xg}c_1\simeq-52{,}29 »                  OK  
+annexe D contient « a_{gg}\simeq26{,}15 »                      OK  
+annexe D contient « 26{,}15\), \(-52{,}29\) et \(26{,}15 »     OK  
+annexe D contient « \zeta c_1^2/3\simeq1{,}2649 »              OK  
+annexe D contient « m_1A\simeq-3{,}9287 »                      OK  
+annexe D contient « 0{,}3220 »                                 OK  
+identité (m2/2)(Ac1+B)² (200 points rationnels)                OK  
+quad_cancel : N = ζc1²/3 sous Ac1+B = 0 (exact)                OK  
+c2_eq_closed : −N/(m1A) = −ζc1²/(3m1A) (exact)                 OK  
+Lean e9fb1a6 : theorem quad_cancel (m₂ A B ζ c₁ : ℝ) (h : A…   OK  
+Lean e9fb1a6 : (m₂ * A ^ 2 / 2 + ζ / 3) * c₁ ^ 2 + m₂ * A *…   OK  
+Lean e9fb1a6 : noncomputable def c2 (lam α β ζ w : ℝ) : ℝ :…   OK  
+Lean e9fb1a6 : theorem c2_eq_closed (hα : 0 < α) (hβ : 0 < …   OK  
+Lean e9fb1a6 : theorem c2_pos (hζ : 0 < ζ) (hw : w ≠ 0) (hα…   OK  
+Lean : aucun sorry dans QuadraticTerm.lean                     OK  
+domaine xRes : 0 ≤ λ, 1 < ζ(1+λ), ζ < 1, α, β, w > 0           OK  
+domaine c2_eq_closed : α, β > 0, m1A ≠ 0                       OK  
+domaine c2_pos : ζ > 0, w ≠ 0, α > 0, m1A < 0 (c2 > 0)         OK  
+annexe D : « Ac_1+B=0. »                                       OK  
+annexe D : « \frac12m_2\,(Ac_1+B)^2 »                          OK  
+annexe D : « m_1A\neq0 »                                       OK  
+annexe D : « -\frac{\zeta c_1^2}{3m_1A} »                      OK  
+annexe D : « ni sur le jacobien »                              OK  
+annexe D : « sa valeur dépend des paramètres »                 OK  
+annexe F : renvoi annexe-resistance-second-ordre               OK  
+annexe F : « annulent exactement »                             OK  
+livre II : renvoi annexe-resistance-second-ordre               OK  
+livre II : « annulent exactement »                             OK  
+formulation historique absente : « s'annulent presque »        OK  
+formulation historique absente : « compensation entre trois »  OK  
+formulation historique absente : « 27{,}40 »                   OK  
+formulation historique absente : « -52{,}31 »                  OK  
+formulation historique absente : « quasi-annulation »          OK  
+formulation historique absente : « pas encore établie »        OK  
+formulation historique absente : « compensation de ses »       OK  
+aucune affirmation « généralement petit »                      OK  
+aucune affirmation « indépendant de \(m_2\) »                  OK  
+aucune affirmation « indépendante de \(m_2\) »                 OK  
+résultat : conforme

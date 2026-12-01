@@ -375,3 +375,47 @@ Sources Lean lues au commit `e9fb1a6728e4…`. Aucune formalisation n'est engag�
 - **Seul ajustement** (E02, +1 ligne) : la déduction A c₁ + B = 0 à partir de m₁(Ac₁ + B) = 0 explicite la condition a_x = m₁A ≠ 0, sous laquelle c₂ est défini (hypothèse `GxCrit ≠ 0` de `c2_eq_closed`). Ce n'est pas une hypothèse nouvelle : le manuscrit divise déjà par a_x.
 - Contrôles positifs ajoutés : « compensation entre trois contributions » (annexe D), « compensation de ses différentes » (annexe F), « pas encore établie » (livre II) à 0 ; condition `m_1A\neq0` à 1.
 - Validés : regroupement (m₂/2)(Ac₁ + B)² = 0 ; c₂ « modéré aux paramètres de référence », sans petitesse générale ; renvois à la section D.9 ; forme close parmi les résultats analytiques, évaluation parmi les résultats numériques ; restrictions (ordres supérieurs, jacobien) maintenues.
+
+## 13. Application du lot A15 (01/12/2026 ; validée, § 13.1)
+
+**Périmètre :**
+- 7 sites appliqués par `apply_G07.py --lot A15 --appliquer` dans 3 fichiers du volume I : annexe D (5 sites), annexe F (1), livre II (1) ; 60 lignes ajoutées, 18 retirées ;
+- lot scientifique indépendant de G0.7 et des propositions documentaires Lean (G0.8-d) ;
+- aucune modification de Lean, des figures, des preuves compagnons, du volume II ni des dépôts connexes.
+
+**Contrôles du lot** (`apply_G07.py --lot A15 --controler`, état contrôlé : arbre de travail) — conforme :
+- application identique à la fiche, sans modification hors sites ; rétro-substitution exacte ;
+- 20 motifs historiques à 0 ;
+- formulations historiques à 0 : « s'annulent presque », « compensation entre trois contributions », 27{,}40, −52{,}31 (annexe D) ; « quasi-annulation », « pas encore établie » (livre II) ; « compensation de ses différentes » (annexe F) ;
+- forme close encadrée et condition `m_1A\neq0` : 1 chacune.
+
+**Contrôle scientifique** (`audits/G0/G0_08_controls/a15_check.py`, Python standard ; sortie de référence `a15_check_output.txt`, rejouée à l'identique par `test_G08.LotA15`) — 45 / 45 conformes :
+- *calculs rejoués* (fonctions du recalcul D2) : a_{xx}c₁² = 27,412303 = 26,147424 (part en m₂) + 1,264879 (ζc₁²/3) ; a_{xg}c₁ = −52,294847 ; a_{gg} = 26,147424 ; parts en m₂ de somme nulle ; somme des trois = ζc₁²/3 ; m₁A = −3,928740 ; c₂ = 0,321955 ; formule complète = forme close ; chaque arrondi du texte (27,41 ; −52,29 ; 26,15 ; 1,2649 ; −3,9287 ; 0,3220) retrouvé dans l'annexe D ;
+- *identités exactes* (arithmétique rationnelle, 200 points) : regroupement (m₂/2)(Ac₁ + B)² ; N = ζc₁²/3 sous Ac₁ + B = 0 ; −N/(m₁A) = −ζc₁²/(3m₁A) ;
+- *Lean* (`QuadraticTerm.lean` lu au commit `e9fb1a6728e4…`, sans `sorry`) : énoncés de `quad_cancel`, `c2`, `c2_eq_closed` (α > 0, β > 0, GxCrit ≠ 0) et `c2_pos` (ζ > 0, w ≠ 0, α > 0, GxCrit < 0) conformes aux expressions du texte ;
+- *domaines* : paramètres de référence dans le domaine de `xRes`, de `c2_eq_closed` et de `c2_pos` (m₁A < 0, donc c₂ > 0). Le texte n'invoque `c2_pos` hors de ce domaine nulle part : il n'affirme pas le signe de c₂ en général ;
+- *texte* : aucune affirmation d'indépendance vis-à-vis de m₂ ni de petitesse générale ; restriction (ordres supérieurs, jacobien) présente.
+
+**Compilation intégrale** (pdflatex, `SOURCE_DATE_EPOCH` fixé ; état avant = `8c7ac39`, état après = arbre de travail, copies hors dépôt) :
+
+| | Volume I avant | Volume I après | Volume II |
+|---|---|---|---|
+| Codes de retour | 0 0 0 0 | 0 0 0 0 | 0 0 0 (avant et après) |
+| Pages | 308 | **309** | inchangé ; PDF et `.aux` identiques octet pour octet |
+| Erreurs ; renvois ou citations non définis ; labels multiples | 0 ; 0 ; 0 | 0 ; 0 ; 0 | 0 |
+| Overfull / Underfull | 2 / 8 | 2 / 8 | 0 |
+| Labels | 525 | 525, numéros identiques | 19 identiques |
+
+- **Pagination :** 255 labels avancent d'une page, de la section D.10 (`annexe-resistance-marginalite`, p. 189 → 190) à `annexe-L-notations` (p. 296 → 297) ; décalage uniforme de +1. La section corrigée (D.9) déborde d'une page. Aucune compensation de mise en page.
+- L'essai préalable (§ 12, sans la ligne m₁A ≠ 0) restait à 308 pages : la ligne ajoutée en E02 fait franchir le saut de page.
+- **Rendu vérifié** (extraction du PDF) : renvois « à la section D.9 » résolus dans le livre II et l'annexe F ; forme close encadrée ; résumé des statuts (forme close parmi les résultats analytiques, c₂ ≃ 0,3220 parmi les résultats numériques).
+
+**Non-régression :**
+- 103 tests unitaires passent ; `lean_crosswalk.csv` à jour ; `etat_G07` à jour (29 / 29) ; `audit_G07.py` et `zeta_inf_check.py` conformes ; 0 fichier de figure modifié ;
+- lots L1–L6 conformes sur leurs états de clôture respectifs (`c163919`, `ee610fc`, `86589f0`, `e9cd7a7`, `02edfd9`, `23acd16`) ; fiches L1–L6 régénérées à l'identique ;
+- **correctif d'outil** : L6, dernier lot de sa série, était contrôlé sur l'arbre de travail et signalait les fichiers d'A15 comme « hors fiche ». Son état de clôture est désormais déclaré explicitement (`cloture` = `23acd16`, clôture de G0.7), et exclu de l'instantané de configuration des fiches : les fiches et états de clôture de G0.7 ne sont pas réécrits ;
+- iws-lean propre à `e9fb1a6`.
+
+**Statut :** A-G02-15 reste « arbitrée, à appliquer » jusqu'à validation des contrôles d'application.
+
+**Passage à « corrigée » préparé** (à consigner après validation, dans `RESERVES.md`, le journal et le dossier) : « **corrigée en G0.8 (lot A15, <commit>)** : six passages réécrits (7 sites ; annexe D, annexe F, livre II) ; identité A c₁ + B = 0, annulation exacte des termes en m₂, forme close c₂ = −ζc₁²/(3m₁A) (Lean : `quad_cancel`, `c2_eq_closed`) ; table conservée comme illustration (27,41 ; −52,29 ; 26,15) ; aucune extrapolation (ordres supérieurs, jacobien, petitesse générale) ; `a15_check.py` conforme ».

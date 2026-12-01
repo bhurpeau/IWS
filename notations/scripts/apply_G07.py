@@ -178,6 +178,8 @@ LOTS = {
         },
     ),
     'L6': dict(
+        # série L close : clôture de G0.7 (23acd16) ; L6 n'est plus contrôlé sur l'arbre de travail
+        cloture='23acd16f00b3d86b1ad1973e7720682a12fbb1d6',
         # figures : légendes de raccord et complément documentaire (F-III.6) ; images contrôlées contre g0-baseline
         substitutions=[],
         lignes_reservees=[],
@@ -233,7 +235,10 @@ def git_show(base, path):
 
 
 def cloture(lot):
-    """État de clôture d'un lot : base du lot suivant si sa fiche existe, sinon None (arbre de travail)."""
+    """État de clôture d'un lot : clôture déclarée (champ « cloture » du lot), sinon base du lot suivant de la même
+    série si sa fiche existe, sinon None (arbre de travail)."""
+    if LOTS[lot].get('cloture'):
+        return LOTS[lot]['cloture']
     ordre = sorted(k for k in LOTS if k[0] == lot[0])   # série de lots (L1…L6 ; A15 isolé)
     i = ordre.index(lot)
     if i + 1 < len(ordre):
@@ -425,7 +430,7 @@ def fiche(lot, base, par_f, red):
             sites.append(d)
     n = {t: sum(1 for s in sites if s['type'] == t) for t in ('substitution', 'redactionnel')}
     meta = dict(lot=lot, base=base, genere_par='notations/scripts/apply_G07.py --fiche',
-                sites=len(sites), par_type=n, conf={k: v for k, v in LOTS[lot].items()})
+                sites=len(sites), par_type=n, conf={k: v for k, v in LOTS[lot].items() if k != 'cloture'})
     return '# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_%s_redactionnel.yaml.\n' % lot + \
         yaml.safe_dump(dict(meta=meta, sites=sites), allow_unicode=True, sort_keys=False, width=200)
 

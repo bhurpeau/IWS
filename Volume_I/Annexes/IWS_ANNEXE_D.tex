@@ -780,25 +780,62 @@ a_{gg}
 26{,}14742\ldots
 \]
 
-Les trois contributions au numérateur valent approximativement
+Les trois contributions au numérateur valent
 
 \[
-27{,}40,
+a_{xx}c_1^2\simeq27{,}41,
 \qquad
--52{,}31,
+a_{xg}c_1\simeq-52{,}29,
 \qquad
-26{,}15.
+a_{gg}\simeq26{,}15.
 \]
 
-Elles s'annulent presque. On obtient
+Leur somme résulte d'une identité exacte, et non d'une compensation numérique
+approchée. À l'ordre un, \(a_{g}+a_{x}c_1=0\) s'écrit \(m_1(Ac_1+B)=0\) ;
+comme \(a_{x}=m_1A\neq0\), condition sous laquelle \(c_2\) est défini, il vient
+
+\[
+Ac_1+B=0.
+\]
+
+Les termes en \(m_2\) du numérateur forment alors un carré nul :
+
+\[
+\frac12m_2A^2c_1^2+m_2ABc_1+\frac12m_2B^2
+=
+\frac12m_2\,(Ac_1+B)^2
+=
+0,
+\]
+
+de sorte que
+
+\[
+a_{xx}c_1^2+a_{xg}c_1+a_{gg}
+=
+\frac{\zeta}{3}c_1^2
+\qquad\text{et}\qquad
+\boxed{
+c_2=-\frac{\zeta c_1^2}{3m_1A}.
+}
+\]
+
+Ces deux égalités sont exactes. Dans les valeurs ci-dessus, les parts en
+\(m_2\) valent environ \(26{,}15\), \(-52{,}29\) et \(26{,}15\) et se
+compensent exactement ; il reste \(\zeta c_1^2/3\simeq1{,}2649\). Pour
+les paramètres de référence, \(m_1A\simeq-3{,}9287\), d'où l'évaluation
+numérique
 
 \[
 c_2
 \simeq
-0{,}3220
+0{,}3220.
 \]
 
-à la précision retenue dans les calculs numériques.
+Cette annulation ne porte que sur le coefficient d'ordre deux de la
+branche en \(g_c\) : la fonction \(G\) et ses coefficients dépendent de
+\(m_2\), et rien n'est affirmé ici sur les ordres supérieurs ni sur le
+jacobien.
 
 Finalement,
 
@@ -817,8 +854,9 @@ O\left(
 \]
 
 La quasi-linéarité de la branche ne vient donc pas d'un oubli du terme
-quadratique. Elle vient d'une compensation entre trois contributions
-distinctes.
+quadratique. Aux paramètres de référence, le coefficient \(c_2\) est modéré
+parce que le quotient \(\zeta c_1^2/(3|m_1A|)\) l'est ; sa valeur dépend
+des paramètres.
 
 \section{La trace n'est pas exactement épinglée au seuil}
 \label{annexe-resistance-marginalite}
@@ -1994,7 +2032,8 @@ Les résultats se répartissent ainsi.
   -w/\alpha;
   \]
 \item
-  formule du terme quadratique ;
+  formule du terme quadratique, annulation exacte de ses contributions
+  en \(m_2\) et forme close \(c_2=-\zeta c_1^2/(3m_1A)\) ;
 \item
   correction de la marginalité exacte ;
 \item
@@ -2014,9 +2053,9 @@ Les résultats se répartissent ainsi.
 
 \begin{itemize}
 \item
-  coefficient quadratique
+  évaluation numérique du coefficient quadratique (forme close ci-dessus)
   \[
-  0{,}3220;
+  c_2\simeq0{,}3220;
   \]
 \item
   localisation
