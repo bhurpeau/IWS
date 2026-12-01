@@ -1,0 +1,456 @@
+# G0.8-a — source du raccord manuscrit ↔ Lean (rédigée). Le tableau notations/lean_crosswalk.csv en est généré par
+# notations/scripts/build_lean_crosswalk.py, qui lit chaque déclaration Lean au commit gelé (git show).
+meta:
+  commit_iws: 23acd16f00b3d86b1ad1973e7720682a12fbb1d6
+  commit_lean: e9fb1a6728e458ab14aee37560633c27c5dbea03
+  tag_lean: annex-d-certified-v4.36.0
+  depot_lean: ../iws-lean
+correspondances:
+- id: LX-01
+  objet: I.CORE.KAIROS_OPERATOR
+  notation: \mathcal K, i^\ast
+  manuscrit: livre I § relaxation locale (t1-relaxation-locale) ; annexe A § « Le saut est bien défini »
+  decisions:
+  - D-A5
+  lean:
+  - jumpNode
+  - jumpStep
+  - fullJumpStep
+  statut: conditionnelle
+  ecart: différence de portée
+  certification_anterieure: 'README A : JumpMechanics (D)'
+  justification: 'sélection et domaine de déclenchement : jumpNode exige ∃ i, P_i = Θ (garde par égalité) ; le livre I écrit P_i ≥ Θ. Restriction : sur C (FlowAdmissible, 0 ≤ P_i ≤ Θ), invariant par l''exécution,
+    P_i ≥ Θ équivaut à P_i = Θ ; hors de C les gardes diffèrent (README l. 127–131). Aucune définition nodale de \mathcal K en Lean (D-A5)'
+- id: LX-02
+  objet: I.CORE.PRESSURE_RESET
+  notation: r_P ; P^+=r_P P^- (général), P^+=r_P\Theta (au seuil)
+  manuscrit: livre I l. 626 ; annexes A, B, C (L5-E08 à E10)
+  decisions:
+  - S7
+  - D-B2
+  lean:
+  - jumpStep
+  statut: conditionnelle
+  ecart: notation seule
+  certification_anterieure: README A
+  justification: 'porte exclusivement sur la loi de réinitialisation de la pression du nœud qui saute ; la sélection du nœud et le domaine de déclenchement relèvent de LX-01. Lean écrit rP * Θ, le manuscrit
+    r_P P⁻ (général) et r_P Θ (au seuil, S7). Restriction : les deux lois coïncident lorsque P⁻ = Θ au saut ; c''est le cas pour toute exécution issue d''un état de C (FlowAdmissible : 0 ≤ P_i ≤ Θ), car
+    la pression, continue pendant le flot et bornée par Θ dans C, atteint le seuil par égalité (premier saut, annexe A) ; hors de C (P_i > Θ), les deux lois diffèrent et ce cas n''est pas formalisé (README
+    l. 127–131) ; R2 (R-G0-16) non formalisé'
+- id: LX-03
+  objet: II.HYB.CASCADE_MAP
+  notation: K^\ast
+  manuscrit: volume II, granularité G_1 (sec:granularites-execution)
+  decisions:
+  - D-A5
+  lean:
+  - cascadeState
+  - thresholdSet_cascadeState_eq_empty_of_le_N
+  statut: indéterminée
+  ecart: différence de portée
+  certification_anterieure: 'README A : JumpMechanics (D)'
+  justification: 'cascade instantanée du noyau du volume I en Lean ; application de cascade du volume II (granularité G_1) : correspondance X008 candidate, non établie'
+- id: LX-04
+  objet: I.CORE.ADMISSIBLE_INITIAL_CONDITION
+  notation: x_0\in C,\ 0\le P_i\le\Theta
+  manuscrit: annexe A § premier saut ; livre I
+  decisions: []
+  lean:
+  - FlowAdmissible
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README A
+  justification: 'ContinuousState.FlowAdmissible Θ : 0 ≤ P_i ≤ Θ (états de C)'
+- id: LX-05
+  objet: I.CORE.HYBRID_SYSTEM
+  notation: exécution hybride, domaine hybride
+  manuscrit: annexe A, prop:A-execution-hybride-unique
+  decisions: []
+  lean:
+  - IsCaratheodoryExecution
+  - hybridDomain
+  - exists_unique_caratheodoryExecution
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README A (D)
+  justification: unicité énoncée pour les exécutions de Carathéodory et sur le domaine hybride valide ; le prédicat IsFlowSegment, plus faible, n'assure pas l'unicité
+- id: LX-06
+  objet: I.A.FIXED_GRAPH_FIELD
+  notation: F_A(t,z)
+  manuscrit: annexe A, prop:A-non-explosion-flot
+  decisions: []
+  lean:
+  - exists_global_caratheodorySolution
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README A (D)
+  justification: flot global à graphe fixé
+- id: LX-07
+  objet: I.CORE.HYBRID_SYSTEM
+  notation: absence de Zénon
+  manuscrit: annexe A, prop:A-absence-zenon
+  decisions: []
+  lean:
+  - isNonZeno_of_caratheodory_steps
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README A (D)
+  justification: cas K_T > 0 et K_T = 0
+- id: LX-08
+  objet: I.CORE.REWIRING
+  notation: recâblage conservatif
+  manuscrit: annexe A ; livre I
+  decisions: []
+  lean:
+  - card_edgeFinset_rewiredGraph
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README A (D)
+  justification: conservation du nombre d'arêtes
+- id: LX-09
+  objet: I.C.HOMOGENEOUS_MANIFOLD
+  notation: \Delta
+  manuscrit: annexe C, prop:C-invariance-flot-delta, prop:C-invariance-cascade-delta
+  decisions: []
+  lean:
+  - inDelta_of_caratheodorySolutionOn
+  - inDelta_after_cascade
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README C (D)
+  justification: entrée uniforme pour l'invariance de Δ
+- id: LX-10
+  objet: I.C.INTERNAL_DIAGONAL
+  notation: \mathcal D,\ \theta=(\IWSDiag,\IWSDiag)
+  manuscrit: annexe C l. 71 (groupe A de C9)
+  decisions:
+  - C9
+  - C9-COMPL
+  - D-A2
+  lean:
+  - ιD
+  - field6_ιD
+  - mem_range_ιD_of_isTrajectoryOn_field6
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README C (D, sans forçage)
+  justification: 'Lean : ιD (x, y, ϑ) = ((x,x),(y,y),(ϑ,ϑ)) ; manuscrit : θ = (θ_D, θ_D) ; correspondance ϑ ↔ θ_D valable dans ce fichier seulement (C9)'
+- id: LX-11
+  objet: I.C.SCALAR_DIAGONAL_REDUCTION
+  notation: (x, v, \theta_D) ; c=\sqrt2
+  manuscrit: annexe C § réduction scalaire utilisée dans le Tome II (l. 1736–1806)
+  decisions:
+  - C9
+  - D-A2
+  lean:
+  - exists_scalar_of_isTrajectoryOn_field6
+  - field
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README C (D, sans forçage)
+  justification: système réduit (x, v, ϑ) de ScalarSystem.lean ; ϑ ↔ θ_D sur la diagonale
+- id: LX-12
+  objet: I.C.EQUILIBRIUM_JACOBIAN
+  notation: J_\ast ; a_2, a_1, a_0 ; dimension un (\theta)
+  manuscrit: annexe C § stabilité en dimension un (groupe B de C9)
+  decisions:
+  - C9
+  - C9-COMPL
+  - D-B4
+  lean:
+  - charCoeffs_jac_equilibrium
+  - locallyExponentiallyStable_equilibrium_of_routhHurwitz
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README C (D ; ϑ* ≠ 0 sans forçage, ϑ* > 0 avec forçage)
+  justification: ϑ (Lean) ↔ θ (manuscrit, d = 1, renommage supprimé en L3) ; jeu de Routh–Hurwitz identique (D-B4)
+- id: LX-13
+  objet: I.C.DIAGONAL_STABILITY_BLOCKS
+  notation: points d'axe \theta^\ast=(\theta_1^\ast,0)
+  manuscrit: annexe C § points d'axe (groupe C de C9)
+  decisions:
+  - C9
+  - C9-COMPL
+  lean:
+  - unstable_axisPt_of_transverse
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README C (D, d = 2)
+  justification: première composante ϑ (Lean) ↔ θ_1^* (manuscrit)
+- id: LX-14
+  objet: I.C.STRUCTURAL_EQUILIBRIUM
+  notation: x=\zeta\Lambda_q(x)\tanh x
+  manuscrit: annexe C, prop:C-equilibres-structurels
+  decisions: []
+  lean:
+  - isStructuralEquilibrium_iff
+  - amplitude_eq_LambdaQ
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README C (D)
+  justification: ''
+- id: LX-15
+  objet: I.C.AMPLITUDE_FACTOR
+  notation: \Lambda_q(x;k),\ k=\alpha/\beta
+  manuscrit: annexe C ; annexe D § seuil de compétition
+  decisions:
+  - D-B2
+  lean:
+  - LambdaQ
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README C, D
+  justification: LambdaQ lam k q x, appelé avec α/β ; dérogation k conservée (COL-K-01)
+- id: LX-16
+  objet: I.C.PARALLEL_STIFFNESS
+  notation: m(r)
+  manuscrit: annexe C
+  decisions: []
+  lean:
+  - mpar
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README C
+  justification: m(r) = (1 + r²)/(1 + (1 + λ) r²)
+- id: LX-17
+  objet: I.C.IGNITION_TRACE_THRESHOLD
+  notation: \tau_{\mathrm{ign}}
+  manuscrit: annexe C § seuil de trace
+  decisions: []
+  lean:
+  - tauIgn
+  - isHurwitz_frozenBlock_of_lt_tauIgn
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README C (D)
+  justification: énoncés à r fixé (trace gelée), pas une bifurcation du système complet
+- id: LX-18
+  objet: I.C.LYAPUNOV_LAMBDA0
+  notation: \mathcal V(h,v) ; extinction globale
+  manuscrit: annexe C, extinction globale
+  decisions: []
+  lean:
+  - tendsto_zero_of_lam_zero_of_zeta_lt_one
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README C (D)
+  justification: λ = 0, ζ < 1 (refactorisation du 26/11/2026)
+- id: LX-19
+  objet: I.C.ACTIVE_WELL_CYCLE
+  notation: p_\infty,\ \Delta_p
+  manuscrit: annexe C § pression et puits
+  decisions: []
+  lean:
+  - well_periodic
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README C (D)
+  justification: régime périodique en état (le graphe n'est pas périodique)
+- id: LX-20
+  objet: I.D.REST_LOAD
+  notation: \theta_0(g)=gw/\beta
+  manuscrit: annexe D, prop:D-repos-invariant
+  decisions:
+  - D-A2
+  lean:
+  - forcedParams
+  - tendsto_rest
+  statut: établie
+  ecart: notation seule
+  certification_anterieure: README D (D)
+  justification: 'trace du système forcé : θ (manuscrit) ↔ ϑ (Lean), D-A2'
+- id: LX-21
+  objet: I.D.RESISTANT_BRANCH
+  notation: g_c ; x_{\mathrm{res}}(g)
+  manuscrit: annexe D § naissance transcritique
+  decisions: []
+  lean:
+  - gCrit
+  - locallyExponentiallyStable_rest_of_lt_gc
+  - xRes
+  - hasDerivAt_xRes
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README D (D)
+  justification: x_res'(g_c) = −w/α exact ; valeurs décimales [PROP-NUM]
+- id: LX-22
+  objet: I.D.BRANCH_EXPANSION_COEFFS
+  notation: c_1, c_2 ; a_{g}, a_{x}, a_{xx}, a_{xg}, a_{gg}
+  manuscrit: annexe D l. 661–811 ; livre II l. 434–490 ; annexe F l. 319–337
+  decisions:
+  - D-B4
+  - D-B4-COMPL
+  - A-G02-14
+  - A-G02-15
+  lean:
+  - quad_cancel
+  - c2
+  - c2_eq_closed
+  statut: établie
+  ecart: divergence scientifique potentielle
+  certification_anterieure: README D (D) ; 0,3220 [PROP-NUM]
+  justification: 'Lean : A c₁ + B = 0 et c₂ = −ζc₁²/(3m₁A) (annulation exacte des termes en m₂) ; manuscrit : « s''annulent presque » (A-G02-15, ouverte) ; commentaire Lean a₂ = m₁A ↔ a_x (notation)'
+- id: LX-23
+  objet: I.D.RESISTANT_BRANCH
+  notation: bifurcation transcritique
+  manuscrit: annexe D, prop:D-bifurcation-transcritique
+  decisions: []
+  lean:
+  - transcritical_bifurcation
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README D (D)
+  justification: au sens de la structure locale et de l'échange de stabilité, sans variété centrale
+- id: LX-24
+  objet: I.D.FORCED_EQUILIBRIUM
+  notation: a_2a_1-a_0,\ \kappa_\ast,\ b_\ast
+  manuscrit: annexe D § jacobien sur une branche forcée
+  decisions:
+  - D-B4
+  lean:
+  - charCoeffs_pos_of_resistant
+  - routhHurwitz_gap_eq
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README D (D)
+  justification: ''
+- id: LX-25
+  objet: I.D.HOPF_THRESHOLD
+  notation: g_H,\ \omega_H
+  manuscrit: annexe D § Hopf
+  decisions: []
+  lean:
+  - hopf_spectral_condition
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README D (D spectral ; g_H [PROP-NUM])
+  justification: condition spectrale seule ; transversalité et coefficient de Lyapunov non traités
+- id: LX-26
+  objet: I.D.APPROPRIATION
+  notation: \omega_0(y_T)=\mathcal A_1\neq\mathcal A_0
+  manuscrit: annexe D, def:D-appropriation
+  decisions:
+  - D-C
+  lean:
+  - IsAppropriated
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README D (D, définition)
+  justification: définition formalisée ; la notion d'attracteur reste une hypothèse ; aucune propriété démontrée du seul fait de la définition
+- id: LX-27
+  objet: I.II.APPROPRIATION
+  notation: \mathcal A_1 (livre II)
+  manuscrit: 'livre II, def:t2-appropriation (L2 : \mathcal A → \mathcal A_1)'
+  decisions:
+  - D-C
+  - D-C-COMPL
+  lean:
+  - IsAppropriated
+  statut: conditionnelle
+  ecart: notation seule
+  certification_anterieure: —
+  justification: 'via l''annexe D : équivalence conditionnelle établie (R001, E6)'
+- id: LX-28
+  objet: I.D.MIN_EXPOSURE_TIME
+  notation: T^\ast\in\,]0,+\infty]
+  manuscrit: annexe D ; livre II
+  decisions: []
+  lean:
+  - minExposure
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README D (D, définition)
+  justification: T* ∈ ℝ≥0∞, +∞ si aucune durée ne convient
+- id: LX-29
+  objet: I.D.EFFECTIVE_WRITE_RATE
+  notation: \alpha_{\mathrm{eff}}=\alpha\pm g
+  manuscrit: annexe D ; livre II § couplage aligné
+  decisions: []
+  lean:
+  - coupledField_aligned
+  - isTrajectoryOn_aligned
+  statut: établie
+  ecart: différence de portée
+  certification_anterieure: README D (D)
+  justification: modèle à deux copies défini dans Lean, conforme au texte
+- id: LX-30
+  objet: I.D.EFFECTIVE_WRITE_RATE
+  notation: \zeta_{\inf}(k) ; g_{\mathrm{comp}}
+  manuscrit: annexe D § seuil de compétition (L5-E16, E17) ; livre II l. 816–861
+  decisions:
+  - A-G02-16
+  lean:
+  - psiComp
+  - zetaInf
+  - exists_amplitude_iff
+  - psiComp_zero_k_gt_one
+  statut: établie
+  ecart: aucun
+  certification_anterieure: README D (D) ; g_comp [PROP-NUM]
+  justification: depuis L5 le manuscrit suit Lean (infimum ; équivalence pour ζ < 1) ; valeurs vérifiées par zeta_inf_check.py
+- id: LX-31
+  objet: I.CORE.STRUCTURAL_HISTORICITY
+  notation: non-commutativité des Kairos
+  manuscrit: livre I, prop:t1-historicite-structurelle
+  decisions:
+  - C5
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
+- id: LX-32
+  objet: I.D.CAPTURE_THRESHOLD
+  notation: g_{\mathrm{ign}}
+  manuscrit: annexe D
+  decisions: []
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
+- id: LX-33
+  objet: I.D.LINEAR_PREDICTOR
+  notation: T^\ast_{\mathrm{lin}}
+  manuscrit: annexe D
+  decisions: []
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
+- id: LX-34
+  objet: I.R2.EVENT_CYCLE
+  notation: cycle événementiel R2
+  manuscrit: annexe E
+  decisions:
+  - S7
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
+- id: LX-35
+  objet: I.CORE.LYAPUNOV
+  notation: \mathcal L, \widehat R, R_\infty
+  manuscrit: livre I ; annexe B
+  decisions:
+  - D-B2
+  - D-C
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
+- id: LX-36
+  objet: I.K.CLASS_RESPONSE
+  notation: \mathcal R^{\mathfrak B,\mathfrak r}
+  manuscrit: annexe G (L5-E01) ; annexe K
+  decisions:
+  - S4
+  - D-A1
+  lean: []
+  statut: non formalisée
+  ecart: aucun
+  certification_anterieure: —
+  justification: aucune construction Lean au commit gelé (lecture des modules Core, AnnexC, AnnexD, Analysis)
