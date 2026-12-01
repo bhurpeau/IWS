@@ -1,0 +1,95 @@
+--- a/README.md
++++ b/README.md
+@@ -65,8 +65,10 @@
+ | D | Résistance et influence extérieure | Formalisation achevée |
+ | Autres annexes | Développements complémentaires | À formaliser |
+ 
+-Le corpus comprend 905 théorèmes IWS audités. Les dépendances axiomatiques rapportées sont limitées à `propext`, `Classical.choice` et `Quot.sound`, sans `sorryAx`. Ce bilan est celui de la sortie d'audit versionnée dans `iws-lean` ; il n'a pas été reconstruit dans le cadre du chantier G0.
++Le corpus comprend 905 théorèmes IWS audités. Les dépendances axiomatiques sont limitées à `propext`, `Classical.choice` et `Quot.sound`, sans `sorryAx`. Ce bilan, versionné dans `iws-lean`, a été reproduit pendant le chantier G0 (G0.8-d : `lake build` et audit des axiomes sur le même périmètre).
+ 
++Le chantier G0 n'a modifié aucun énoncé, aucune définition ni aucune preuve Lean. Ses actualisations documentaires (note sur les copies `tex/`, raccord avec le manuscrit harmonisé, hypothèses de `c2_pos`, sous-total de l'annexe D corrigé à 128) ont été faites sur les branches `g0.8-d/documentation` (`5aac567`) et `g0.9/documentation` (`ed3c5bd`), intégrées à `main` par avance rapide ; le commit `e9fb1a6` et son tag `annex-d-certified-v4.36.0` restent la référence de la certification. Le raccord entre manuscrit et formalisation est documenté dans [`notations/lean_crosswalk.csv`](notations/lean_crosswalk.csv) (36 correspondances).
++
+ La formalisation analytique ne constitue pas une certification systématique des résultats numériques, des conjectures ou des questions ouvertes du manuscrit.
+ 
+ Les hypothèses supplémentaires, corrections et limites de la formalisation sont documentées dans le README du dépôt Lean.
+@@ -102,8 +104,9 @@
+ 
+ ### Audits disponibles
+ 
+-- [Audit des occurrences de ρ dans le volume I](audits/diag_rho_volI.md)
+-- [Audit notation–rôle du volume II V5.16](audits/IWS_VolII_audit_notations_v5_16.md)
++- [Audit des occurrences de ρ dans le volume I](audits/diag_rho_volI.md) (historique, antérieur à G0)
++- [Audit notation–rôle du volume II V5.16](audits/IWS_VolII_audit_notations_v5_16.md) (historique, antérieur à G0)
++- [Synthèse finale du chantier G0](audits/G0/G0_09_synthese_finale.md)
+ 
+ ### Chantier G0 — Harmonisation intervolumes
+ 
+@@ -124,11 +127,19 @@
+ 
+ - [Programme de travail G0](audits/G0/PLAN_G0.md)
+ - [État d'avancement](audits/G0/STATUS.md)
+-- [Manifeste des sources (G0.0)](audits/G0/G0_00_manifest.md)
+-- [Référentiel notationnel](notations/) (en cours de constitution)
++- [Manifeste des sources (G0.0)](audits/G0/G0_00_manifest.md) et [manifeste final (G0.9)](audits/G0/G0_09_final_manifest.md)
++- [Synthèse finale](audits/G0/G0_09_synthese_finale.md) et [rapport de clôture](audits/G0/G0_09_closure_report.md)
++- [Réserves et état final des anomalies](audits/G0/RESERVES.md)
++- [Référentiel notationnel](notations/) : [table des notations](notations/NOTATIONS.md), [référentiel canonique](notations/canonical.yaml), [registre sémantique](notations/registry.yaml), [catalogue des collisions](notations/collisions.yaml), [macros sémantiques](notations/latex/iws-notations.sty)
+ 
+-**Statut actuel : phase G0.0 (gel des sources) réalisée, en attente de validation.**
++**Statut : chantier notationnel G0 achevé.** Son état final est identifié par le tag `iws-notations-v1.0` (release avec les PDF compilés et leurs empreintes). Trois périmètres sont à distinguer :
+ 
++- le **corpus harmonisé** : manuscrits des volumes I et II ;
++- le **référentiel notationnel** consolidé : `notations/` ;
++- le **périmètre certifié par Lean** : annexes A, C et D, commit `e9fb1a6` d'`iws-lean`.
++
++Ce tag ne constitue pas une certification mathématique intégrale d'IWS, et G0 n'est pas l'achèvement scientifique du programme. Les questions de recherche ouvertes et les réserves non bloquantes sont recensées dans la synthèse finale et dans `RESERVES.md`.
++
+ ## 4. Statut scientifique des résultats
+ 
+ Le projet distingue explicitement :
+@@ -182,6 +193,8 @@
+ 
+ Elles aboutissent sans erreur ni référence non définie ; détails dans le [manifeste G0.0](audits/G0/G0_00_manifest.md).
+ 
++Depuis le chantier G0, le volume I charge les macros sémantiques du référentiel par `Volume_I/iws-notations.sty`, copie contrôlée de `notations/latex/iws-notations.sty` (ne pas l'éditer à la main ; elle est régénérée par `notations/scripts/render_registry.py`). Les compilations finales (même séquence, `SOURCE_DATE_EPOCH` fixé) donnent 309 pages pour le volume I et 42 pour le volume II, sans erreur ni référence non définie ; empreintes dans le [manifeste final](audits/G0/G0_09_final_manifest.md).
++
+ ## 6. Organisation du dépôt
+ 
+ ```text
+@@ -194,6 +207,7 @@
+ │   ├── IWS_PART_III.tex
+ │   ├── IWS_TOME_I_II_REFERENCES.bib
+ │   ├── TABLE_ENONCES.tex
++│   ├── iws-notations.sty      (copie contrôlée du référentiel)
+ │   ├── Annexes/
+ │   └── fig/
+ ├── Volume_II/
+@@ -204,15 +218,24 @@
+ ├── audits/
+ │   ├── diag_rho_volI.md
+ │   ├── IWS_VolII_audit_notations_v5_16.md
+-│   └── G0/
++│   └── G0/                    (chantier G0 : plans, rapports, contrôles, inventaires de début et de fin)
+ │       ├── PLAN_G0.md
+ │       ├── STATUS.md
++│       ├── RESERVES.md
+ │       ├── G0_00_manifest.md
+-│       └── G0_00_controls/
+-└── notations/
++│       ├── G0_09_final_manifest.md
++│       ├── G0_09_synthese_finale.md
++│       ├── G0_01_inventory/   (inventaire lexical de début)
++│       └── G0_09_inventory/   (inventaire lexical de fin)
++└── notations/                 (référentiel notationnel)
++    ├── NOTATIONS.md
++    ├── canonical.yaml, registry.yaml, collisions.yaml, decisions_G05.yaml
++    ├── crosswalk.csv, lean_crosswalk.csv
++    ├── latex/iws-notations.sty
++    └── scripts/               (générateurs et contrôles, avec leurs tests)
+ ```
+ 
+-Le PDF du volume II n'est pas versionné ; il est à produire depuis la source canonique. Le répertoire `notations/` accueillera le référentiel canonique intervolumes constitué par le chantier G0.
++Les PDF des volumes ne sont pas versionnés ; ils sont à produire depuis les sources. Le répertoire `notations/` contient le référentiel canonique intervolumes constitué par le chantier G0. Ses fichiers générés ne s'éditent pas à la main : ils sont produits par les scripts de `notations/scripts/`, dont les modes `--check` vérifient la reproductibilité.
+ 
+ ## 7. Principes de développement
+ 

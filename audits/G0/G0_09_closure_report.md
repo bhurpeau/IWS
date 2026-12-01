@@ -895,3 +895,39 @@ Les écarts portent sur les fichiers édités par les lots (macros sémantiques,
   - `persistance_lots_output.txt`, rejoué par le test `PersistanceLots`.
 - Commit conjoint de G0.9-g et G0.9-h, poussé sur `harmonisation/g0`. **G0.9-g et G0.9-h clôturées** ; G0.9-i engagée.
 
+## 17. G0.9-i — clôture générale (validée, § 17.1)
+
+**Livrables préparés, non committés :**
+
+| Livrable | Contenu |
+|---|---|
+| `audits/G0/G0_09_synthese_finale.md` | synthèse autonome : références ; bilans notationnel, scientifique, Lean, technique et de reproductibilité ; état final des anomalies, collisions et réserves ; questions de recherche ouvertes ; conditions de clôture du `PLAN_G0.md` § 13 |
+| `audits/G0/G0_09_final_manifest.md` (généré par `audits/G0/G0_09_controls/manifeste_final.py`, `--check`) | références historiques et finales des deux dépôts et des dépôts connexes (seules les références immuables sont lues) ; SHA-256 des sources des manuscrits et compagnons, des figures, du référentiel et des PDF compilés ; commit de référence `a914774` |
+| `audits/G0/G0_09_controls/README_G09i.patch` | mise à jour proposée du README général : état final de G0, référentiel, bilan Lean reproduit et branches documentaires, copie contrôlée de `iws-notations.sty`, compilations finales, organisation du dépôt, portée non certifiante du tag (24 lignes, s'applique à `README.md`) |
+| `audits/G0/G0_09_integration_plan.md` | plan d'intégration coordonné : avances rapides (IWS `main` ← `harmonisation/g0` ; iws-lean `main` ← `g0.9/documentation`, option A), ordre (iws-lean puis IWS, puis tag), contrôles avant et après, procédure de retour, branches conservées ; tag `annex-a` exclu |
+
+**Tag proposé `iws-notations-v1.0`** :
+- tag annoté sur le commit de clôture intégré à `main` d'IWS ;
+- il identifie le corpus harmonisé et le référentiel notationnel consolidé, **pas une certification mathématique intégrale d'IWS** ;
+- aucun tag dans iws-lean ; la référence de certification reste `e9fb1a6`.
+
+**Point technique identifié** : avec l'option A (avance rapide de `main` d'iws-lean), deux contrôles exigent aujourd'hui « `main` = `e9fb1a6` ». Leur adaptation est prévue avant intégration (plan § 3).
+
+**Non engagé** : aucun tag, aucune fusion, aucun push vers `main`, aucun commit de G0.9-i avant validation.
+
+### 17.1 Validation de G0.9-i (01/12/2026)
+
+- **Synthèse finale validée.** Bilans, état final des réserves et douze axes de recherche ouverts préservés.
+  - Le tableau des références distingue désormais la certification Lean historique (`e9fb1a6`, tag non déplacé) de la position de `main` après intégration (iws-lean `ed3c5bd` ; IWS, commit de clôture).
+  - c₁ et c₂ sont présentés comme des évaluations approchées, et la forme close comme exacte.
+  - G0 n'est pas présenté comme l'achèvement scientifique d'IWS.
+- **Manifeste final et README validés.**
+  - Le différentiel du README est appliqué, complété par deux précisions : les trois périmètres distincts (corpus harmonisé, référentiel notationnel, périmètre certifié par Lean) et l'intégration des branches documentaires d'iws-lean à `main` par avance rapide. La trace du différentiel est `README_G09i.patch`.
+  - Le manifeste ne lit que des références immuables.
+- **Intégration** :
+  - **option A** pour iws-lean : `main` avance par `--ff-only` vers `ed3c5bd`, tag `annex-d-certified-v4.36.0` maintenu sur `e9fb1a6` ;
+  - IWS : `main` avance par `--ff-only` vers `harmonisation/g0` ;
+  - pas de demande de fusion ; toutes les branches de travail conservées ; aucun tag historique publié ni déplacé ;
+  - message du tag `iws-notations-v1.0` validé ; release dans IWS seulement, avec les 4 PDF et `SHA256SUMS`.
+- **Contrôles adaptés** (`lean_doc_check.py --applique`, `lean_doc_check_G09e.py`) : `main` d'iws-lean n'admet que les deux positions autorisées, `e9fb1a6` (avant) et `ed3c5bd` (après), vérifiées en local et sur `origin` par le contrôle G0.9-e. Les contrôles du contenu formel et de la référence de certification sont inchangés. Sorties de référence régénérées.
+

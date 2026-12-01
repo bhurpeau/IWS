@@ -36,6 +36,7 @@ COMMIT = 'e9fb1a6728e458ab14aee37560633c27c5dbea03'
 # Commit documentaire G0.8-d (branche g0.8-d/documentation de iws-lean), contrôlé en mode --applique.
 DOC_COMMIT = '5aac567b173f3f8cc7ce870b3553f19775cb4446'
 BRANCHE = 'g0.8-d/documentation'
+MAIN_AUTORISES = {COMMIT, 'ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31'}
 TAG = 'annex-d-certified-v4.36.0'
 PATCH = os.path.join(RACINE, 'audits/G0/G0_08_lean_doc/iws-lean_G08d.patch')
 DECL = re.compile(r'^(?:@\[[^\]]*\]\s*)?(?:private |protected )*(?:noncomputable )?'
@@ -191,7 +192,10 @@ def main():
         distante = git('ls-remote', 'origin', 'refs/heads/' + BRANCHE).split()
         verifier('commit documentaire : tête de %s (origin)' % BRANCHE, distante[:1] == [DOC_COMMIT],
                  '' if distante else 'branche distante non lue')
-        verifier('main inchangé (local) = commit gelé', git('rev-parse', 'refs/heads/main').strip() == COMMIT)
+        # G0.9-i (intégration, option A) : main d'iws-lean ne peut valoir que le commit gelé (avant intégration) ou le
+        # commit documentaire G0.9-e (après avance rapide) ; le tag de certification reste sur le commit gelé.
+        verifier('main (local) ∈ {e9fb1a6, ed3c5bd} (positions autorisées)',
+                 git('rev-parse', 'refs/heads/main').strip() in MAIN_AUTORISES)
         modifies = sorted(git('diff', '--name-only', COMMIT, DOC_COMMIT).split())
         verifier('fichiers modifiés par le commit documentaire = différentiel', modifies == sorted(fichiers),
                  ', '.join(modifies))

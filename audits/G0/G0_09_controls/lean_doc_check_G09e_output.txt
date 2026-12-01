@@ -1,5 +1,6 @@
 tag annex-d-certified-v4.36.0 → e9fb1a6                                    OK  
-main → e9fb1a6                                                             OK  
+main ∈ {e9fb1a6, ed3c5bd} (positions autorisées)                           OK  
+main (origin) ∈ {e9fb1a6, ed3c5bd}                                         OK  
 branche g0.9/documentation issue de 5aac567                                OK  
 périmètre : README.md seul                                                 OK  
 application à 5aac567 sans décalage                                        OK  

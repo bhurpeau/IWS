@@ -25,7 +25,7 @@ IWS/AnnexD/QuadraticTerm.lean : aucune affirmation inconditionnelle « \(pour `�
 commit documentaire : parent unique = commit gelé                      OK  
 commit documentaire : tête de g0.8-d/documentation (locale)            OK  
 commit documentaire : tête de g0.8-d/documentation (origin)            OK  
-main inchangé (local) = commit gelé                                    OK  
+main (local) ∈ {e9fb1a6, ed3c5bd} (positions autorisées)               OK  
 fichiers modifiés par le commit documentaire = différentiel            OK  IWS/AnnexD/QuadraticTerm.lean, README.md
 README.md au commit documentaire = résultat exact du différentiel      OK  
 IWS/AnnexD/QuadraticTerm.lean au commit documentaire = résultat exact du différentiel OK  

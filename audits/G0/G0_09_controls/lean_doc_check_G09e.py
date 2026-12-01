@@ -3,7 +3,8 @@
 
 Différentiel : audits/G0/G0_09_controls/iws-lean_G09e.patch, appliqué à une copie du commit documentaire G0.8-d
 (5aac567, base de la branche g0.9/documentation), jamais à l'arbre de travail. Contrôles :
- 1. références : tag annex-d-certified-v4.36.0 et main → e9fb1a6 ; branche g0.9/documentation issue de 5aac567 ;
+ 1. références : tag annex-d-certified-v4.36.0 → e9fb1a6 ; main (local et origin) ∈ {e9fb1a6, ed3c5bd}, seules
+    positions autorisées (avant / après l'intégration par avance rapide, G0.9-i) ; branche issue de 5aac567 ;
  2. périmètre : README.md seul ; application sans décalage ; lignes retirées = remplacements déclarés ;
  3. ventilation (R-G0-08) : sous-totaux lus dans le README proposé comparés au recomptage par module
     (audits/G0/G0_08_lean_doc/ventilation_G08d.txt) ; total 905 égal à l'audit des axiomes reproduit en G0.8-d ;
@@ -88,7 +89,11 @@ def main():
     a = ap.parse_args()
     m8 = g08()
     verifier('tag %s → e9fb1a6' % TAG, git('rev-parse', TAG + '^{commit}').strip() == GELE)
-    verifier('main → e9fb1a6', git('rev-parse', 'refs/heads/main').strip() == GELE)
+    # G0.9-i : main ∈ {e9fb1a6 (avant intégration), COMMIT_G09 (après avance rapide)} ; aucune autre position admise
+    verifier('main ∈ {e9fb1a6, ed3c5bd} (positions autorisées)',
+             git('rev-parse', 'refs/heads/main').strip() in (GELE, COMMIT_G09))
+    distante = git('ls-remote', 'origin', 'refs/heads/main').split()
+    verifier('main (origin) ∈ {e9fb1a6, ed3c5bd}', distante[:1] in ([GELE], [COMMIT_G09]))
     verifier('branche %s issue de 5aac567' % BRANCHE,
              subprocess.run(['git', '-C', LEAN, 'merge-base', '--is-ancestor', BASE, 'refs/heads/' + BRANCHE]).returncode == 0)
     patch = open(PATCH, encoding='utf-8').read()
