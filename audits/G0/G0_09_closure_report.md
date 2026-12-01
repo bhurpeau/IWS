@@ -569,3 +569,118 @@ Comme L6 en G0.8-d, le lot A15 était contrôlé sur l'arbre de travail : il aur
 - **Commit indépendant du lot H816**, poussé sur `harmonisation/g0`.
 - **G0.9-d clôturée** ; G0.9-e engagée (préparation).
 
+## 12. G0.9-e — raccord Lean final et R-G0-08 (validée, appliquée et clôturée, § 12.6)
+
+### 12.1 Branche
+
+`g0.9/documentation` est créée dans iws-lean sur `5aac567b173f3f8cc7ce870b3553f19775cb4446` (sans bascule d'arbre de travail). [CTRL] Références inchangées :
+- `main` et tag `annex-d-certified-v4.36.0` → `e9fb1a6` ;
+- arbre de travail d'iws-lean propre, sur `g0.8-d/documentation`.
+
+### 12.2 Différentiel documentaire proposé (`audits/G0/G0_09_controls/iws-lean_G09e.patch`)
+
+Un seul fichier est touché, `README.md` : 1 ligne remplacée, 11 lignes ajoutées.
+
+| Point | Contenu |
+|---|---|
+| **R-G0-08** | sous-total de l'Annexe D : 124 → **128** ; total de 905 inchangé. Phrase datée : les quatre théorèmes ajoutés au commit `e9fb1a6` (`isBigO_tanhc`, `isBigO_pow_succ_of_hasDerivAt`, `marginality_expansion`, `isBigO_xRes`) n'avaient pas été comptés ; la ventilation somme désormais à 905 |
+| **Références croisées** | ajout à la note de G0.8-d : le tableau historique est conservé ; les sites qu'il cite sont recalculés dans le manuscrit courant par `lean_sites_check.py` (IWS, `lean_sites_final.csv`) ; actualisations documentaires sur branches dédiées, sans modifier `main` ni le tag |
+
+### 12.3 Sites finaux des correspondances (côté IWS ; `audits/G0/G0_09_controls/lean_sites_check.py`, `lean_sites_final.csv`) [CTRL]
+
+Le tableau historique `lean_crosswalk.csv` (état `23acd16`) n'est pas modifié. Le fichier dérivé distinct recense 19 références de sites :
+- **13 labels**, tous présents dans le manuscrit courant (`\label`, `\resultstep`, `\resultheading`) ;
+- **6 plages de lignes**, reportées de `23acd16` vers l'état courant par les blocs du différentiel git :
+
+| Correspondance | Plage (23acd16) | Plage courante | Statut |
+|---|---|---|---|
+| LX-02 | livre I l. 626 | 626 | inchangée |
+| LX-10 | annexe C l. 71 | 71 | inchangée |
+| LX-22 | annexe D l. 661–811 | 661–848 | modifiée dans la plage (A15) |
+| LX-22 | livre II l. 434–490 | 434–490 | modifiée dans la plage (A15-E04, l. 490) |
+| LX-22 | annexe F l. 319–337 | 319–337 | inchangée ; la phrase qui commence l. 337 se poursuit dans le passage réécrit par A15-E05 (l. 338 et suivantes) |
+| LX-30 | livre II l. 816–861 | 818–863 | décalée (+2, A15-E04) |
+
+### 12.4 Contrôle du différentiel (`lean_doc_check_G09e.py`, sortie `lean_doc_check_G09e_output.txt`) — conforme [CTRL]
+
+- **Références :** tag et `main` → `e9fb1a6` ; branche issue de `5aac567`.
+- **Périmètre :** `README.md` seul ; application à `5aac567` sans décalage ; 1 ligne retirée, conforme au remplacement déclaré.
+- **Ventilation (R-G0-08)** : sous-totaux du README proposé comparés famille par famille au recomptage par module de G0.8-d (`ventilation_G08d.txt`) :
+
+  | Famille | README | Recompté |
+  |---|---|---|
+  | Annexe A | 438 | 438 |
+  | Interopérabilité | 14 | 14 |
+  | Analyse spectrale | 35 | 35 |
+  | Linéarisation et Chetaev locaux | 12 | 12 |
+  | Unicité et troncature génériques + Annexe C | 2 + 276 | 278 |
+  | Annexe D | 128 | 128 |
+
+  Total : README 905 = somme 905 = recomptage 905 = audit des axiomes 905.
+- **Intégrité Lean :**
+  - entre `e9fb1a6` et `5aac567`, seuls `README.md` et `QuadraticTerm.lean` diffèrent, ce dernier avec des lexèmes hors commentaires, des déclarations et des signatures identiques ;
+  - 66 fichiers `.lean`, aucun autre modifié ;
+  - `tex/` identique (empreinte d'arbre) ;
+  - le différentiel G0.9 ne touche aucun `.lean` ni `tex/`.
+- **Pas de compilation ni d'audit des axiomes rejoués** (plan § 8) : la correction ne porte que sur le README, et l'intégrité du contenu formel est contrôlée.
+- **Mode `--applique COMMIT`**, prêt pour le contrôle après commit : parent unique `5aac567`, `README.md` seul, contenu exact, tête de branche, `tex/` identique.
+
+**Tests :** 117 (2 nouveaux : sites finaux, différentiel G0.9-e).
+
+### 12.5 Décisions demandées
+
+1. Valider le différentiel du README (R-G0-08 et références croisées) et les sites finaux recalculés.
+2. Autoriser l'application dans iws-lean sur `g0.9/documentation` : bascule de branche, `git apply`, commit documentaire, contrôle `--applique`, push de la branche. Tag et `main` non modifiés.
+3. Autoriser ensuite la clôture de R-G0-08 et le commit IWS des livrables de G0.9-e.
+
+### 12.6 Validation, application et clôture de G0.9-e (01/12/2026)
+
+- **Validés :**
+  - le différentiel du § 12.2 : sous-total de l'Annexe D 124 → 128, total de 905 inchangé ;
+  - l'explication datée et les quatre théorèmes nommés ;
+  - les références croisées ;
+  - aucune modification de fichier Lean ni de `tex/`.
+
+**Sites actualisés : couverture de LX-22 dans l'annexe F** [CTRL]
+- La plage reportée (l. 319–337) s'arrêtait au début de la phrase qui commence l. 337. Cette phrase se poursuit jusqu'à la l. 341, dans le passage réécrit par A15-E05 : **la couverture était incomplète**.
+- `lean_sites_check.py` donne désormais, pour chaque plage :
+  - la **plage prolongée au paragraphe complet** ;
+  - le **label stable de la section** qui la contient, lorsqu'il existe ;
+  - la mention d'une suite de paragraphe modifiée.
+- Résultats :
+
+  | Correspondance | Paragraphe complet | Section |
+  |---|---|---|
+  | LX-22, annexe F | l. 319–341 | `annexe-num-asymptotique-resistance` (l. 311–342), « suite du paragraphe modifiée (l. 338–341) » |
+  | LX-22, annexe D | l. 661–854 | `annexe-resistance-second-ordre` (l. 650–860) |
+  | LX-22, livre II | l. 434–494, suite modifiée l. 491–494 | aucune section unique ne contient la plage |
+  | LX-30 | l. 818–864 | — |
+  | LX-02 | l. 626–634 | `t1-relaxation-locale` |
+
+- Le tableau historique reste inchangé ; aucun manuscrit n'est modifié. Le texte validé du README reste exact (« les plages de lignes y sont reportées ») et n'est pas changé.
+
+**iws-lean** [CTRL, exécuté en G0.9-e] :
+- bascule sur `g0.9/documentation` (issue de `5aac567`) et `git apply` : `README.md` seul (+12 / −1) ;
+- commit documentaire **`ed3c5bd0fcb74874658c0d6f03c5bf61b5929b31`**, poussé (`origin/g0.9/documentation` = `ed3c5bd`) ;
+- `lean_doc_check_G09e.py --applique`, sur le commit lui-même (sortie `lean_doc_check_G09e_output.txt`) : **conforme, 24 vérifications** ;
+  - filiation : parent unique `5aac567` ; `README.md` seul modifié ; contenu exact du différentiel ; tête de branche ;
+  - décompte : total 905 et ventilation par famille égaux au recomptage par module ;
+  - intégrité : 66 fichiers `.lean`, seuls les commentaires de `QuadraticTerm.lean` diffèrent depuis `e9fb1a6`, lexèmes, déclarations et signatures identiques ; `tex/` identique ;
+  - `main` et tag `annex-d-certified-v4.36.0` → `e9fb1a6` (local et `origin`) ; aucun nouveau tag ; arbre d'iws-lean propre.
+- **Résultats historiques, non réexécutés** : compilation et audit des axiomes, repris de G0.8-d (905 théorèmes, trois axiomes standard, aucun `sorryAx`). Pour cette modification limitée au README, aucune recompilation n'est requise (décision G0.9 § 8 et § 12.6).
+
+**R-G0-08 : résolue** (`STATUS.md`).
+- Cause historique : le commit `e9fb1a6` a ajouté quatre théorèmes et porté le total à 905 sans relever le sous-total de l'Annexe D.
+- Correction : 124 → 128 au README d'iws-lean, commit `ed3c5bd`, branche `g0.9/documentation`.
+- Références : rapport G0.8 § 15, ce § 12.
+- `e9fb1a6` reste la référence de certification historique.
+
+**Tests IWS :** voir § 12.7. Livrables de G0.9-e committés et poussés sur `harmonisation/g0`. **G0.9-e clôturée** ; G0.9-f engagée (préparation).
+
+### 12.7 Contrôles avant commit IWS [CTRL]
+
+- **Tests : 117 exécutés, 117 réussis.**
+- Contrôles du § 10.1 conformes, générateurs idempotents.
+- `lean_sites_check.py --check` : à jour, 0 label absent.
+- `lean_doc_check.py --applique` (G0.8-d) et `lean_doc_check_G09e.py --applique` : conformes.
+

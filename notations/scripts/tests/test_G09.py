@@ -98,5 +98,22 @@ class ControleG05eExtension(unittest.TestCase):
         self.assertIn('objet absent de reference_305 : I.H.OBJET_NON_PREVU', errs)
 
 
+LEAN = os.path.join(ROOT, '..', 'iws-lean')
+
+
+@unittest.skipUnless(os.path.isdir(os.path.join(LEAN, '.git')), 'dépôt iws-lean absent')
+class RaccordLeanG09e(unittest.TestCase):
+    def test_sites_finaux_a_jour(self):
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_09_controls/lean_sites_check.py', '--check'],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_differentiel_documentaire_G09e(self):
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_09_controls/lean_doc_check_G09e.py', '--applique'],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("sous-total de l'Annexe D : 128 (et non 124)", r.stdout)
+
+
 if __name__ == '__main__':
     unittest.main()

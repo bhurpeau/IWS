@@ -1,0 +1,26 @@
+tag annex-d-certified-v4.36.0 → e9fb1a6                                    OK  
+main → e9fb1a6                                                             OK  
+branche g0.9/documentation issue de 5aac567                                OK  
+périmètre : README.md seul                                                 OK  
+application à 5aac567 sans décalage                                        OK  
+lignes retirées = remplacements déclarés (1)                               OK  
+ventilation : l'Annexe A (README 438, recompté 438)                        OK  
+ventilation : l'interopérabilité (README 14, recompté 14)                  OK  
+ventilation : l'analyse spectrale (README 35, recompté 35)                 OK  
+ventilation : la linéarisation et Chetaev locaux (README 12, recompté 12)  OK  
+ventilation : l'unicité et la troncature génériques + l'Annexe C (README 278, recompté 278) OK  
+ventilation : l'Annexe D (README 128, recompté 128)                        OK  
+total : README 905 = somme 905 = recomptage 905 = audit 905                OK  
+sous-total de l'Annexe D : 128 (et non 124)                                OK  
+e9fb1a6 → 5aac567 : README.md et QuadraticTerm.lean seuls                  OK  
+QuadraticTerm.lean : lexèmes hors commentaires identiques                  OK  
+QuadraticTerm.lean : déclarations et signatures identiques                 OK  
+fichiers .lean au commit 5aac567 : 66
+tex/ : arbre identique (e9fb1a6, 5aac567)                                  OK  
+différentiel G0.9 : aucun fichier .lean ni tex/                            OK  
+commit G0.9 : parent unique 5aac567                                        OK  
+commit G0.9 : README.md seul modifié                                       OK  
+commit G0.9 : README = résultat exact du différentiel                      OK  
+commit G0.9 : tête de g0.9/documentation                                   OK  
+tex/ : arbre identique au commit G0.9                                      OK  
+résultat : conforme

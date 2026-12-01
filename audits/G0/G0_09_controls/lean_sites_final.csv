@@ -1,0 +1,20 @@
+id,reference,fichier,lignes_23acd16,lignes_finales,lignes_paragraphe_complet,label_section,statut
+LX-01,t1-relaxation-locale,,,,,,présent
+LX-02,livre I l. 626,Volume_I/IWS_PART_I.tex,626–626,626–626,626–634,t1-relaxation-locale (l. 622–659),inchangée
+LX-03,sec:granularites-execution,,,,,,présent
+LX-05,prop:A-execution-hybride-unique,,,,,,présent
+LX-06,prop:A-non-explosion-flot,,,,,,présent
+LX-07,prop:A-absence-zenon,,,,,,présent
+LX-09,prop:C-invariance-cascade-delta,,,,,,présent
+LX-09,prop:C-invariance-flot-delta,,,,,,présent
+LX-10,annexe C l. 71,Volume_I/Annexes/IWS_ANNEXE_C.tex,71–71,71–71,71–73,,inchangée
+LX-14,prop:C-equilibres-structurels,,,,,,présent
+LX-20,prop:D-repos-invariant,,,,,,présent
+LX-22,annexe D l. 661–811,Volume_I/Annexes/IWS_ANNEXE_D.tex,661–811,661–848,661–854,annexe-resistance-second-ordre (l. 650–860),modifiée dans la plage (texte réécrit ou inséré)
+LX-22,livre II l. 434–490,Volume_I/IWS_PART_II.tex,434–490,434–490,434–494,,modifiée dans la plage (texte réécrit ou inséré) ; suite du paragraphe modifiée (l. 491–494)
+LX-22,annexe F l. 319–337,Volume_I/Annexes/IWS_ANNEXE_F.tex,319–337,319–337,319–341,annexe-num-asymptotique-resistance (l. 311–342),inchangée ; suite du paragraphe modifiée (l. 338–341)
+LX-23,prop:D-bifurcation-transcritique,,,,,,présent
+LX-26,def:D-appropriation,,,,,,présent
+LX-27,def:t2-appropriation,,,,,,présent
+LX-30,livre II l. 816–861,Volume_I/IWS_PART_II.tex,816–861,818–863,818–864,,décalée
+LX-31,prop:t1-historicite-structurelle,,,,,,présent
