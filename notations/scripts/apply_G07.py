@@ -92,6 +92,43 @@ LOTS = {
         rendu={'\\IWSProbeDom': '\\Omega', '\\IWSRespMap': '\\Omega', '\\IWSProbe': 'u', '\\IWSFront': '\\Sigma',
                '\\IWSMem': '\\boldsymbol s', '\\IWSContents': '\\mathcal S'},
     ),
+    'L3': dict(
+        # « groupes » : écriture selon la plage de lignes (état de base) ; « table » : écriture selon le texte apparié
+        substitutions=[
+            dict(motif='P-C9-VTH', avant='\\vartheta', groupes=[
+                dict(nom='A (réduction diagonale)', lignes=[(71, 71), (836, 839), (1343, 1376), (1736, 1806)],
+                     apres='\\IWSDiag', decisions=['C9']),
+                dict(nom='B (dimension un)', lignes=[(976, 1142), (1398, 1398)], apres='\\theta',
+                     decisions=['C9', 'C9-COMPL']),
+                dict(nom="C (points d'axe)", lignes=[(1241, 1273)], apres='\\theta_1', decisions=['C9', 'C9-COMPL'])]),
+            dict(motif='P-DB2-C-I', avant='C', apres='R_\\infty', decisions=['D-B2']),
+            dict(motif='P-DB2-C-B', avant='C', apres='R_\\infty', decisions=['D-B2']),
+            dict(motif='P-DC-RB', avant='R_b', apres='\\widehat R', decisions=['D-C']),
+            dict(motif='P-DC-GN', avant='\\mathcal G_N', apres='\\mathfrak G_N', decisions=['D-C']),
+            dict(motif='P-DB4-A12-D', table={'a_1': 'a_{g}', 'a_2': 'a_{x}'}, decisions=['D-B4']),
+            dict(motif='P-DB4-A12-II', table={'a_1': 'a_{g}', 'a_2': 'a_{x}'}, decisions=['D-B4-COMPL']),
+        ],
+        lignes_reservees=[],
+        attendu_par_motif={'P-C9-VTH': 40, 'P-DB2-C-I': 4, 'P-DB2-C-B': 5, 'P-DC-RB': 14, 'P-DC-GN': 1,
+                           'P-DB4-A12-D': 8, 'P-DB4-A12-II': 5},
+        attendu_par_groupe={'A (réduction diagonale)': 18, 'B (dimension un)': 16, "C (points d'axe)": 5},
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A',
+                       'P-C9-VTH', 'P-DB2-C-I', 'P-DB2-C-B', 'P-DC-RB', 'P-DC-GN', 'P-DB4-A12-D', 'P-DB4-A12-II'],
+        motifs_reduits={},
+        positif={
+            '\\IWSDiag': ('Volume_I/Annexes/IWS_ANNEXE_C.tex', 18),
+            '\\theta': ('Volume_I/Annexes/IWS_ANNEXE_C.tex', 81),
+            '\\theta_1': ('Volume_I/Annexes/IWS_ANNEXE_C.tex', 5),
+            'R_\\infty': ('Volume_I/IWS_PART_I.tex Volume_I/Annexes/IWS_ANNEXE_B.tex', 9),
+            '\\widehat R': ('Volume_I/IWS_PART_I.tex Volume_I/Annexes/IWS_ANNEXE_B.tex', 30),
+            '\\mathfrak G_N': ('Volume_I/IWS_PART_I.tex', 3),
+            'a_{g}': ('Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/IWS_PART_II.tex', 5),
+            'a_{x}': ('Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/IWS_PART_II.tex', 8),
+        },
+        macros_portee=['\\IWSDiag'],
+        rendu={'\\IWSDiag': '\\vartheta'},
+    ),
 }
 
 
@@ -181,11 +218,12 @@ def construire(lot):
 
     reservees = {(f, ligne_de(texte(f), p)) for mid in conf['lignes_reservees'] for f, p, _ in hits(mid)}
     n = 0
-    par_motif = {}
+    par_motif, par_groupe = {}, {}
     for sub in conf['substitutions']:
         for f, p, q in hits(sub['motif']):
             t = texte(f)
-            if t[p:q] != sub['avant']:
+            attendu_txt = sub['table'] if 'table' in sub else [sub['avant']]
+            if t[p:q] not in attendu_txt:
                 raise Erreur('%s:%d : occurrence inattendue %r' % (f, ligne_de(t, p), t[p:q]))
             if (f, ligne_de(t, p)) in reservees:
                 continue
@@ -193,17 +231,30 @@ def construire(lot):
                 continue
             n += 1
             par_motif[sub['motif']] = par_motif.get(sub['motif'], 0) + 1
-            apres = sub['apres']
+            decisions, groupe = sub['decisions'] if 'decisions' in sub else None, None
+            if 'table' in sub:
+                apres = sub['table'][t[p:q]]
+            elif 'groupes' in sub:
+                lg = ligne_de(t, p)
+                gs = [g for g in sub['groupes'] if any(a <= lg <= b for a, b in g['lignes'])]
+                if len(gs) != 1:
+                    raise Erreur('%s:%d : occurrence hors groupe (%s)' % (f, lg, sub['motif']))
+                apres, decisions, groupe = gs[0]['apres'], gs[0]['decisions'], gs[0]['nom']
+                par_groupe[groupe] = par_groupe.get(groupe, 0) + 1
+            else:
+                apres = sub['apres']
             if 'apres_indice' in sub and t[p - 1] == '_':
                 apres = sub['apres_indice']
             debl = t.rfind('\n', 0, p) + 1
             finl = t.find('\n', p)
-            d = dict(id='%s-R%03d' % (lot, n), fichier=f, type='substitution', avant=sub['avant'],
-                     apres=apres, decisions=sub['decisions'], debut=p, fin=q,
+            d = dict(id='%s-R%03d' % (lot, n), fichier=f, type='substitution', avant=t[p:q],
+                     apres=apres, decisions=decisions, debut=p, fin=q,
                      ligne=ligne_de(t, p), colonne=p - debl,
                      contexte=t[max(debl, p - 60):min(finl if finl >= 0 else len(t), q + 60)])
             if 'attendu_par_motif' in conf:
                 d['motif'] = sub['motif']
+            if groupe:
+                d['groupe'] = groupe
             sites.append(d)
     if 'attendu_par_motif' in conf:
         # réconciliation par motif : substitutions + occurrences situées dans un site rédactionnel
@@ -213,6 +264,8 @@ def construire(lot):
             if tot != att:
                 raise Erreur('%s : %d occurrences (substitutions %d + sites rédactionnels %d), attendu %d' % (
                     mid, tot, par_motif.get(mid, 0), dans, att))
+        if par_groupe != conf.get('attendu_par_groupe', {}):
+            raise Erreur('substitutions par groupe : %s, attendu %s' % (par_groupe, conf.get('attendu_par_groupe')))
         for s in red['sites']:
             for macro, k in s.get('ajouts', {}).items():
                 if compter(s['apres'], macro) - compter(s['avant'], macro) != k:
@@ -269,7 +322,7 @@ def fiche(lot, base, par_f, red):
     for f in sorted(par_f):
         for s in par_f[f]:
             d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
-            for k in ('motif', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts', 'source'):
+            for k in ('motif', 'groupe', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts', 'source'):
                 if k in s:
                     d[k] = s[k]
             sites.append(d)
@@ -309,15 +362,20 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
         for s in par_f[f]:
             l0 = s['ligne']
             lignes_sites.update(range(l0, l0 + s['avant'].count('\n') + 1))
-        # lignes de l'état de base touchées (alignement par difflib : tient compte des lignes supprimées)
-        import difflib
-        modifiees = set()
-        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, fichiers[f].split('\n'), cur.split('\n'),
-                                                           autojunk=False).get_opcodes():
-            if op != 'equal':
-                modifiees.update(range(i1 + 1, max(i2, i1 + 1) + 1))
-        if modifiees - lignes_sites:
-            err.append('%s : lignes modifiées hors sites : %s' % (f, sorted(modifiees - lignes_sites)[:10]))
+        # texte hors sites : chaque segment entre deux sites est identique à celui de la base (comparaison
+        # exacte par positions, indépendante des lignes supprimées) ; lignes modifiées = lignes de la base
+        # couvertes par un site
+        k0, kc, hors = 0, 0, []
+        for s in sorted(par_f[f], key=lambda s: s['debut']):
+            a, b = pos[s['id']]
+            if fichiers[f][k0:s['debut']] != cur[kc:a]:
+                hors.append(ligne_de(fichiers[f], k0))
+            k0, kc = s['fin'], b
+        if fichiers[f][k0:] != cur[kc:]:
+            hors.append(ligne_de(fichiers[f], k0))
+        modifiees = set(lignes_sites)
+        if hors:
+            err.append('%s : texte modifié hors sites (segments commençant aux lignes %s)' % (f, hors[:10]))
         if labels(cur) != labels(fichiers[f]):
             err.append('%s : étiquettes LaTeX modifiées' % f)
         rapport.append('%-70s sites %3d ; lignes modifiées %3d' % (f, len(par_f[f]), len(modifiees)))

@@ -1,0 +1,37 @@
+# G0.7, lot L3 : noyau dynamique et réductions.
+# Sites rédactionnels rédigés. Les sites de substitution sont générés par
+# notations/scripts/apply_G07.py --lot L3 --fiche depuis l'état de base (commit de clôture de L2).
+# Chaque texte « avant » est unique dans son fichier à l'état de base ; « lignes » donne la variation
+# déclarée du nombre de lignes (0 par défaut). Les occurrences de motifs de L3 situées dans un site
+# rédactionnel sont traitées par ce site (un seul passage).
+base: ee610fc
+sites:
+  - id: L3-E01
+    fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+    decisions: [C9, C9-COMPL]
+    nature: suppression d'un renommage (groupe B, dimension un)
+    avant: "\\[\nx=h,\n\\qquad\n\\vartheta=\\theta.\n\\]"
+    apres: "\\[\nx=h\\,;\n\\]\nla trace \\(\\theta\\) est alors scalaire."
+    lignes: -1
+    source: "complément C9, BC-1 (G0_05c § 24.1) : rédaction indicative « En dimension d = 1, écrivons x = h ; la trace θ est alors scalaire. » ; la variable ϑ disparaît, aucune égalité θ = θ n'est écrite"
+  - id: L3-E02
+    fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+    decisions: [D-A2]
+    nature: qualification (composante de trace)
+    avant: "les variables \\(p\\), \\(\\chi\\) et \\(\\theta\\) restent fortement"
+    apres: "les variables \\(p\\), \\(\\chi\\) et \\(\\theta\\) (composante de trace) restent fortement"
+    source: "D-A2, Θh-1 (G0_05d § 10) : qualifier θ comme composante de trace (annexe F l. 740–744)"
+  - id: L3-E03
+    fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+    decisions: [D-A2]
+    nature: qualification (composante de trace)
+    avant: "Après ce délai :"
+    apres: "Après ce délai, \\(\\theta\\) désignant la composante de trace :"
+    source: "D-A2, Θh-1 : qualifier θ comme composante de trace (annexe F l. 862)"
+  - id: L3-E04
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [D-A2]
+    nature: qualification (horloge intermédiaire)
+    avant: "variables $(p,\\chi,\\theta)$ doivent être éteintes, tandis que"
+    apres: "variables $(p,\\chi,\\theta)$, $\\theta$ désignant ici l'horloge intermédiaire, doivent être éteintes, tandis que"
+    source: "D-A2, Θh-1 : identifier θ comme horloge intermédiaire près de l'annexe H l. 63 ; le parallélisme des triplets (p, χ, θ) ne vaut pas correspondance terme à terme (S2)"

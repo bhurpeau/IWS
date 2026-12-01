@@ -510,3 +510,216 @@ Aucune sortie de compilation.
 Transformations et contrôles du § 11 validés intégralement : 312 sites réconciliés, décomptes positifs, annulation des motifs ciblés par L1 et L2, interventions rédactionnelles, suppression des quatre lignes de l'annexe H, déplacement de l'équation H.3. Aucune compensation de mise en page. Dispositif de contrôle des lots clos sur leur état de clôture validé ; trois niveaux de référence préservés. Périmètre du § 11.4 validé ; commit et push autorisés sur `harmonisation/g0`, sans fusion dans `main`.
 
 **Hypothèse topologique de l'annexe H** : difficulté de déclaration **consignée pour L5**, sans modification à ce stade, sans réserve nouvelle et sans rattachement à R-G0-19 ; ne bloque pas L2. Un contrôle conjoint (topologie requise, portée du corollaire, hypothèses mobilisées, cas aligné et cadre général) est présenté avant toute intervention en L5 (§ 12).
+
+## 12. Contrôle de l'hypothèse topologique de l'annexe H (01/12/2026, lecture seule, consigné pour L5)
+
+Objet : `cor:H-localisation-bascules` (annexe H, état `ee610fc`, l. 581–607) et sa démonstration. Aucune modification ; aucune réserve nouvelle ; pas de rattachement à R-G0-19 ; ni topologie ni structure vectorielle attribuées à l'espace général des contenus \mathcal C.
+
+### 12.1 Texte examiné
+
+- **Première phrase** : « Sous les hypothèses du Théorème [de réduction], l'ensemble des points de bascule de la famille préfixée est contenu dans S_𝒜^{-1}(∂A_{𝒫,𝔯}). »
+- **Seconde phrase** : « Si \mathcal Q_{𝒫,𝔯} est localement constante sur chaque composante de \mathcal C ∖ ∂A_{𝒫,𝔯} et si S_𝒜 est continue, les changements effectifs de réponse ne peuvent se produire qu'en ces antécédents. »
+- **Démonstration** : si S_𝒜(s_0) est intérieur à une composante où \mathcal Q est constante, la continuité de S_𝒜 maintient l'image dans cette composante au voisinage de s_0 ; toute bascule correspond donc à un point dont l'image rencontre la frontière.
+
+### 12.2 Constats [CTRL]
+
+1. **Cadre effectif : la famille alignée.** La famille préfixée est une famille d'états initiaux alignés X_0(s_0), s_0 ∈ I (l. 316–320) ; la carte totale d'écriture est scalaire, S_𝒜 : I → ℝ, et le contenu survivant s'écrit S_𝒜(s_0)𝐮_1 (eq. `annexe-H-carte-ecriture`). La réponse préfixée est f(s_0) = \mathcal Q_{𝒫,𝔯}(S_𝒜(s_0)𝐮_1) (`cor:H-prediction-prefixe`) ; l'annexe écrit d'ailleurs \mathcal Q_{𝒫,𝔯}(s) pour un scalaire s (eq. `annexe-H-omega-seuil`, l. 549–552). **L'annexe H ne traite aucune famille préfixée non alignée** : le corollaire n'a pas d'objet hors du cas aligné.
+2. **« Point de bascule » n'est pas défini dans l'annexe H** (employé l. 422, 448, 583). Le sens mobilisé par la démonstration est : s_0 ∈ I tel que f n'est constante sur aucun voisinage de s_0 dans I. Cela suppose la topologie de I ⊆ ℝ, disponible.
+3. **Topologie requise.** ∂A_{𝒫,𝔯}, « composante », « intérieur » et « voisinage » supposent une topologie sur l'espace où vit A_{𝒫,𝔯} ; \mathcal C n'en reçoit aucune (ni ambiant, ni structure ; G0.5d § 11.4). La continuité de S_𝒜 est celle d'une application I → ℝ, disponible ; ce qui est requis en plus, c'est la continuité de s_0 ↦ S_𝒜(s_0)𝐮_1 dans \mathcal C, qui n'a de sens qu'avec une topologie sur \mathcal C.
+4. **La première phrase requiert les conditions de la seconde.** Les deux phrases ont la même conclusion (bascules ⊆ S_𝒜^{-1}(∂A)). La démonstration n'établit que la version conditionnelle : elle invoque la continuité de S_𝒜 et la constance de \mathcal Q sur les composantes. Sans continuité, l'inclusion peut tomber : si S_𝒜 saute de l'intérieur de A à l'intérieur de son complémentaire, f change de valeur en un point dont l'image n'est pas sur ∂A. La première phrase est donc **énoncée sans les conditions dont sa preuve dépend**.
+5. **Rôle de la condition de constance locale.** Pour une lecture binaire (\mathcal Q à valeurs dans {0, 1}, A = {\mathcal Q = 1}), \mathcal Q = 𝟏_A est automatiquement localement constante sur \mathcal C ∖ ∂A = int A ∪ int(\mathcal C ∖ A) : la condition est alors redondante, et seule la continuité est requise. Pour une lecture non binaire, A ne capte que la valeur 1 ; \mathcal Q peut varier hors de A, et la condition est nécessaire. Le paragraphe qui précède le corollaire (l. 554) se place dans le cas binaire, mais l'énoncé ne le dit pas.
+6. **« Composante » n'est pas nécessaire.** \mathcal C ∖ ∂A est ouvert ; la constance locale de \mathcal Q sur cet ouvert suffit à la démonstration. Le passage par « l'intérieur d'une composante » requerrait en outre que les composantes d'un ouvert soient ouvertes (locale connexité), propriété qui n'est pas disponible sans structure déclarée.
+7. **Cas aligné : formulation intrinsèque disponible.** Avec A_ℓ = {s ∈ ℝ : s𝐮_1 ∈ \mathcal C, \mathcal Q_{𝒫,𝔯}(s𝐮_1) = 1} et sa frontière dans ℝ, l'argument de la démonstration vaut sans aucune topologie sur \mathcal C : si S_𝒜 est continue et si s ↦ \mathcal Q_{𝒫,𝔯}(s𝐮_1) est localement constante hors de ∂_ℝ A_ℓ (automatique pour une lecture binaire), les points de bascule sont contenus dans S_𝒜^{-1}(∂_ℝ A_ℓ). Pour toute topologie de \mathcal C qui induirait sur la droite s𝐮_1 la topologie de ℝ, on aurait ∂_ℝ A_ℓ ⊆ {s : s𝐮_1 ∈ ∂A} : la version intrinsèque est au moins aussi précise. Les îles (l. 612–615) sont d'ailleurs définies « sur l'axe ou la section étudiée ».
+8. **Cadre général.** Pour une famille non alignée, l'énoncé exigerait une topologie déclarée sur \mathcal C et une carte d'écriture continue à valeurs dans \mathcal C. Rien de cela n'est posé ; on ne l'attribue pas.
+9. **Non concernés.** `cor:H-equation-seuil` (commutation unique sur un intervalle J ⊆ ℝ, raisonnement scalaire) et la remarque d'inclusion stricte (l. 605–607) restent exacts tels qu'énoncés. Le résultat principal (`thm:H-contenu-survivant`) n'est pas touché.
+
+### 12.3 Bilan
+
+- **Difficulté de déclaration et de formulation**, non scientifique au sens d'un résultat faux dans son cadre : dans le cas aligné, l'inclusion est démontrée sous continuité de S_𝒜, et sous constance locale de \mathcal Q hors de la frontière, cette dernière étant automatique pour une lecture binaire.
+- **Défaut de l'énoncé** : la première phrase ne porte pas ces conditions ; la frontière et les composantes sont prises dans \mathcal C, non topologisé ; « point de bascule » n'est pas défini.
+
+### 12.4 Options pour L5 (non appliquées, à arbitrer)
+
+| Option | Contenu | Nature |
+|---|---|---|
+| T-1 | Énoncé conditionnel unique : « Sous les hypothèses du Théorème, si S_𝒜 est continue et si \mathcal Q_{𝒫,𝔯}(·𝐮_1) est localement constante hors de la frontière de A_ℓ (ce qui est le cas pour une lecture binaire), l'ensemble des points de bascule est contenu dans S_𝒜^{-1}(∂A_ℓ) », frontière prise dans ℝ sur la droite de la famille alignée ; définition du point de bascule ajoutée | correction d'énoncé : les conditions déjà présentes sont déplacées en hypothèse ; aucune hypothèse nouvelle ; aucune topologie sur \mathcal C |
+| T-2 | T-1, en conservant ∂A_{𝒫,𝔯} dans \mathcal C et en déclarant l'hypothèse « \mathcal C est muni d'une topologie induisant celle de ℝ sur la droite s𝐮_1 » | ajoute une hypothèse de structure : à éviter selon la consigne, sauf décision expresse |
+| T-3 | Énoncé conservé ; remarque signalant que l'inclusion requiert les conditions de la seconde phrase et se lit sur la droite de la famille alignée | documentaire ; laisse l'énoncé inexact |
+
+Recommandation indicative : **T-1**, classée en L5 parmi les corrections d'énoncé (pas un complément définitionnel), car elle conditionne la conclusion d'un corollaire.
+
+## 13. Lot L3 — noyau dynamique et réductions (01/12/2026 ; validé le 01/12/2026)
+
+**Base :** commit de clôture de L2 (`ee610fc`), référence immédiate du lot ; références figées de G0.0 préservées. Résultat validé par l'auteur (§ 13.5), committé et poussé.
+
+### 13.1 Fiche et application
+
+**Fiche** : 4 sites rédactionnels (`lot_L3_redactionnel.yaml`) et 76 sites de substitution générés, soit **80 sites** (`lot_L3.yaml`) pour **77 occurrences**. Les expressions conjointes du livre I (l. 1063, 1133 : R_b et C) et de l'annexe D (l. 721 : a_1 et a_2) sont traitées en un seul passage.
+
+**Adaptations de `apply_G07.py`** (fiches de L1 et L2 régénérées à l'identique) :
+- `groupes` : écriture choisie selon la plage de lignes de l'état de base (groupes A, B, C de ϑ, G0.5c § 23.2), avec décompte par groupe contrôlé ;
+- `table` : écriture choisie selon le texte apparié (a_1 → a_{g}, a_2 → a_{x}) ;
+- contrôle « texte hors sites » remplacé par une comparaison exacte, segment par segment, entre sites : l'alignement par difflib signalait à tort une ligne vide voisine d'un site qui supprime une ligne. Le nombre de « lignes modifiées » rapporté est désormais celui des lignes de la base couvertes par un site. Pour L2, l'annexe H compte ainsi **52** lignes (49 au § 11.1 par alignement) ; les contrôles de L2 restent conformes sur son état de clôture.
+
+**Réconciliation [CTRL]** :
+
+| Motif | Décisions | Occurrences | Traitement | Écriture |
+|---|---|---|---|---|
+| P-C9-VTH, groupe A (réduction diagonale : l. 71, 836–839, 1343–1376, 1736–1806) | C9 | **18** | 18 substitutions | `\IWSDiag` (θ_D ; θ_D^* écrit `\IWSDiag^\ast`) |
+| P-C9-VTH, groupe B (dimension un : l. 976–1142, 1398) | C9, C9-COMPL | **17** | 16 substitutions + E01 | θ |
+| P-C9-VTH, groupe C (points d'axe : l. 1241–1273) | C9, C9-COMPL | **5** | 5 substitutions | θ_1 (θ^* = (θ_1^*, 0), θ_1^* = k tanh x^*) |
+| P-DB2-C-I (livre I) | D-B2 | **4** | 4 substitutions | R_\infty |
+| P-DB2-C-B (annexe B) | D-B2 | **5** | 5 substitutions | R_\infty |
+| P-DC-RB (livre I) | D-C (Rb-1) | **14** | 14 substitutions | \widehat R |
+| P-DC-GN (livre I l. 764) | D-C | **1** | 1 substitution | \mathfrak G_N |
+| P-DB4-A12-D (annexe D, 7 lignes) | D-B4 | **8** | 8 substitutions | a_{g} (3), a_{x} (5) |
+| P-DB4-A12-II (livre II l. 434–452) | D-B4-COMPL | **5** | 5 substitutions | a_{g} (2), a_{x} (3) |
+
+S'y ajoutent les trois qualifications D-A2 du plan (E02–E04), sans motif lexical.
+
+| Fichier | Sites | Lignes de la base modifiées | Variation du nombre de lignes |
+|---|---|---|---|
+| annexe C | 40 (39 + E01) | 40 | −1 (E01) |
+| livre I | 19 | 17 | 0 |
+| annexe D | 8 | 7 | 0 |
+| annexe B | 5 | 5 | 0 |
+| livre II | 5 | 5 | 0 |
+| annexe F | 2 (E02, E03) | 2 | 0 |
+| annexe H | 1 (E04) | 1 | 0 |
+
+**Groupement LaTeX des coefficients [CTRL]** : toutes les écritures nouvelles sont a_{g} et a_{x}, avec accolades. On obtient a_{x}x (annexe D l. 663, livre II l. 436), a_{x}c_1, a_{x}c_2, jamais a_xx, qui se confondrait avec a_{xx}. Les coefficients a_{xx}, a_{xg}, a_{gg}, a_3 (livre II) et le jeu de Routh–Hurwitz (a_0, a_1, a_2 du polynôme caractéristique, annexe D l. 948 et suivantes, raccordé à Lean) sont hors de la portée du motif (bornée à la section du développement) et inchangés. Contrôle : dans l'annexe D, a_1 et a_2 ne figurent plus que sur 18 lignes, toutes postérieures à la section du développement (Routh–Hurwitz).
+
+### 13.2 Sites rédactionnels et reformulations non bijectives (contrôle du sens)
+
+| Site | Décisions | Avant → après | Contrôle du sens |
+|---|---|---|---|
+| E01 annexe C l. 972–976 | C9, C9-COMPL | « écrivons \[ x = h, \qquad ϑ = θ. \] » → « écrivons \[ x = h ; \] la trace θ est alors scalaire. » | rédaction indicative validée (§ 24.1) ; une ligne de moins |
+| E02 annexe F l. 743 | D-A2 (Θh-1) | « les variables p, χ et θ restent fortement chargées » → « … et θ (composante de trace) restent… » | qualification seule ; aucune correspondance avec l'horloge des annexes H–K |
+| E03 annexe F l. 857 | D-A2 | « Après ce délai : » → « Après ce délai, θ désignant la composante de trace : » | idem |
+| E04 annexe H l. 63 | D-A2 | « les trois variables (p, χ, θ) doivent être éteintes » → « …(p, χ, θ), θ désignant ici l'horloge intermédiaire, doivent être éteintes » | cohérent avec la l. 57 (« θ désigne l'horloge ou la phase lente intermédiaire ») ; le parallélisme des triplets ne vaut pas correspondance terme à terme (S2) |
+
+**Suppression du renommage de la trace scalaire en dimension un (contrôle explicite) :**
+- avant L3, la section « Stabilité d'un équilibre en dimension un » (l. 968–1171) posait ϑ = θ, puis n'employait que ϑ ; [CTRL] θ n'y apparaissait nulle part ailleurs que dans ce renommage ;
+- après L3, ses 16 occurrences de ϑ s'écrivent θ et l'égalité ϑ = θ disparaît. Le système (ẋ = v ; v̇ = −Γ(θ)v − m(θ)x + ζ tanh x ; θ̇ = α tanh x − βθ), m(θ) = (1 + θ²)/(1 + (1 + λ)θ²), l'équilibre θ^* = k tanh x^*, les coefficients et la démonstration sont donc les mêmes au nom de variable près. Aucune hypothèse, dimension ni équation n'est modifiée ;
+- la reformulation n'est pas inversible site par site (l'égalité supprimée n'est pas reconstructible à partir des substitutions), mais la rétro-substitution par site (E01 compris) redonne exactement la base.
+
+**Points d'axe (groupe C) :** θ^* reste le vecteur, θ^* = (θ_1^*, 0), et θ_1^* sa première composante. [CTRL] Dans cette section, θ n'est employé qu'à ce titre (θ^* l. 1241, M(θ^*) l. 1256) ; θ_1 n'avait aucun emploi dans l'annexe C. m(θ_1^*) (l. 1259) est la fonction scalaire de la dimension un évaluée en θ_1^*, comme avant (m(ϑ^*)). La décision n'impose pas de mention « l'indice 1 désignant la première composante » : le texte dit déjà « dans la première composante » (l. 1250), et aucun ajout n'a été fait.
+
+**Renvoi de la l. 1398 (groupe B) :** « … non en |θ^*| comme dans la section en dimension un » (rédaction indicative). [CONSTAT] Dans la section où il figure, θ^* désigne le vecteur (θ_D^*, θ_D^*) (l. 1343) ; le renvoi explicite à la dimension un lève l'ambiguïté. Signalé, non modifié.
+
+**Typographie de θ_D [CONSTAT] :** `\IWSDiag` est groupée ({{θ_D}}). θ_D^* se compose donc comme θ_D suivi d'un exposant, et non avec l'exposant superposé à l'indice ; le point de \dot\IWSDiag porte sur θ_D. Ce rendu est conforme à `canonical.yaml` (\dot{\theta_D}) ; il est sans ambiguïté.
+
+**Hors du lot, conservés :** θ des annexes D–F et du livre II (D-A2, Θ-2 : pas d'extension de θ_D) ; (x_d, v_d, θ_d) (Θd-2) ; θ_∞, θ_0(g) (Θ0-1) ; épisode C, cellules C_k et constante C > 0 de l'annexe C ; \widehat R de l'annexe B ; \mathcal G pour la regraine et les graphes de voisinage. Aucune correction de L5 n'est anticipée.
+
+### 13.3 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Réconciliation | 80 sites sur 80 ; 77 occurrences ; décompte par groupe de ϑ : A 18, B 16 + 1 (E01), C 5 ; texte hors sites identique à la base ; variation du nombre de lignes conforme à la déclaration (annexe C −1) ; aucun autre fichier de `Volume_I/` ou `Volume_II/` modifié |
+| Rétro-substitution par site | état de base redonné octet pour octet dans les 7 fichiers |
+| Contrôle de rendu | sites rédactionnels et écritures en LaTeX direct rétablis, `\IWSDiag` rendu par ϑ : PDF du volume I **identique octet pour octet** à celui de L2. Les 18 substitutions θ_D sont purement notationnelles ; les autres sont contrôlées par rétro-substitution textuelle et relecture du différentiel |
+| Contrôle positif | `\IWSDiag` **18** (annexe C seulement) ; θ dans l'annexe C **81** = 60 + 16 + 5 ; θ_1 **5** ; R_\infty **9** (livre I 4, annexe B 5) ; \widehat R **30** (livre I 14, annexe B 16) ; \mathfrak G_N **3** (livre I) ; a_{g} **5**, a_{x} **8** |
+| Motifs | **19 motifs nuls** (L1, L2, L3) ; P-B9-K7 **3**, réservé à L4 |
+| Lots clos | L1 (`c163919`) et L2 (`ee610fc`) conformes sur leur état de clôture |
+| Étiquettes | inchangées dans chaque fichier |
+
+**Compilation du volume I** (séquence de référence, pdflatex, `SOURCE_DATE_EPOCH` fixé) ; le volume II n'est pas modifié par L3 :
+
+| | L2 → L3 |
+|---|---|
+| Codes de sortie | 0 0 0 0 → 0 0 0 0 |
+| Pages | 306 → 306 |
+| Erreurs ; références non définies ; avertissements | 0 ; 0 ; 0 → identique |
+| Overfull / underfull | 2 / 7 → 2 / 7 |
+| Labels | 525 → 525, **identiques avec leurs numéros de page** |
+
+**Écarts de composition :** le texte de 25 pages diffère (glyphes). Le découpage change sur les pages 170 à 179 (annexe C), à partir de E01 : le contenu se décale d'une portion de page puis se recale, la page 180 finissant comme en L2. Aucun label ne change de page ; aucun réglage.
+
+**Non-régression :** `render_registry.py --check`, `consolidate_G05e.py --check`, `build_crosswalk.py`, `build_collisions.py` (fichiers dérivés G0.4 non réécrits), `check_regression.py` (0 différence), `check_notations.py --inventaire --ref 6a637c8` (20 / 20), `check_macros_latex.py` : conformes. 79 tests passent. Lean, figures, preuves compagnons et dépôts connexes non modifiés ; réserves inchangées.
+
+### 13.4 Commit envisagé (après validation)
+
+- 7 manuscrits : `Volume_I/IWS_PART_I.tex`, `IWS_PART_II.tex`, `Annexes/IWS_ANNEXE_B.tex`, `C`, `D`, `F`, `H`.
+- `notations/G07/lot_L3_redactionnel.yaml`, `notations/G07/lot_L3.yaml`.
+- `notations/scripts/apply_G07.py`, `notations/scripts/tests/test_G07.py`.
+- `audits/G0/G0_07_application_plan.md` (§§ 11.5, 12, 13), `audits/G0/STATUS.md`.
+
+Aucune sortie de compilation.
+
+### 13.5 Validation (01/12/2026) et confirmations
+
+**Validation de l'auteur.** Transformations et contrôles du § 13 validés : transformations conjointes R_∞ / \widehat R, renommage des douze coefficients du développement, trois qualifications D-A2, correction du contrôle hors sites de L2 et du décompte des lignes de l'annexe H (52). Variations de composition des pages 170 à 179 acceptées, sans compensation. Périmètre du § 13.4 validé ; commit et push autorisés après confirmation du groupe C, sans fusion dans `main`.
+
+**Groupe C : étoiles préservées [CTRL].** Les cinq expressions historiques portaient toutes `\vartheta^\ast` ; seul le jeton `\vartheta` a été remplacé :
+
+| Ligne (base) | Historique | Après L3 |
+|---|---|---|
+| 1241 | `\theta^\ast=(\vartheta^\ast,0)` | `\theta^\ast=(\theta_1^\ast,0)` |
+| 1247 | `\vartheta^\ast=k\tanh x^\ast` | `\theta_1^\ast=k\tanh x^\ast` |
+| 1259 | `m(\vartheta^\ast)&0\\` | `m(\theta_1^\ast)&0\\` |
+| 1271 | `\lambda\vartheta^\ast x^\ast` | `\lambda\theta_1^\ast x^\ast` |
+| 1273 | `1+(1+\lambda)(\vartheta^\ast)^2` | `1+(1+\lambda)(\theta_1^\ast)^2` |
+
+Conforme à C9 (θ^* = (θ_1^*, 0), θ_1^* = k tanh x^*).
+
+**Renvoi de la l. 1398 : conservé.** Le contexte scalaire est explicitement identifiable : la phrase oppose la norme ‖θ^*‖ = r_* du vecteur à la valeur absolue |θ^*|, et renvoie expressément à « la section en dimension un », où θ est scalaire.
+
+## 14. Annexe H — préparation de T-1 pour L5 (01/12/2026, rédaction proposée, non appliquée)
+
+**Décision de l'auteur.** Résultat du § 12 validé ; **T-1 retenue** pour préparation en L5 : un énoncé conditionnel unique, dans le cadre des familles alignées, avec une frontière relative au domaine scalaire de la famille. Les conditions de continuité et de constance locale mobilisées par la démonstration sont explicitées. Aucune condition sur les composantes, aucune topologie ni structure attribuée à l'espace général \mathcal C. Aucune modification de ce passage en L3 ou en L4 ; aucune réserve nouvelle.
+
+### 14.1 Notations du cadre aligné (toutes déjà présentes dans l'annexe H)
+
+- famille préfixée alignée X_0(s_0), s_0 ∈ I (l. 316–320) ; carte totale d'écriture S_𝒜 : I → ℝ, contenu survivant S_𝒜(s_0)𝐮_1 (eq. `annexe-H-carte-ecriture`) ;
+- réponse préfixée f(s_0) = \mathcal Q_{𝒫,𝔯}(S_𝒜(s_0)𝐮_1) (`cor:H-prediction-prefixe`) ; l'annexe note déjà \mathcal Q_{𝒫,𝔯}(s) pour un argument scalaire (eq. `annexe-H-omega-seuil`).
+
+**Introduit pour la rédaction, sans structure nouvelle :**
+- **domaine scalaire de la famille** Λ = {s ∈ ℝ : s𝐮_1 ∈ \mathcal C}, partie de ℝ munie de la topologie induite. [CTRL] Λ contient S_𝒜(I), puisque S_𝒜(s_0)𝐮_1 est un contenu survivant ;
+- **carte scalaire** q(s) = \mathcal Q_{𝒫,𝔯}(s𝐮_1), s ∈ Λ ;
+- **ensemble scalaire d'appropriation** A_ℓ = {s ∈ Λ : q(s) = 1}, et sa frontière ∂_Λ A_ℓ, relative à Λ.
+
+Ces objets ne demandent que la topologie de ℝ ; \mathcal C n'est muni de rien.
+
+### 14.2 « Point de bascule » : sens exact
+
+[CONSTAT] Le terme n'est pas défini dans l'annexe H (l. 422, 448, 583). Les emplois portent sur le **paramètre** s_0 de la famille préfixée, non sur le temps. La réponse est en effet une lecture unique par histoire (\mathcal R_X^𝔯(𝒜·𝒫)), sans instant variable. Définition proposée :
+
+> Un point s_0 ∈ I est un **point de bascule** de la famille préfixée si f n'est constante sur aucun voisinage de s_0 dans I.
+
+**Distinguer :**
+- **bascule locale** (définition ci-dessus) : propriété ponctuelle de f en s_0 ;
+- **changement de réponse entre deux valeurs séparées** du paramètre, s_a < s_b avec f(s_a) ≠ f(s_b) : ce n'est pas une bascule. Si [s_a, s_b] ⊆ I, il en implique au moins une dans [s_a, s_b], car une fonction localement constante sur un intervalle y est constante. Si I n'est pas un intervalle (l'annexe écrit seulement I ⊆ ℝ, l. 69), un changement entre deux valeurs séparées peut ne s'accompagner d'aucune bascule (lacune de I) ;
+- **changement de réponse entre deux instants séparés** : hors du champ du corollaire. Celui-ci ne compare que des réponses de systèmes différents de la famille, chacune lue en fin de sonde. Les comparaisons temporelles relèvent des lectures de chemin (annexe G) et ne sont pas visées.
+
+Les corollaires `cor:H-equation-seuil` (« les points de bascule b … sont les solutions de S_𝒜(b) = s^⋆ ») et la section « Nombre de seuils » emploient le terme dans le même sens ; la définition les couvre sans les modifier.
+
+### 14.3 Constance locale : vérification pour la réponse binaire [CTRL]
+
+Pour une lecture binaire (\mathcal Y_𝔯 = {0, 1}), q = 𝟏_{A_ℓ} sur Λ. Or Λ ∖ ∂_Λ A_ℓ = int_Λ A_ℓ ⊔ int_Λ(Λ ∖ A_ℓ), réunion de deux ouverts de Λ sur lesquels q vaut respectivement 1 et 0. q est donc localement constante hors de la frontière : la condition est **automatique** dans le cas binaire. Elle n'est **pas** automatique pour une lecture à plus de deux valeurs, où A_ℓ ne capte que la valeur 1. Le corollaire suit la discussion binaire (l. 554) sans la restreindre ; la rédaction garde donc la condition et signale son caractère automatique.
+
+### 14.4 Rédaction proposée du corollaire (T-1)
+
+> **Corollaire — Localisation exhaustive des bascules.** Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, considérons la famille préfixée alignée (X_0(s_0))_{s_0∈I} et sa réponse f(s_0) = q(S_𝒜(s_0)). Supposons S_𝒜 continue et q localement constante sur Λ ∖ ∂_Λ A_ℓ ; pour une lecture binaire, cette seconde condition est automatiquement satisfaite. Alors tout point de bascule de la famille préfixée appartient à
+> \[ S_𝒜^{-1}\bigl(\partial_Λ A_ℓ\bigr). \]
+
+**Démonstration proposée.**
+
+> Soit s_0 ∈ I tel que S_𝒜(s_0) ∉ ∂_Λ A_ℓ. L'ensemble Λ ∖ ∂_Λ A_ℓ est ouvert dans Λ et q y est localement constante : il existe un ouvert V de Λ, contenu dans Λ ∖ ∂_Λ A_ℓ, contenant S_𝒜(s_0), sur lequel q est constante. Par continuité de S_𝒜, il existe un voisinage U de s_0 dans I tel que S_𝒜(U) ⊆ V. Alors f = q ∘ S_𝒜 est constante sur U, et s_0 n'est pas un point de bascule. Par contraposée, tout point de bascule appartient à S_𝒜^{-1}(∂_Λ A_ℓ). □
+
+**Remarque conservée** (l. 605–607, inchangée sur le fond) : l'inclusion peut être stricte. Une tangence à la frontière peut ne pas changer la valeur, et certaines parties de la frontière peuvent être inaccessibles à la carte d'écriture.
+
+### 14.5 Contrôle du sens
+
+| Point | Avant | Après (T-1) | Bilan |
+|---|---|---|---|
+| Hypothèses | énoncé inconditionnel, puis conditions dans une seconde phrase de même conclusion | une seule implication portant les deux conditions déjà présentes | aucune hypothèse ajoutée ; les conditions dont dépend la preuve passent en hypothèse |
+| Frontière | ∂A_{𝒫,𝔯} dans \mathcal C, non topologisé | ∂_Λ A_ℓ, relative au domaine scalaire Λ ⊆ ℝ | aucune structure sur \mathcal C. [CONSTAT] Pour toute topologie de \mathcal C qui induirait celle de ℝ sur la droite, ∂_Λ A_ℓ ⊆ {s : s𝐮_1 ∈ ∂A} : l'énoncé est au moins aussi précis |
+| Composantes | « localement constante sur chaque composante » | « localement constante sur Λ ∖ ∂_Λ A_ℓ » | condition plus faible, suffisante pour la preuve |
+| Point de bascule | non défini | défini (§ 14.2) | complément définitionnel, conforme aux emplois existants |
+| Résultats voisins | `cor:H-equation-seuil`, îles, nombre de seuils | inchangés | — |
+
+**Classement pour L5 :**
+- **correction d'énoncé** : reformulation du corollaire et de sa démonstration ;
+- **complément définitionnel** : définition du point de bascule ; notations Λ, q, A_ℓ.
+
+L'étiquette `cor:H-localisation-bascules` et l'équation `eq:annexe-H-preimage-frontiere` seraient conservées ; la table de notation de l'annexe H recevrait Λ, q et A_ℓ. Ces deux points sont soumis à validation avec la rédaction.

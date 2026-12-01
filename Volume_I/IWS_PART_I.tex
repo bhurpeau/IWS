@@ -761,7 +761,7 @@ Une condition initiale est dite admissible si
 P_i(0)\in[0,\Theta]
 \qquad\text{pour tout }i,
 \]
-et si le graphe initial appartient à \(\mathcal G_N\).
+et si le graphe initial appartient à \(\mathfrak G_N\).
 Aucune contrainte supplémentaire n'est imposée à
 \(H(0)\), \(V(0)\) ou \(\tau(0)\).
 
@@ -1046,7 +1046,7 @@ Il faut donc distinguer deux niveaux :
 \item
   \(R\), borne visée au début et à la fin des fenêtres de contrôle ;
 \item
-  \(R_b\), enveloppe autorisée à l'intérieur de ces fenêtres.
+  \(\widehat R\), enveloppe autorisée à l'intérieur de ces fenêtres.
 \end{itemize}
 
 Posons
@@ -1054,13 +1054,13 @@ Posons
 \[
 r_J=(1+q)^N,
 \qquad
-C=\frac{b}{2a},
+R_\infty=\frac{b}{2a},
 \]
 
 et
 
 \[
-R_b=r_J(R+C).
+\widehat R=r_J(R+R_\infty).
 \]
 
 Supposons
@@ -1072,7 +1072,7 @@ Supposons
 Tant que
 
 \[
-\mathcal L\leq R_b,
+\mathcal L\leq \widehat R,
 \]
 
 les équivalences de normes fournissent les bornes
@@ -1080,11 +1080,11 @@ les équivalences de normes fournissent les bornes
 \[
 \|H_i\|
 \leq
-\sqrt{\frac{2R_b}{c^-m_0}},
+\sqrt{\frac{2\widehat R}{c^-m_0}},
 \qquad
 \|V_i\|
 \leq
-\sqrt{\frac{2R_b}{c^-}}.
+\sqrt{\frac{2\widehat R}{c^-}}.
 \]
 
 Entre deux sauts d'un même nœud, sa pression doit remonter de
@@ -1092,19 +1092,19 @@ Entre deux sauts d'un même nœud, sa pression doit remonter de
 au moins
 
 \[
-\delta(R_b)
+\delta(\widehat R)
 =
 \frac{(1-r_P)\Theta}
 {
 \kappa_1
-\sqrt{\dfrac{2R_b}{c^-m_0}}
+\sqrt{\dfrac{2\widehat R}{c^-m_0}}
 +
 \kappa_2
-\sqrt{\dfrac{2R_b}{c^-}}
+\sqrt{\dfrac{2\widehat R}{c^-}}
 }.
 \]
 
-Dans toute fenêtre semi-ouverte de longueur \(\delta(R_b)\), chaque
+Dans toute fenêtre semi-ouverte de longueur \(\delta(\widehat R)\), chaque
 nœud saute au plus une fois. Il y a donc au plus \(N\) sauts dans
 une telle fenêtre.
 
@@ -1114,13 +1114,13 @@ du flot et des augmentations possibles aux sauts donne
 \[
 \mathcal L(t)
 \leq
-r_J(R+C)
+r_J(R+R_\infty)
 =
-R_b.
+\widehat R.
 \]
 
 Un argument de premier franchissement montre donc que
-\(\mathcal L\) ne peut pas dépasser \(R_b\) à l'intérieur de la
+\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
 fenêtre.
 
 À l'extrémité d'une fenêtre complète,
@@ -1130,7 +1130,7 @@ fenêtre.
 \leq
 r_J
 \left[
-e^{-2a\delta(R_b)}R+C
+e^{-2a\delta(\widehat R)}R+R_\infty
 \right].
 \]
 
@@ -1138,7 +1138,7 @@ Il suffit alors d'imposer
 
 \[
 \boxed{
-r_J e^{-2a\delta(R_b)}
+r_J e^{-2a\delta(\widehat R)}
 \leq
 \frac12
 }
@@ -1174,7 +1174,7 @@ Sous \((S)\) et \((Z_R^\sharp)\), toute exécution issue de
 \(\mathcal L(0)\leq R\) vérifie
 
 \[
-\mathcal L(t)\leq R_b
+\mathcal L(t)\leq \widehat R
 \]
 
 pour tout \(t\). Le système hybride est alors globalement borné.

@@ -68,7 +68,7 @@ Lorsque \(d=2\), on introduit également
 \left\{
 h=(x,x),\;
 v=(y,y),\;
-\theta=(\vartheta,\vartheta)
+\theta=(\IWSDiag,\IWSDiag)
 \right\}.
 \]
 
@@ -833,10 +833,10 @@ donc
 \]
 
 Le seuil concerne la norme de la trace. Sur la diagonale interne
-\(\theta=(\vartheta,\vartheta)\),
+\(\theta=(\IWSDiag,\IWSDiag)\),
 
 \[
-\|\theta\|=\sqrt2\,|\vartheta|.
+\|\theta\|=\sqrt2\,|\IWSDiag|.
 \]
 
 \section{Extinction globale lorsque la trace n'agit pas sur le rappel}
@@ -971,10 +971,9 @@ l'affaiblissement du rappel produit par la trace.
 En dimension \(d=1\), écrivons
 
 \[
-x=h,
-\qquad
-\vartheta=\theta.
+x=h\,;
 \]
+la trace \(\theta\) est alors scalaire.
 
 La dynamique autonome est
 
@@ -985,32 +984,32 @@ La dynamique autonome est
 \[
 \dot v
 =
--\Gamma(\vartheta)v
+-\Gamma(\theta)v
 -
-m(\vartheta)x
+m(\theta)x
 +
 \zeta\tanh x,
 \]
 
 \[
-\dot\vartheta
+\dot\theta
 =
-\alpha\tanh x-\beta\vartheta,
+\alpha\tanh x-\beta\theta,
 \]
 
 avec
 
 \[
-m(\vartheta)
+m(\theta)
 =
-\frac{1+\vartheta^2}
-{1+(1+\lambda)\vartheta^2}.
+\frac{1+\theta^2}
+{1+(1+\lambda)\theta^2}.
 \]
 
 À un équilibre non nul,
 
 \[
-\vartheta^\ast
+\theta^\ast
 =
 k\tanh x^\ast.
 \]
@@ -1032,7 +1031,7 @@ c_\ast
 \[
 m_\ast
 =
-m(\vartheta^\ast),
+m(\theta^\ast),
 \]
 
 et
@@ -1040,18 +1039,18 @@ et
 \[
 b_\ast
 =
--m'(\vartheta^\ast)x^\ast
+-m'(\theta^\ast)x^\ast
 =
 \frac{
-2\lambda\vartheta^\ast x^\ast
+2\lambda\theta^\ast x^\ast
 }{
 \left[
-1+(1+\lambda)(\vartheta^\ast)^2
+1+(1+\lambda)(\theta^\ast)^2
 \right]^2
 }.
 \]
 
-Le produit \(\vartheta^\ast x^\ast\) est positif, donc \(b_\ast>0\).
+Le produit \(\theta^\ast x^\ast\) est positif, donc \(b_\ast>0\).
 
 Le Jacobien est
 
@@ -1070,7 +1069,7 @@ où
 \[
 \Gamma_\ast
 =
-\gamma_0+\gamma_1|\vartheta^\ast|.
+\gamma_0+\gamma_1|\theta^\ast|.
 \]
 
 Son polynôme caractéristique est
@@ -1139,7 +1138,7 @@ m_\ast
 -
 \zeta s_\ast
 +
-m'(\vartheta^\ast)
+m'(\theta^\ast)
 \left(
 ks_\ast
 \right)x^\ast
@@ -1238,13 +1237,13 @@ Considérons un point d'axe
 \[
 h^\ast=(x^\ast,0),
 \qquad
-\theta^\ast=(\vartheta^\ast,0),
+\theta^\ast=(\theta_1^\ast,0),
 \]
 
 avec
 
 \[
-\vartheta^\ast=k\tanh x^\ast.
+\theta_1^\ast=k\tanh x^\ast.
 \]
 
 La dynamique longitudinale, dans la première composante, est celle du
@@ -1256,7 +1255,7 @@ système scalaire précédent.
 M(\theta^\ast)
 =
 \begin{pmatrix}
-m(\vartheta^\ast)&0\\
+m(\theta_1^\ast)&0\\
 0&1
 \end{pmatrix}.
 \]
@@ -1268,9 +1267,9 @@ coefficient
 b_\perp
 =
 \frac{
-\lambda\vartheta^\ast x^\ast
+\lambda\theta_1^\ast x^\ast
 }{
-1+(1+\lambda)(\vartheta^\ast)^2
+1+(1+\lambda)(\theta_1^\ast)^2
 }.
 \]
 
@@ -1340,7 +1339,7 @@ Considérons, par symétrie,
 \[
 h^\ast=(x^\ast,x^\ast),
 \qquad
-\theta^\ast=(\vartheta^\ast,\vartheta^\ast).
+\theta^\ast=(\IWSDiag^\ast,\IWSDiag^\ast).
 \]
 
 Les autres choix de signes ont le même spectre.
@@ -1373,7 +1372,7 @@ r_\ast
 =
 \|\theta^\ast\|
 =
-\sqrt2\,|\vartheta^\ast|,
+\sqrt2\,|\IWSDiag^\ast|,
 \]
 
 \[
@@ -1395,7 +1394,7 @@ s_\ast
 \]
 
 Le symbole \(\Gamma_\ast\) est ici évalué en \(\|\theta^\ast\|=r_\ast\), et
-non en \(|\vartheta^\ast|\) comme dans la section en dimension un.
+non en \(|\theta^\ast|\) comme dans la section en dimension un.
 
 Pour le bloc longitudinal,
 
@@ -1733,7 +1732,7 @@ h=(x,x),
 \qquad
 v=(y,y),
 \qquad
-\theta=(\vartheta,\vartheta).
+\theta=(\IWSDiag,\IWSDiag).
 \]
 
 La fonction \(\tanh\) préserve cette diagonale :
@@ -1749,7 +1748,7 @@ La trace est parallèle à \(h\), et
 \[
 \|\theta\|
 =
-\sqrt2\,|\vartheta|.
+\sqrt2\,|\IWSDiag|.
 \]
 
 Dans la direction de la trace,
@@ -1757,7 +1756,7 @@ Dans la direction de la trace,
 \[
 M(\theta)h
 =
-m(\sqrt2|\vartheta|)h,
+m(\sqrt2|\IWSDiag|)h,
 \]
 
 avec
@@ -1778,17 +1777,17 @@ La dynamique autonome devient
 \[
 \dot y
 =
--\Gamma(\sqrt2|\vartheta|)y
+-\Gamma(\sqrt2|\IWSDiag|)y
 -
-m(\sqrt2|\vartheta|)x
+m(\sqrt2|\IWSDiag|)x
 +
 \zeta\tanh x,
 \]
 
 \[
-\dot\vartheta
+\dot\IWSDiag
 =
-\alpha\tanh x-\beta\vartheta.
+\alpha\tanh x-\beta\IWSDiag.
 \]
 
 Si un système extérieur écrit dans la trace avec une projection
@@ -1797,13 +1796,13 @@ modifiée :
 
 \[
 \boxed{
-\dot\vartheta
+\dot\IWSDiag
 =
 \alpha\tanh x
 +
 gw
 -
-\beta\vartheta.
+\beta\IWSDiag.
 }
 \]
 

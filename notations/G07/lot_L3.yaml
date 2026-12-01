@@ -1,0 +1,996 @@
+# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_L3_redactionnel.yaml.
+meta:
+  lot: L3
+  base: ee610fc
+  genere_par: notations/scripts/apply_G07.py --fiche
+  sites: 80
+  par_type:
+    substitution: 76
+    redactionnel: 4
+  conf:
+    substitutions:
+    - motif: P-C9-VTH
+      avant: \vartheta
+      groupes:
+      - nom: A (réduction diagonale)
+        lignes:
+        - - 71
+          - 71
+        - - 836
+          - 839
+        - - 1343
+          - 1376
+        - - 1736
+          - 1806
+        apres: \IWSDiag
+        decisions: &id002
+        - C9
+      - nom: B (dimension un)
+        lignes:
+        - - 976
+          - 1142
+        - - 1398
+          - 1398
+        apres: \theta
+        decisions: &id003
+        - C9
+        - C9-COMPL
+      - nom: C (points d'axe)
+        lignes:
+        - - 1241
+          - 1273
+        apres: \theta_1
+        decisions: &id004
+        - C9
+        - C9-COMPL
+    - motif: P-DB2-C-I
+      avant: C
+      apres: R_\infty
+      decisions: &id008
+      - D-B2
+    - motif: P-DB2-C-B
+      avant: C
+      apres: R_\infty
+      decisions: &id001
+      - D-B2
+    - motif: P-DC-RB
+      avant: R_b
+      apres: \widehat R
+      decisions: &id007
+      - D-C
+    - motif: P-DC-GN
+      avant: \mathcal G_N
+      apres: \mathfrak G_N
+      decisions: &id006
+      - D-C
+    - motif: P-DB4-A12-D
+      table:
+        a_1: a_{g}
+        a_2: a_{x}
+      decisions: &id005
+      - D-B4
+    - motif: P-DB4-A12-II
+      table:
+        a_1: a_{g}
+        a_2: a_{x}
+      decisions: &id009
+      - D-B4-COMPL
+    lignes_reservees: []
+    attendu_par_motif:
+      P-C9-VTH: 40
+      P-DB2-C-I: 4
+      P-DB2-C-B: 5
+      P-DC-RB: 14
+      P-DC-GN: 1
+      P-DB4-A12-D: 8
+      P-DB4-A12-II: 5
+    attendu_par_groupe:
+      A (réduction diagonale): 18
+      B (dimension un): 16
+      C (points d'axe): 5
+    motifs_soldes:
+    - P-C6-PROF
+    - P-C1-RHO
+    - P-C8-OMEGA-III
+    - P-C8-OMEGA-HK
+    - P-C8-U-III
+    - P-C8-U-II
+    - P-C7-SIGMA-EXT
+    - P-C7-SIGMA
+    - P-DA3-BOLDS
+    - P-DA3-CALS
+    - P-DB1-D
+    - P-DC-A
+    - P-C9-VTH
+    - P-DB2-C-I
+    - P-DB2-C-B
+    - P-DC-RB
+    - P-DC-GN
+    - P-DB4-A12-D
+    - P-DB4-A12-II
+    motifs_reduits: {}
+    positif:
+      \IWSDiag:
+      - Volume_I/Annexes/IWS_ANNEXE_C.tex
+      - 18
+      \theta:
+      - Volume_I/Annexes/IWS_ANNEXE_C.tex
+      - 81
+      \theta_1:
+      - Volume_I/Annexes/IWS_ANNEXE_C.tex
+      - 5
+      R_\infty:
+      - Volume_I/IWS_PART_I.tex Volume_I/Annexes/IWS_ANNEXE_B.tex
+      - 9
+      \widehat R:
+      - Volume_I/IWS_PART_I.tex Volume_I/Annexes/IWS_ANNEXE_B.tex
+      - 30
+      \mathfrak G_N:
+      - Volume_I/IWS_PART_I.tex
+      - 3
+      a_{g}:
+      - Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/IWS_PART_II.tex
+      - 5
+      a_{x}:
+      - Volume_I/Annexes/IWS_ANNEXE_D.tex Volume_I/IWS_PART_II.tex
+      - 8
+    macros_portee:
+    - \IWSDiag
+    rendu:
+      \IWSDiag: \vartheta
+sites:
+- id: L3-R044
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  ligne: 815
+  decisions: *id001
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-B
+  colonne: 0
+  contexte: C=\frac{b}{2a},
+- id: L3-R045
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  ligne: 824
+  decisions: *id001
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-B
+  colonne: 6
+  contexte: r_J(R+C)
+- id: L3-R046
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  ligne: 841
+  decisions: *id001
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-B
+  colonne: 11
+  contexte: r_J\bigl(R+C\bigr)
+- id: L3-R047
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  ligne: 857
+  decisions: *id001
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-B
+  colonne: 27
+  contexte: e^{-2a\delta(\widehat R)}R+C
+- id: L3-R048
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_B.tex
+  ligne: 861
+  decisions: *id001
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-B
+  colonne: 31
+  contexte: La quantité \(\widehat R=r_J(R+C)\) est d'abord déterminée par le
+- id: L3-R001
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 71
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 8
+  contexte: \theta=(\vartheta,\vartheta)
+- id: L3-R002
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 71
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 18
+  contexte: \theta=(\vartheta,\vartheta)
+- id: L3-R003
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 836
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 10
+  contexte: \(\theta=(\vartheta,\vartheta)\),
+- id: L3-R004
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 836
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 20
+  contexte: \(\theta=(\vartheta,\vartheta)\),
+- id: L3-R005
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 839
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 20
+  contexte: \|\theta\|=\sqrt2\,|\vartheta|.
+- id: L3-E01
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 973
+  decisions:
+  - C9
+  - C9-COMPL
+  avant: '\[
+
+    x=h,
+
+    \qquad
+
+    \vartheta=\theta.
+
+    \]'
+  apres: '\[
+
+    x=h\,;
+
+    \]
+
+    la trace \(\theta\) est alors scalaire.'
+  nature: suppression d'un renommage (groupe B, dimension un)
+  lignes: -1
+  source: 'complément C9, BC-1 (G0_05c § 24.1) : rédaction indicative « En dimension d = 1, écrivons x = h ; la trace θ est alors scalaire. » ; la variable ϑ disparaît, aucune égalité θ = θ n''est écrite'
+- id: L3-R006
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 988
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 8
+  contexte: -\Gamma(\vartheta)v
+- id: L3-R007
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 990
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 2
+  contexte: m(\vartheta)x
+- id: L3-R008
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 996
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 4
+  contexte: \dot\vartheta
+- id: L3-R009
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 998
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 19
+  contexte: \alpha\tanh x-\beta\vartheta,
+- id: L3-R010
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1004
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 2
+  contexte: m(\vartheta)
+- id: L3-R011
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1006
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 8
+  contexte: \frac{1+\vartheta^2}
+- id: L3-R012
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1007
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 14
+  contexte: '{1+(1+\lambda)\vartheta^2}.'
+- id: L3-R013
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1013
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 0
+  contexte: \vartheta^\ast
+- id: L3-R014
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1035
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 2
+  contexte: m(\vartheta^\ast),
+- id: L3-R015
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1043
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 4
+  contexte: -m'(\vartheta^\ast)x^\ast
+- id: L3-R016
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1046
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 8
+  contexte: 2\lambda\vartheta^\ast x^\ast
+- id: L3-R017
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1049
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 14
+  contexte: 1+(1+\lambda)(\vartheta^\ast)^2
+- id: L3-R018
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1054
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 13
+  contexte: Le produit \(\vartheta^\ast x^\ast\) est positif, donc \(b_\ast>0\).
+- id: L3-R019
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1073
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 18
+  contexte: \gamma_0+\gamma_1|\vartheta^\ast|.
+- id: L3-R020
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1142
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 3
+  contexte: m'(\vartheta^\ast)
+- id: L3-R021
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1241
+  decisions: *id004
+  avant: \vartheta
+  apres: \theta_1
+  motif: P-C9-VTH
+  groupe: C (points d'axe)
+  colonne: 13
+  contexte: \theta^\ast=(\vartheta^\ast,0),
+- id: L3-R022
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1247
+  decisions: *id004
+  avant: \vartheta
+  apres: \theta_1
+  motif: P-C9-VTH
+  groupe: C (points d'axe)
+  colonne: 0
+  contexte: \vartheta^\ast=k\tanh x^\ast.
+- id: L3-R023
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1259
+  decisions: *id004
+  avant: \vartheta
+  apres: \theta_1
+  motif: P-C9-VTH
+  groupe: C (points d'axe)
+  colonne: 2
+  contexte: m(\vartheta^\ast)&0\\
+- id: L3-R024
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1271
+  decisions: *id004
+  avant: \vartheta
+  apres: \theta_1
+  motif: P-C9-VTH
+  groupe: C (points d'axe)
+  colonne: 7
+  contexte: \lambda\vartheta^\ast x^\ast
+- id: L3-R025
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1273
+  decisions: *id004
+  avant: \vartheta
+  apres: \theta_1
+  motif: P-C9-VTH
+  groupe: C (points d'axe)
+  colonne: 14
+  contexte: 1+(1+\lambda)(\vartheta^\ast)^2
+- id: L3-R026
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1343
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 13
+  contexte: \theta^\ast=(\vartheta^\ast,\vartheta^\ast).
+- id: L3-R027
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1343
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 28
+  contexte: \theta^\ast=(\vartheta^\ast,\vartheta^\ast).
+- id: L3-R028
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1376
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 9
+  contexte: \sqrt2\,|\vartheta^\ast|,
+- id: L3-R029
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1398
+  decisions: *id003
+  avant: \vartheta
+  apres: \theta
+  motif: P-C9-VTH
+  groupe: B (dimension un)
+  colonne: 10
+  contexte: non en \(|\vartheta^\ast|\) comme dans la section en dimension un.
+- id: L3-R030
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1736
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 8
+  contexte: \theta=(\vartheta,\vartheta).
+- id: L3-R031
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1736
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 18
+  contexte: \theta=(\vartheta,\vartheta).
+- id: L3-R032
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1752
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 9
+  contexte: \sqrt2\,|\vartheta|.
+- id: L3-R033
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1760
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 9
+  contexte: m(\sqrt2|\vartheta|)h,
+- id: L3-R034
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1781
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 15
+  contexte: -\Gamma(\sqrt2|\vartheta|)y
+- id: L3-R035
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1783
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 9
+  contexte: m(\sqrt2|\vartheta|)x
+- id: L3-R036
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1789
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 4
+  contexte: \dot\vartheta
+- id: L3-R037
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1791
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 19
+  contexte: \alpha\tanh x-\beta\vartheta.
+- id: L3-R038
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1800
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 4
+  contexte: \dot\vartheta
+- id: L3-R039
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_C.tex
+  ligne: 1806
+  decisions: *id002
+  avant: \vartheta
+  apres: \IWSDiag
+  motif: P-C9-VTH
+  groupe: A (réduction diagonale)
+  colonne: 5
+  contexte: \beta\vartheta.
+- id: L3-R064
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 661
+  decisions: *id005
+  avant: a_1
+  apres: a_{g}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_1\delta
+- id: L3-R065
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 663
+  decisions: *id005
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_2x
+- id: L3-R066
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 679
+  decisions: *id005
+  avant: a_1
+  apres: a_{g}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_1=m_1B,
+- id: L3-R067
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 683
+  decisions: *id005
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_2=m_1A,
+- id: L3-R068
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 721
+  decisions: *id005
+  avant: a_1
+  apres: a_{g}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_1+a_2c_1=0,
+- id: L3-R069
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 721
+  decisions: *id005
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-D
+  colonne: 4
+  contexte: a_1+a_2c_1=0,
+- id: L3-R070
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 733
+  decisions: *id005
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_2c_2
+- id: L3-R071
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_D.tex
+  ligne: 758
+  decisions: *id005
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-D
+  colonne: 0
+  contexte: a_2
+- id: L3-E02
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 740
+  decisions:
+  - D-A2
+  avant: les variables \(p\), \(\chi\) et \(\theta\) restent fortement
+  apres: les variables \(p\), \(\chi\) et \(\theta\) (composante de trace) restent fortement
+  nature: qualification (composante de trace)
+  source: 'D-A2, Θh-1 (G0_05d § 10) : qualifier θ comme composante de trace (annexe F l. 740–744)'
+- id: L3-E03
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 857
+  decisions:
+  - D-A2
+  avant: 'Après ce délai :'
+  apres: 'Après ce délai, \(\theta\) désignant la composante de trace :'
+  nature: qualification (composante de trace)
+  source: 'D-A2, Θh-1 : qualifier θ comme composante de trace (annexe F l. 862)'
+- id: L3-E04
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 63
+  decisions:
+  - D-A2
+  avant: variables $(p,\chi,\theta)$ doivent être éteintes, tandis que
+  apres: variables $(p,\chi,\theta)$, $\theta$ désignant ici l'horloge intermédiaire, doivent être éteintes, tandis que
+  nature: qualification (horloge intermédiaire)
+  source: 'D-A2, Θh-1 : identifier θ comme horloge intermédiaire près de l''annexe H l. 63 ; le parallélisme des triplets (p, χ, θ) ne vaut pas correspondance terme à terme (S2)'
+- id: L3-R063
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 764
+  decisions: *id006
+  avant: \mathcal G_N
+  apres: \mathfrak G_N
+  motif: P-DC-GN
+  colonne: 39
+  contexte: et si le graphe initial appartient à \(\mathcal G_N\).
+- id: L3-R049
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1049
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 4
+  contexte: '  \(R_b\), enveloppe autorisée à l''intérieur de ces fenêtres.'
+- id: L3-R040
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1057
+  decisions: *id008
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-I
+  colonne: 0
+  contexte: C=\frac{b}{2a},
+- id: L3-R050
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1063
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 0
+  contexte: R_b=r_J(R+C).
+- id: L3-R041
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1063
+  decisions: *id008
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-I
+  colonne: 10
+  contexte: R_b=r_J(R+C).
+- id: L3-R051
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1075
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 15
+  contexte: \mathcal L\leq R_b,
+- id: L3-R052
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1083
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 13
+  contexte: \sqrt{\frac{2R_b}{c^-m_0}},
+- id: L3-R053
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1087
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 13
+  contexte: \sqrt{\frac{2R_b}{c^-}}.
+- id: L3-R054
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1095
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 7
+  contexte: \delta(R_b)
+- id: L3-R055
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1100
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 14
+  contexte: \sqrt{\dfrac{2R_b}{c^-m_0}}
+- id: L3-R056
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1103
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 14
+  contexte: \sqrt{\dfrac{2R_b}{c^-}}
+- id: L3-R057
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1107
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 53
+  contexte: Dans toute fenêtre semi-ouverte de longueur \(\delta(R_b)\), chaque
+- id: L3-R042
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1117
+  decisions: *id008
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-I
+  colonne: 6
+  contexte: r_J(R+C)
+- id: L3-R058
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1119
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 0
+  contexte: R_b.
+- id: L3-R059
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1123
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 38
+  contexte: \(\mathcal L\) ne peut pas dépasser \(R_b\) à l'intérieur de la
+- id: L3-R060
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1133
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 13
+  contexte: e^{-2a\delta(R_b)}R+C
+- id: L3-R043
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1133
+  decisions: *id008
+  avant: C
+  apres: R_\infty
+  motif: P-DB2-C-I
+  colonne: 20
+  contexte: e^{-2a\delta(R_b)}R+C
+- id: L3-R061
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1141
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 17
+  contexte: r_J e^{-2a\delta(R_b)}
+- id: L3-R062
+  type: substitution
+  fichier: Volume_I/IWS_PART_I.tex
+  ligne: 1177
+  decisions: *id007
+  avant: R_b
+  apres: \widehat R
+  motif: P-DC-RB
+  colonne: 18
+  contexte: \mathcal L(t)\leq R_b
+- id: L3-R072
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 434
+  decisions: *id009
+  avant: a_1
+  apres: a_{g}
+  motif: P-DB4-A12-II
+  colonne: 0
+  contexte: a_1(g-g_c)
+- id: L3-R073
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 436
+  decisions: *id009
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-II
+  colonne: 0
+  contexte: a_2x
+- id: L3-R074
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 447
+  decisions: *id009
+  avant: a_1
+  apres: a_{g}
+  motif: P-DB4-A12-II
+  colonne: 0
+  contexte: a_1<0,
+- id: L3-R075
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 449
+  decisions: *id009
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-II
+  colonne: 0
+  contexte: a_2<0.
+- id: L3-R076
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 452
+  decisions: *id009
+  avant: a_2
+  apres: a_{x}
+  motif: P-DB4-A12-II
+  colonne: 8
+  contexte: Comme \(a_2\neq0\), l'origine et la branche non nulle se croisent dans

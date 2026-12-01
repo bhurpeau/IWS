@@ -81,5 +81,26 @@ class LotL2(_Lot, unittest.TestCase):
                 self.assertEqual(s['apres'], '{D_{\\mathrm r}}' if indice else 'D_{\\mathrm r}')
 
 
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL3(_Lot, unittest.TestCase):
+    LOT = 'L3'
+    FICHIER_TEMOIN = 'Volume_I/Annexes/IWS_ANNEXE_C.tex'
+
+    def test_groupes_de_vartheta(self):
+        g = {}
+        for s in self.par_f[self.FICHIER_TEMOIN]:
+            if s.get('motif') == 'P-C9-VTH':
+                g.setdefault(s['groupe'], set()).add(s['apres'])
+        self.assertEqual(g, {'A (réduction diagonale)': {'\\IWSDiag'}, 'B (dimension un)': {'\\theta'},
+                             "C (points d'axe)": {'\\theta_1'}})
+
+    def test_coefficients_groupes(self):
+        # a_x suivi de x ne doit jamais s'écrire a_xx (confusion avec a_{xx}) : indices entre accolades
+        for f in ('Volume_I/Annexes/IWS_ANNEXE_D.tex', 'Volume_I/IWS_PART_II.tex'):
+            for s in self.par_f[f]:
+                if s.get('motif', '').startswith('P-DB4'):
+                    self.assertIn(s['apres'], ('a_{g}', 'a_{x}'))
+
+
 if __name__ == '__main__':
     unittest.main()
