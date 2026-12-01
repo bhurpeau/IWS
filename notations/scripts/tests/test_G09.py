@@ -154,5 +154,14 @@ class EtatFinalG09f(unittest.TestCase):
         self.assertTrue(any('COL-EQ-01' in e for e in errs))
 
 
+class PersistanceLots(unittest.TestCase):
+    def test_persistance_reproductible(self):
+        r = subprocess.run([sys.executable, '-I', 'audits/G0/G0_09_controls/persistance_lots.py'],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(r.stdout, open(os.path.join(ROOT, 'audits/G0/G0_09_controls/persistance_lots_output.txt'),
+                                        encoding='utf-8').read())
+
+
 if __name__ == '__main__':
     unittest.main()

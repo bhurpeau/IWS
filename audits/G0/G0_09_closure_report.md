@@ -779,3 +779,119 @@ Le tableau historique `lean_crosswalk.csv` (état `23acd16`) n'est pas modifié.
   - 0 fichier modifié parmi les manuscrits, figures, compagnons, référentiel canonique et références figées.
 - Commit et push sur `harmonisation/g0`. **G0.9-f clôturée** ; G0.9-g et G0.9-h engagées conjointement.
 
+## 14. G0.9-g — audit final (exécuté sur `aabaeae` ; validé et clôturé, § 16.1)
+
+Toutes les exécutions de ce § sont **nouvelles** (G0.9-g) ; les résultats historiques comparés sont signalés comme tels.
+
+### 14.1 Compilations intégrales [CTRL]
+
+Copies hors dépôt de `aabaeae` et de `g0-baseline` (`c74fa04`), pdflatex, `SOURCE_DATE_EPOCH` fixé.
+
+| Document | `g0-baseline` | État final | Écart et explication |
+|---|---|---|---|
+| Volume I | 0 0 0 0 ; 306 p. ; 525 labels ; over / under 2 / 7 | 0 0 0 0 ; **309 p.** ; **525 labels, numéros identiques** ; 2 / 8 ; 0 erreur, 0 renvoi ou citation non définis, 0 label multiple, 0 avertissement | +3 pages : G0.7 (308) puis A15 (+1, débordement de D.9) ; underfull +1 : effet de page de L6-E03 (G0.7 § 20.5) ; aucune compensation |
+| Volume II | 0 0 0 ; 41 p. ; 19 labels ; 8 avertissements hyperref | 0 0 0 ; 42 p. ; 21 labels (19 historiques aux numéros identiques, plus `sec:granularites-execution` et `sec:morphismes-dynamiques`, G0.7) ; 8 avertissements | attendus (G0.7, L4) ; R-G0-07 inchangée |
+| `certification_huit_episodes_V2` | 5 p., 11 labels | identique | — |
+| `transmission_profondeur_finie_V2` | 4 p., 9 labels | identique | — |
+
+Les PDF finaux sont identiques octet pour octet à ceux de la clôture de G0.9-d : aucun manuscrit n'a changé depuis.
+
+**R-G0-21 confirmée** : volume I à 0 référence ni citation non définie (« résolue par constat », G0.9-f).
+
+### 14.2 Inventaire lexical final [CTRL]
+
+- Réextrait dans **`audits/G0/G0_09_inventory/`**, répertoire distinct. `G0_01_inventory/` est intact : `check_regression.py` donne 0 différence sur les colonnes d'origine, et le répertoire n'a pas changé depuis l'addendum B2a de G0.2.
+- **Extraction déterministe** : deux exécutions identiques.
+
+| Corpus | G0.1 | Final | Écart |
+|---|---|---|---|
+| Volume I | 11 697 | 11 995 | +298 (A +9, B +14, C +2, D +108, E +10, F +4, G +28, H +91, I +4, J +10, K −4, L +1, livre I −10, livre II +9, livre III +22) |
+| Volume II | 3 605 | 3 668 | +63 |
+| Compagnons | 1 419 | 1 419 | 0 |
+
+Les écarts portent sur les fichiers édités par les lots (macros sémantiques, compléments de G0.7, A15, H816).
+
+**`check_coverage.py` sur l'inventaire final** :
+- `crosscheck` : 391 couples commande × fichier contrôlés, **0 écart** (408 à l'origine, avant le remplacement de \rho et d'autres glyphes par des macros) ;
+- audit ρ : **60 ρ restants**, tous hors résolution d'observation (R1 48, valeur propre modale 8, rayon spectral 4, une fois réattribués). Les 395 ρ de résolution sont remplacés par \IWSRes. Les deux ρ classés « lecture_resolution » par le découpage en plages historiques (livre II l. 985 : taux R1 ; annexe C l. 1843 : valeur propre modale) sont des écarts de plage dus aux décalages de lignes, **pas des résidus** ;
+- labels : volume I, 525 labels, aucun absent ; volume II, les deux labels ajoutés en G0.7 sont absents de l'`.aux` de référence G0.0 lu par le script, mais présents dans la compilation finale ;
+- `latin` : écart −2 de `IWS_PART_I.tex`, limite historique du contrôle, déjà présente en G0.1.
+
+### 14.3 Contrôles reproductibles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| 20 motifs historiques | 0 occurrence (`check_notations.py`) ; `--inventaire --ref c74fa04` conforme |
+| Macros | 16 (`iws-notations.sty`) ; deux copies identiques ; `check_macros_latex` conforme (pdflatex, lualatex, xelatex) |
+| Référentiel | `render_registry --check` conforme ; deux régénérations identiques aux fichiers committés |
+| Registre et catalogue | `consolidate_G09 --check`, `consolidate_G05e --check`, `etat_G07 --check` (65 / 29), `etat_G09 --check` : conformes |
+| Raccord Lean | `build_lean_crosswalk --check` ; `lean_doc_check --applique` (G0.8-d) ; `lean_doc_check_G09e --applique` ; `lean_sites_check --check` : conformes |
+| Calculs | `a15_check.py` (identique à la sortie de référence), `zeta_inf_check.py`, `audit_G07.py` : conformes |
+| Générateurs | idempotents |
+| Tests | **119 réussis** |
+
+### 14.4 Lots : conformité historique et persistance (distinguées)
+
+- **Conformité historique** (`apply_G07.py --controler`, chaque lot sur son état de clôture) : L1 `c163919`, L2 `ee610fc`, L3 `86589f0`, L4 `e9cd7a7`, L5 `02edfd9`, L6 `23acd16`, A15 `3bb8103`, H816 `e40a243` : **8 / 8 conformes**.
+  - H816, dernier lot de sa série, est désormais ancré sur `e40a243`, comme A15. Sa fiche est inchangée.
+  - Les fiches de G0.7, G0.8 et G0.9 sont inchangées depuis leurs clôtures.
+- **Persistance dans le corpus courant** (`audits/G0/G0_09_controls/persistance_lots.py`, lecture seule, ajouté parce que les contrôles existants ne couvraient pas les textes rédactionnels de façon exhaustive) :
+  - **98 / 98 sites rédactionnels présents** (L1 17, L2 10, L3 4, L4 32, L5 22, L6 3, A15 7, H816 3) ; aucun remplacé, aucun absent ;
+  - les 692 sites de substitution (L1 à L4) sont couverts par les 20 motifs historiques à 0 ;
+  - total des sites : 780 (G0.7) + 7 (A15) + 3 (H816).
+
+### 14.5 Écarts attendus et régressions
+
+- **Écarts attendus**, tous expliqués : pagination du volume I (+3) et underfull +1 ; 2 labels ajoutés au volume II ; inventaire (+298, +63) ; audit ρ (60 restants, 2 écarts de plage) ; `crosscheck` 408 → 391 ; labels du volume II absents de l'`.aux` de référence G0.0 ; écart `latin` −2 historique.
+- **Régression effective : aucune.**
+
+## 15. G0.9-h — références historiques (validées et clôturées, § 16.1)
+
+| Référence | Constat [CTRL] |
+|---|---|
+| `g0-baseline` | tag annoté (local et `origin`) → `c74fa04` ; `main` (local et `origin`) = `c74fa04` |
+| `g0.1-inventaire-ref` | tag (local et `origin`) → `05afddd` |
+| Release `g0-baseline` | 4 PDF et `SHA256SUMS` présents ; empreintes SHA-256 des 4 PDF égales à celles du manifeste G0.0 |
+| `reference_95`, `reference_301`, `reference_305`, `reference_E`, `reference_F` | un commit chacune, aucune modification depuis |
+| Inventaire G0.1 | intact sur les colonnes d'origine ; inchangé depuis G0.2 (B2a) |
+| États de clôture des lots | ancêtres de HEAD ; fiches inchangées depuis leurs clôtures |
+| Figures | 0 fichier modifié depuis `g0-baseline` (`Volume_I/fig`, `Volume_II/fig`) |
+| Preuves compagnons | 3 fichiers, SHA-256 égales au manifeste G0.0 ; `NOTES_V5_17.md` modifié par L4 (B7, L4-E31, L4-E32 ; attendu) |
+| iws-lean | `main` et tag `annex-d-certified-v4.36.0` → `e9fb1a6` (local et `origin`) ; `annex-c-certified-v4.36.0` → `a9b7fc1` (local et `origin`) ; `g0.8-d/documentation` = `5aac567`, `g0.9/documentation` = `ed3c5bd` (local et `origin`) ; arbre propre ; aucun tag créé par G0 |
+| IWS_minimality_package | `b1a9738` (`main` = `origin/main`), propre, non modifié |
+| IWS_1 | `4240233` (`main` = `origin/main`), propre, non modifié |
+| Raccord Lean dans IWS | `lean_crosswalk.csv` lié à `e9fb1a6` et au tag (identifiants complets vérifiés) ; tableau historique (état `23acd16`) inchangé |
+
+**Constat [CONSTAT]** : le tag `annex-a-certified-v4.33.1` d'iws-lean (tag annoté, `e1dcb10`, 26/11/2026) existe en local mais **n'est pas présent sur `origin`**.
+- Il est antérieur à G0 et n'a pas été créé par le chantier.
+- Le README d'iws-lean y renvoie comme référence de la version certifiée v4.33.1.
+- Aucune action n'est prise : publier ce tag serait une action extérieure, à décider, par exemple en G0.9-i dans le plan d'intégration.
+
+## 16. Décisions demandées (G0.9-g et G0.9-h)
+
+1. Valider les résultats de l'audit final et des références historiques (§§ 14–15), avec les écarts attendus et l'absence de régression.
+2. Valider l'ancrage de H816 sur `e40a243` et le contrôle de persistance `persistance_lots.py`.
+3. Valider l'inventaire final `audits/G0/G0_09_inventory/` (7,2 Mo) comme livrable à versionner, ou indiquer s'il doit rester hors dépôt.
+4. Décider du traitement du tag `annex-a-certified-v4.33.1` absent de `origin` : simple constat, ou publication à inscrire au plan d'intégration de G0.9-i.
+5. Autoriser le commit et le push des livrables de G0.9-g–h, puis l'engagement de G0.9-i.
+
+### 16.1 Validation et clôture de G0.9-g et G0.9-h (01/12/2026)
+
+- **G0.9-g validée intégralement** :
+  - compilations des deux volumes et des compagnons ; numéros des labels historiques conservés ; variations de pagination expliquées ;
+  - 119 tests ; 20 motifs à 0 ; 16 macros inchangées ; référentiel reproductible ;
+  - ancrage de H816 sur `e40a243`, fiche inchangée ;
+  - `persistance_lots.py`, avec la distinction entre la conformité historique des huit lots et la persistance des 98 corrections rédactionnelles.
+- **R-G0-21 confirmée résolue par constat** sur l'état final compilé (0 référence ni citation non définie ; `compilations_finales.txt`).
+- **Audit ρ** : les deux occurrences classées « lecture_resolution » (livre II l. 985 ; annexe C l. 1843) sont des **faux positifs** dus au décalage des lignes par rapport aux plages historiques. Ni l'extracteur ni le manuscrit ne sont modifiés.
+- **Inventaire lexical final versionné intégralement** (`audits/G0/G0_09_inventory/`) :
+  - 18 fichiers générés et un `MANIFEST.md` (corpus `aabaeae`, conditions d'extraction, commandes de reproduction, décomptes, SHA-256 de chaque fichier) ;
+  - aucun fichier temporaire ni cache ;
+  - inventaire historique `G0_01_inventory/` intact ; les deux inventaires sont les références de début et de fin de G0.
+- **G0.9-h validée** : références historiques, figures, preuves compagnons et dépôts connexes intègres.
+  - Le tag `annex-a-certified-v4.33.1` d'iws-lean (local, absent de `origin`) est consigné comme **simple constat historique antérieur à G0**. Il n'est pas publié dans le cadre de G0, et aucun tag n'est déplacé.
+- **Résultats reproductibles versionnés** :
+  - `audits/G0/G0_09_controls/compilations_finales.txt` : pages, erreurs, renvois, labels, débordements, avertissements et SHA-256 des PDF, pour `g0-baseline` et l'état final. Les PDF de base y sont des recompilations de comparaison ; la référence de G0.0 reste la release `g0-baseline` ;
+  - `persistance_lots_output.txt`, rejoué par le test `PersistanceLots`.
+- Commit conjoint de G0.9-g et G0.9-h, poussé sur `harmonisation/g0`. **G0.9-g et G0.9-h clôturées** ; G0.9-i engagée.
+

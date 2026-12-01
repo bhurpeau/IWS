@@ -1,0 +1,631 @@
+{
+ "rho": {
+  "total": 60,
+  "attendu_total": 455,
+  "par_categorie": {
+   "R1_reouverture": 47,
+   "lecture_resolution": 2,
+   "valeur_propre_modale": 7,
+   "rayon_spectral": 4
+  },
+  "attendu": {
+   "R1_reouverture": 48,
+   "valeur_propre_modale": 8,
+   "rayon_spectral": 4,
+   "lecture_resolution": 395
+  },
+  "par_fichier": {
+   "IWS_PART_II.tex": 11,
+   "Annexes/IWS_ANNEXE_C.tex": 8,
+   "Annexes/IWS_ANNEXE_E.tex": 39,
+   "Annexes/IWS_ANNEXE_F.tex": 2
+  },
+  "concordance": false,
+  "classes": {
+   "nu": 55,
+   "indexe": 5
+  },
+  "niveaux": {
+   "0": 60
+  }
+ },
+ "crosscheck": {
+  "commandes_controlees": 391,
+  "ecarts": 0,
+  "ecarts_detail": []
+ },
+ "v516": {
+  "table": [
+   {
+    "symbole_audit": "C",
+    "occurrences_V516": 181,
+    "occurrences_V517_inventaire": 73,
+    "dont_niveau0": 68,
+    "premiere_ligne": 59
+   },
+   {
+    "symbole_audit": "\\Xi",
+    "occurrences_V516": 7,
+    "occurrences_V517_inventaire": 7,
+    "dont_niveau0": 6,
+    "premiere_ligne": 893
+   },
+   {
+    "symbole_audit": "\\Sigma",
+    "occurrences_V516": 28,
+    "occurrences_V517_inventaire": 29,
+    "dont_niveau0": 29,
+    "premiere_ligne": 893
+   },
+   {
+    "symbole_audit": "\\Omega",
+    "occurrences_V516": 25,
+    "occurrences_V517_inventaire": 25,
+    "dont_niveau0": 25,
+    "premiere_ligne": 895
+   },
+   {
+    "symbole_audit": "\\Phi",
+    "occurrences_V516": 11,
+    "occurrences_V517_inventaire": 11,
+    "dont_niveau0": 11,
+    "premiere_ligne": 895
+   },
+   {
+    "symbole_audit": "\\vartheta",
+    "occurrences_V516": 26,
+    "occurrences_V517_inventaire": 27,
+    "dont_niveau0": 27,
+    "premiere_ligne": 895
+   },
+   {
+    "symbole_audit": "Dep(Σ)",
+    "occurrences_V516": 19,
+    "occurrences_V517_inventaire": 19,
+    "dont_niveau0": 19,
+    "premiere_ligne": 1463
+   },
+   {
+    "symbole_audit": "k",
+    "occurrences_V516": 18,
+    "occurrences_V517_inventaire": 189,
+    "dont_niveau0": 79,
+    "premiere_ligne": 210
+   },
+   {
+    "symbole_audit": "r",
+    "occurrences_V516": 9,
+    "occurrences_V517_inventaire": 145,
+    "dont_niveau0": 31,
+    "premiere_ligne": 145
+   },
+   {
+    "symbole_audit": "u",
+    "occurrences_V516": 22,
+    "occurrences_V517_inventaire": 21,
+    "dont_niveau0": 21,
+    "premiere_ligne": 659
+   },
+   {
+    "symbole_audit": "v",
+    "occurrences_V516": 1,
+    "occurrences_V517_inventaire": 10,
+    "dont_niveau0": 10,
+    "premiere_ligne": 791
+   },
+   {
+    "symbole_audit": "s_i",
+    "occurrences_V516": 1,
+    "occurrences_V517_inventaire": 11,
+    "dont_niveau0": 11,
+    "premiere_ligne": 1569
+   },
+   {
+    "symbole_audit": "\\mathscr F_w",
+    "occurrences_V516": 3,
+    "occurrences_V517_inventaire": 3,
+    "dont_niveau0": 3,
+    "premiere_ligne": 1635
+   },
+   {
+    "symbole_audit": "Ω_w",
+    "occurrences_V516": 5,
+    "occurrences_V517_inventaire": 5,
+    "dont_niveau0": 5,
+    "premiere_ligne": 1645
+   },
+   {
+    "symbole_audit": "b_{i,w}, λ_{r,w}",
+    "occurrences_V516": 8,
+    "occurrences_V517_inventaire": 15,
+    "dont_niveau0": 15,
+    "premiere_ligne": 1432
+   },
+   {
+    "symbole_audit": "τ_*",
+    "occurrences_V516": 9,
+    "occurrences_V517_inventaire": 9,
+    "dont_niveau0": 9,
+    "premiere_ligne": 1565
+   }
+  ],
+  "motifs": [
+   {
+    "motif": "Références internes V5.10",
+    "regex": "V5\\.10",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Partition indexée par r (\\mathcal P_r)",
+    "regex": "\\\\mathcal\\s*P_r(?![A-Za-z])",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Partition indexée par r (\\mathcal P_{r...})",
+    "regex": "\\\\mathcal\\s*P_\\{r",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien Dep(\\vartheta)",
+    "regex": "Dep\\}?\\s*\\(\\s*\\\\vartheta",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien indexage b_{i,\\Xi}",
+    "regex": "b_\\{i,\\s*\\\\Xi",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien indexage \\lambda_{r,\\Xi}",
+    "regex": "\\\\lambda_\\{r,\\s*\\\\Xi",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien compteur s_w",
+    "regex": "(?<![A-Za-z\\\\])s_w(?![A-Za-z])",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien compteur \\ell_w",
+    "regex": "\\\\ell_w(?![A-Za-z])",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Réemploi u:=\\tau",
+    "regex": "u\\s*:=\\s*\\\\tau",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Réemploi v_i:=\\tau",
+    "regex": "v_i\\s*:=\\s*\\\\tau",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien compteur récursif 3^\\ell",
+    "regex": "3\\^\\{?\\\\ell",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien \\pi_0(E)",
+    "regex": "\\\\pi_0\\s*\\(\\s*E\\s*\\)",
+    "occurrences": 0,
+    "lignes": ""
+   },
+   {
+    "motif": "Ancien compteur \\mu_w",
+    "regex": "\\\\mu_w(?![A-Za-z])",
+    "occurrences": 0,
+    "lignes": ""
+   }
+  ],
+  "glyphes_hors_audit": 131,
+  "glyphes_apparus_apres_l1600": [
+   [
+    "\\mu",
+    1681
+   ],
+   [
+    "\\ell",
+    1736
+   ],
+   [
+    "\\epsilon",
+    1732
+   ],
+   [
+    "\\Psi",
+    1702
+   ],
+   [
+    "\\deg",
+    1601
+   ],
+   [
+    "O",
+    1656
+   ],
+   [
+    "\\upsilon",
+    1709
+   ],
+   [
+    "q",
+    1816
+   ],
+   [
+    "\\mathbf{e}",
+    1730
+   ],
+   [
+    "\\operatorname{sign}",
+    1754
+   ],
+   [
+    "\\arg",
+    1692
+   ],
+   [
+    "\\mathcal{V}",
+    1692
+   ],
+   [
+    "\\det",
+    1705
+   ],
+   [
+    "p",
+    1649
+   ],
+   [
+    "\\mathcal{W}",
+    1659
+   ],
+   [
+    "\\xi",
+    1732
+   ],
+   [
+    "\\bigsqcup",
+    1661
+   ],
+   [
+    "\\sum",
+    1665
+   ],
+   [
+    "\\operatorname{int}",
+    1700
+   ],
+   [
+    "\\mathrm{constante}",
+    1707
+   ],
+   [
+    "o",
+    1710
+   ],
+   [
+    "\\arccos",
+    1748
+   ],
+   [
+    "\\mathrm{rad}",
+    1788
+   ]
+  ]
+ },
+ "labels": {
+  "volI": {
+   "labels_aux": 525,
+   "labels_utilises_comme_ancre": 446,
+   "absents_aux": [],
+   "occurrences_sans_ancre": 20,
+   "occurrences": 11995
+  },
+  "volII": {
+   "labels_aux": 19,
+   "labels_utilises_comme_ancre": 21,
+   "absents_aux": [
+    "sec:granularites-execution",
+    "sec:morphismes-dynamiques"
+   ],
+   "occurrences_sans_ancre": 784,
+   "occurrences": 3668
+  }
+ },
+ "delimiteurs": {
+  "Volume_I/main.tex": {
+   "segments": 4,
+   "problemes": 0,
+   "brut_paren": 3,
+   "brut_crochet": 1,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 140
+  },
+  "Volume_I/IWS_PART_I.tex": {
+   "segments": 300,
+   "problemes": 0,
+   "brut_paren": 195,
+   "brut_crochet": 106,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 7056
+  },
+  "Volume_I/IWS_PART_II.tex": {
+   "segments": 296,
+   "problemes": 0,
+   "brut_paren": 168,
+   "brut_crochet": 124,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 6772
+  },
+  "Volume_I/IWS_PART_III.tex": {
+   "segments": 395,
+   "problemes": 0,
+   "brut_paren": 26,
+   "brut_crochet": 153,
+   "brut_envs_math": 6,
+   "envs_detectes": 6,
+   "caracteres_maths": 12044
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": {
+   "segments": 213,
+   "problemes": 0,
+   "brut_paren": 126,
+   "brut_crochet": 86,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 7041
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": {
+   "segments": 194,
+   "problemes": 0,
+   "brut_paren": 106,
+   "brut_crochet": 84,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 6602
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": {
+   "segments": 294,
+   "problemes": 0,
+   "brut_paren": 120,
+   "brut_crochet": 171,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 10380
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": {
+   "segments": 311,
+   "problemes": 0,
+   "brut_paren": 115,
+   "brut_crochet": 194,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 9765
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": {
+   "segments": 232,
+   "problemes": 0,
+   "brut_paren": 95,
+   "brut_crochet": 134,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 7751
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": {
+   "segments": 202,
+   "problemes": 0,
+   "brut_paren": 77,
+   "brut_crochet": 97,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 6254
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": {
+   "segments": 235,
+   "problemes": 0,
+   "brut_paren": 173,
+   "brut_crochet": 46,
+   "brut_envs_math": 15,
+   "envs_detectes": 15,
+   "caracteres_maths": 8557
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": {
+   "segments": 232,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 34,
+   "brut_envs_math": 14,
+   "envs_detectes": 14,
+   "caracteres_maths": 7465
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": {
+   "segments": 161,
+   "problemes": 0,
+   "brut_paren": 2,
+   "brut_crochet": 22,
+   "brut_envs_math": 6,
+   "envs_detectes": 6,
+   "caracteres_maths": 4209
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": {
+   "segments": 123,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 18,
+   "brut_envs_math": 3,
+   "envs_detectes": 3,
+   "caracteres_maths": 2275
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": {
+   "segments": 89,
+   "problemes": 0,
+   "brut_paren": 1,
+   "brut_crochet": 26,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 2830
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": {
+   "segments": 110,
+   "problemes": 0,
+   "brut_paren": 81,
+   "brut_crochet": 23,
+   "brut_envs_math": 6,
+   "envs_detectes": 6,
+   "caracteres_maths": 3923
+  },
+  "Volume_I/TABLE_ENONCES.tex": {
+   "segments": 10,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 0,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 52
+  },
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": {
+   "segments": 1254,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 188,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 26499
+  },
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": {
+   "segments": 217,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 4,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 3172
+  },
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": {
+   "segments": 293,
+   "problemes": 0,
+   "brut_paren": 0,
+   "brut_crochet": 5,
+   "brut_envs_math": 0,
+   "envs_detectes": 0,
+   "caracteres_maths": 4257
+  }
+ },
+ "latin": {
+  "Volume_I/main.tex": {
+   "brut": 0,
+   "inventaire": 0,
+   "ecart": 0
+  },
+  "Volume_I/IWS_PART_I.tex": {
+   "brut": 751,
+   "inventaire": 753,
+   "ecart": -2
+  },
+  "Volume_I/IWS_PART_II.tex": {
+   "brut": 525,
+   "inventaire": 525,
+   "ecart": 0
+  },
+  "Volume_I/IWS_PART_III.tex": {
+   "brut": 651,
+   "inventaire": 651,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": {
+   "brut": 695,
+   "inventaire": 695,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": {
+   "brut": 688,
+   "inventaire": 690,
+   "ecart": -2
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": {
+   "brut": 651,
+   "inventaire": 651,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": {
+   "brut": 883,
+   "inventaire": 883,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": {
+   "brut": 543,
+   "inventaire": 543,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": {
+   "brut": 304,
+   "inventaire": 304,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": {
+   "brut": 162,
+   "inventaire": 162,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": {
+   "brut": 248,
+   "inventaire": 248,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": {
+   "brut": 266,
+   "inventaire": 266,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": {
+   "brut": 184,
+   "inventaire": 184,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": {
+   "brut": 112,
+   "inventaire": 112,
+   "ecart": 0
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": {
+   "brut": 224,
+   "inventaire": 224,
+   "ecart": 0
+  },
+  "Volume_I/TABLE_ENONCES.tex": {
+   "brut": 13,
+   "inventaire": 13,
+   "ecart": 0
+  },
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": {
+   "brut": 2247,
+   "inventaire": 2248,
+   "ecart": -1
+  },
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": {
+   "brut": 411,
+   "inventaire": 411,
+   "ecart": 0
+  },
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": {
+   "brut": 697,
+   "inventaire": 697,
+   "ecart": 0
+  }
+ }
+}

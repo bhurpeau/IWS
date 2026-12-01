@@ -1,0 +1,381 @@
+{
+ "comments": {
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": 0,
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": 0,
+  "Volume_I/IWS_PART_I.tex": 0,
+  "Volume_I/IWS_PART_II.tex": 0,
+  "Volume_I/IWS_PART_III.tex": 0,
+  "Volume_I/TABLE_ENONCES.tex": 0,
+  "Volume_I/main.tex": 25,
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": 5,
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": 0,
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": 0
+ },
+ "counts": {
+  "compagnons": 1419,
+  "volI": 11995,
+  "volII": 3668
+ },
+ "macros": {
+  "Volume_I/main.tex": {
+   "l@tome": {
+    "body": "\\addpenalty{-\\@highpenalty} \\vskip 1.5em \\@tempdima 1.5em \\begingroup \\parindent",
+    "math": false,
+    "nargs": 2
+   },
+   "planche": {
+    "body": "\\begin{center}\\includegraphics[height=#1]{#2}\\end{center} \\vspace{-0.15cm} {\\sma",
+    "math": false,
+    "nargs": 4
+   },
+   "proofname": {
+    "body": "Démonstration",
+    "math": false,
+    "nargs": 0
+   },
+   "resultheading": {
+    "body": "\\refstepcounter{proposition}\\label{#2} \\textbf{#1~\\theproposition#3.}",
+    "math": false,
+    "nargs": 3
+   },
+   "resultstep": {
+    "body": "\\refstepcounter{proposition}\\label{#1}",
+    "math": false,
+    "nargs": 1
+   },
+   "subtitle": {
+    "body": "\\apptocmd{\\@title}{\\par {\\large #1 \\par}}{}{}",
+    "math": false,
+    "nargs": 1
+   },
+   "theHpart": {
+    "body": "\\arabic{tome}.\\arabic{part}",
+    "math": false,
+    "nargs": 0
+   },
+   "tightlist": {
+    "body": "\\setlength{\\itemsep}{0pt}\\setlength{\\parskip}{0pt}",
+    "math": false,
+    "nargs": 0
+   },
+   "toclevel@tome": {
+    "body": "-2",
+    "math": false,
+    "nargs": 0
+   },
+   "tome": {
+    "body": "\\cleardoublepage \\stepcounter{tome} \\setcounter{part}{0} \\phantomsection \\addcon",
+    "math": false,
+    "nargs": 2
+   }
+  },
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": {
+   "End": {
+    "body": "\\operatorname{End}",
+    "math": true,
+    "nargs": 0
+   },
+   "Exec": {
+    "body": "\\operatorname{Exec}",
+    "math": true,
+    "nargs": 0
+   },
+   "Hyb": {
+    "body": "\\mathfrak H",
+    "math": true,
+    "nargs": 0
+   },
+   "IWS": {
+    "body": "\\mathfrak{IWS}",
+    "math": true,
+    "nargs": 0
+   },
+   "Id": {
+    "body": "\\operatorname{Id}",
+    "math": true,
+    "nargs": 0
+   },
+   "M": {
+    "body": "\\mathfrak M",
+    "math": true,
+    "nargs": 0
+   },
+   "Madm": {
+    "body": "\\mathfrak M^{\\mathrm{adm}}",
+    "math": true,
+    "nargs": 0
+   },
+   "Reach": {
+    "body": "\\operatorname{Reach}",
+    "math": true,
+    "nargs": 0
+   },
+   "Rep": {
+    "body": "\\operatorname{Rep}",
+    "math": true,
+    "nargs": 0
+   },
+   "Sstruct": {
+    "body": "\\mathcal S",
+    "math": true,
+    "nargs": 0
+   },
+   "Supp": {
+    "body": "\\operatorname{Supp}",
+    "math": true,
+    "nargs": 0
+   },
+   "Word": {
+    "body": "\\operatorname{Word}",
+    "math": true,
+    "nargs": 0
+   },
+   "X": {
+    "body": "\\mathcal X",
+    "math": true,
+    "nargs": 0
+   },
+   "commonkept": {
+    "body": "\\draw[kept] (#1-1)--(#1-4); \\draw[kept] (#1-2)--(#1-5); \\draw[kept] (#1-3)--(#1-",
+    "math": false,
+    "nargs": 1
+   },
+   "panelnodes": {
+    "body": "\\node[pivot] (#1-0) at (0,0) {$0$}; \\node[vertex] (#1-1) at (2,1.55) {$1$}; \\nod",
+    "math": false,
+    "nargs": 1
+   }
+  },
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": {
+   "R": {
+    "body": "\\mathbb R",
+    "math": true,
+    "nargs": 0
+   },
+   "norm": {
+    "body": "\\lVert #1\\rVert",
+    "math": false,
+    "nargs": 1
+   },
+   "vth": {
+    "body": "\\vartheta",
+    "math": true,
+    "nargs": 0
+   }
+  },
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": {
+   "R": {
+    "body": "\\mathbb R",
+    "math": true,
+    "nargs": 0
+   },
+   "norm": {
+    "body": "\\lVert #1\\rVert",
+    "math": false,
+    "nargs": 1
+   },
+   "thelemme": {
+    "body": "\\Alph{lemme}",
+    "math": false,
+    "nargs": 0
+   },
+   "vth": {
+    "body": "\\vartheta",
+    "math": true,
+    "nargs": 0
+   }
+  }
+ },
+ "markdown": {
+  "code_spans": 131,
+  "occurrences": 23
+ },
+ "math_chars": {
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": 7041,
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": 6602,
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": 10380,
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": 9765,
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": 7751,
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": 6254,
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": 8557,
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": 7465,
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": 4209,
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": 2275,
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": 2830,
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": 3923,
+  "Volume_I/IWS_PART_I.tex": 7056,
+  "Volume_I/IWS_PART_II.tex": 6772,
+  "Volume_I/IWS_PART_III.tex": 12044,
+  "Volume_I/TABLE_ENONCES.tex": 52,
+  "Volume_I/main.tex": 140,
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": 26711,
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": 3190,
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": 4275
+ },
+ "problems": [],
+ "segments": {
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": {
+   "display": 86,
+   "inline": 127
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": {
+   "display": 84,
+   "display$$": 1,
+   "inline": 109
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": {
+   "display": 171,
+   "inline": 123
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": {
+   "display": 194,
+   "inline": 117
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": {
+   "display": 134,
+   "inline": 98
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": {
+   "display": 97,
+   "inline": 105
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": {
+   "display": 46,
+   "env:equation": 15,
+   "inline": 174
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": {
+   "display": 34,
+   "env:equation": 14,
+   "inline": 184
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": {
+   "display": 22,
+   "env:equation": 6,
+   "inline": 133
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": {
+   "display": 18,
+   "env:equation": 3,
+   "inline": 102
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": {
+   "display": 26,
+   "inline": 63
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": {
+   "display": 23,
+   "env:equation": 6,
+   "inline": 81
+  },
+  "Volume_I/IWS_PART_I.tex": {
+   "display": 106,
+   "inline": 194
+  },
+  "Volume_I/IWS_PART_II.tex": {
+   "display": 124,
+   "inline": 172
+  },
+  "Volume_I/IWS_PART_III.tex": {
+   "display": 153,
+   "env:equation": 6,
+   "inline": 236
+  },
+  "Volume_I/TABLE_ENONCES.tex": {
+   "inline": 10
+  },
+  "Volume_I/main.tex": {
+   "display": 1,
+   "inline": 3
+  },
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": {
+   "display": 188,
+   "inline": 1066
+  },
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": {
+   "display": 4,
+   "inline": 213
+  },
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": {
+   "display": 5,
+   "inline": 288
+  }
+ },
+ "unknown": {
+  "Volume_I/Annexes/IWS_ANNEXE_A.tex": {},
+  "Volume_I/Annexes/IWS_ANNEXE_B.tex": {},
+  "Volume_I/Annexes/IWS_ANNEXE_C.tex": {
+   "\\IWSDiag": 18,
+   "texte_en_mode_math:minipage": 1
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_D.tex": {
+   "texte_en_mode_math:minipage": 1
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_E.tex": {},
+  "Volume_I/Annexes/IWS_ANNEXE_F.tex": {
+   "\\IWSMem": 6,
+   "texte_en_mode_math:minipage": 1
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_G.tex": {
+   "\\IWSGlobResp": 3,
+   "\\IWSObs": 3,
+   "\\IWSRes": 110,
+   "\\IWSResp": 2
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_H.tex": {
+   "\\IWSContents": 6,
+   "\\IWSRes": 66,
+   "\\IWSRespMap": 46
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_I.tex": {
+   "\\IWSFront": 9,
+   "\\IWSRes": 48,
+   "\\IWSRespMap": 20
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_J.tex": {
+   "\\IWSFront": 21,
+   "\\IWSRes": 9,
+   "\\IWSRespMap": 7
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_K.tex": {
+   "\\IWSFront": 4,
+   "\\IWSGlobResp": 2,
+   "\\IWSRes": 27,
+   "\\IWSRespMap": 9
+  },
+  "Volume_I/Annexes/IWS_ANNEXE_L.tex": {
+   "\\IWSRes": 58
+  },
+  "Volume_I/IWS_PART_I.tex": {},
+  "Volume_I/IWS_PART_II.tex": {
+   "\\IWSProbe": 5
+  },
+  "Volume_I/IWS_PART_III.tex": {
+   "\\IWSFront": 2,
+   "\\IWSProbe": 54,
+   "\\IWSProbeDom": 28,
+   "\\IWSRes": 90
+  },
+  "Volume_I/TABLE_ENONCES.tex": {},
+  "Volume_I/main.tex": {
+   "\\IWSRes": 1
+  },
+  "Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.tex": {},
+  "Volume_II/preuves_compagnons/certification_huit_episodes_V2.tex": {
+   "macro_non_developpee:\\norm": 13
+  },
+  "Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.tex": {
+   "macro_non_developpee:\\norm": 17
+  }
+ }
+}

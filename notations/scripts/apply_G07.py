@@ -223,7 +223,9 @@ LOTS = {
         },
     ),
     'H816': dict(
-        # lot éditorial G0.9-d (annexe H : synthèse l. 816 et entrée ∂A de la table) : fiche préparée, NON appliquée
+        # lot éditorial G0.9-d (annexe H : synthèse l. 816 et entrée ∂A de la table) ; appliqué et clos (e40a243) :
+        # contrôlé sur son état de clôture (G0.9-g)
+        cloture='e40a243aa65c478664b997d0b5aa93e3a06a6b42',
         repertoire='notations/G09',
         substitutions=[],
         lignes_reservees=[],

@@ -1,0 +1,11 @@
+# Compilations finales G0.9-g (pdflatex, TeX Live 2026, SOURCE_DATE_EPOCH=1764460800, FORCE_SOURCE_DATE=1)
+# Corpus : IWS aabaeae9bb3e90a69f5659852ecb28465c9671af (manuscrits identiques à e40a243) ; comparaison : g0-baseline c74fa04
+# Séquences : volume I pdflatex, bibtex, pdflatex x2 ; volume II pdflatex x3 ; compagnons pdflatex x2
+base   Volume_I/main.pdf                                              pages=306 erreurs=0 non_definis=0 multiples=0 overfull=2 underfull=7 avertissements=0 labels=525 sha256=2617a6d5d3d5a0943a5546a36f9fa527c89f49843582df87db7c852895927177
+base   Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.pdf pages=41 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=0 avertissements=8 labels=19 sha256=74740c6b25fdff7debaa310f15514415e95a1ddbab864d3ab1214bc48193adad
+base   Volume_II/preuves_compagnons/certification_huit_episodes_V2.pdf pages=5 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=3 avertissements=1 labels=11 sha256=ba7c2df61a4d3fad0ec8ec2bb681ffb4fbcb5360d9ee6d9fd228fb3df79f09b7
+base   Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.pdf pages=4 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=0 avertissements=0 labels=9 sha256=bb045b47d517551a23cde169f9875edba0b6f9700dacacc9da327671f1fc746a
+final  Volume_I/main.pdf                                              pages=309 erreurs=0 non_definis=0 multiples=0 overfull=2 underfull=8 avertissements=0 labels=525 sha256=9e19cdf1d0d302591e469c6a3ee5fe9694d96a29ac12a34b5019f0446c78a362
+final  Volume_II/IWS_volume_II_classe_objets_transformations_v5_17.pdf pages=42 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=0 avertissements=8 labels=21 sha256=d4510bec5d2ddbcc7bfed309d46c601900a6048f65fa2fdfcdbae7f6fc124946
+final  Volume_II/preuves_compagnons/certification_huit_episodes_V2.pdf pages=5 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=3 avertissements=1 labels=11 sha256=ba7c2df61a4d3fad0ec8ec2bb681ffb4fbcb5360d9ee6d9fd228fb3df79f09b7
+final  Volume_II/preuves_compagnons/transmission_profondeur_finie_V2.pdf pages=4 erreurs=0 non_definis=0 multiples=0 overfull=0 underfull=0 avertissements=0 labels=9 sha256=bb045b47d517551a23cde169f9875edba0b6f9700dacacc9da327671f1fc746a

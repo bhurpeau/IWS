@@ -1,0 +1,11 @@
+lot   rédactionnels substitutions  persistance
+L1    17           300            17 / 17
+L2    10           302            10 / 10
+L3    4            76             4 / 4
+L4    32           14             32 / 32
+L5    22           0              22 / 22
+L6    3            0              3 / 3
+A15   7            0              7 / 7
+H816  3            0              3 / 3
+sites rédactionnels : 98 ; persistants : 98 ; remplacés par un lot ultérieur : 0 ; absents : 0
+résultat : conforme
