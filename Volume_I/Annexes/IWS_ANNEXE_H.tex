@@ -25,15 +25,15 @@ Dans le régime d'extinction exacte, la réponse à une sonde $\mathcal P$
 ne dépend de l'histoire passée qu'à travers le contenu survivant
 $\mathbf s_{\mathrm r}$. Il existe donc une application
 \[
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \]
 telle que
 \[
 \mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}).
 \]
-La fonction $\Omega_{\mathcal P,\rho}$ est la carte de réponse de la
+La fonction $\IWSRespMap_{\mathcal P,\IWSRes}$ est la carte de réponse de la
 sonde nue sur l'espace des contenus survivants.
 \end{encadre}
 
@@ -113,10 +113,8 @@ au moment de la regraine, vérifient
  \qquad
  \theta=0.
 \end{equation}
-On le note
+Ce régime d'extinction exacte est l'ensemble des états
 \[
-\Sigma_{\mathrm{ext}}
-=
 \left\{
 (y,p,\chi,\theta,\mathbf s)
 \;\middle|\;
@@ -181,7 +179,7 @@ loi lisant $ssc$, (E3) exigerait de l'inclure dans le résumé.
 \begin{encadre}[title={Ce que le théorème ne suppose pas}]
 Aucune des propriétés suivantes n'est requise :
 \begin{itemize}
-\item monotonie de $\Omega_{\mathcal P,\rho}$ ;
+\item monotonie de $\IWSRespMap_{\mathcal P,\IWSRes}$ ;
 \item existence ou unicité d'une commutation ;
 \item monotonie de l'écriture du préfixe ;
 \item linéarité de la loi de mémoire ;
@@ -197,10 +195,10 @@ Ces propriétés n'interviennent que dans certains corollaires.
 \begin{encadre}[title={Théorème \theproposition{} --- Réduction au contenu survivant}]
 Soient $\mathcal P$ une sonde admissible et $\IWSRes$ une résolution
 d'observation. Sous O1 et (E1)--(E3), pour tout système dont l'état au moment
-de la regraine appartient à $\Sigma_{\mathrm{ext}}$, il existe une
+de la regraine est dans le régime d'extinction exacte ($p=\chi=\theta=0$), il existe une
 fonction
 \[
-\Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+\IWSRespMap_{\mathcal P,\IWSRes}:\IWSContents\longrightarrow\mathcal Y_\IWSRes
 \]
 telle que
 \begin{equation}
@@ -208,19 +206,19 @@ telle que
 \boxed{
 \mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}),
 }
 \end{equation}
-où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine.
+où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine et $\IWSContents$ l'espace des contenus survivants.
 Pour une famille alignée $\mathbf s=s\mathbf u_1$, la fonction
-$\Omega_{\mathcal P,\rho}$ se réduit à une fonction d'une variable
+$\IWSRespMap_{\mathcal P,\IWSRes}$ se réduit à une fonction d'une variable
 réelle.
 \end{encadre}
 
 \paragraph{Démonstration.}
 Soit $X$ un système issu d'une histoire quelconque et supposons que son
-état au moment de la regraine appartienne à
-$\Sigma_{\mathrm{ext}}$. Par (E2), on a
+état au moment de la regraine soit dans le
+régime d'extinction exacte. Par (E2), on a
 \[
 p=\chi=\theta=0.
 \]
@@ -242,7 +240,7 @@ est une fonction univoque de $\mathbf s_{\mathrm r}$. En composant cette
 application avec la lecture $\omega_\IWSRes$, on définit
 \begin{equation}
 \label{eq:annexe-H-definition-omega}
-\Omega_{\mathcal P,\rho}(\mathbf s)
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)
 :=
 \omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
@@ -253,16 +251,16 @@ Il vient immédiatement
 \[
 \mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}).
 \]
 Dans une famille alignée, $\mathbf s=s\mathbf u_1$ et la restriction de
-$\Omega_{\mathcal P,\rho}$ à cette droite est une fonction du scalaire
+$\IWSRespMap_{\mathcal P,\IWSRes}$ à cette droite est une fonction du scalaire
 $s$. \hfill$\square$
 
-\subsection{Nature de la fonction \texorpdfstring{$\Omega$}{Omega}}
+\subsection{Nature de la fonction \texorpdfstring{$\IWSRespMap$}{Q}}
 \label{annexe-H-nature-Omega}
 
-La fonction $\Omega_{\mathcal P,\rho}$ n'est pas une quantité ajoutée au
+La fonction $\IWSRespMap_{\mathcal P,\IWSRes}$ n'est pas une quantité ajoutée au
 modèle. Elle est la carte de réponse de la sonde nue, obtenue en
 injectant directement un contenu dans un système canonique éteint puis
 en appliquant la sonde :
@@ -281,7 +279,7 @@ expérimentalement. Le théorème affirme que cette carte nue suffit ensuite
 
 Pour une lecture binaire d'appropriation, on peut écrire
 \[
-\Omega_{\mathcal P,\rho}(\mathbf s)
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)
 =
 \mathbf 1_{A_{\mathcal P,\IWSRes}}(\mathbf s),
 \]
@@ -290,9 +288,9 @@ où
 A_{\mathcal P,\IWSRes}
 =
 \left\{
-\mathbf s\in\mathcal S
+\mathbf s\in\IWSContents
 \;\middle|\;
-\Omega_{\mathcal P,\rho}(\mathbf s)=1
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)=1
 \right\}
 \]
 est l'ensemble d'appropriation de la sonde sur la section éteinte. Sa
@@ -320,7 +318,7 @@ X_0(s_0)=(y_{\mathrm{init}},p_{\mathrm{init}},
 \chi_{\mathrm{init}},\theta_{\mathrm{init}},s_0\mathbf u_1)
 \]
 et un préfixe $\mathcal A$ suivi d'un délai d'extinction et d'une
-regraine. Lorsque le protocole rejoint $\Sigma_{\mathrm{ext}}$, il
+regraine. Lorsque le protocole conduit au régime d'extinction exacte, il
 induit une application
 \[
 S_{\mathcal A}:I\longrightarrow\mathbb R,
@@ -349,7 +347,7 @@ de $S_{\mathcal A}$.
 Cette distinction évite une erreur fréquente : le passage d'un motif
 initial à un motif final dépend de
 \[
-\Omega_{\mathcal P,\rho}\circ S_{\mathcal A},
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A},
 \]
 et non de $\delta_{\mathcal A}$ considérée isolément.
 
@@ -370,7 +368,7 @@ $S_{\mathcal A}(s_0)\mathbf u_1$, alors
 \mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr).
 }
 \end{equation}
@@ -379,7 +377,7 @@ Lorsque $S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)$,
 \mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(s_0+\delta_{\mathcal A}(s_0)\bigr).
 \]
 \end{encadre}
@@ -393,7 +391,7 @@ L'application du Théorème~\ref{thm:H-contenu-survivant} à cet état donne dir
 \eqref{eq:annexe-H-composition}. \hfill$\square$
 
 Cette formule est prédictive : une fois mesurées séparément la carte nue
-$\Omega_{\mathcal P,\rho}$ et la carte d'écriture
+$\IWSRespMap_{\mathcal P,\IWSRes}$ et la carte d'écriture
 $S_{\mathcal A}$, aucune nouvelle simulation du système préfixé n'est
 nécessaire pour déterminer sa réponse.
 
@@ -409,7 +407,7 @@ commutation unique sur $J$ s'il existe $s^{\star}\in J$ tel que, à une
 orientation près,
 \begin{equation}
 \label{eq:annexe-H-omega-seuil}
-\Omega_{\mathcal P,\rho}(s)
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
 =
 \mathbf 1_{[s^{\star},+\infty)}(s)
 \qquad
@@ -444,9 +442,9 @@ b+\delta=s^{\star}.
 
 \paragraph{Démonstration.}
 Par le Corollaire~\ref{cor:H-prediction-prefixe}, la réponse préfixée vaut
-$\Omega_{\mathcal P,\rho}(S_{\mathcal A}(s_0))$. Dans la plage où
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Dans la plage où
 \eqref{eq:annexe-H-omega-seuil} est valide, la valeur de la réponse
-change exactement lorsque l'argument de $\Omega$ traverse
+change exactement lorsque l'argument de $\IWSRespMap$ traverse
 $s^{\star}$. Les points de bascule sont donc les antécédents de
 $s^{\star}$ par $S_{\mathcal A}$. Le cas constant donne
 \eqref{eq:annexe-H-seuil-translation}. \hfill$\square$
@@ -454,7 +452,7 @@ $s^{\star}$ par $S_{\mathcal A}$. Le cas constant donne
 L'équation $b+\delta=s^{\star}$ n'est donc pas le résultat fondamental.
 Elle est la forme particulière de
 \[
-\Omega\circ S
+\IWSRespMap\circ S
 \]
 lorsque la frontière de la sonde est ponctuelle sur la plage étudiée et
 que l'écriture du préfixe est une translation.
@@ -462,7 +460,7 @@ que l'écriture du préfixe est une translation.
 \subsection{Nombre de seuils de la famille préfixée}
 \label{annexe-H-nombre-seuils}
 
-Même si $\Omega$ possède une unique commutation, l'équation
+Même si $\IWSRespMap$ possède une unique commutation, l'équation
 $S_{\mathcal A}(s_0)=s^{\star}$ peut avoir plusieurs solutions lorsque
 $S_{\mathcal A}$ n'est pas injective. Réciproquement, même si
 $S_{\mathcal A}$ est strictement monotone, plusieurs composantes de la
@@ -555,7 +553,7 @@ Dans la famille scalaire, la réponse préfixée est exactement
 \[
 f(s_0)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr).
 \]
 Toute alternance de la réponse est donc produite par l'intersection de
@@ -573,10 +571,10 @@ motifs complexes :
 \end{enumerate}
 
 Cette dichotomie doit être comprise au niveau de la composition
-$\Omega\circ S$. Elle ne permet pas d'attribuer un motif à la seule
+$\IWSRespMap\circ S$. Elle ne permet pas d'attribuer un motif à la seule
 fonction $\delta$. Une écriture nette $\delta$ croissante peut produire
 une carte totale $S=s_0+\delta(s_0)$ croissante, et la réponse peut
-malgré tout être anti-monotone si $\Omega$ possède une île de repos ou
+malgré tout être anti-monotone si $\IWSRespMap$ possède une île de repos ou
 d'appropriation. Inversement, une sonde nue monotone peut donner
 plusieurs bascules si $S$ traverse plusieurs fois son seuil.
 
@@ -589,16 +587,16 @@ de la famille préfixée est contenu dans
 S_{\mathcal A}^{-1}
 \bigl(\partial A_{\mathcal P,\IWSRes}\bigr).
 \end{equation}
-Si $\Omega_{\mathcal P,\rho}$ est localement constante sur chaque
+Si $\IWSRespMap_{\mathcal P,\IWSRes}$ est localement constante sur chaque
 composante de
-$\mathcal S\setminus\partial A_{\mathcal P,\rho}$ et si
+$\IWSContents\setminus\partial A_{\mathcal P,\IWSRes}$ et si
 $S_{\mathcal A}$ est continue, les changements effectifs de réponse ne
 peuvent se produire qu'en ces antécédents.
 \end{encadre}
 
 \paragraph{Démonstration.}
 Si $S_{\mathcal A}(s_0)$ appartient à l'intérieur d'une composante sur
-laquelle $\Omega$ est constante, la continuité de $S_{\mathcal A}$
+laquelle $\IWSRespMap$ est constante, la continuité de $S_{\mathcal A}$
 garantit que, dans un voisinage assez petit de $s_0$, son image reste
 dans cette composante ; la réponse ne change pas. Toute bascule doit
 donc correspondre à un point dont l'image rencontre la frontière.
@@ -625,7 +623,7 @@ anti-monotone, sans aucune inversion de l'écriture.
 \section{Extinction approchée}
 \label{annexe-H-extinction-approchee}
 
-Le Théorème~\ref{thm:H-contenu-survivant} est exact sur $\Sigma_{\mathrm{ext}}$. En pratique, les
+Le Théorème~\ref{thm:H-contenu-survivant} est exact dans le régime d'extinction exacte $p=\chi=\theta=0$. En pratique, les
 variables $(p,\chi,\theta)$ peuvent n'être que petites. On note
 \[
 z=(p,\chi,\theta,\mathbf s),
@@ -654,7 +652,7 @@ $\eta(\varepsilon)\to0$ telle que, si
 \|(p,\chi,\theta)\|\leq\varepsilon,
 \]
 la réponse du système coïncide avec
-$\Omega_{\mathcal P,\rho}(\mathbf s)$ pour tout contenu situé à une
+$\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)$ pour tout contenu situé à une
 distance supérieure à $\eta(\varepsilon)$ de la frontière pertinente.
 Aucune borne uniforme n'est revendiquée au voisinage des changements de
 calendrier de la sonde.
@@ -693,11 +691,11 @@ réduction.
 
 Pour deux préfixes éteints, la carte d'écriture
 $S_{\mathcal A}(s_0)$ a été mesurée point par point, puis injectée dans
-la carte nue $\Omega_{80,\rho}$. La prédiction
+la carte nue $\IWSRespMap_{80,\IWSRes}$. La prédiction
 \[
 s_0
 \longmapsto
-\Omega_{80,\rho}
+\IWSRespMap_{80,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr)
 \]
 coïncide cellule par cellule avec la carte obtenue en simulant
@@ -715,7 +713,7 @@ La réponse non monotone observée après un préfixe s'explique alors par la
 traversée de cette île par une carte totale d'écriture croissante. Le
 prédicat pointwise
 \[
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr)
 \]
 reproduit toutes les cellules du témoin, tandis qu'un prédicat à seuil
@@ -776,14 +774,14 @@ Le rôle des résultats peut être résumé ainsi :
 \\[2mm]
 \Downarrow
 \\[2mm]
-\mathcal R(\mathcal P)=\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r})
+\mathcal R(\mathcal P)=\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r})
 \qquad\text{(Théorème~\ref{thm:H-contenu-survivant})}
 \\[2mm]
 \Downarrow
 \\[2mm]
 \mathcal R(\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}\circ S_{\mathcal A}
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}
 \\[2mm]
 \Downarrow
 \\[2mm]
@@ -808,7 +806,7 @@ questions qui avaient initialement tendance à se confondre :
 \end{enumerate}
 La première relève du régime d'extinction, la deuxième de la carte
 $S_{\mathcal A}$, la troisième de
-$\Omega_{\mathcal P,\rho}$.
+$\IWSRespMap_{\mathcal P,\IWSRes}$.
 
 \section{Table des notations}
 \label{annexe-H-notations}
@@ -829,13 +827,11 @@ $y_0$
 & configuration mécanique canonique imposée par la regraine \\
 $\mathcal G$
 & épisode de regraine, appartenant au protocole \\
-$\Sigma_{\mathrm{ext}}$
-& régime d'extinction exacte $p=\chi=\theta=0$ \\
 $\mathbf s_{\mathrm r}$
 & contenu survivant au départ de la sonde \\
 $\mathcal P$
 & sonde appliquée après extinction et regraine \\
-$\Omega_{\mathcal P,\rho}$
+$\IWSRespMap_{\mathcal P,\IWSRes}$
 & carte de réponse de la sonde nue à la résolution $\IWSRes$ \\
 $A_{\mathcal P,\IWSRes}$
 & ensemble des contenus donnant l'appropriation pour la sonde nue \\

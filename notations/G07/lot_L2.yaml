@@ -1,0 +1,3284 @@
+# GÉNÉRÉ par notations/scripts/apply_G07.py — ne pas éditer ; modifier lot_L2_redactionnel.yaml.
+meta:
+  lot: L2
+  base: c163919
+  genere_par: notations/scripts/apply_G07.py --fiche
+  sites: 312
+  par_type:
+    substitution: 302
+    redactionnel: 10
+  conf:
+    substitutions:
+    - motif: P-C1-RHO
+      avant: \rho
+      apres: \IWSRes
+      decisions: &id003
+      - C1
+    - motif: P-C8-OMEGA-III
+      avant: \Omega
+      apres: \IWSProbeDom
+      decisions: &id010
+      - C8-C10
+    - motif: P-C8-OMEGA-HK
+      avant: \Omega
+      apres: \IWSRespMap
+      decisions: &id002
+      - C8-C10
+    - motif: P-C8-U-III
+      avant: u
+      apres: \IWSProbe
+      decisions: &id009
+      - C8-C10
+    - motif: P-C8-U-II
+      avant: u
+      apres: \IWSProbe
+      decisions: &id008
+      - C8-C10-COMPL
+    - motif: P-C7-SIGMA
+      avant: \Sigma
+      apres: \IWSFront
+      decisions: &id005
+      - C7
+    - motif: P-DA3-BOLDS
+      avant: \boldsymbol s
+      apres: \IWSMem
+      decisions: &id001
+      - D-A3
+    - motif: P-DA3-CALS
+      avant: \mathcal S
+      apres: \IWSContents
+      decisions: &id004
+      - D-A3
+    - motif: P-DB1-D
+      avant: D
+      apres: D_{\mathrm r}
+      apres_indice: '{D_{\mathrm r}}'
+      decisions: &id006
+      - D-B1
+    - motif: P-DC-A
+      avant: \mathcal A
+      apres: \mathcal A_1
+      decisions: &id007
+      - D-C
+    lignes_reservees: []
+    attendu_par_motif:
+      P-C1-RHO: 89
+      P-C8-OMEGA-III: 28
+      P-C8-OMEGA-HK: 72
+      P-C8-U-III: 53
+      P-C8-U-II: 4
+      P-C7-SIGMA-EXT: 6
+      P-C7-SIGMA: 34
+      P-DA3-BOLDS: 6
+      P-DA3-CALS: 3
+      P-DB1-D: 12
+      P-DC-A: 3
+    motifs_soldes:
+    - P-C6-PROF
+    - P-C1-RHO
+    - P-C8-OMEGA-III
+    - P-C8-OMEGA-HK
+    - P-C8-U-III
+    - P-C8-U-II
+    - P-C7-SIGMA-EXT
+    - P-C7-SIGMA
+    - P-DA3-BOLDS
+    - P-DA3-CALS
+    - P-DB1-D
+    - P-DC-A
+    motifs_reduits: {}
+    positif:
+      \IWSRes:
+      - Volume_I/main.tex Volume_I/IWS_PART_III.tex Volume_I/Annexes/IWS_ANNEXE_[G-L].tex
+      - 398
+      \IWSProbeDom:
+      - Volume_I/IWS_PART_III.tex
+      - 28
+      \IWSRespMap:
+      - Volume_I/Annexes/IWS_ANNEXE_[H-K].tex
+      - 72
+      \IWSProbe:
+      - Volume_I/IWS_PART_III.tex Volume_I/IWS_PART_II.tex
+      - 58
+      \IWSFront:
+      - Volume_I/Annexes/IWS_ANNEXE_[IJK].tex
+      - 34
+      \IWSMem:
+      - Volume_I/Annexes/IWS_ANNEXE_F.tex
+      - 6
+      \IWSContents:
+      - Volume_I/Annexes/IWS_ANNEXE_H.tex
+      - 4
+      D_{\mathrm r}:
+      - Volume_I/Annexes/IWS_ANNEXE_J.tex
+      - 15
+      \mathcal A_1:
+      - Volume_I/IWS_PART_II.tex
+      - 4
+    macros_portee:
+    - \IWSContents
+    - \IWSFront
+    - \IWSMem
+    - \IWSProbe
+    - \IWSProbeDom
+    - \IWSRespMap
+    rendu:
+      \IWSProbeDom: \Omega
+      \IWSRespMap: \Omega
+      \IWSProbe: u
+      \IWSFront: \Sigma
+      \IWSMem: \boldsymbol s
+      \IWSContents: \mathcal S
+sites:
+- id: L2-R280
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 999
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 0
+  contexte: \boldsymbol s\in\mathbb R^2.
+- id: L2-R281
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 1012
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 0
+  contexte: \boldsymbol s,
+- id: L2-R282
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 1025
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 0
+  contexte: \boldsymbol s,
+- id: L2-R283
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 1115
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 12
+  contexte: \left\langle\boldsymbol s,u_\perp\right\rangle=0.
+- id: L2-R284
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 1131
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 12
+  contexte: \left\langle\boldsymbol s,-u_1\right\rangle<0.
+- id: L2-R285
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_F.tex
+  ligne: 1161
+  decisions: *id001
+  avant: \boldsymbol s
+  apres: \IWSMem
+  motif: P-DA3-BOLDS
+  colonne: 140
+  contexte: té d'un amorçage, l'oubli différentiel des composantes de \(\boldsymbol s\), la saturation de la mémoire vectorielle et l'effet de l'
+- id: L2-R118
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 28
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R001
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 28
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R119
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 34
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+- id: L2-R002
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 34
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+- id: L2-R120
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 36
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 13
+  contexte: La fonction $\Omega_{\mathcal P,\rho}$ est la carte de réponse de la
+- id: L2-R003
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 36
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 32
+  contexte: La fonction $\Omega_{\mathcal P,\rho}$ est la carte de réponse de la
+- id: L2-E01
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 116
+  decisions:
+  - C7
+  - C7-COMPL
+  avant: 'On le note
+
+    \[
+
+    \Sigma_{\mathrm{ext}}
+
+    =
+
+    \left\{'
+  apres: 'Ce régime d''extinction exacte est l''ensemble des états
+
+    \[
+
+    \left\{'
+  nature: suppression de symbole (définition)
+  lignes: -2
+  source: 'rédaction indicative validée (G0_05c § 22.2, l. 118 ; complément C7 § 23.1) : type (ensemble d''états) et domaine ambiant préservés'
+- id: L2-R121
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 184
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 20
+  contexte: \item monotonie de $\Omega_{\mathcal P,\rho}$ ;
+- id: L2-R004
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 184
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 39
+  contexte: \item monotonie de $\Omega_{\mathcal P,\rho}$ ;
+- id: L2-E02
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 200
+  decisions:
+  - C7
+  - C7-COMPL
+  avant: de la regraine appartient à $\Sigma_{\mathrm{ext}}$, il existe une
+  apres: de la regraine est dans le régime d'extinction exacte ($p=\chi=\theta=0$), il existe une
+  nature: suppression de symbole (hypothèse d'un théorème)
+  source: 'rédaction indicative validée (§ 22.2, l. 200) : équivalent par définition'
+- id: L2-R122
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 203
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+- id: L2-R005
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 203
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+- id: L2-R286
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 203
+  decisions: *id004
+  avant: \mathcal S
+  apres: \IWSContents
+  motif: P-DA3-CALS
+  colonne: 25
+  contexte: \Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+- id: L2-R006
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 203
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 61
+  contexte: Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+- id: L2-R123
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 211
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),
+- id: L2-R007
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 211
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),
+- id: L2-E07
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 214
+  decisions:
+  - D-A3
+  avant: où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine.
+  apres: où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine et $\IWSContents$ l'espace des contenus survivants.
+  nature: désignation en toutes lettres
+  ajouts:
+    \IWSContents: 1
+  source: 'D-A3, Σc-1 (G0_05d § 12) : espace désigné en toutes lettres à sa première introduction (théorème de réduction, l. 203), sans ambiant, structure ni topologie nouvelles'
+- id: L2-R124
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 216
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$ se réduit à une fonction d'une variable
+- id: L2-R008
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 216
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$ se réduit à une fonction d'une variable
+- id: L2-E03
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 222
+  decisions:
+  - C7
+  - C7-COMPL
+  avant: 'état au moment de la regraine appartienne à
+
+    $\Sigma_{\mathrm{ext}}$. Par (E2), on a'
+  apres: 'état au moment de la regraine soit dans le
+
+    régime d''extinction exacte. Par (E2), on a'
+  nature: suppression de symbole (démonstration)
+  source: 'rédaction indicative validée (§ 22.2, l. 223) : l''appel à (E2) est conservé tel quel'
+- id: L2-R125
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 245
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)
+- id: L2-R009
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 245
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)
+- id: L2-R126
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 256
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+- id: L2-R010
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 256
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+- id: L2-R127
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 259
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$ à cette droite est une fonction du scala
+- id: L2-R011
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 259
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$ à cette droite est une fonction du scalaire
+- id: L2-E08
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 262
+  decisions:
+  - C8-C10
+  avant: \texorpdfstring{$\Omega$}{Omega}
+  apres: \texorpdfstring{$\IWSRespMap$}{Q}
+  nature: titre (chaîne de signet PDF)
+  source: 'G0_05c § 21.2 : le titre « Nature de la fonction Ω » (l. 262) suit \mathcal Q ; étiquette annexe-H-nature-Omega conservée'
+- id: L2-R128
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 265
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 13
+  contexte: La fonction $\Omega_{\mathcal P,\rho}$ n'est pas une quantité ajoutée au
+- id: L2-R012
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 265
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 32
+  contexte: La fonction $\Omega_{\mathcal P,\rho}$ n'est pas une quantité ajoutée au
+- id: L2-R129
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 284
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)
+- id: L2-R013
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 284
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)
+- id: L2-R287
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 293
+  decisions: *id004
+  avant: \mathcal S
+  apres: \IWSContents
+  motif: P-DA3-CALS
+  colonne: 12
+  contexte: \mathbf s\in\mathcal S
+- id: L2-R130
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 295
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)=1
+- id: L2-R014
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 295
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(\mathbf s)=1
+- id: L2-E04
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 323
+  decisions:
+  - C7
+  - C7-COMPL
+  avant: regraine. Lorsque le protocole rejoint $\Sigma_{\mathrm{ext}}$, il
+  apres: regraine. Lorsque le protocole conduit au régime d'extinction exacte, il
+  nature: suppression de symbole
+  source: rédaction indicative validée (§ 22.2, l. 323)
+- id: L2-R131
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 352
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}\circ S_{\mathcal A},
+- id: L2-R015
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 352
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}\circ S_{\mathcal A},
+- id: L2-R132
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 373
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R016
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 373
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R133
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 382
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R017
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 382
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R134
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 396
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$ et la carte d'écriture
+- id: L2-R018
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 396
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$ et la carte d'écriture
+- id: L2-R135
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 412
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(s)
+- id: L2-R019
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 412
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(s)
+- id: L2-R136
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 447
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}(S_{\mathcal A}(s_0))$. Dans la plage où
+- id: L2-R020
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 447
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}(S_{\mathcal A}(s_0))$. Dans la plage où
+- id: L2-R137
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 449
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 41
+  contexte: change exactement lorsque l'argument de $\Omega$ traverse
+- id: L2-R138
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 457
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega\circ S
+- id: L2-R139
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 465
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 9
+  contexte: Même si $\Omega$ possède une unique commutation, l'équation
+- id: L2-R140
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 558
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R021
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 558
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R141
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 576
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega\circ S$. Elle ne permet pas d'attribuer un motif à la seule
+- id: L2-R142
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 579
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 35
+  contexte: malgré tout être anti-monotone si $\Omega$ possède une île de repos ou
+- id: L2-R143
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 592
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 4
+  contexte: Si $\Omega_{\mathcal P,\rho}$ est localement constante sur chaque
+- id: L2-R022
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 592
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 23
+  contexte: Si $\Omega_{\mathcal P,\rho}$ est localement constante sur chaque
+- id: L2-R288
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 594
+  decisions: *id004
+  avant: \mathcal S
+  apres: \IWSContents
+  motif: P-DA3-CALS
+  colonne: 1
+  contexte: $\mathcal S\setminus\partial A_{\mathcal P,\rho}$ et si
+- id: L2-R023
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 594
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 43
+  contexte: $\mathcal S\setminus\partial A_{\mathcal P,\rho}$ et si
+- id: L2-R144
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 601
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 10
+  contexte: laquelle $\Omega$ est constante, la continuité de $S_{\mathcal A}$
+- id: L2-E05
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 628
+  decisions:
+  - C7
+  - C7-COMPL
+  avant: est exact sur $\Sigma_{\mathrm{ext}}$. En pratique, les
+  apres: est exact dans le régime d'extinction exacte $p=\chi=\theta=0$. En pratique, les
+  nature: suppression de symbole (portée d'un théorème)
+  source: rédaction indicative validée (§ 22.2, l. 628)
+- id: L2-R145
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 657
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}(\mathbf s)$ pour tout contenu situé à une
+- id: L2-R024
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 657
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}(\mathbf s)$ pour tout contenu situé à une
+- id: L2-R146
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 696
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 14
+  contexte: la carte nue $\Omega_{80,\rho}$. La prédiction
+- id: L2-R025
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 696
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 25
+  contexte: la carte nue $\Omega_{80,\rho}$. La prédiction
+- id: L2-R147
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 700
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{80,\rho}
+- id: L2-R026
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 700
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 11
+  contexte: \Omega_{80,\rho}
+- id: L2-R148
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 718
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R027
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 718
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}
+- id: L2-R149
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 779
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 23
+  contexte: \mathcal R(\mathcal P)=\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r})
+- id: L2-R028
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 779
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 42
+  contexte: \mathcal R(\mathcal P)=\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r})
+- id: L2-R150
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 786
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}\circ S_{\mathcal A}
+- id: L2-R029
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 786
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}\circ S_{\mathcal A}
+- id: L2-R151
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 811
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$.
+- id: L2-R030
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 811
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$.
+- id: L2-E06
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 831
+  decisions:
+  - C7-COMPL
+  avant: '& épisode de regraine, appartenant au protocole \\
+
+    $\Sigma_{\mathrm{ext}}$
+
+    & régime d''extinction exacte $p=\chi=\theta=0$ \\'
+  apres: '& épisode de regraine, appartenant au protocole \\'
+  nature: retrait d'une entrée de table de notation
+  lignes: -2
+  source: 'complément C7 (§ 23.1) : entrée de la table de l''annexe H retirée'
+- id: L2-R152
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 838
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$
+- id: L2-R031
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+  ligne: 838
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$
+- id: L2-R153
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 31
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R032
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 31
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R033
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 31
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 60
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R154
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 37
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+- id: L2-R034
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 37
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+- id: L2-R155
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 203
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R035
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 203
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R036
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 203
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 60
+  contexte: \widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+- id: L2-R156
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 212
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+- id: L2-R037
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 212
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+- id: L2-R157
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 228
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R038
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 228
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R158
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 237
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 9
+  contexte: $\widehat\Omega_{\mathcal P,\rho}$ est bien définie et toute histoire
+- id: L2-R039
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 237
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 28
+  contexte: $\widehat\Omega_{\mathcal P,\rho}$ est bien définie et toute histoire
+- id: L2-R159
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 255
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega_{\mathcal P,\rho}(s)
+- id: L2-R040
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 255
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Omega_{\mathcal P,\rho}(s)
+- id: L2-R160
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 257
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(0,0,0,s).
+- id: L2-R041
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 257
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(0,0,0,s).
+- id: L2-R161
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 295
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)=1
+- id: L2-R042
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 295
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)=1
+- id: L2-R246
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 301
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_{\mathcal P,\rho}
+- id: L2-R043
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 301
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Sigma_{\mathcal P,\rho}
+- id: L2-R247
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 315
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 7
+  contexte: H^{-1}(\Sigma_{\mathcal P,\rho}).
+- id: L2-R044
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 315
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 26
+  contexte: H^{-1}(\Sigma_{\mathcal P,\rho}).
+- id: L2-R248
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 318
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 25
+  contexte: 'composante de $Z\setminus\Sigma_{\mathcal P,\rho}$, alors tout changement effectif d''issue '
+- id: L2-R045
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 318
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 44
+  contexte: 'composante de $Z\setminus\Sigma_{\mathcal P,\rho}$, alors tout changement effectif d''issue se produit en un '
+- id: L2-R162
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 323
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 9
+  contexte: $\widehat\Omega_{\mathcal P,\rho}\circ H$. Tant que $H(a)$ demeure dans
+- id: L2-R046
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 323
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 28
+  contexte: $\widehat\Omega_{\mathcal P,\rho}\circ H$. Tant que $H(a)$ demeure dans
+- id: L2-R249
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 334
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_{\mathcal P,\rho}
+- id: L2-R047
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 334
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Sigma_{\mathcal P,\rho}
+- id: L2-R163
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 360
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R048
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 360
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R164
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 362
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(\operatorname{abl}_i(z)).
+- id: L2-R049
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 362
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(\operatorname{abl}_i(z)).
+- id: L2-R165
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 378
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R050
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 378
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z)
+- id: L2-R166
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 380
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z').
+- id: L2-R051
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 380
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}(z').
+- id: L2-R167
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 448
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 19
+  contexte: \item que $\widehat\Omega_{\mathcal P,\rho}$ soit continue ;
+- id: L2-R052
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 448
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 38
+  contexte: \item que $\widehat\Omega_{\mathcal P,\rho}$ soit continue ;
+- id: L2-R250
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 450
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 11
+  contexte: \item que $\Sigma_{\mathcal P,\rho}$ soit une variété lisse ;
+- id: L2-R053
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 450
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 30
+  contexte: \item que $\Sigma_{\mathcal P,\rho}$ soit une variété lisse ;
+- id: L2-R168
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 498
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega(p,\chi,\theta,s),
+- id: L2-R169
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 499
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 0
+  contexte: \Omega(s)
+- id: L2-R251
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 506
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma_{\mathcal P,\rho}$ ; il faut exclure une bande de frontière
+- id: L2-R054
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 506
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Sigma_{\mathcal P,\rho}$ ; il faut exclure une bande de frontière,
+- id: L2-R170
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 522
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 44
+  contexte: '&\qquad\Longrightarrow \text{carte }\widehat\Omega_{\mathcal P,\rho}\\'
+- id: L2-R055
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 522
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 63
+  contexte: quad\Longrightarrow \text{carte }\widehat\Omega_{\mathcal P,\rho}\\
+- id: L2-R252
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 523
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 40
+  contexte: '&\qquad\Longrightarrow \text{frontière }\Sigma_{\mathcal P,\rho}.'
+- id: L2-R056
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 523
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 59
+  contexte: '&\qquad\Longrightarrow \text{frontière }\Sigma_{\mathcal P,\rho}.'
+- id: L2-R253
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 535
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 3
+  contexte: '  $\Sigma_{\mathcal P,\rho}$ ;'
+- id: L2-R057
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 535
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 22
+  contexte: '  $\Sigma_{\mathcal P,\rho}$ ;'
+- id: L2-R171
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 553
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 9
+  contexte: $\widehat\Omega_{\mathcal P,\rho}$ & carte de réponse sur l'état lent align
+- id: L2-R058
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 553
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 28
+  contexte: $\widehat\Omega_{\mathcal P,\rho}$ & carte de réponse sur l'état lent aligné \\
+- id: L2-R172
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 554
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 1
+  contexte: $\Omega_{\mathcal P,\rho}$ & restriction à la section éteinte, cart
+- id: L2-R059
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 554
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Omega_{\mathcal P,\rho}$ & restriction à la section éteinte, carte nue de l'Append
+- id: L2-R254
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 556
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma_{\mathcal P,\rho}$ & frontière relative de l'ensemble d'app
+- id: L2-R060
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_I.tex
+  ligne: 556
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 20
+  contexte: $\Sigma_{\mathcal P,\rho}$ & frontière relative de l'ensemble d'appropriation \\
+- id: L2-E09
+  type: redactionnel
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 65
+  decisions:
+  - D-B1
+  avant: D:=D_{\mathrm r},
+  apres: D_{\mathrm r},
+  nature: convergence (suppression de l'abréviation D := D_r)
+  source: 'D-B1 (G0_05d § 16) : D harmonisé sur D_r aux douze sites ; l''abréviation n''a plus d''objet, le domaine et sa topologie relative sont inchangés'
+- id: L2-R289
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 73
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 11
+  contexte: Pour $q\in D$, notons
+- id: L2-R290
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 95
+  decisions: *id006
+  avant: D
+  apres: '{D_{\mathrm r}}'
+  motif: P-DB1-D
+  colonne: 23
+  contexte: C_k=\operatorname{int}_D\{q\in D\mid \kappa(q)=k\}.
+- id: L2-R291
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 95
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 31
+  contexte: C_k=\operatorname{int}_D\{q\in D\mid \kappa(q)=k\}.
+- id: L2-R292
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 103
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 0
+  contexte: D\setminus\bigcup_k C_k.
+- id: L2-R173
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 121
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+- id: L2-R061
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 121
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 16
+  contexte: \widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+- id: L2-R293
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 121
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 22
+  contexte: \widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+- id: L2-R062
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 121
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 49
+  contexte: \widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+- id: L2-R294
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 126
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 9
+  contexte: A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},
+- id: L2-R174
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 126
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 23
+  contexte: A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},
+- id: L2-R063
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 126
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 30
+  contexte: A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},
+- id: L2-R255
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 128
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma=\partial_D A.
+- id: L2-R295
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 128
+  decisions: *id006
+  avant: D
+  apres: '{D_{\mathrm r}}'
+  motif: P-DB1-D
+  colonne: 16
+  contexte: \Sigma=\partial_D A.
+- id: L2-R175
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 145
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_\rho|_C=L_C\circ E_C.
+- id: L2-R064
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 145
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 15
+  contexte: \widehat\Omega_\rho|_C=L_C\circ E_C.
+- id: L2-R176
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 158
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_\rho(q)=1
+- id: L2-R065
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 158
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 15
+  contexte: \widehat\Omega_\rho(q)=1
+- id: L2-R256
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 168
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_C=\Sigma\cap C
+- id: L2-R257
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 168
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 9
+  contexte: \Sigma_C=\Sigma\cap C
+- id: L2-R258
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 172
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_K=\Sigma\cap K_\kappa.
+- id: L2-R259
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 172
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 9
+  contexte: \Sigma_K=\Sigma\cap K_\kappa.
+- id: L2-R296
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 176
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 0
+  contexte: D=K_\kappa\sqcup\bigsqcup_C C,
+- id: L2-R260
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 182
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma
+- id: L2-R261
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 184
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_K\sqcup\bigsqcup_C\Sigma_C.
+- id: L2-R262
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 184
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 25
+  contexte: \Sigma_K\sqcup\bigsqcup_C\Sigma_C.
+- id: L2-R297
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 195
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 36
+  contexte: \item l'exécution déterministe sur $D$ ;
+- id: L2-R177
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 198
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 9
+  contexte: $\widehat\Omega_\rho|_C=L_C\circ E_C$ ;
+- id: L2-R066
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 198
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 16
+  contexte: $\widehat\Omega_\rho|_C=L_C\circ E_C$ ;
+- id: L2-R263
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 208
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma\cap C=\partial_C\{g_C>0\},
+- id: L2-R264
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 212
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma\cap C=\{g_C=0\};
+- id: L2-R298
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 236
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 55
+  contexte: Considérons ensuite un chemin continu $\gamma:[a,b]\to D$. Si un point
+- id: L2-R299
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 253
+  decisions: *id006
+  avant: D
+  apres: D_{\mathrm r}
+  motif: P-DB1-D
+  colonne: 18
+  contexte: Soit $\gamma:I\to D$ une famille continue. Un point $t_*$ est une
+- id: L2-R178
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 291
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_\rho(T)
+- id: L2-R067
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 291
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 15
+  contexte: \widehat\Omega_\rho(T)
+- id: L2-R265
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 307
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 29
+  contexte: Les ensembles $K_\kappa$ et $\Sigma$ sont logiquement indépendants.
+- id: L2-R266
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 310
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 36
+  contexte: '\item $q\notin K_\kappa$ et $q\notin\Sigma$ : exécution et issue sont'
+- id: L2-R267
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 312
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 33
+  contexte: '\item $q\notin K_\kappa$ et $q\in\Sigma$ : pli C ;'
+- id: L2-R268
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 313
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 33
+  contexte: '\item $q\in K_\kappa$ et $q\notin\Sigma$ : recomposition'
+- id: L2-R269
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 315
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 30
+  contexte: '\item $q\in K_\kappa$ et $q\in\Sigma$ : couture K ou transition mixte.'
+- id: L2-R270
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 406
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 11
+  contexte: \item que $\Sigma$ soit globalement lisse ou connexe ;
+- id: L2-R179
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 432
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 30
+  contexte: résolus, $\kappa$ et $\widehat\Omega$ deviennent multivoques. La
+- id: L2-R271
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 441
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 24
+  contexte: Un chemin peut toucher $\Sigma$ sans changer d'issue. L'appartenance à
+- id: L2-R272
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 442
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 13
+  contexte: $\gamma^{-1}(\Sigma)$ localise les candidats, non les bascules effectives.
+- id: L2-R273
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 476
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma_C$ ou déplacer les coutures $K_\kappa$. La distinction étab
+- id: L2-R274
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 496
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma_C$ & partie de la frontière située dans une cellule \\
+- id: L2-R275
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+  ligne: 497
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma_K$ & partie de la frontière située sur le lieu de recomposi
+- id: L2-R180
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 227
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}
+- id: L2-R068
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 227
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}
+- id: L2-R181
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 230
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega_{\mathcal P,\rho}
+- id: L2-R069
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 230
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 27
+  contexte: \widehat\Omega_{\mathcal P,\rho}
+- id: L2-R182
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 257
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: '\widehat\Omega^{(5)}_{\mathcal P,\rho}:'
+- id: L2-R070
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 257
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: '\widehat\Omega^{(5)}_{\mathcal P,\rho}:'
+- id: L2-R183
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 266
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(p,\chi,\theta,s,\gamma).
+- id: L2-R071
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 266
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(p,\chi,\theta,s,\gamma).
+- id: L2-R184
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 277
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}
+- id: L2-R072
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 277
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}
+- id: L2-R185
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 279
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega^{(4)}_{\mathcal P,\rho}\circ\pi_4.
+- id: L2-R073
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 279
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: \widehat\Omega^{(4)}_{\mathcal P,\rho}\circ\pi_4.
+- id: L2-R186
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 290
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)\neq
+- id: L2-R074
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 290
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)\neq
+- id: L2-R187
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 291
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 8
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5'),
+- id: L2-R075
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 291
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 33
+  contexte: \widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5'),
+- id: L2-R188
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 309
+  decisions: *id002
+  avant: \Omega
+  apres: \IWSRespMap
+  motif: P-C8-OMEGA-HK
+  colonne: 21
+  contexte: \{z_5\in Z_5:\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)=1\},
+- id: L2-R076
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 309
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 46
+  contexte: \{z_5\in Z_5:\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)=1\},
+- id: L2-R276
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 311
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma^{(5)}_{\mathcal P,\rho}
+- id: L2-R077
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 311
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 25
+  contexte: \Sigma^{(5)}_{\mathcal P,\rho}
+- id: L2-R277
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 317
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma_{\mathcal P,\rho}^{\gamma}
+- id: L2-R078
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 317
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \Sigma_{\mathcal P,\rho}^{\gamma}
+- id: L2-R278
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 319
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 0
+  contexte: \Sigma^{(5)}_{\mathcal P,\rho}
+- id: L2-R079
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 319
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 25
+  contexte: \Sigma^{(5)}_{\mathcal P,\rho}
+- id: L2-R279
+  type: substitution
+  fichier: Volume_I/Annexes/IWS_ANNEXE_K.tex
+  ligne: 329
+  decisions: *id005
+  avant: \Sigma
+  apres: \IWSFront
+  motif: P-C7-SIGMA
+  colonne: 1
+  contexte: $\Sigma^{(5)}$. Le déplacement résiduel de la frontière à $z_4$ éga
+- id: L2-R300
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 644
+  decisions: *id007
+  avant: \mathcal A
+  apres: \mathcal A_1
+  motif: P-DC-A
+  colonne: 14
+  contexte: \omega_0(y_T)=\mathcal A,
+- id: L2-R301
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 648
+  decisions: *id007
+  avant: \mathcal A
+  apres: \mathcal A_1
+  motif: P-DC-A
+  colonne: 0
+  contexte: \mathcal A\neq\mathcal A_0,
+- id: L2-R302
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 651
+  decisions: *id007
+  avant: \mathcal A
+  apres: \mathcal A_1
+  motif: P-DC-A
+  colonne: 25
+  contexte: où \(\mathcal A_0\) et \(\mathcal A\) sont des attracteurs autonomes de
+- id: L2-R242
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 1822
+  decisions: *id008
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-II
+  colonne: 24
+  contexte: \mathcal R_{\mathcal H}(u)
+- id: L2-R243
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 1825
+  decisions: *id008
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-II
+  colonne: 20
+  contexte: T^\ast_{\mathcal H}(u),
+- id: L2-R244
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 1826
+  decisions: *id008
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-II
+  colonne: 28
+  contexte: g_{\mathrm{app},\mathcal H}(u),
+- id: L2-R245
+  type: substitution
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 1827
+  decisions: *id008
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-II
+  colonne: 31
+  contexte: \mathcal A_{\infty,\mathcal H}(u)
+- id: L2-E10
+  type: redactionnel
+  fichier: Volume_I/IWS_PART_II.tex
+  ligne: 1831
+  decisions:
+  - C8-C10-COMPL
+  avant: Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes.
+  apres: Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\ref{t3-terrain-frontieres-reponse}). Deux histoires sont séparables par une même famille de sondes si elles
+    conduisent à des réponses différentes.
+  nature: renvoi anticipé
+  ajouts:
+    \IWSProbe: 1
+  source: 'complément C8–C10 (G0_05c § 22.1) : renvoi anticipé du livre II vers la définition du livre III, sans duplication ; COL-RESP-03 non résolue (R-G0-23)'
+- id: L2-R189
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 8
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 24
+  contexte: \mathcal R_{\mathcal H}(u)
+- id: L2-R190
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 11
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 20
+  contexte: T^\ast_{\mathcal H}(u),
+- id: L2-R191
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 12
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 28
+  contexte: g_{\mathrm{app},\mathcal H}(u),
+- id: L2-R192
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 13
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 31
+  contexte: \mathcal A_{\infty,\mathcal H}(u)
+- id: L2-R193
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 80
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 39
+  contexte: Soumise à une intervention ultérieure $u$, la réalisation
+- id: L2-R194
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 83
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 24
+  contexte: \mathcal R_{\mathcal H}(u).
+- id: L2-R195
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 86
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 206
+  contexte: éparables s'il existe au moins une intervention admissible $u$ telle que
+- id: L2-R196
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 88
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_1}(u)
+- id: L2-R197
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 90
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_2}(u).
+- id: L2-R198
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 98
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 17
+  contexte: \;\xrightarrow{\;u\;}\;
+- id: L2-R199
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 99
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_j}(u),
+- id: L2-R200
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 187
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 82
+  contexte: ssairement, parmi les sondes admissibles, une intervention $u$ telle que
+- id: L2-R201
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 189
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_1}(u)
+- id: L2-R202
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 191
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_2}(u).
+- id: L2-R203
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 223
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 43
+  contexte: \mathcal R_{\mathcal H_1\cdot\mathcal H_2}(u)
+- id: L2-R204
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 225
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 43
+  contexte: \mathcal R_{\mathcal H_2\cdot\mathcal H_1}(u)
+- id: L2-R205
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 227
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 36
+  contexte: pour les interventions admissibles $u$.
+- id: L2-R080
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 335
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 42
+  contexte: 'Lorsque l''état initial $X_0$, la lecture $\rho$ et une famille de sondes paramétrées par $u$ sont laissés '
+- id: L2-R206
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 335
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 90
+  contexte: la lecture $\rho$ et une famille de sondes paramétrées par $u$ sont laissés implicites, l'expression
+- id: L2-R207
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 337
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: \mathcal R_{\mathcal H_0}(u)
+- id: L2-R208
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 339
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 137
+  contexte: e $\mathcal H_0$, puis a été soumise à la sonde associée à $u$.
+- id: L2-R209
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 344
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 17
+  contexte: \bigl(\mathcal H_u\bigr).
+- id: L2-R210
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1662
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega.
+- id: L2-R090
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1662
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega.
+- id: L2-R091
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1667
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 0
+  contexte: \Omega\subset\mathbb R^m
+- id: L2-R092
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1671
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 17
+  contexte: relativement à \(\Omega\).
+- id: L2-R211
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1673
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 20
+  contexte: À chaque valeur de $u$ correspond une histoire de sonde
+- id: L2-R212
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1675
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 11
+  contexte: \mathcal H_u.
+- id: L2-R081
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1680
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H_u).
+- id: L2-R213
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1680
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 29
+  contexte: \mathcal R_X^\rho(\mathcal H_u).
+- id: L2-R093
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1683
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 28
+  contexte: Dans certaines régions de \(\Omega\), des sondes proches produisent la même réponse. Dans d'au
+- id: L2-R214
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1683
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 125
+  contexte: nt la même réponse. Dans d'autres, une faible variation de $u$ suffit à produire une issue différente. L'espace des sonde
+- id: L2-R094
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1683
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 305
+  contexte: éponse donnée, la frontière topologique de sa région dans \(\Omega\) constitue une frontière de réponse. Deux réalisations iss
+- id: L2-R215
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 51
+  contexte: Considérons une famille de sondes paramétrées par $u\in\Omega$. À chaque valeur de $u$ correspond une histoire d
+- id: L2-R095
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 55
+  contexte: Considérons une famille de sondes paramétrées par $u\in\Omega$. À chaque valeur de $u$ correspond une histoire de sonde \
+- id: L2-R216
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 84
+  contexte: de sondes paramétrées par $u\in\Omega$. À chaque valeur de $u$ correspond une histoire de sonde \(\mathcal H_u\). On fixe
+- id: L2-R217
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 133
+  contexte: 'valeur de $u$ correspond une histoire de sonde \(\mathcal H_u\). On fixe une réalisation $X$ et une lecture $\rho$. Pour '
+- id: L2-R082
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 182
+  contexte: '\mathcal H_u\). On fixe une réalisation $X$ et une lecture $\rho$. Pour chaque $u$, la sonde produit une réponse \(\mathcal '
+- id: L2-R218
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 202
+  contexte: ixe une réalisation $X$ et une lecture $\rho$. Pour chaque $u$, la sonde produit une réponse \(\mathcal R_X^\rho(\mathcal
+- id: L2-R083
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 250
+  contexte: our chaque $u$, la sonde produit une réponse \(\mathcal R_X^\rho(\mathcal H_u)\).
+- id: L2-R219
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1711
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 266
+  contexte: la sonde produit une réponse \(\mathcal R_X^\rho(\mathcal H_u)\).
+- id: L2-R220
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1720
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega
+- id: L2-R096
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1720
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega
+- id: L2-R084
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1722
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 13
+  contexte: \mathcal R_X^\rho(\mathcal H_u)=A
+- id: L2-R221
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1722
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 29
+  contexte: \mathcal R_X^\rho(\mathcal H_u)=A
+- id: L2-R222
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1728
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 72
+  contexte: une région de l'espace des sondes. Deux valeurs proches de $u$ peuvent appartenir à la même région. Elles produisent alor
+- id: L2-R223
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1736
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega
+- id: L2-R097
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1736
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega
+- id: L2-R224
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1738
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 11
+  contexte: \mathcal H_u,
+- id: L2-R098
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1750
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: \partial_\Omega S_A(X_1)
+- id: L2-R099
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1752
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: \partial_\Omega S_A(X_2).
+- id: L2-R100
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1774
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 45
+  contexte: tout en occupant des parties différentes de $\Omega$.
+- id: L2-R101
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1782
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: \partial_\Omega S_A(X_1)
+- id: L2-R102
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1784
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: \partial_\Omega S_A(X_2),
+- id: L2-R103
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1788
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 210
+  contexte: les régions de réponse soient définies dans le même espace $\Omega$ et avec la même lecture.
+- id: L2-R104
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1804
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: \partial_\Omega S_A(X)
+- id: L2-R105
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1808
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 3
+  contexte: (X,\Omega,\rho).
+- id: L2-R085
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1808
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 10
+  contexte: (X,\Omega,\rho).
+- id: L2-R225
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1833
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega\subset\mathbb R.
+- id: L2-R106
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1833
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega\subset\mathbb R.
+- id: L2-R226
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1838
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u<u^\ast.
+- id: L2-R227
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1838
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 2
+  contexte: u<u^\ast.
+- id: L2-R228
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1843
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u=u^\ast.
+- id: L2-R229
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1843
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 2
+  contexte: u=u^\ast.
+- id: L2-R230
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1848
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u=u^\ast_{\mathcal H_0}.
+- id: L2-R231
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1848
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 2
+  contexte: u=u^\ast_{\mathcal H_0}.
+- id: L2-R232
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1853
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u^\ast_{\mathcal H_0}\neq u^\ast,
+- id: L2-R233
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1853
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 26
+  contexte: u^\ast_{\mathcal H_0}\neq u^\ast,
+- id: L2-R234
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1865
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega\subset\mathbb R^m,
+- id: L2-R107
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1865
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega\subset\mathbb R^m,
+- id: L2-R108
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1974
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 12
+  contexte: \mathcal G_{\Omega,\rho}(X).
+- id: L2-R086
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1974
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \mathcal G_{\Omega,\rho}(X).
+- id: L2-R109
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1993
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 12
+  contexte: \mathcal G_{\Omega,\rho}(X).
+- id: L2-R087
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 1993
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \mathcal G_{\Omega,\rho}(X).
+- id: L2-R110
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2000
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 12
+  contexte: \mathcal G_{\Omega,\rho}(X_1)
+- id: L2-R088
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2000
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \mathcal G_{\Omega,\rho}(X_1)
+- id: L2-R111
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2002
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 12
+  contexte: \mathcal G_{\Omega,\rho}(X_2),
+- id: L2-R089
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2002
+  decisions: *id003
+  avant: \rho
+  apres: \IWSRes
+  motif: P-C1-RHO
+  colonne: 19
+  contexte: \mathcal G_{\Omega,\rho}(X_2),
+- id: L2-R235
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2069
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 11
+  contexte: paramètre $u$ varie.
+- id: L2-R112
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2084
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 278
+  contexte: e dont des réponses déjà accessibles sont distribuées dans $\Omega$. Il dépend également de la famille de sondes choisie.
+- id: L2-R236
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2143
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u^\ast\in\Omega
+- id: L2-R113
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2143
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 9
+  contexte: u^\ast\in\Omega
+- id: L2-R237
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2149
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u^\ast
+- id: L2-R238
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2159
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 268
+  contexte: iner la manière dont leurs régions se raccordent autour de $u^\ast$.
+- id: L2-R239
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2243
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 0
+  contexte: u\in\Omega\subset\mathbb R^m.
+- id: L2-R114
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2243
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 4
+  contexte: u\in\Omega\subset\mathbb R^m.
+- id: L2-R115
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2250
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 13
+  contexte: S_A(X)\subset\Omega
+- id: L2-R116
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2368
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 12
+  contexte: \mathfrak B_\Omega
+- id: L2-R240
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2370
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 13
+  contexte: \{\mathcal H_u\,;\,u\in\Omega\}
+- id: L2-R241
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2370
+  decisions: *id009
+  avant: u
+  apres: \IWSProbe
+  motif: P-C8-U-III
+  colonne: 19
+  contexte: \{\mathcal H_u\,;\,u\in\Omega\}
+- id: L2-R117
+  type: substitution
+  fichier: Volume_I/IWS_PART_III.tex
+  ligne: 2370
+  decisions: *id010
+  avant: \Omega
+  apres: \IWSProbeDom
+  motif: P-C8-OMEGA-III
+  colonne: 23
+  contexte: \{\mathcal H_u\,;\,u\in\Omega\}

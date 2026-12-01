@@ -62,7 +62,7 @@ $D_{\mathrm r}$, sauf mention contraire.
 
 On travaillera désormais sur
 \[
-D:=D_{\mathrm r},
+D_{\mathrm r},
 \]
 muni de sa topologie relative. Cette convention évite d'attribuer un
 statut physique à des points formellement écrits mais inaccessibles.
@@ -70,7 +70,7 @@ statut physique à des points formellement écrits mais inaccessibles.
 \section{Signature d'exécution et cellules hybrides}
 \label{annexe-J-signature}
 
-Pour $q\in D$, notons
+Pour $q\in D_{\mathrm r}$, notons
 \[
 \operatorname{Exec}(q)
 \]
@@ -92,7 +92,7 @@ classification.
 
 Pour $k\in\mathcal K$, posons
 \[
-C_k=\operatorname{int}_D\{q\in D\mid \kappa(q)=k\}.
+C_k=\operatorname{int}_{D_{\mathrm r}}\{q\in D_{\mathrm r}\mid \kappa(q)=k\}.
 \]
 Les composantes connexes non vides des $C_k$ sont appelées
 \emph{cellules hybrides}. Le lieu de recomposition est
@@ -100,7 +100,7 @@ Les composantes connexes non vides des $C_k$ sont appelées
 \label{eq:annexe-J-K}
 K_\kappa
 =
-D\setminus\bigcup_k C_k.
+D_{\mathrm r}\setminus\bigcup_k C_k.
 \end{equation}
 Il contient les points où la signature n'est pas localement constante.
 Il peut comprendre des surfaces de changement d'événement, des coins,
@@ -118,14 +118,14 @@ d'issue peut au contraire se produire loin de $K_\kappa$.
 
 Soit
 \[
-\widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\IWSRes}:D_{\mathrm r}\longrightarrow\mathcal Y_\IWSRes
 \]
 la carte de réponse obtenue après fixation de la sonde et du protocole
 extérieur. Pour une lecture binaire, on écrit
 \[
-A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},
+A=\{q\in D_{\mathrm r}\mid \widehat\IWSRespMap_\IWSRes(q)=1\},
 \qquad
-\Sigma=\partial_D A.
+\IWSFront=\partial_{D_{\mathrm r}} A.
 \]
 
 Dans une cellule hybride $C$, la succession des événements est fixe.
@@ -142,7 +142,7 @@ L_C:\mathcal X_C\longrightarrow\mathcal Y_\IWSRes
 telles que
 \begin{equation}
 \label{eq:annexe-J-factorisation-cellule}
-\widehat\Omega_\rho|_C=L_C\circ E_C.
+\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C.
 \end{equation}
 Cette factorisation ne prétend pas que $E_C$ soit injective ni que
 $L_C$ soit continue pour une sortie binaire.
@@ -155,7 +155,7 @@ g_C:C\longrightarrow\mathbb R,
 telle que l'issue soit donnée par le signe de $g_C$, hors éventuel
 plateau déclaré :
 \[
-\widehat\Omega_\rho(q)=1
+\widehat\IWSRespMap_\IWSRes(q)=1
 \quad\Longleftrightarrow\quad
 g_C(q)>0.
 \]
@@ -165,23 +165,23 @@ g_C(q)>0.
 
 Définissons la partie cellulaire de la frontière par
 \[
-\Sigma_C=\Sigma\cap C
+\IWSFront_C=\IWSFront\cap C
 \]
 pour chaque cellule hybride $C$, et la partie de couture par
 \[
-\Sigma_K=\Sigma\cap K_\kappa.
+\IWSFront_K=\IWSFront\cap K_\kappa.
 \]
 Comme
 \[
-D=K_\kappa\sqcup\bigsqcup_C C,
+D_{\mathrm r}=K_\kappa\sqcup\bigsqcup_C C,
 \]
 on obtient exactement la décomposition disjointe
 \begin{equation}
 \label{eq:annexe-J-decomposition}
 \boxed{
-\Sigma
+\IWSFront
 =
-\Sigma_K\sqcup\bigsqcup_C\Sigma_C.
+\IWSFront_K\sqcup\bigsqcup_C\IWSFront_C.
 }
 \end{equation}
 Cette identité est ensembliste et topologique ; elle n'affirme aucune
@@ -192,10 +192,10 @@ décrire le raccord éventuel entre des morceaux cellulaires distincts.
 \begin{encadre}[title={Proposition \theproposition{} --- Pli et couture de la frontière}]
 Supposons :
 \begin{enumerate}
-\item l'exécution déterministe sur $D$ ;
+\item l'exécution déterministe sur $D_{\mathrm r}$ ;
 \item une signature $\kappa$ localement constante hors de $K_\kappa$ ;
 \item sur chaque cellule hybride $C$, une factorisation
-$\widehat\Omega_\rho|_C=L_C\circ E_C$ ;
+$\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ ;
 \item pour la description locale par niveau, une observable pré-binaire
 continue $g_C$ sans plateau de signe au voisinage considéré.
 \end{enumerate}
@@ -205,11 +205,11 @@ Alors :
 déterminée par la déformation continue de l'exécution de type fixe ;
 localement,
 \[
-\Sigma\cap C=\partial_C\{g_C>0\},
+\IWSFront\cap C=\partial_C\{g_C>0\},
 \]
 et, si $g_C$ est de classe $C^1$ et zéro une valeur régulière,
 \[
-\Sigma\cap C=\{g_C=0\};
+\IWSFront\cap C=\{g_C=0\};
 \]
 \item toute transition d'issue le long d'un chemin continu qui reste dans
 une même cellule est de type C ;
@@ -233,7 +233,7 @@ positif est contenue dans le niveau zéro ; en l'absence de plateau de
 signe, elle lui est égale localement. Si zéro est une valeur régulière,
 le théorème des fonctions implicites donne une hypersurface locale.
 
-Considérons ensuite un chemin continu $\gamma:[a,b]\to D$. Si un point
+Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
 de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
 signature reste constante autour de $t_*$ : la transition est de type C.
 Si $\kappa\circ\gamma$ n'est pas localement constante en $t_*$,
@@ -250,7 +250,7 @@ $K_\kappa$. \hfill$\square$
 \section{Transitions le long d'une famille unidimensionnelle}
 \label{annexe-J-chemins}
 
-Soit $\gamma:I\to D$ une famille continue. Un point $t_*$ est une
+Soit $\gamma:I\to D_{\mathrm r}$ une famille continue. Un point $t_*$ est une
 bascule effective si la lecture binaire prend des valeurs différentes
 de part et d'autre de $t_*$. On distingue :
 
@@ -288,7 +288,7 @@ X_{\mathrm{cut}}(T)=\Phi_T(X_0).
 \]
 La réponse postérieure se factorise alors sous la forme
 \[
-\widehat\Omega_\rho(T)
+\widehat\IWSRespMap_\IWSRes(T)
 =
 L\bigl(\Psi(X_{\mathrm{cut}}(T))\bigr),
 \]
@@ -304,15 +304,15 @@ coordonnée.
 \section{Recomposition sans bascule et bascule sans recomposition}
 \label{annexe-J-independance}
 
-Les ensembles $K_\kappa$ et $\Sigma$ sont logiquement indépendants.
+Les ensembles $K_\kappa$ et $\IWSFront$ sont logiquement indépendants.
 Quatre situations sont possibles :
 \begin{enumerate}
-\item $q\notin K_\kappa$ et $q\notin\Sigma$ : exécution et issue sont
+\item $q\notin K_\kappa$ et $q\notin\IWSFront$ : exécution et issue sont
 localement stables ;
-\item $q\notin K_\kappa$ et $q\in\Sigma$ : pli C ;
-\item $q\in K_\kappa$ et $q\notin\Sigma$ : recomposition
+\item $q\notin K_\kappa$ et $q\in\IWSFront$ : pli C ;
+\item $q\in K_\kappa$ et $q\notin\IWSFront$ : recomposition
 observationnellement neutre ;
-\item $q\in K_\kappa$ et $q\in\Sigma$ : couture K ou transition mixte.
+\item $q\in K_\kappa$ et $q\in\IWSFront$ : couture K ou transition mixte.
 \end{enumerate}
 
 Cette table interdit deux confusions fréquentes : compter les événements
@@ -403,7 +403,7 @@ dichotomie état/protocole.
 La Proposition~\ref{prop:J-pli-couture} ne suppose pas :
 \begin{itemize}
 \item que $K_\kappa$ soit une variété ;
-\item que $\Sigma$ soit globalement lisse ou connexe ;
+\item que $\IWSFront$ soit globalement lisse ou connexe ;
 \item que chaque recomposition change l'issue ;
 \item que chaque bascule change le nombre d'événements ;
 \item que les dates des événements soient constantes dans une cellule ;
@@ -429,7 +429,7 @@ La signature doit rester combinatoire.
 
 \paragraph{Non-unicité de l'exécution.}
 En présence de solutions multiples ou de conflits événementiels non
-résolus, $\kappa$ et $\widehat\Omega$ deviennent multivoques. La
+résolus, $\kappa$ et $\widehat\IWSRespMap$ deviennent multivoques. La
 proposition doit être remplacée par une version en correspondances.
 
 \paragraph{Plateaux pré-binaires.}
@@ -438,8 +438,8 @@ ordinaire. Il faut définir la convention de lecture sur le plateau et
 travailler avec la frontière topologique de l'ensemble d'issue.
 
 \paragraph{Tangences.}
-Un chemin peut toucher $\Sigma$ sans changer d'issue. L'appartenance à
-$\gamma^{-1}(\Sigma)$ localise les candidats, non les bascules effectives.
+Un chemin peut toucher $\IWSFront$ sans changer d'issue. L'appartenance à
+$\gamma^{-1}(\IWSFront)$ localise les candidats, non les bascules effectives.
 
 \paragraph{Points mixtes.}
 À l'intersection d'un pli cellulaire et de $K_\kappa$, attribuer un seul
@@ -473,7 +473,7 @@ La chaîne logique est
 L'annexe suivante ajoute une variable lente de loi $\gamma$. Deux
 présentations pourront alors produire la même réponse en augmentant
 l'état, tandis que deux lois différentes pourront déformer les plis
-$\Sigma_C$ ou déplacer les coutures $K_\kappa$. La distinction établie
+$\IWSFront_C$ ou déplacer les coutures $K_\kappa$. La distinction établie
 ici est donc nécessaire pour ne pas attribuer à la plasticité une
 variation qui proviendrait seulement d'une recomposition du protocole.
 
@@ -493,8 +493,8 @@ $C_k$ & intérieur relatif d'une classe de signature constante \\
 $K_\kappa$ & lieu où la signature n'est pas localement constante \\
 $E_C$ & carte d'état de coupure ou d'observation dans une cellule \\
 $g_C$ & observable pré-binaire cellulaire \\
-$\Sigma_C$ & partie de la frontière située dans une cellule \\
-$\Sigma_K$ & partie de la frontière située sur le lieu de recomposition \\
+$\IWSFront_C$ & partie de la frontière située dans une cellule \\
+$\IWSFront_K$ & partie de la frontière située sur le lieu de recomposition \\
 C & transition à signature localement constante \\
 K & transition rencontrant une recomposition de signature \\
 \bottomrule

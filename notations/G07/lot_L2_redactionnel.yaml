@@ -1,0 +1,83 @@
+# G0.7, lot L2 : sondes, cartes de réponse, frontières, contenus, appropriation.
+# Sites rédactionnels rédigés. Les sites de substitution sont générés par
+# notations/scripts/apply_G07.py --lot L2 --fiche depuis l'état de base (commit de clôture de L1).
+# Chaque texte « avant » est unique dans son fichier à l'état de base ; « lignes » donne la variation
+# déclarée du nombre de lignes (0 par défaut). Les occurrences de motifs de L2 situées dans un site
+# rédactionnel sont traitées par ce site (un seul passage) ; « ajouts » recense les écritures
+# introduites hors remplacement.
+base: c163919
+sites:
+  - id: L2-E01
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7, C7-COMPL]
+    nature: suppression de symbole (définition)
+    avant: "On le note\n\\[\n\\Sigma_{\\mathrm{ext}}\n=\n\\left\\{"
+    apres: "Ce régime d'extinction exacte est l'ensemble des états\n\\[\n\\left\\{"
+    lignes: -2
+    source: "rédaction indicative validée (G0_05c § 22.2, l. 118 ; complément C7 § 23.1) : type (ensemble d'états) et domaine ambiant préservés"
+  - id: L2-E02
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7, C7-COMPL]
+    nature: suppression de symbole (hypothèse d'un théorème)
+    avant: "de la regraine appartient à $\\Sigma_{\\mathrm{ext}}$, il existe une"
+    apres: "de la regraine est dans le régime d'extinction exacte ($p=\\chi=\\theta=0$), il existe une"
+    source: "rédaction indicative validée (§ 22.2, l. 200) : équivalent par définition"
+  - id: L2-E03
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7, C7-COMPL]
+    nature: suppression de symbole (démonstration)
+    avant: "état au moment de la regraine appartienne à\n$\\Sigma_{\\mathrm{ext}}$. Par (E2), on a"
+    apres: "état au moment de la regraine soit dans le\nrégime d'extinction exacte. Par (E2), on a"
+    source: "rédaction indicative validée (§ 22.2, l. 223) : l'appel à (E2) est conservé tel quel"
+  - id: L2-E04
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7, C7-COMPL]
+    nature: suppression de symbole
+    avant: "regraine. Lorsque le protocole rejoint $\\Sigma_{\\mathrm{ext}}$, il"
+    apres: "regraine. Lorsque le protocole conduit au régime d'extinction exacte, il"
+    source: "rédaction indicative validée (§ 22.2, l. 323)"
+  - id: L2-E05
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7, C7-COMPL]
+    nature: suppression de symbole (portée d'un théorème)
+    avant: "est exact sur $\\Sigma_{\\mathrm{ext}}$. En pratique, les"
+    apres: "est exact dans le régime d'extinction exacte $p=\\chi=\\theta=0$. En pratique, les"
+    source: "rédaction indicative validée (§ 22.2, l. 628)"
+  - id: L2-E06
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C7-COMPL]
+    nature: retrait d'une entrée de table de notation
+    avant: "& épisode de regraine, appartenant au protocole \\\\\n$\\Sigma_{\\mathrm{ext}}$\n& régime d'extinction exacte $p=\\chi=\\theta=0$ \\\\"
+    apres: "& épisode de regraine, appartenant au protocole \\\\"
+    lignes: -2
+    source: "complément C7 (§ 23.1) : entrée de la table de l'annexe H retirée"
+  - id: L2-E07
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [D-A3]
+    nature: désignation en toutes lettres
+    avant: "où $\\mathbf s_{\\mathrm r}$ est le contenu survivant à la regraine."
+    apres: "où $\\mathbf s_{\\mathrm r}$ est le contenu survivant à la regraine et $\\IWSContents$ l'espace des contenus survivants."
+    ajouts: {'\IWSContents': 1}
+    source: "D-A3, Σc-1 (G0_05d § 12) : espace désigné en toutes lettres à sa première introduction (théorème de réduction, l. 203), sans ambiant, structure ni topologie nouvelles"
+  - id: L2-E08
+    fichier: Volume_I/Annexes/IWS_ANNEXE_H.tex
+    decisions: [C8-C10]
+    nature: titre (chaîne de signet PDF)
+    avant: "\\texorpdfstring{$\\Omega$}{Omega}"
+    apres: "\\texorpdfstring{$\\IWSRespMap$}{Q}"
+    source: "G0_05c § 21.2 : le titre « Nature de la fonction Ω » (l. 262) suit \\mathcal Q ; étiquette annexe-H-nature-Omega conservée"
+  - id: L2-E09
+    fichier: Volume_I/Annexes/IWS_ANNEXE_J.tex
+    decisions: [D-B1]
+    nature: convergence (suppression de l'abréviation D := D_r)
+    avant: "D:=D_{\\mathrm r},"
+    apres: "D_{\\mathrm r},"
+    source: "D-B1 (G0_05d § 16) : D harmonisé sur D_r aux douze sites ; l'abréviation n'a plus d'objet, le domaine et sa topologie relative sont inchangés"
+  - id: L2-E10
+    fichier: Volume_I/IWS_PART_II.tex
+    decisions: [C8-C10-COMPL]
+    nature: renvoi anticipé
+    avant: "Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes."
+    apres: "Ici, \\(\\IWSProbe\\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\\ref{t3-terrain-frontieres-reponse}). Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes."
+    ajouts: {'\IWSProbe': 1}
+    source: "complément C8–C10 (G0_05c § 22.1) : renvoi anticipé du livre II vers la définition du livre III, sans duplication ; COL-RESP-03 non résolue (R-G0-23)"

@@ -402,3 +402,111 @@ Aucune sortie de compilation.
 | état courant | corpus **en cours d'harmonisation** | contrôles du lot en cours (`apply_G07.py --controler`) |
 
 Un lot clos est contrôlé sur son **état de clôture** : la base du lot suivant dès que la fiche de celui-ci existe (sinon l'arbre de travail). Ainsi le contrôle de L1 reste reproductible après l'application de L2, et les inventaires historiques comme les fichiers dérivés figés ne sont jamais recalculés sur un état modifié.
+
+## 11. Lot L2 — sondes, cartes de réponse, frontières, contenus, appropriation (01/12/2026 ; validé le 01/12/2026)
+
+**Base :** commit de clôture de L1 (`c163919`), référence immédiate du lot ; références figées de G0.0 préservées. Résultat validé par l'auteur (§ 11.5), committé et poussé.
+
+### 11.1 Fiche et application
+
+**Fiche** (`notations/G07/`) : 10 sites rédactionnels rédigés (`lot_L2_redactionnel.yaml`) et 302 sites de substitution générés depuis la base, soit **312 sites** (`lot_L2.yaml`). Chaque site de substitution porte son motif, sa ligne, sa colonne et son contexte.
+
+**Un seul passage.** Toutes les occurrences des onze motifs de L2 sont traitées ensemble ; une occurrence située dans un site rédactionnel est traitée par ce site. Les lignes multi-décisions de G0.5e § 6 (annexe H l. 203, 594 ; annexe J l. 121, 126, 128) sont donc modifiées en une fois.
+
+**Adaptations de `apply_G07.py`** (sans effet sur la fiche de L1, régénérée à l'identique) :
+- réconciliation par motif (substitutions + occurrences traitées dans un site rédactionnel) ;
+- écriture contextuelle : un D en indice nu (`\operatorname{int}_D`, `\partial_D`) devient `{D_{\mathrm r}}`, pour éviter un double indice ;
+- variation du nombre de lignes déclarée par site (`lignes`), contrôlée ; lignes modifiées établies par alignement (difflib) ;
+- décomptes de macros bornés au nom (`\IWSRes` n'est pas compté dans `\IWSRespMap`, ni `\IWSProbe` dans `\IWSProbeDom`) ;
+- contrôle de portée des macros nouvelles ; copie de rendu générique (`rendu`).
+
+**Réconciliation par motif [CTRL]** (310 occurrences) :
+
+| Motif | Décision | Occurrences | Traitement | Nouvelle écriture |
+|---|---|---|---|---|
+| P-C1-RHO | C1 | **89** (H 31, I 29, K 12, livre III 10, J 7) | 89 substitutions | `\IWSRes` |
+| P-C8-OMEGA-III | C8–C10 | **28** | 28 substitutions (dont \mathcal G_{Ω,ρ} → \mathcal G_{𝔘,𝔯}, ∂_Ω, \mathfrak B_Ω) | `\IWSProbeDom` |
+| P-C8-OMEGA-HK | C8–C10 | **72** (H 36, I 20, J 7, K 9) | 71 substitutions + 1 dans E08 | `\IWSRespMap` (décorations `\widehat`, ^{(4)}, ^{(5)} préservées) |
+| P-C8-U-III | C8–C10 | **53** | 53 substitutions (dont 8 en indice de \mathcal H_u) | `\IWSProbe` |
+| P-C8-U-II | C8-C10-COMPL | **4** (livre II l. 1822–1827) | 4 substitutions | `\IWSProbe` |
+| P-C7-SIGMA | C7 | **34** (I 9, J 21, K 4) | 34 substitutions | `\IWSFront` |
+| P-C7-SIGMA-EXT | C7, C7-COMPL | **6** | E01–E06 (suppression) | aucun symbole |
+| P-DA3-BOLDS | D-A3 | **6** (annexe F) | 6 substitutions | `\IWSMem` |
+| P-DA3-CALS | D-A3 | **3** (annexe H l. 203, 293, 594) | 3 substitutions | `\IWSContents` |
+| P-DB1-D | D-B1 | **12** (annexe J, 11 lignes) | 11 substitutions + E09 | `D_{\mathrm r}` (LaTeX direct, écriture existante) |
+| P-DC-A | D-C (Ap-1) | **3** (livre II l. 644, 648, 651) | 3 substitutions | `\mathcal A_1` (LaTeX direct, écriture existante) |
+
+| Fichier | Sites (substitutions + rédactionnels) | Lignes de la base modifiées | Variation du nombre de lignes |
+|---|---|---|---|
+| annexe H | 77 (69 + 8) | 49 | −4 (E01, E06) |
+| livre III | 91 (91 + 0) | 61 | 0 |
+| annexe I | 58 | 29 | 0 |
+| annexe J | 47 (46 + 1) | 33 | 0 |
+| annexe K | 25 | 13 | 0 |
+| livre II | 8 (7 + 1) | 8 | 0 |
+| annexe F | 6 | 6 | 0 |
+
+### 11.2 Sites rédactionnels (contrôle différentiel du sens)
+
+| Site | Décisions | Avant → après | Contrôle du sens |
+|---|---|---|---|
+| E01 annexe H l. 116–119 | C7, C7-COMPL | « On le note \[ Σ_ext = {(y,p,χ,θ,𝐬) \| p = χ = θ = 0}. \] » → « Ce régime d'extinction exacte est l'ensemble des états \[ {(y,p,χ,θ,𝐬) \| p = χ = θ = 0}. \] » | rédaction indicative validée (G0.5c § 22.2) ; type (ensemble d'états) et domaine ambiant préservés ; 2 lignes de moins |
+| E02 théorème `thm:H-contenu-survivant` (l. 200) | C7 | « appartient à Σ_ext » → « est dans le régime d'extinction exacte (p = χ = θ = 0) » | hypothèse équivalente par définition ; énoncé inchangé par ailleurs |
+| E03 démonstration (l. 222–223) | C7 | « appartienne à Σ_ext » → « soit dans le régime d'extinction exacte » | l'appel à (E2) est conservé tel quel |
+| E04 l. 323 | C7 | « rejoint Σ_ext » → « conduit au régime d'extinction exacte » | atteinte du régime ; préservé |
+| E05 l. 628 | C7 | « exact sur Σ_ext » → « exact dans le régime d'extinction exacte p = χ = θ = 0 » | portée du théorème préservée ; prépare l'extinction approchée |
+| E06 table de l'annexe H | C7-COMPL | entrée « Σ_ext & régime d'extinction exacte p = χ = θ = 0 » retirée | complément C7 ; 2 lignes de moins |
+| E07 annexe H l. 214 | D-A3 (Σc-1) | « où 𝐬_r est le contenu survivant à la regraine. » → « … à la regraine et \mathcal C l'espace des contenus survivants. » | désignation en toutes lettres à la première introduction du symbole (théorème de réduction, l. 203) ; ni ambiant, ni structure, ni topologie |
+| E08 titre de l'annexe H l. 262 | C8–C10 | `\texorpdfstring{$\Omega$}{Omega}` → `\texorpdfstring{$\IWSRespMap$}{Q}` | le titre suit \mathcal Q (§ 21.2) ; étiquette `annexe-H-nature-Omega` conservée. [CONSTAT] le volume I ne produit pas de signets (`main.out` absent) : la chaîne de signet n'a pas d'effet visible |
+| E09 annexe J l. 65 | D-B1 | « D := D_r, » → « D_r, » (« On travaillera désormais sur D_r, muni de sa topologie relative ») | convergence : l'abréviation n'a plus d'objet une fois D écrit D_r ; domaine, topologie relative et partition D_r = K_κ ⊔ ⨆ C inchangés ; non assimilé à l'ensemble de saut ; D de l'annexe K conservé |
+| E10 livre II l. 1830 | C8-C10-COMPL | phrase ajoutée : « Ici, 𝔲 est le paramètre d'une famille de sondes, défini au Tome III (section \ref{t3-terrain-frontieres-reponse}). » | renvoi anticipé sans duplication ; aucune identité de rôle entre 𝔲 et une entrée ; COL-RESP-03 non résolue (R-G0-23) |
+
+**Hors du lot, conservés :** u (entrée du noyau, livre I et annexes A–C, K), u_max, u_1, u_⊥ (annexe F ; F-III.3) ; Ω du volume II et des compagnons ; Σ des coupes du volume II ; Z_ext (annexe I) ; \vec s, \vec χ (livre III) ; \mathbf s des annexes H–I ; \mathcal U_4, \mathcal U_5 ; identifiants LaTeX (`eq:annexe-H-definition-omega`, `annexe-H-nature-Omega`, `eq:annexe-I-Sigma`, `eq:annexe-H-extinction`…). Le raccord du livre III l. 333–344 (D-A1, D-A1-COMPL) relève de L5 : seuls ρ et u y sont remplacés. Aucune figure modifiée (L6).
+
+**Contrôle de l'hypothèse topologique de l'annexe H l. 594 (D-A3) [CTRL / CONSTAT]** :
+- le corollaire `cor:H-localisation-bascules` et sa démonstration mobilisent une topologie sur \mathcal C (frontière ∂A_{𝒫,𝔯}, composantes de \mathcal C ∖ ∂A, intérieur, voisinage) ; l'annexe H ne déclare ni espace ambiant ni topologie pour \mathcal C ;
+- la carte d'écriture est scalaire, S_𝒜 : I → ℝ, et le contenu s'écrit S_𝒜(s_0)𝐮_1 (famille alignée, l. 66–70, 322–327) : dans ce cadre, où le corollaire est appliqué, la topologie de ℝ transportée sur la droite s𝐮_1 est disponible, et la frontière relative de A ∩ {s𝐮_1} est contenue dans ∂A pour toute topologie de \mathcal C induisant celle de la droite ;
+- pour une famille non alignée, la structure topologique de \mathcal C reste à déclarer (par exemple une partie de ℝ², comme \mathbf s ∈ ℝ² à l'annexe F, ou une partie de ℝⁿ munie de sa topologie relative, convention des annexes I et J) ;
+- bilan : hypothèse **implicite, disponible dans le cadre aligné**, non déclarée en général. C'est une lacune de déclaration, non une difficulté scientifique établie. Elle ne relève pas du raccord R2 ↔ H–K et n'est donc pas rapprochée de R-G0-19. Aucune réserve nouvelle, aucune modification ; soumise à l'auteur (une déclaration éventuelle serait un complément définitionnel de type L5).
+
+### 11.3 Contrôles [CTRL]
+
+| Contrôle | Résultat |
+|---|---|
+| Réconciliation | 312 sites appliqués sur 312 ; 310 occurrences des onze motifs ; aucune ligne modifiée hors des sites ; variation du nombre de lignes égale à la déclaration (annexe H −4, autres 0) ; aucun autre fichier de `Volume_I/` ou `Volume_II/` modifié (volume II inchangé) |
+| Rétro-substitution par site | rétablir chaque site à sa position redonne l'état de base octet pour octet, dans les 7 fichiers ; retouche d'un site détectée (test) |
+| Contrôle de rendu | copie où les sites rédactionnels, les ρ et les écritures en LaTeX direct (D_r, \mathcal A_1) sont rétablis, et où `\IWSProbeDom`, `\IWSRespMap`, `\IWSProbe`, `\IWSFront`, `\IWSMem`, `\IWSContents` sont rendus par leur ancien jeton (Ω, Ω, u, Σ, \boldsymbol s, \mathcal S) : PDF du volume I **identique octet pour octet** à celui de L1. Les substitutions par macro sont donc purement notationnelles ; celles de ρ l'étaient déjà (§ 10.3) ; celles de D et \mathcal A sont contrôlées par rétro-substitution textuelle |
+| Contrôle positif | `\IWSRes` **398** = 309 + 89 ; `\IWSProbeDom` **28** ; `\IWSRespMap` **72** ; `\IWSProbe` **58** = 57 + 1 (E10) ; `\IWSFront` **34** ; `\IWSMem` **6** ; `\IWSContents` **4** = 3 + 1 (E07) ; `D_{\mathrm r}` (annexe J) **15** = 4 + 11 ; `\mathcal A_1` (livre II) **4** = 1 + 3 ; macros nouvelles absentes hors de leur portée ; chaque texte « après » rédactionnel présent une fois |
+| Motifs résiduels | **nuls** : les onze motifs de L2 et P-C6-PROF (L1) ; **inchangés** (lots ultérieurs) : P-C9-VTH 40, P-DB2-C-I 4, P-DB2-C-B 5, P-DB4-A12-D 8, P-DB4-A12-II 5, P-DC-RB 14, P-DC-GN 1, P-B9-K7 3 |
+| Lot L1 | contrôlé sur son état de clôture (`c163919`) : conforme |
+| Étiquettes | ensemble des `\label` de chaque fichier inchangé |
+
+**Compilation du volume I** (séquence de référence G0.0, pdflatex, `SOURCE_DATE_EPOCH` fixé, copies hors dépôt) ; le volume II n'est pas modifié par L2 :
+
+| | L1 → L2 |
+|---|---|
+| Codes de sortie | 0 0 0 0 → 0 0 0 0 |
+| Pages | 306 → 306 |
+| Erreurs ; références ou citations non définies | 0 ; 0 → identique |
+| Overfull / underfull | 2 / 7 → 2 / 7 |
+| Avertissements | 0 → 0 |
+| Labels | 525 → 525 ; **un seul change de page** : `eq:annexe-H-etat-reduit` (H.3), 254 → 255 |
+
+**Écarts de composition (documentés, attendus) :** le texte de 41 pages diffère (glyphes 𝔘, \mathcal Q, 𝔲, \mathcal F, \mathcal C, 𝔯, D_r, \mathcal A_1 et sites rédactionnels). Le découpage ne change qu'en page 254–255 : après E01, la phrase « Après application de la regraine… » et l'équation (H.3) passent en page 255 ; la page 255 absorbe ce report, et les pages suivantes commencent comme en L1. Aucun réglage de mise en page.
+
+**Non-régression :** `render_registry.py --check`, `consolidate_G05e.py --check`, `build_crosswalk.py`, `build_collisions.py` (fichiers dérivés G0.4 non réécrits), `check_regression.py` (0 différence), `check_notations.py --inventaire --ref 6a637c8` (20 / 20), `check_macros_latex.py` (trois moteurs) : conformes. 72 tests passent. Lean, figures, preuves compagnons et dépôts connexes non modifiés. Réserves R-G0-04, R-G0-19, R-G0-20, R-G0-23 et R-G0-24 inchangées.
+
+### 11.4 Commit envisagé (après validation)
+
+- 7 manuscrits : `Volume_I/IWS_PART_II.tex`, `IWS_PART_III.tex`, `Annexes/IWS_ANNEXE_F.tex`, `H`, `I`, `J`, `K`.
+- `notations/G07/lot_L2_redactionnel.yaml`, `notations/G07/lot_L2.yaml`.
+- `notations/scripts/apply_G07.py`, `notations/scripts/tests/test_G07.py`.
+- `audits/G0/G0_07_application_plan.md`, `audits/G0/STATUS.md`.
+
+Aucune sortie de compilation.
+
+### 11.5 Validation (01/12/2026)
+
+Transformations et contrôles du § 11 validés intégralement : 312 sites réconciliés, décomptes positifs, annulation des motifs ciblés par L1 et L2, interventions rédactionnelles, suppression des quatre lignes de l'annexe H, déplacement de l'équation H.3. Aucune compensation de mise en page. Dispositif de contrôle des lots clos sur leur état de clôture validé ; trois niveaux de référence préservés. Périmètre du § 11.4 validé ; commit et push autorisés sur `harmonisation/g0`, sans fusion dans `main`.
+
+**Hypothèse topologique de l'annexe H** : difficulté de déclaration **consignée pour L5**, sans modification à ce stade, sans réserve nouvelle et sans rattachement à R-G0-19 ; ne bloque pas L2. Un contrôle conjoint (topologie requise, portée du corollaire, hypothèses mobilisées, cas aligné et cadre général) est présenté avant toute intervention en L5 (§ 12).

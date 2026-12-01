@@ -51,6 +51,47 @@ LOTS = {
         motifs_reduits={'P-C1-RHO': 89},      # décompte résiduel attendu (traitement en L2)
         positif={'\\IWSRes': ('Volume_I/main.tex Volume_I/IWS_PART_III.tex Volume_I/Annexes/IWS_ANNEXE_[G-L].tex', 309)},
     ),
+    'L2': dict(
+        # un seul passage : toutes les occurrences des motifs de L2 sont traitées ensemble, site par site ;
+        # « apres_indice » : écriture utilisée quand l'occurrence est un indice nu (précédée de « _ »)
+        substitutions=[
+            dict(motif='P-C1-RHO', avant='\\rho', apres='\\IWSRes', decisions=['C1']),
+            dict(motif='P-C8-OMEGA-III', avant='\\Omega', apres='\\IWSProbeDom', decisions=['C8-C10']),
+            dict(motif='P-C8-OMEGA-HK', avant='\\Omega', apres='\\IWSRespMap', decisions=['C8-C10']),
+            dict(motif='P-C8-U-III', avant='u', apres='\\IWSProbe', decisions=['C8-C10']),
+            dict(motif='P-C8-U-II', avant='u', apres='\\IWSProbe', decisions=['C8-C10-COMPL']),
+            dict(motif='P-C7-SIGMA', avant='\\Sigma', apres='\\IWSFront', decisions=['C7']),
+            dict(motif='P-DA3-BOLDS', avant='\\boldsymbol s', apres='\\IWSMem', decisions=['D-A3']),
+            dict(motif='P-DA3-CALS', avant='\\mathcal S', apres='\\IWSContents', decisions=['D-A3']),
+            dict(motif='P-DB1-D', avant='D', apres='D_{\\mathrm r}', apres_indice='{D_{\\mathrm r}}', decisions=['D-B1']),
+            dict(motif='P-DC-A', avant='\\mathcal A', apres='\\mathcal A_1', decisions=['D-C']),
+        ],
+        lignes_reservees=[],
+        # occurrences par motif (substitutions + occurrences traitées dans un site rédactionnel)
+        attendu_par_motif={'P-C1-RHO': 89, 'P-C8-OMEGA-III': 28, 'P-C8-OMEGA-HK': 72, 'P-C8-U-III': 53,
+                           'P-C8-U-II': 4, 'P-C7-SIGMA-EXT': 6, 'P-C7-SIGMA': 34, 'P-DA3-BOLDS': 6,
+                           'P-DA3-CALS': 3, 'P-DB1-D': 12, 'P-DC-A': 3},
+        # motifs nuls après le lot (cumul L1 + L2)
+        motifs_soldes=['P-C6-PROF', 'P-C1-RHO', 'P-C8-OMEGA-III', 'P-C8-OMEGA-HK', 'P-C8-U-III', 'P-C8-U-II',
+                       'P-C7-SIGMA-EXT', 'P-C7-SIGMA', 'P-DA3-BOLDS', 'P-DA3-CALS', 'P-DB1-D', 'P-DC-A'],
+        motifs_reduits={},
+        positif={
+            '\\IWSRes': ('Volume_I/main.tex Volume_I/IWS_PART_III.tex Volume_I/Annexes/IWS_ANNEXE_[G-L].tex', 398),
+            '\\IWSProbeDom': ('Volume_I/IWS_PART_III.tex', 28),
+            '\\IWSRespMap': ('Volume_I/Annexes/IWS_ANNEXE_[H-K].tex', 72),
+            '\\IWSProbe': ('Volume_I/IWS_PART_III.tex Volume_I/IWS_PART_II.tex', 58),
+            '\\IWSFront': ('Volume_I/Annexes/IWS_ANNEXE_[IJK].tex', 34),
+            '\\IWSMem': ('Volume_I/Annexes/IWS_ANNEXE_F.tex', 6),
+            '\\IWSContents': ('Volume_I/Annexes/IWS_ANNEXE_H.tex', 4),
+            'D_{\\mathrm r}': ('Volume_I/Annexes/IWS_ANNEXE_J.tex', 15),
+            '\\mathcal A_1': ('Volume_I/IWS_PART_II.tex', 4),
+        },
+        # macros nouvelles de L2 : absentes de tout autre fichier du volume I
+        macros_portee=['\\IWSContents', '\\IWSFront', '\\IWSMem', '\\IWSProbe', '\\IWSProbeDom', '\\IWSRespMap'],
+        # contrôle de rendu : macros rendues par l'ancienne écriture ; les autres substitutions sont rétablies
+        rendu={'\\IWSProbeDom': '\\Omega', '\\IWSRespMap': '\\Omega', '\\IWSProbe': 'u', '\\IWSFront': '\\Sigma',
+               '\\IWSMem': '\\boldsymbol s', '\\IWSContents': '\\mathcal S'},
+    ),
 }
 
 
@@ -82,6 +123,12 @@ def lecteur(ref):
     return lambda p: git_show(ref, p)
 
 
+def compter(txt, ecriture):
+    """Occurrences d'une écriture ; un nom de macro ne compte pas comme préfixe d'un autre (\\IWSRes / \\IWSRespMap)."""
+    rx = re.escape(ecriture) + ('(?![a-zA-Z])' if re.fullmatch(r'\\[a-zA-Z]+', ecriture) else '')
+    return len(re.findall(rx, txt))
+
+
 def ligne_de(txt, pos):
     return txt.count('\n', 0, pos) + 1
 
@@ -105,11 +152,11 @@ def construire(lot):
         t = texte(s['fichier'])
         if t.count(s['avant']) != 1:
             raise Erreur('%s : texte « avant » trouvé %d fois' % (s['id'], t.count(s['avant'])))
-        if s['avant'].count('\n') != s['apres'].count('\n'):
-            raise Erreur('%s : nombre de lignes modifié' % s['id'])
+        if s['avant'].count('\n') + s.get('lignes', 0) != s['apres'].count('\n'):
+            raise Erreur('%s : variation du nombre de lignes différente de la déclaration' % s['id'])
         if s['avant'].count('\\rho') - s['apres'].count('\\rho') != s.get('rho', 0):
             raise Erreur('%s : décompte rho incohérent' % s['id'])
-        if s['apres'].count('\\IWSRes') - s['avant'].count('\\IWSRes') - s.get('rho', 0) != s.get('iwsres_ajoutes', 0):
+        if compter(s['apres'], '\\IWSRes') - compter(s['avant'], '\\IWSRes') - s.get('rho', 0) != s.get('iwsres_ajoutes', 0):
             raise Erreur('%s : décompte iwsres_ajoutes incohérent' % s['id'])
         a = t.find(s['avant'])
         d = dict(s, debut=a, fin=a + len(s['avant']), ligne=ligne_de(t, a), type='redactionnel')
@@ -134,6 +181,7 @@ def construire(lot):
 
     reservees = {(f, ligne_de(texte(f), p)) for mid in conf['lignes_reservees'] for f, p, _ in hits(mid)}
     n = 0
+    par_motif = {}
     for sub in conf['substitutions']:
         for f, p, q in hits(sub['motif']):
             t = texte(f)
@@ -144,16 +192,36 @@ def construire(lot):
             if any(a <= p < b for a, b in spans.get(f, [])):
                 continue
             n += 1
+            par_motif[sub['motif']] = par_motif.get(sub['motif'], 0) + 1
+            apres = sub['apres']
+            if 'apres_indice' in sub and t[p - 1] == '_':
+                apres = sub['apres_indice']
             debl = t.rfind('\n', 0, p) + 1
             finl = t.find('\n', p)
-            sites.append(dict(id='%s-R%03d' % (lot, n), fichier=f, type='substitution', avant=sub['avant'],
-                              apres=sub['apres'], decisions=sub['decisions'], debut=p, fin=q,
-                              ligne=ligne_de(t, p), colonne=p - debl,
-                              contexte=t[max(debl, p - 60):min(finl if finl >= 0 else len(t), q + 60)]))
-    total = n + sum(s.get('rho', 0) for s in red['sites'])
-    if total != conf['attendu_substitutions']:
-        raise Erreur('substitutions : %d (sites %d + sites rédactionnels %d), attendu %d' % (
-            total, n, total - n, conf['attendu_substitutions']))
+            d = dict(id='%s-R%03d' % (lot, n), fichier=f, type='substitution', avant=sub['avant'],
+                     apres=apres, decisions=sub['decisions'], debut=p, fin=q,
+                     ligne=ligne_de(t, p), colonne=p - debl,
+                     contexte=t[max(debl, p - 60):min(finl if finl >= 0 else len(t), q + 60)])
+            if 'attendu_par_motif' in conf:
+                d['motif'] = sub['motif']
+            sites.append(d)
+    if 'attendu_par_motif' in conf:
+        # réconciliation par motif : substitutions + occurrences situées dans un site rédactionnel
+        for mid, att in conf['attendu_par_motif'].items():
+            dans = sum(1 for f, p, _ in hits(mid) if any(a <= p < b for a, b in spans.get(f, [])))
+            tot = par_motif.get(mid, 0) + dans
+            if tot != att:
+                raise Erreur('%s : %d occurrences (substitutions %d + sites rédactionnels %d), attendu %d' % (
+                    mid, tot, par_motif.get(mid, 0), dans, att))
+        for s in red['sites']:
+            for macro, k in s.get('ajouts', {}).items():
+                if compter(s['apres'], macro) - compter(s['avant'], macro) != k:
+                    raise Erreur('%s : ajouts de %s incohérents' % (s['id'], macro))
+    else:
+        total = n + sum(s.get('rho', 0) for s in red['sites'])
+        if total != conf['attendu_substitutions']:
+            raise Erreur('substitutions : %d (sites %d + sites rédactionnels %d), attendu %d' % (
+                total, n, total - n, conf['attendu_substitutions']))
     par_f = {}
     for s in sites:
         par_f.setdefault(s['fichier'], []).append(s)
@@ -201,7 +269,7 @@ def fiche(lot, base, par_f, red):
     for f in sorted(par_f):
         for s in par_f[f]:
             d = {k: s[k] for k in ('id', 'type', 'fichier', 'ligne', 'decisions', 'avant', 'apres')}
-            for k in ('colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'source'):
+            for k in ('motif', 'colonne', 'contexte', 'nature', 'rho', 'iwsres_ajoutes', 'lignes', 'ajouts', 'source'):
                 if k in s:
                     d[k] = s[k]
             sites.append(d)
@@ -234,13 +302,20 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
             continue
         if retablir(cur, par_f[f], pos) != fichiers[f]:
             err.append('%s : la rétro-substitution par site ne redonne pas l\'état de base' % f)
-        if cur.count('\n') != fichiers[f].count('\n'):
-            err.append('%s : nombre de lignes modifié' % f)
+        delta = sum(s.get('lignes', 0) for s in par_f[f])
+        if cur.count('\n') != fichiers[f].count('\n') + delta:
+            err.append('%s : nombre de lignes : %+d, déclaré %+d' % (f, cur.count('\n') - fichiers[f].count('\n'), delta))
         lignes_sites = set()
         for s in par_f[f]:
             l0 = s['ligne']
             lignes_sites.update(range(l0, l0 + s['avant'].count('\n') + 1))
-        modifiees = {i + 1 for i, (x, y) in enumerate(zip(fichiers[f].split('\n'), cur.split('\n'))) if x != y}
+        # lignes de l'état de base touchées (alignement par difflib : tient compte des lignes supprimées)
+        import difflib
+        modifiees = set()
+        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, fichiers[f].split('\n'), cur.split('\n'),
+                                                           autojunk=False).get_opcodes():
+            if op != 'equal':
+                modifiees.update(range(i1 + 1, max(i2, i1 + 1) + 1))
         if modifiees - lignes_sites:
             err.append('%s : lignes modifiées hors sites : %s' % (f, sorted(modifiees - lignes_sites)[:10]))
         if labels(cur) != labels(fichiers[f]):
@@ -275,7 +350,7 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
             err.append('%s : %d, attendu %d' % (m['id'], len(h), att))
     # contrôle positif
     for macro, (globs, att) in conf['positif'].items():
-        n = sum(lire(f).count(macro) for g in globs.split() for f in glob.glob(g))
+        n = sum(compter(lire(f), macro) for g in globs.split() for f in glob.glob(g))
         rapport.append('positif %-10s %4d  attendu %4d  %s' % (macro, n, att, 'OK' if n == att else 'ÉCART'))
         if n != att:
             err.append('positif %s : %d, attendu %d' % (macro, n, att))
@@ -284,6 +359,13 @@ def controler(lot, base, fichiers, par_f, ref='auto'):
         for s in ss:
             if s['type'] == 'redactionnel' and cur.count(s['apres']) != 1:
                 err.append('%s : texte « apres » non unique ou absent' % s['id'])
+    # macros nouvelles du lot : employées seulement dans leur portée
+    for macro in sorted(conf.get('macros_portee', ())):
+        portee = {f for g in conf['positif'][macro][0].split() for f in glob.glob(g)}
+        ailleurs = [f for f in sorted(glob.glob('Volume_I/*.tex') + glob.glob('Volume_I/Annexes/*.tex'))
+                    if f not in portee and compter(lire(f), macro)]
+        if ailleurs:
+            err.append('%s employée hors de sa portée : %s' % (macro, ailleurs))
     rapport.insert(0, 'état contrôlé : %s' % (ref or 'arbre de travail'))
     return err, rapport
 
@@ -319,10 +401,21 @@ def main():
             nouveaux, pos = appliquer_textes(fichiers, par_f)
             for v in ('Volume_I', 'Volume_II'):
                 shutil.copytree(v, os.path.join(a.retro, v))
+            rendu = LOTS[a.lot].get('rendu')
+            garder = (lambda s: s['type'] == 'substitution') if rendu is None else \
+                (lambda s: s['type'] == 'substitution' and s['apres'] in rendu)
             for f, ss in par_f.items():
                 cur = open(f, encoding='utf-8').read()
-                t = retablir(cur, ss, pos, garder=lambda s: s['type'] == 'substitution')
+                t = retablir(cur, ss, pos, garder=garder)
                 open(os.path.join(a.retro, f), 'w', encoding='utf-8').write(t)
+            if rendu:
+                # macros rendues par l'ancienne écriture (non groupée : jeton d'origine), juste après le chargement
+                m = os.path.join(a.retro, 'Volume_I/main.tex')
+                t = open(m, encoding='utf-8').read()
+                ligne = next(l for l in t.split('\n') if l.startswith('\\usepackage{iws-notations}'))
+                ajout = ''.join('\\renewcommand{%s}{%s}' % (k, v) for k, v in sorted(rendu.items()))
+                t = t.replace(ligne, '\\usepackage{iws-notations}' + ajout + ligne[len('\\usepackage{iws-notations}'):], 1)
+                open(m, 'w', encoding='utf-8').write(t)
             print('copie de rendu écrite dans %s' % a.retro)
             return 0
         err, rapport = controler(a.lot, base, fichiers, par_f)

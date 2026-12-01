@@ -28,13 +28,13 @@ z=(p,\chi,\theta,s).
 \]
 Il existe une carte
 \[
-\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
 \]
 telle que
 \[
 \mathcal R_z^\IWSRes(\mathcal P)
 =
-\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s).
 \]
 La réduction de l'Appendice~H est la restriction de cette carte à la
 section $p=\chi=\theta=0$.
@@ -200,7 +200,7 @@ Sous (A1)--(A4), pour toute sonde admissible $\mathcal P$ et toute
 résolution $\IWSRes$, il existe une application unique sur le domaine
 atteignable
 \[
-\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
 \]
 telle que, pour tout état aligné regrainé de résumé
 $z=(p,\chi,\theta,s)$,
@@ -209,7 +209,7 @@ $z=(p,\chi,\theta,s)$,
 \boxed{
 \mathcal R_z^\IWSRes(\mathcal P)
 =
-\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s).
 }
 \end{equation}
 Deux histoires qui déposent le même $z$ avant la sonde sont donc
@@ -225,7 +225,7 @@ s'ajoute $p$. Pour $z\in Z$, choisissons une valeur admissible quelconque
 $ssc_0$ et posons
 \begin{equation}
 \label{eq:annexe-I-definition-Omega}
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 :=
 \omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
@@ -234,7 +234,7 @@ $ssc_0$ et posons
 \end{equation}
 Par (A3), cette définition ne dépend pas du choix de $ssc_0$. Par (A1),
 l'exécution et sa lecture sont univoques. Ainsi
-$\widehat\Omega_{\mathcal P,\rho}$ est bien définie et toute histoire
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ est bien définie et toute histoire
 qui dépose le même $z$ reçoit la même réponse. L'unicité sur le domaine
 atteignable est immédiate, puisque la valeur de la carte y est imposée
 par la réponse du système. \hfill$\square$
@@ -252,9 +252,9 @@ La carte nue de l'Appendice~H est la restriction de la carte lente :
 \begin{equation}
 \label{eq:annexe-I-restriction-H}
 \boxed{
-\Omega_{\mathcal P,\rho}(s)
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
 =
-\widehat\Omega_{\mathcal P,\rho}(0,0,0,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(0,0,0,s).
 }
 \end{equation}
 Le Théorème~\ref{thm:H-contenu-survivant} n'est donc pas un mécanisme séparé. Il décrit la trace
@@ -292,13 +292,13 @@ A_{\mathcal P,\IWSRes}
 \left\{
 z\in Z
 \ \middle|\
-\widehat\Omega_{\mathcal P,\rho}(z)=1
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)=1
 \right\}.
 \]
 Sa frontière relative dans $Z$ est
 \begin{equation}
 \label{eq:annexe-I-Sigma}
-\Sigma_{\mathcal P,\rho}
+\IWSFront_{\mathcal P,\IWSRes}
 =
 \partial_Z A_{\mathcal P,\IWSRes}.
 \end{equation}
@@ -312,15 +312,15 @@ lent déposé par une histoire complète avant la sonde. Sous les
 hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, les points de bascule de la famille
 sont contenus dans
 \[
-H^{-1}(\Sigma_{\mathcal P,\rho}).
+H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
 \]
 Si $H$ est continue et si la lecture est localement constante sur chaque
-composante de $Z\setminus\Sigma_{\mathcal P,\rho}$, alors tout changement effectif d'issue se produit en un tel antécédent.
+composante de $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, alors tout changement effectif d'issue se produit en un tel antécédent.
 \end{encadre}
 
 \paragraph{Démonstration.}
 La réponse de la famille est
-$\widehat\Omega_{\mathcal P,\rho}\circ H$. Tant que $H(a)$ demeure dans
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. Tant que $H(a)$ demeure dans
 une composante où la carte est localement constante, l'issue ne change
 pas. Une bascule exige donc que la trajectoire historique rencontre la
 frontière. Sous les hypothèses additionnelles, tout passage effectif
@@ -331,7 +331,7 @@ La section étudiée dans l'Appendice~H vérifie
 \[
 \partial A^{\mathrm{ext}}_{\mathcal P,\IWSRes}
 =
-\Sigma_{\mathcal P,\rho}
+\IWSFront_{\mathcal P,\IWSRes}
 \cap Z_{\mathrm{ext}}
 \]
 lorsque l'intersection est transverse et qu'aucune portion de frontière
@@ -357,9 +357,9 @@ qui peut être établie par toute paire ne différant que selon $z_i$.
 \paragraph{Activité ponctuelle.}
 La coordonnée $z_i$ est active au point $z$ lorsque
 \[
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 \ne
-\widehat\Omega_{\mathcal P,\rho}(\operatorname{abl}_i(z)).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(\operatorname{abl}_i(z)).
 \]
 Cette notion dépend du point et de l'intervention d'ablation choisie.
 
@@ -375,9 +375,9 @@ Pour une classe déclarée $D\subseteq Z$, la coordonnée $z_i$ est active
 globalement sur $D$ s'il existe $z,z'\in D$ ne différant que selon
 $z_i$ tels que
 \[
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 \ne
-\widehat\Omega_{\mathcal P,\rho}(z').
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z').
 \]
 Elle est globalement inactive sur $D$ si aucune telle paire n'existe.
 
@@ -445,9 +445,9 @@ bien le sous-modèle démontré.
 
 La Proposition~\ref{prop:I-etat-lent-aligne} ne requiert pas :
 \begin{itemize}
-\item que $\widehat\Omega_{\mathcal P,\rho}$ soit continue ;
+\item que $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ soit continue ;
 \item que $A_{\mathcal P,\IWSRes}$ soit connexe ;
-\item que $\Sigma_{\mathcal P,\rho}$ soit une variété lisse ;
+\item que $\IWSFront_{\mathcal P,\IWSRes}$ soit une variété lisse ;
 \item que la réponse soit monotone en $s$, $\theta$, $\chi$ ou $p$ ;
 \item que toutes les coordonnées de $z$ soient actives ;
 \item que le résumé demeure suffisant pour une autre sonde, une autre
@@ -495,15 +495,15 @@ les supprimer sans hypothèse quantitative de stabilité. Pour une observable pr
 forme
 \[
 d_\IWSRes\!\left(
-\widehat\Omega(p,\chi,\theta,s),
-\Omega(s)
+\widehat\IWSRespMap(p,\chi,\theta,s),
+\IWSRespMap(s)
 \right)
 \le
 L_p|p|+L_\chi|\chi|+L_\theta|\theta|
 \]
 exige une régularité locale qui n'est pas contenue dans la Proposition~\ref{prop:I-etat-lent-aligne}. Pour une lecture binaire munie de la distance discrète, une telle
 borne ne peut pas être uniforme au voisinage de
-$\Sigma_{\mathcal P,\rho}$ ; il faut exclure une bande de frontière,
+$\IWSFront_{\mathcal P,\IWSRes}$ ; il faut exclure une bande de frontière,
 comme dans Proposition~\ref{prop:H-extinction-approchee}.
 
 \paragraph{Changement de résolution.}
@@ -519,8 +519,8 @@ La chaîne de dépendance est :
 \begin{aligned}
 &\text{A-H1 + O1 + invariance alignée + inertie des variables omises}\\
 &\qquad\Longrightarrow \text{Proposition~\ref{prop:I-etat-lent-aligne}}\\
-&\qquad\Longrightarrow \text{carte }\widehat\Omega_{\mathcal P,\rho}\\
-&\qquad\Longrightarrow \text{frontière }\Sigma_{\mathcal P,\rho}.
+&\qquad\Longrightarrow \text{carte }\widehat\IWSRespMap_{\mathcal P,\IWSRes}\\
+&\qquad\Longrightarrow \text{frontière }\IWSFront_{\mathcal P,\IWSRes}.
 \end{aligned}
 \]
 
@@ -532,7 +532,7 @@ La proposition est utilisée de quatre manières :
   lente complète ;
 \item elle permet d'interpréter facilitation et anti-facilitation comme
   des déplacements de l'état déposé relativement à
-  $\Sigma_{\mathcal P,\rho}$ ;
+  $\IWSFront_{\mathcal P,\IWSRes}$ ;
 \item elle prépare la limite de la Proposition~\ref{prop:J-pli-couture} : une modification du mécanisme
   d'exécution peut déformer la frontière même lorsque le dépôt historique
   est maintenu fixe.
@@ -550,10 +550,10 @@ $z=(p,\chi,\theta,s)$ & état lent aligné \\
 $Z$ & domaine déclaré des états lents atteignables \\
 $\mathcal M_{\mathrm{al}}$ & sous-espace invariant des états alignés \\
 $\iota(z;ssc)$ & injection de l'état lent dans l'état complet regrainé \\
-$\widehat\Omega_{\mathcal P,\rho}$ & carte de réponse sur l'état lent aligné \\
-$\Omega_{\mathcal P,\rho}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ & carte de réponse sur l'état lent aligné \\
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
 $A_{\mathcal P,\IWSRes}$ & ensemble d'appropriation dans $Z$ \\
-$\Sigma_{\mathcal P,\rho}$ & frontière relative de l'ensemble d'appropriation \\
+$\IWSFront_{\mathcal P,\IWSRes}$ & frontière relative de l'ensemble d'appropriation \\
 $H$ & carte de dépôt d'une famille historique dans $Z$ \\
 \bottomrule
 \end{tabular}

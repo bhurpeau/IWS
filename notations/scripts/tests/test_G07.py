@@ -12,43 +12,73 @@ except ImportError:  # pragma: no cover
     ag = None
 
 
-@unittest.skipIf(ag is None, 'PyYAML absent')
-class LotL1(unittest.TestCase):
+class _Lot:
+    LOT = None
+    FICHIER_TEMOIN = None
+
     @classmethod
     def setUpClass(cls):
         os.chdir(ROOT)
-        cls.base, cls.fichiers, cls.par_f, cls.red = ag.construire('L1')
+        cls.base, cls.fichiers, cls.par_f, cls.red = ag.construire(cls.LOT)
 
     def test_fiche_generee_a_jour(self):
-        txt = open('notations/G07/lot_L1.yaml', encoding='utf-8').read()
-        self.assertEqual(txt, ag.fiche('L1', self.base, self.par_f, self.red))
+        txt = open('notations/G07/lot_%s.yaml' % self.LOT, encoding='utf-8').read()
+        self.assertEqual(txt, ag.fiche(self.LOT, self.base, self.par_f, self.red))
 
     def test_retro_substitution_par_site(self):
         nouveaux, pos = ag.appliquer_textes(self.fichiers, self.par_f)
         for f, ss in self.par_f.items():
             self.assertEqual(ag.retablir(nouveaux[f], ss, pos), self.fichiers[f], f)
 
-    def test_un_seul_passage_et_lignes_conservees(self):
+    def test_un_seul_passage_et_lignes_declarees(self):
         nouveaux, _ = ag.appliquer_textes(self.fichiers, self.par_f)
-        for f in self.par_f:
-            self.assertEqual(nouveaux[f].count('\n'), self.fichiers[f].count('\n'), f)
+        for f, ss in self.par_f.items():
+            delta = sum(s.get('lignes', 0) for s in ss)
+            self.assertEqual(nouveaux[f].count('\n'), self.fichiers[f].count('\n') + delta, f)
 
     def test_lot_applique_conforme(self):
         # lot clos : contrôlé sur son état de clôture (base du lot suivant) ; sinon sur l'arbre de travail
-        lire = ag.lecteur(ag.cloture('L1'))
-        if lire('Volume_I/IWS_PART_III.tex') == self.fichiers['Volume_I/IWS_PART_III.tex']:
-            self.skipTest('lot L1 non appliqué')
-        err, _ = ag.controler('L1', self.base, self.fichiers, self.par_f)
+        lire = ag.lecteur(ag.cloture(self.LOT))
+        if lire(self.FICHIER_TEMOIN) == self.fichiers[self.FICHIER_TEMOIN]:
+            self.skipTest('lot %s non appliqué' % self.LOT)
+        err, _ = ag.controler(self.LOT, self.base, self.fichiers, self.par_f)
         self.assertEqual(err, [])
 
     def test_retablissement_refuse_si_site_altere(self):
         nouveaux, pos = ag.appliquer_textes(self.fichiers, self.par_f)
-        f = 'Volume_I/main.tex'
+        f = self.FICHIER_TEMOIN
         s = self.par_f[f][0]
         a, b = pos[s['id']]
         altere = nouveaux[f][:a] + 'X' + nouveaux[f][a + 1:]
         with self.assertRaises(ag.Erreur):
             ag.retablir(altere, self.par_f[f], pos)
+
+
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL1(_Lot, unittest.TestCase):
+    LOT = 'L1'
+    FICHIER_TEMOIN = 'Volume_I/IWS_PART_III.tex'
+
+    def test_retablissement_refuse_si_site_altere(self):
+        self.FICHIER_TEMOIN = 'Volume_I/main.tex'
+        super().test_retablissement_refuse_si_site_altere()
+
+
+@unittest.skipIf(ag is None, 'PyYAML absent')
+class LotL2(_Lot, unittest.TestCase):
+    LOT = 'L2'
+    FICHIER_TEMOIN = 'Volume_I/Annexes/IWS_ANNEXE_H.tex'
+
+    def test_compter_borne_le_nom_de_macro(self):
+        self.assertEqual(ag.compter('\\IWSRespMap \\IWSRes', '\\IWSRes'), 1)
+        self.assertEqual(ag.compter('\\IWSProbeDom \\IWSProbe_1', '\\IWSProbe'), 1)
+
+    def test_indice_nu_entre_accolades(self):
+        for s in self.par_f['Volume_I/Annexes/IWS_ANNEXE_J.tex']:
+            if s.get('motif') == 'P-DB1-D':
+                t = self.fichiers['Volume_I/Annexes/IWS_ANNEXE_J.tex']
+                indice = t[s['debut'] - 1] == '_'
+                self.assertEqual(s['apres'], '{D_{\\mathrm r}}' if indice else 'D_{\\mathrm r}')
 
 
 if __name__ == '__main__':
