@@ -1,0 +1,232 @@
+"lot","type","avant_FR_pre_G0","apres_FR_G0","decisions_G0","nb_sites_FR","fichiers_FR","occurrences_forme_avant_dans_EN_(indicatif)","occurrences_forme_apres_dans_EN"
+"L1","substitution","\rho","\IWSRes","C1","300","IWS_ANNEXE_G.tex:109; IWS_ANNEXE_H.tex:25; IWS_ANNEXE_I.tex:17; IWS_ANNEXE_J.tex:2; IWS_ANNEXE_K.tex:17; IWS_ANNEXE_L.tex:56; IWS_PART_III.tex:73; main.tex:1","395","0"
+"L1","redactionnel","Soit \(\mathfrak X\) l'ensemble des états complets ou, plus
+généralement, des présentations de systèmes admises dans le ","Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparaison
+observationnelle. La comparaison des état","C2;S1","1","IWS_ANNEXE_G.tex:1","",""
+"L1","redactionnel","congruence comportementale. Le système effectif du Tome III est la","congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G","D-A4","1","IWS_ANNEXE_G.tex:1","",""
+"L1","redactionnel","isolé supposé définitif.
+\end{encadre}","isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la co","D-A4","1","IWS_ANNEXE_G.tex:1","",""
+"L1","redactionnel","& Ensemble des états complets ou des présentations de systèmes. \\","& Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l'annexe). \\","C2","1","IWS_ANNEXE_G.tex:1","",""
+"L1","redactionnel","les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, une borne de la","les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, si l'espace de lecture \(\mathc","S3;C1","1","IWS_ANNEXE_I.tex:1","",""
+"L1","redactionnel","\item un ensemble de systèmes ou de conditions initiales \(\mathfrak X\) ;","\item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initi","C2","1","IWS_ANNEXE_L.tex:1","",""
+"L1","redactionnel","\item une résolution de lecture \(\rho\) ;","\item une résolution d'observation \(\IWSRes\) ;","C1","1","IWS_ANNEXE_L.tex:1","",""
+"L1","redactionnel","Soient deux présentations \(P\) et \(P'\) telles que, pour toute histoire","Soient deux présentations \(P\) et \(P'\) d'un système, comparées comme réalisations du domaine \(\mathfrak X\), telles ","C6;C4","1","IWS_ANNEXE_L.tex:1","",""
+"L1","redactionnel","\(\mathfrak X\) & systèmes ou conditions initiales comparés \\","\(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\","C2","1","IWS_ANNEXE_L.tex:1","",""
+"L1","redactionnel","\(\rho\) & résolution de lecture \\","\(\IWSRes\) & résolution d'observation \\","C1","1","IWS_ANNEXE_L.tex:1","",""
+"L1","redactionnel","On note $\rho$ le choix de ce qui est ainsi retenu. Dans la suite, $\rho$ désignera donc une \emph{lecture}, ou de maniè","On note $\IWSRes$ le choix de ce qui est ainsi retenu. Dans la suite, $\IWSRes$ désignera donc une \emph{résolution d'ob","C1;C2","1","IWS_PART_III.tex:1","",""
+"L1","redactionnel","relativement à la classe de sondes \(\mathfrak B\) et à la lecture \(\rho\) lorsque","relativement à la classe de sondes \(\mathfrak B\) et à la résolution \(\IWSRes\) lorsque","C1","1","IWS_PART_III.tex:1","",""
+"L1","redactionnel","Pour une classe de sondes $\mathfrak B$ et une lecture $\rho$, on note","Pour une classe de sondes $\mathfrak B$ et une résolution $\IWSRes$, on note","C1","1","IWS_PART_III.tex:1","",""
+"L1","redactionnel","jusqu’à quelle profondeur expérimentale deux systèmes","jusqu’à quelle profondeur de séparabilité deux systèmes","C6","1","main.tex:1","",""
+"L2","substitution","\boldsymbol s","\IWSMem","D-A3","6","IWS_ANNEXE_F.tex:6","6","0"
+"L2","substitution","\Omega","\IWSRespMap","C8-C10","71","IWS_ANNEXE_H.tex:35; IWS_ANNEXE_I.tex:20; IWS_ANNEXE_J.tex:7; IWS_ANNEXE_K.tex:9","72","0"
+"L2","substitution","\rho","\IWSRes","C1","89","IWS_ANNEXE_H.tex:31; IWS_ANNEXE_I.tex:29; IWS_ANNEXE_J.tex:7; IWS_ANNEXE_K.tex:12; IWS_PART_III.tex:10","227","0"
+"L2","redactionnel","On le note
+\[
+\Sigma_{\mathrm{ext}}
+=
+\left\{","Ce régime d'extinction exacte est l'ensemble des états
+\[
+\left\{","C7;C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","de la regraine appartient à $\Sigma_{\mathrm{ext}}$, il existe une","de la regraine est dans le régime d'extinction exacte ($p=\chi=\theta=0$), il existe une","C7;C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","substitution","\mathcal S","\IWSContents","D-A3","3","IWS_ANNEXE_H.tex:3","3","0"
+"L2","redactionnel","où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine.","où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine et $\IWSContents$ l'espace des contenus survivants.","D-A3","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","état au moment de la regraine appartienne à
+$\Sigma_{\mathrm{ext}}$. Par (E2), on a","état au moment de la regraine soit dans le
+régime d'extinction exacte. Par (E2), on a","C7;C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","\texorpdfstring{$\Omega$}{Omega}","\texorpdfstring{$\IWSRespMap$}{Q}","C8-C10","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","regraine. Lorsque le protocole rejoint $\Sigma_{\mathrm{ext}}$, il","regraine. Lorsque le protocole conduit au régime d'extinction exacte, il","C7;C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","est exact sur $\Sigma_{\mathrm{ext}}$. En pratique, les","est exact dans le régime d'extinction exacte $p=\chi=\theta=0$. En pratique, les","C7;C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","redactionnel","& épisode de regraine, appartenant au protocole \\
+$\Sigma_{\mathrm{ext}}$
+& régime d'extinction exacte $p=\chi=\theta=0","& épisode de regraine, appartenant au protocole \\","C7-COMPL","1","IWS_ANNEXE_H.tex:1","",""
+"L2","substitution","\Sigma","\IWSFront","C7","34","IWS_ANNEXE_I.tex:9; IWS_ANNEXE_J.tex:21; IWS_ANNEXE_K.tex:4","34","0"
+"L2","redactionnel","D:=D_{\mathrm r},","D_{\mathrm r},","D-B1","1","IWS_ANNEXE_J.tex:1","",""
+"L2","substitution","D","D_{\mathrm r}","D-B1","9","IWS_ANNEXE_J.tex:9","27","4"
+"L2","substitution","D","{D_{\mathrm r}}","D-B1","2","IWS_ANNEXE_J.tex:2","27","0"
+"L2","substitution","\mathcal A","\mathcal A_1","D-C","3","IWS_PART_II.tex:3","9","1"
+"L2","substitution","u","\IWSProbe","C8-C10-COMPL","4","IWS_PART_II.tex:4","774","0"
+"L2","redactionnel","Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes.","Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\ref{t3-terrain-frontieres-repo","C8-C10-COMPL","1","IWS_PART_II.tex:1","",""
+"L2","substitution","u","\IWSProbe","C8-C10","53","IWS_PART_III.tex:53","1441","0"
+"L2","substitution","\Omega","\IWSProbeDom","C8-C10","28","IWS_PART_III.tex:28","28","0"
+"L3","substitution","C","R_\infty","D-B2","9","IWS_ANNEXE_B.tex:5; IWS_PART_I.tex:4","45","0"
+"L3","substitution","\vartheta","\IWSDiag","C9","18","IWS_ANNEXE_C.tex:18","40","0"
+"L3","redactionnel","\[
+x=h,
+\qquad
+\vartheta=\theta.
+\]","\[
+x=h\,;
+\]
+la trace \(\theta\) est alors scalaire.","C9;C9-COMPL","1","IWS_ANNEXE_C.tex:1","",""
+"L3","substitution","\vartheta","\theta","C9;C9-COMPL","16","IWS_ANNEXE_C.tex:16","40","60"
+"L3","substitution","\vartheta","\theta_1","C9;C9-COMPL","5","IWS_ANNEXE_C.tex:5","40","0"
+"L3","substitution","a_1","a_{g}","D-B4","3","IWS_ANNEXE_D.tex:3","16","0"
+"L3","substitution","a_2","a_{x}","D-B4","5","IWS_ANNEXE_D.tex:5","17","0"
+"L3","redactionnel","les variables \(p\), \(\chi\) et \(\theta\) restent fortement","les variables \(p\), \(\chi\) et \(\theta\) (composante de trace) restent fortement","D-A2","1","IWS_ANNEXE_F.tex:1","",""
+"L3","redactionnel","Après ce délai :","Après ce délai, \(\theta\) désignant la composante de trace :","D-A2","1","IWS_ANNEXE_F.tex:1","",""
+"L3","redactionnel","variables $(p,\chi,\theta)$ doivent être éteintes, tandis que","variables $(p,\chi,\theta)$, $\theta$ désignant ici l'horloge intermédiaire, doivent être éteintes, tandis que","D-A2","1","IWS_ANNEXE_H.tex:1","",""
+"L3","substitution","\mathcal G_N","\mathfrak G_N","D-C","1","IWS_PART_I.tex:1","1","2"
+"L3","substitution","R_b","\widehat R","D-C","14","IWS_PART_I.tex:14","14","0"
+"L3","substitution","a_1","a_{g}","D-B4-COMPL","2","IWS_PART_II.tex:2","2","0"
+"L3","substitution","a_2","a_{x}","D-B4-COMPL","3","IWS_PART_II.tex:3","3","0"
+"L4","redactionnel","présentations pourront alors produire la même réponse en augmentant","présentations état--loi pourront alors produire la même réponse en augmentant","C4","1","IWS_ANNEXE_J.tex:1","",""
+"L4","redactionnel","Cette annexe formalise l'équivalence de présentation de la plasticité.","Cette annexe formalise l'équivalence de présentations état--loi de la plasticité.","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","\section{Deux présentations d'un même mécanisme}","\section{Deux présentations état--loi d'un même mécanisme}","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","\begin{encadre}[title={Convention de présentation}]","\begin{encadre}[title={Convention de présentation état--loi}]","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","\section{Théorème d'équivalence de présentation}","\section{Théorème d'équivalence de présentations état--loi}","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","Théorème \theproposition{} --- Équivalence de présentation de la plasticité}]","Théorème \theproposition{} --- Équivalence de présentations état--loi de la plasticité}]","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","Équivalence de présentation de la plasticité sous","Équivalence de présentations état--loi de la plasticité sous","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","Identité trajectorielle des deux présentations.","Identité trajectorielle des deux présentations état--loi.","C4","1","IWS_ANNEXE_K.tex:1","",""
+"L4","redactionnel","frontières et l'équivalence de présentation. Il reste à identifier la","frontières et l'équivalence de présentations état--loi. Il reste à identifier la","C4","1","IWS_ANNEXE_L.tex:1","",""
+"L4","redactionnel","En particulier, les deux présentations du","En particulier, les deux présentations état--loi du","C4","1","IWS_ANNEXE_L.tex:1","",""
+"L4","redactionnel","\text{présentations équivalentes (K)}","\text{présentations état--loi équivalentes (K)}","C4","1","IWS_ANNEXE_L.tex:1","",""
+"L4","redactionnel","Cette propriété sera appelée \textbf{historicité structurelle}.","Cette propriété sera appelée \textbf{non-commutativité des Kairos}.","C5","1","IWS_PART_I.tex:1","",""
+"L4","redactionnel","& Historicité structurelle des Kairos &","& Non-commutativité des Kairos &","C5","1","TABLE_ENONCES.tex:1","",""
+"L4","redactionnel","& Équivalence de présentation de la plasticité &","& Équivalence de présentations état--loi de la plasticité &","C4","1","TABLE_ENONCES.tex:1","",""
+"L4","redactionnel","\chapter{Équivalence de présentation de la plasticité}","\chapter{Équivalence de présentations état--loi de la plasticité}","C4","1","main.tex:1","",""
+"L5","redactionnel","avec \(r_V,r_P\in[0,1)\).","avec \(r_V,r_P\in[0,1)\). Comme \(P_{i^\ast}^-=\Theta\) au saut (section~\ref{annexe-existence-saut-bien-defini}), cette","S7","1","IWS_ANNEXE_A.tex:1","",""
+"L5","redactionnel","Après un saut,","Après un saut, déclenché exactement au seuil (\(P_i^-=\Theta\), section~\ref{annexe-existence-saut-bien-defini}), la règ","S7","1","IWS_ANNEXE_B.tex:1","",""
+"L5","redactionnel","priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut,","priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut, puisque \(P_{i^\ast}^-=\Theta\),","S7","1","IWS_ANNEXE_C.tex:1","",""
+"L5","redactionnel","-2{,}1774(g-g_c)","-2{,}1779(g-g_c)","A-G02-14","2","IWS_ANNEXE_D.tex:1; IWS_ANNEXE_F.tex:1","",""
+"L5","redactionnel","Définissons
+
+\[
+\boxed{
+\zeta_{\min}(k)
+=
+\min_{x>0}
+\frac{x}
+{
+\Lambda_q(x;k)\tanh x
+}.
+}
+\]
+
+Un état actif existe si
+
+","Définissons
+
+\[
+\boxed{
+\zeta_{\inf}(k)
+=
+\inf_{x>0}
+\frac{x}
+{
+\Lambda_q(x;k)\tanh x
+}.
+}
+\]
+
+Pour \(\lambda\geq0\), \(","A-G02-16;CLOTURE-G05a","1","IWS_ANNEXE_D.tex:1","",""
+"L5","redactionnel","\zeta_{\min}
+\left(
+\frac{\alpha-g_{\mathrm{comp}}}{\beta}","\zeta_{\inf}
+\left(
+\frac{\alpha-g_{\mathrm{comp}}}{\beta}","A-G02-16","1","IWS_ANNEXE_D.tex:1","",""
+"L5","redactionnel","Lors d'un Kairos,","Lors d'un Kairos, déclenché dans ce modèle au repos exactement au seuil \(p^-=\Theta\) (la règle générale \(p^+=r_Pp^-\)","S7","1","IWS_ANNEXE_E.tex:1","",""
+"L5","redactionnel","3g_c & -0{,}1411 & -0{,}1421","3g_c & -0{,}1412 & -0{,}1421","A-G02-14","1","IWS_ANNEXE_F.tex:1","",""
+"L5","redactionnel","elle lit seulement le bassin atteint, par exemple repos ou
+appropriation. Une résolution plus fine","elle lit seulement le bassin atteint, par exemple repos ou
+appropriation, l'attracteur de référence étant fixé. Le verdi","D-A1-COMPL","1","IWS_ANNEXE_G.tex:1","",""
+"L5","redactionnel","Soient une classe admissible \(\mathfrak B\) et une résolution
+\(\IWSRes\). Deux systèmes","Soient une classe admissible \(\mathfrak B\) et une résolution
+\(\IWSRes\). Sous l'hypothèse de la section~\ref{annexe-h","S4;D-A1","1","IWS_ANNEXE_G.tex:1","",""
+"L5","redactionnel","Cette relation est réflexive, symétrique et transitive, puisqu'elle est","Autrement dit, \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement si \(\IWSGlobResp(X)=\IWSGlobResp(Y)\). Cette relation e","S4","1","IWS_ANNEXE_G.tex:1","",""
+"L5","redactionnel","\resultstep{cor:H-localisation-bascules}
+\begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive","\resultstep{cor:H-localisation-bascules}
+\begin{encadre}[title={Corollaire \theproposition{} --- Localisation exhaustive","T-1","1","IWS_ANNEXE_H.tex:1","",""
+"L5","redactionnel","& ensemble des contenus donnant l'appropriation pour la sonde nue \\","& ensemble des contenus donnant l'appropriation pour la sonde nue \\
+$\Lambda$
+& domaine scalaire des contenus alignés \","T-1","1","IWS_ANNEXE_H.tex:1","",""
+"L5","redactionnel","\item[(P5) Observation par les exécutions.] La lecture
+$\omega_\IWSRes$ et la réponse $\mathcal R^{\mathfrak B,\IWSRes}$","\item[(P5) Observation par les exécutions.] La lecture
+$\omega_\IWSRes$ ne dépend que de l'exécution produite, non de la","S4;D-A1","1","IWS_ANNEXE_K.tex:1","",""
+"L5","redactionnel","Elle ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\IWSRes}$.","Elle ne constitue pas un invariant de l'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equ","S4;D-A1","1","IWS_ANNEXE_K.tex:1","",""
+"L5","redactionnel","-2{,}1774(g-g_c)
++
+0{,}3216(g-g_c)^2","-2{,}1779(g-g_c)
++
+0{,}3220(g-g_c)^2","A-G02-14","1","IWS_PART_II.tex:1","",""
+"L5","redactionnel","\zeta_{\min}=0{,}3986
+\]
+
+à
+
+\[
+\zeta_{\min}=0{,}3772.","\zeta_{\inf}=0{,}3986
+\]
+
+à
+
+\[
+\zeta_{\inf}=0{,}3772.","A-G02-16","1","IWS_PART_II.tex:1","",""
+"L5","redactionnel","\zeta_{\min}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.","\zeta_{\inf}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.","A-G02-16","1","IWS_PART_II.tex:1","",""
+"L5","redactionnel","Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes,","Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final ; son rapport avec","D-A1;D-A1-COMPL","1","IWS_PART_II.tex:1","",""
+"L5","redactionnel","L'écriture employée à la fin du Tome II peut maintenant être précisée.
+
+Lorsque l'état initial $X_0$, la lecture $\IWSRe","L'écriture employée à la fin du Tome II peut maintenant être située.
+
+Lorsque l'état initial $X_0$, la lecture $\IWSRes$","D-A1-COMPL","1","IWS_PART_III.tex:1","",""
+"L6","redactionnel","les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées.","les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées. Les points marqués \emph","R-G0-04","1","IWS_PART_III.tex:1","",""
+"L6","redactionnel","La construction et les contrôles numériques sont donnés à l'Annexe~I.}
+\label{fig:t3-frontiere-reponse}","La construction et les contrôles numériques sont donnés à l'Annexe~I. Dans la figure, $\Sigma_P$ désigne la frontière d'","C7;R-G0-04","1","IWS_PART_III.tex:1","",""
+"L6","redactionnel","développée à l'Annexe~J.}
+\label{fig:t3-raccord-frontiere}","développée à l'Annexe~J. Dans la figure, $\Sigma_P$ désigne la frontière d'appropriation notée $\IWSFront=\partial_{D_{\","C7;R-G0-04","1","IWS_PART_III.tex:1","",""
+"A15","redactionnel","Les trois contributions au numérateur valent approximativement
+
+\[
+27{,}40,
+\qquad
+-52{,}31,
+\qquad
+26{,}15.
+\]","Les trois contributions au numérateur valent
+
+\[
+a_{xx}c_1^2\simeq27{,}41,
+\qquad
+a_{xg}c_1\simeq-52{,}29,
+\qquad
+a_{gg}","A-G02-15-ARB","1","IWS_ANNEXE_D.tex:1","",""
+"A15","redactionnel","Elles s'annulent presque. On obtient
+
+\[
+c_2
+\simeq
+0{,}3220
+\]
+
+à la précision retenue dans les calculs numériques.","Leur somme résulte d'une identité exacte, et non d'une compensation numérique
+approchée. À l'ordre un, \(a_{g}+a_{x}c_1=","A-G02-15-ARB","1","IWS_ANNEXE_D.tex:1","",""
+"A15","redactionnel","La quasi-linéarité de la branche ne vient donc pas d'un oubli du terme
+quadratique. Elle vient d'une compensation entre ","La quasi-linéarité de la branche ne vient donc pas d'un oubli du terme
+quadratique. Aux paramètres de référence, le coef","A-G02-15-ARB","1","IWS_ANNEXE_D.tex:1","",""
+"A15","redactionnel","  formule du terme quadratique ;","  formule du terme quadratique, annulation exacte de ses contributions
+  en \(m_2\) et forme close \(c_2=-\zeta c_1^2/(3","A-G02-15-ARB","1","IWS_ANNEXE_D.tex:1","",""
+"A15","redactionnel","  coefficient quadratique
+  \[
+  0{,}3220;
+  \]","  évaluation numérique du coefficient quadratique (forme close ci-dessus)
+  \[
+  c_2\simeq0{,}3220;
+  \]","A-G02-15-ARB","1","IWS_ANNEXE_D.tex:1","",""
+"A15","redactionnel","L'accord confirme que la quasi-linéarité observée sur la branche ne
+vient pas d'un simple ajustement visuel. Elle résult","L'accord confirme que la quasi-linéarité observée sur la branche ne
+vient pas d'un simple ajustement visuel. Elle reflèt","A-G02-15-ARB","1","IWS_ANNEXE_F.tex:1","",""
+"A15","redactionnel","La faible valeur du coefficient quadratique résulte d'une
+quasi-annulation entre trois contributions du développement. L","Les contributions de la dérivée seconde \(m''(r_c)\) au coefficient
+quadratique s'annulent exactement, en vertu de la re","A-G02-15-ARB","1","IWS_PART_II.tex:1","",""
+"H816","redactionnel","S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\IWSRes}),
+&\text{pour localiser les bascules générales}.","S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{qui contient les bascule","T-1","1","IWS_ANNEXE_H.tex:1","",""
+"H816","redactionnel","\end{array}
+\]
+
+Le Théorème~\ref{thm:H-contenu-survivant} est donc plus général que l'équation de seuil et plus","\end{array}
+\]
+
+La troisième ligne reprend le corollaire~\ref{cor:H-localisation-bascules} :
+pour une famille préfixée a","T-1","1","IWS_ANNEXE_H.tex:1","",""
+"H816","redactionnel","& frontière de commutation sur l'espace des contenus \\","& frontière de commutation sur l'espace des contenus, au sens descriptif
+(aucune topologie n'est posée sur $\IWSContents","T-1","1","IWS_ANNEXE_H.tex:1","",""
