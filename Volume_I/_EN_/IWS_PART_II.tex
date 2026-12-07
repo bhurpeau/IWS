@@ -1,0 +1,1857 @@
+Book I defines an autonomous system: its states, its trace, its graph and its internal events. It also recalls the autonomous landscape used here: several attractors may coexist and the basin reached depends on the initial condition.
+
+Book II adds another system, or an external world. The difficulty is not merely that of adding an input. One must specify through which channel this input acts, and distinguish three situations:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  the influence temporarily modifies the dynamics, but the system returns to the same autonomous attractor;
+\item
+  the system produces a response that partially compensates the influence without changing basin;
+\item
+  after the end of the interaction, the system reaches a different autonomous attractor.
+\end{enumerate}
+
+These three situations will be called \textbf{inertia},
+\textbf{resistance} and \textbf{appropriation}.
+
+A second difficulty appears when the interface possesses its own dynamics. The intensity received may then be filtered, accumulated, or written only at discrete events. Two exposures of the same duration and the same intensity no longer necessarily produce the same response. Their cadence, the phase of the system at the moment of reception and the persistent modifications of the interface become variables of the problem.
+
+Book II proceeds in three stages:
+
+\[
+\text{continuous influence}
+\longrightarrow
+\text{dynamic interface}
+\longrightarrow
+\text{interface memory}.
+\]
+
+\part{From influence to appropriation}
+\chapter{Minimal interface axioms}\label{t2-axiomes-minimaux-de-linterface}
+
+The following axioms do not yet define a unique interface. They
+specify the constraints that the models studied must respect.
+
+\section{State projection {[}CHOICE{]}}\label{t2-projection-de-letat-choix}
+
+A system \(B\) does not directly receive the trace, the preconditioner
+or the internal graph of a system \(A\). The coupling goes through a
+projection of the state of \(A\).
+
+In the minimal dyad, this projection is simply
+
+\[
+\pi(h_A)=\sigma(h_A),
+\]
+
+with \(\sigma=\tanh\) applied componentwise.
+
+Thus \(B\) has no access to \(\tau_A\). The memory of \(A\) remains
+private by virtue of its support. It may nevertheless be partially
+observable through its effects on \(h_A\), for example through a
+relaxation rate or a persistent amplitude.
+
+\section{Interface co-modification {[}CHOICE{]}}\label{t2-co-modification-de-linterface-choix}
+
+The interface may carry a state of its own. This state is modified by what
+traverses it and then acts on the subsequent interactions.
+
+Two realizations will be studied:
+
+\begin{itemize}
+\tightlist
+\item
+  a permeability \(q\), which modulates the amplitude of the writing;
+\item
+  a slow variable \(s\), which modifies the size of the quanta written at
+  the events.
+\end{itemize}
+
+The presence of an interface variable does not imply that it is
+independent of the system. It is an additional component of the coupled
+dynamics.
+
+\section{Conditional integration {[}CHOICE{]}}\label{t2-integration-conditionnelle-choix}
+
+An influence is not necessarily integrated at the moment when it
+reaches the interface.
+
+In the minimal R2 model, it is first accumulated in a variable
+\(\chi\), then written into the trace at a Kairos event. This first
+version makes the writing event-triggered, but not yet conditional:
+every quantum present at the moment of the event is written.
+
+The directional version introduced later adds a criterion of
+compatibility. The quantity written then depends on the agreement between the
+slow memory of the interface and the present influence.
+
+\section{The influence acts through the trace {[}CHOICE{]}}\label{t2-linfluence-agit-par-la-trace-choix}
+
+The other system does not appear as a force added directly to
+the equation of the fast state. It writes into the trace of the receiving system.
+This trace then modifies the restoring term and the dissipation.
+
+The causal chain is therefore:
+
+\[
+\text{external state}
+\longrightarrow
+\text{writing into the trace}
+\longrightarrow
+\text{modification of the restoring term}
+\longrightarrow
+\text{evolution of the state}.
+\]
+
+This constraint is important. It makes it possible to distinguish an influence
+that opens a dynamical possibility from a force that would directly
+displace the system.
+
+\chapter{The minimal dyad}\label{t2-la-dyade-minimale}
+
+\section{Two reduced systems}\label{t2-deux-systemes-reduits}
+
+We consider two systems \(A\) and \(B\) on the homogeneous manifold of
+Book I. Each system possesses a state \(h_X\), a velocity \(v_X\) and
+a trace \(\tau_X\), with \(X\in\{A,B\}\).
+
+The internal dynamics is
+
+\[
+\dot h_X=v_X,
+\]
+
+\[
+\dot v_X
+=
+-\Gamma(\tau_X)v_X
+-
+M(\tau_X)h_X
++
+\zeta\,\sigma(h_X).
+\]
+
+For a unidirectional influence from \(A\) toward \(B\),
+
+\[
+\dot\tau_B
+=
+\alpha\,\sigma(h_B)
++
+g\,\sigma(h_A)
+-
+\beta\tau_B.
+\]
+
+The parameter \(g\geq0\) measures the coupling strength. The system \(A\)
+is placed on an active attractor and plays the role of source. The system
+\(B\) is initially close to rest.
+
+\section{Scalar reduction}\label{t2-reduction-scalaire}
+
+The main analysis uses the diagonal of dimension \(d=2\). We write
+
+\[
+h_B=(x,x),
+\qquad
+v_B=(v,v),
+\qquad
+\tau_B=(\theta,\theta).
+\]
+
+The source system is fixed on its positive well and
+
+\[
+w=\tanh(x_A)=0.98006.
+\]
+
+The dynamics of \(B\) becomes
+
+\[
+\dot x=v,
+\]
+
+\[
+\dot v
+=
+-\Gamma(\sqrt2|\theta|)v
+-
+m(\sqrt2|\theta|)x
++
+\zeta\tanh x,
+\]
+
+\[
+\dot\theta
+=
+\alpha\tanh x
++
+gw
+-
+\beta\theta.
+\]
+
+Here \(m(r)\) is the eigenvalue of the preconditioner in the direction
+of the trace:
+
+\[
+m(r)
+=
+\frac{1+r^2}{1+(1+\lambda)r^2}.
+\]
+
+It decreases from \(1\) toward \((1+\lambda)^{-1}\).
+
+This reduction is exact as long as the trajectory remains on the
+diagonal. It does not describe the transverse perturbations, nor the
+asymmetric dyads.
+
+\chapter{The influence does not directly displace rest}\label{t2-linfluence-ne-deplace-pas-directement-le-repos}
+
+Consider the condition
+
+\[
+x(0)=0,
+\qquad
+v(0)=0.
+\]
+
+Even if \(g>0\), we have
+
+\[
+\dot v
+=
+-\Gamma(\sqrt2|\theta|)\,0
+-
+m(\sqrt2|\theta|)\,0
++
+\zeta\tanh 0
+=0.
+\]
+
+The trace may increase under the effect of the term \(gw\), but the state remains
+exactly zero.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t2-repos-invariant}{ \texttt{{[}PROP{]}}} For every
+admissible trajectory of the trace, the set \[
+\{x=0,\ v=0\}
+\] is invariant.
+\end{quote}
+
+The influence therefore modifies the stability of rest without itself creating a
+displacement. An initial perturbation, however small, remains
+necessary in order to leave the invariant set.
+
+The linearization at \((x,v)=(0,0)\) is
+
+\[
+\frac{\mathrm d}{\mathrm dt}
+\begin{pmatrix}
+x\\ v
+\end{pmatrix}
+=
+\begin{pmatrix}
+0 & 1\\
+\zeta-m(\sqrt2|\theta(t)|)
+&
+-\Gamma(\sqrt2|\theta(t)|)
+\end{pmatrix}
+\begin{pmatrix}
+x\\ v
+\end{pmatrix}.
+\]
+
+For a momentarily fixed value of the trace, the linearized rest state loses its stability when
+
+\[
+m(\sqrt2|\theta|)<\zeta.
+\]
+
+We write \(\tau_{\mathrm{ign}}\) for the trace norm at which
+
+\[
+m(\tau_{\mathrm{ign}})=\zeta.
+\]
+
+For the reference parameters,
+
+\[
+\tau_{\mathrm{ign}}=0.3780.
+\]
+
+The exterior therefore does not push \(B\) out of rest. It modifies the
+restoring coefficient until an existing perturbation becomes
+contracting or growing.
+
+\chapter{Three responses to a continuous influence}\label{t2-trois-reponses-a-une-influence-continue}
+
+\section{Local rest threshold}\label{t2-seuil-local-du-repos}
+
+If \(B\) remains exactly at rest, its trace converges toward
+
+\[
+\theta_\infty=\frac{gw}{\beta}.
+\]
+
+The threshold at which the rest state loses stability satisfies
+
+\[
+\sqrt2\,\theta_\infty=\tau_{\mathrm{ign}}.
+\]
+
+We obtain
+
+\[
+\boxed{
+g_c
+=
+\frac{\beta\tau_{\mathrm{ign}}}{\sqrt2\,w}
+=
+0.03273
+}.
+\]
+
+This threshold is local: it indicates a change of stability of rest. It
+does not by itself determine the attractor reached from a given initial
+condition.
+
+\section{Inertia}\label{t2-inertie}
+
+For
+
+\[
+g<g_c,
+\]
+
+the steady-state load remains below the instability threshold. A small
+perturbation decreases and the system returns to rest.
+
+In this regime, an exposure may modify the trace without modifying
+the autonomous attractor reached after decoupling.
+
+\section{Resistance}\label{t2-resistance}
+
+For \(g\) slightly above \(g_c\), the system does not necessarily head
+toward the positive well. An equilibrium branch appears
+on the negative side:
+
+\[
+x_{\mathrm{res}}(g)<0.
+\]
+
+The state of \(B\) thus becomes antiparallel to the influence received. This
+response produces a counter-writing
+
+\[
+\alpha\tanh(x_{\mathrm{res}})<0
+\]
+
+which compensates part of the external load \(gw\).
+
+At equilibrium,
+
+\[
+\beta\theta^\ast
+=
+\alpha\tanh(x^\ast)+gw
+\]
+
+and
+
+\[
+m(\sqrt2|\theta^\ast|)x^\ast
+=
+\zeta\tanh(x^\ast).
+\]
+
+For \(x^\ast\neq0\),
+
+\[
+m(\sqrt2|\theta^\ast|)
+=
+\zeta\frac{\tanh x^\ast}{x^\ast}
+<\zeta.
+\]
+
+The branch therefore does not maintain \(m=\zeta\) exactly. It approaches
+that value in a neighborhood of the origin:
+
+\[
+m(\sqrt2|\theta^\ast|)
+=
+\zeta-\frac{\zeta}{3}(x^\ast)^2+o((x^\ast)^2).
+\]
+
+Resistance places the system close to the instability margin, with a
+quadratic gap in \(x^\ast\).
+
+\section{Appropriation}\label{t2-appropriation}
+
+For certain intensities and certain protocols, the trajectory escapes
+the resistant branch, crosses the autonomous separatrix and reaches the
+positive well.
+
+After the end of the coupling, the system remains in this well. The state reached
+is an attractor proper to \(B\), not a maintained copy of the state of
+\(A\).
+
+The difference between resistance and appropriation therefore does not bear
+only on the amplitude observed during the exposure. It bears on
+the autonomous basin reached after decoupling.
+
+\chapter{The resistant branch}\label{t2-la-branche-resistante}
+
+\section{Birth through a transcritical bifurcation}\label{t2-naissance-par-bifurcation-transcritique}
+
+The equilibria are the zeros of the residual
+
+\[
+F_g(x)
+=
+m(\sqrt2|\theta^\ast(x,g)|)x
+-
+\zeta\tanh x,
+\]
+
+with
+
+\[
+\theta^\ast(x,g)
+=
+\frac{\alpha\tanh x+gw}{\beta}.
+\]
+
+The origin is a root for every \(g\). In a neighborhood of
+\((x,g)=(0,g_c)\),
+
+\[
+F_g(x)
+=
+x\left[
+a_1(g-g_c)
++
+a_2x
++
+a_3x^2
++
+\cdots
+\right],
+\]
+
+with
+
+\[
+a_1<0,
+\qquad
+a_2<0.
+\]
+
+Since \(a_2\neq0\), the origin and the non-zero branch cross in a
+transcritical bifurcation \citep{kuznetsov2004elements}.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP-NUM{]}}} A branch of resistant
+equilibria crosses the origin at \(g=g_c\). It lies on the
+\(x<0\) side for \(g>g_c\).
+\end{quote}
+
+\section{Local expansion}\label{t2-developpement-local}
+
+The first order is
+
+\[
+x_{\mathrm{res}}(g)
+=
+-\frac{w}{\alpha}(g-g_c)
++
+O((g-g_c)^2).
+\]
+
+The coefficient \(-w/\alpha\) comes from the compensation between the external
+load and the counter-writing produced by \(B\).
+
+The second-order expansion, for the reference parameters, is
+
+\[
+\boxed{
+x_{\mathrm{res}}(g)
+=
+-2.1774(g-g_c)
++
+0.3216(g-g_c)^2
++
+O((g-g_c)^3)
+}.
+\]
+
+The small value of the quadratic coefficient results from a
+near-cancellation between three contributions of the expansion. The general origin
+of this compensation is not yet established.
+
+\section{Stability and Hopf-type loss}\label{t2-stabilite-et-rupture-par-hopf}
+
+The resistant branch is stable on the numerical interval
+
+\[
+g_c<g<g_H,
+\qquad
+g_H=0.1285.
+\]
+
+At \(g_H\), a pair of complex eigenvalues crosses the
+imaginary axis. The measured angular frequency is
+
+\[
+\omega_H\simeq0.334,
+\]
+
+that is, a period of about \(18.8\).
+
+This crossing has the spectral signature of a Hopf bifurcation. Transversality is verified numerically; since the first Lyapunov coefficient has not yet been computed, the complete local nature of the bifurcation is not established \citep{kuznetsov2004elements}.
+
+The resistant root does not disappear at \(g_H\). It persists beyond it, but becomes unstable. For example, at \(g=0.145\),
+
+\[
+x_{\mathrm{res}}=-0.2453
+\]
+
+and the maximal real part of the spectrum equals \(0.0036>0\).
+
+\begin{quote}
+\resultheading{Proposition}{prop:t2-rupture-hopf}{ \texttt{{[}PROP-NUM{]}}} The resistant branch exists beyond \(g_H\), but it loses its stability at \(g_H\). In the reference simulations, the trajectory then leaves its neighborhood and reaches the positive well.
+\end{quote}
+
+Whether the bifurcation is subcritical or supercritical has not yet been determined.
+
+\chapter{Three thresholds that do not describe the same phenomenon}\label{t2-trois-seuils-phenomenes-distincts}
+\chaptermark{Three distinct thresholds}
+
+The preceding computations bring out three distinct values.
+
+\section{\texorpdfstring{\(g_c\)}{gc}: local stability threshold}\label{t2-g_c-seuil-de-stabilite-locale}
+
+\[
+g_c=0.0327
+\]
+
+is the transcritical threshold. The rest state loses local stability and the
+resistant branch appears.
+
+\section{\texorpdfstring{\(g_{\mathrm{ign}}\)}{g ign}: capture threshold for a protocol}\label{t2-g_mathrmign-seuil-de-capture-pour-un-protocole}
+
+For the standard initial condition
+
+\[
+x_0=10^{-3},
+\qquad
+v_0=0,
+\qquad
+\theta_0=0,
+\]
+
+and an abrupt onset of contact, the change of outcome occurs near
+
+\[
+g_{\mathrm{ign}}\simeq0.0556.
+\]
+
+This threshold is not a bifurcation. At \(g_{\mathrm{ign}}+\varepsilon\), an initial condition placed on the resistant branch remains there, whereas the standard initial condition escapes from it.
+
+One must therefore write
+
+\[
+g_{\mathrm{ign}}
+=
+g_{\mathrm{ign}}(x_0,\theta_0,v_0;\mathcal P),
+\]
+
+where \(\mathcal P\) denotes the protocol by which contact is established.
+
+This dependence is visible at \(g=0.10\):
+
+\begin{itemize}
+\tightlist
+\item
+  an abrupt exposure leads to appropriation;
+\item
+  a short ramp likewise leads to appropriation;
+\item
+  a slow ramp of duration \(400\) allows the trajectory to follow the
+  resistant branch.
+\end{itemize}
+
+The gradual rise protects the system here because it leaves the transient time to approach the stable branch.
+
+\section{\texorpdfstring{\(g_H\)}{gH}: stability threshold of the branch}\label{t2-g_h-seuil-de-stabilite-de-la-branche}
+
+\[
+g_H=0.1285
+\]
+
+is the threshold at which the resistant branch loses its stability. It does
+not depend on the initial condition in the same way as
+\(g_{\mathrm{ign}}\).
+
+The hierarchy is therefore
+
+\[
+\boxed{
+g_c
+<
+g_{\mathrm{ign}}(x_0,\theta_0,v_0;\mathcal P)
+<
+g_H
+}
+\]
+
+for the reference protocol.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{fig/scientifiques/figure_trois_seuils.pdf}
+\caption{The three thresholds of the reference protocol on a single axis. The transcritical threshold $g_c$ and the stability-loss threshold $g_H$ characterize the local dynamics of the branches, whereas $g_{\mathrm{ign}}$ is a capture threshold depending on the initial condition and on the protocol $\mathcal P$. The figure therefore displays a hierarchy of mechanisms, and not three bifurcations of the same nature.}
+\label{fig:t2-trois-seuils}
+\end{figure}
+
+\chapter{Definition and law of appropriation}\label{t2-definition-et-loi-dappropriation}
+
+\section{Definition through basins {[}DEF{]}}
+\label{t2-definition-par-les-bassins-def}
+
+Let \(z_0\) be the state of \(B\) before the interaction. We apply the
+coupling of strength \(g\) for a duration \(T\), according to a protocol
+\(\mathcal P\), then remove this coupling.
+
+We write
+
+\[
+y_T
+=
+\Phi_{g,\mathcal P}^{T}(z_0)
+\]
+
+for the state obtained at the moment of decoupling, and \(\omega_0(z)\) for the limit
+set of the autonomous dynamics starting from \(z\).
+
+\begin{quote}
+\resultheading{Definition}{def:t2-appropriation}{} The interaction \((g,T,\mathcal P)\) is appropriated
+from \(z_0\) if
+
+\[
+\omega_0(y_T)=\mathcal A,
+\qquad
+\omega_0(z_0)=\mathcal A_0,
+\qquad
+\mathcal A\neq\mathcal A_0,
+\]
+
+where \(\mathcal A_0\) and \(\mathcal A\) are autonomous attractors of
+\(B\).
+\end{quote}
+
+This definition excludes three situations:
+
+\begin{itemize}
+\tightlist
+\item
+  a temporary response that disappears after decoupling;
+\item
+  a copy maintained solely by the presence of \(A\);
+\item
+  a direct transmission of the internal memory of \(A\).
+\end{itemize}
+
+\section{Minimum exposure duration}
+\label{t2-duree-minimale-dexposition}
+
+For a strength \(g\), an initial condition \(z_0\) and a protocol
+\(\mathcal P\), we define
+
+\[
+T^\ast(g;z_0,\mathcal P)
+=
+\inf
+\left\{
+T>0 :
+(g,T,\mathcal P)
+\text{ is appropriated from }z_0
+\right\}.
+\]
+
+When this set is empty,
+
+\[
+T^\ast=+\infty.
+\]
+
+The abbreviated notation
+
+\[
+T^\ast(g)
+\]
+
+therefore assumes that the initial condition and the protocol are fixed.
+
+\section{Linearization along the trace}\label{t2-linearisation-le-long-de-la-trace}
+
+Near rest, we linearize the dynamics of \((x,v)\) along the
+time trajectory of the trace:
+
+\[
+\dot z=A(t)z,
+\qquad
+z=
+\begin{pmatrix}
+x\\ v
+\end{pmatrix},
+\]
+
+\[
+A(t)
+=
+\begin{pmatrix}
+0 & 1\\
+\zeta-m(\sqrt2|\theta(t)|)
+&
+-\Gamma(\sqrt2|\theta(t)|)
+\end{pmatrix}.
+\]
+
+During the exposure, \(\theta(t)\) increases under the effect of the term
+\(gw\). After decoupling, it decreases.
+
+When
+
+\[
+m(\sqrt2|\theta(t)|)<\zeta,
+\]
+
+the linear coefficient of \(x\) becomes positive. The small initial
+perturbation may then grow.
+
+The computation predicts an appropriation when the linearized trajectory
+reaches the neighborhood of the positive autonomous saddle equilibrium
+
+\[
+x_u=0.0717
+\]
+
+before the decay of the trace closes the instability
+window.
+
+This predictor uses no parameter fitted to the simulations.
+
+\begin{longtable}[]{@{}rrr@{}}
+\toprule\noalign{}
+\(g\) & predicted \(T^\ast\) & measured \(T^\ast\) \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.05 & no duration in the regime studied & none \\
+0.08 & 31.6 & 31.7 \\
+0.10 & 24.8 & 24.8 \\
+0.15 & 17.8 & 17.9 \\
+0.20 & 14.9 & 15.0 \\
+0.30 & 12.2 & 12.3 \\
+\end{longtable}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\textwidth]{fig/scientifiques/figure_duree_appropriation.pdf}
+\caption{Critical appropriation duration for the reference protocol. The points obtained from the complete dyad remain in the neighborhood of the linearized prediction, without any fitting to the simulations. The numerical values and the measurement protocol are detailed in Appendix~\ref{annexe-branche-resistante-appropriation}.}
+\label{fig:t2-duree-appropriation}
+\end{figure}
+
+The discrepancy remains below \(0.5\,\%\) for the values tested.
+
+In the resistance zone, prolonging the exposure does not lead to appropriation under the reference protocol. During contact, the trajectory is captured by the resistant branch; after decoupling, it returns to autonomous rest.
+
+The analysis of the three thresholds, the definition of appropriation through basins and the construction of the predictor \(T^\ast\) are detailed in Appendix~\ref{annexe-branche-resistante-appropriation}.
+
+\chapter{Mutual coupling: alliance and competition}\label{t2-couplage-mutuel-alliance-et-competition}
+
+Unidirectional influence suffices in order to define resistance and appropriation. A bidirectional coupling brings out two additional reductions.
+
+These reductions are exact under three conditions:
+
+\begin{itemize}
+\tightlist
+\item
+  the two systems have the same parameters;
+\item
+  the couplings are symmetric;
+\item
+  the trajectory remains in the aligned or antipodal subspace considered.
+\end{itemize}
+
+\section{Aligned states}\label{t2-etats-alignes}
+
+If
+
+\[
+h_B=h_A,
+\]
+
+then the internal and external writings add up:
+
+\[
+\dot\tau
+=
+(\alpha+g)\sigma(h)-\beta\tau.
+\]
+
+The coupling reduces to the transformation
+
+\[
+\alpha_{\mathrm{eff}}=\alpha+g.
+\]
+
+For \(g=0.2\), the existence boundary of the active wells moves from
+
+\[
+\zeta_{\min}=0.3986
+\]
+
+to
+
+\[
+\zeta_{\min}=0.3772.
+\]
+
+The predicted common well equals \(3.3116\), against \(3.312\) measured.
+
+Aligned coupling therefore stabilizes the common active states in this
+subspace.
+
+\section{Antipodal states}\label{t2-etats-antipodaux}
+
+If
+
+\[
+h_B=-h_A,
+\]
+
+then
+
+\[
+\sigma(h_B)=-\sigma(h_A)
+\]
+
+and
+
+\[
+\dot\tau
+=
+(\alpha-g)\sigma(h)-\beta\tau.
+\]
+
+The coupling reduces to
+
+\[
+\alpha_{\mathrm{eff}}=\alpha-g.
+\]
+
+The antipodal branch disappears when
+
+\[
+\zeta_{\min}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.
+\]
+
+For the reference parameters,
+
+\[
+g_{\mathrm{comp}}=0.3757.
+\]
+
+Below this threshold, the two opposite states coexist with shallower wells. Above it, the antipodal configuration is no longer available. An exact symmetry may lead both systems to rest. In the simulations, a small asymmetry generally leads to their capture in the same well.
+
+These results do not cover asymmetric couplings, nor systems having different parameters.
+
+
+\part{When the interface becomes dynamic}
+\chapter{R1: dynamic permeability}\label{t2-r1-permeabilite-dynamique}
+
+The continuous model R0 writes the influence into the trace immediately. R1
+adds a variable \(q\in[0,1]\) representing the fraction actually
+transmitted.
+
+\section{Permeability equation}\label{t2-equation-de-permeabilite}
+
+We set
+
+\[
+\dot q
+=
+\rho(1-q)
+-
+\eta qgw.
+\]
+
+The first term progressively reopens the interface. The second reduces its
+permeability when traffic is sustained.
+
+The writing into the trace becomes
+
+\[
+qg\,\sigma(h_A).
+\]
+
+At constant coupling,
+
+\[
+q_\infty
+=
+\frac{\rho}{\rho+\eta gw}
+\]
+
+and the strength transmitted in the long run is
+
+\[
+\boxed{
+g_{\mathrm{eff}}(g)
+=
+q_\infty g
+=
+\frac{\rho g}{\rho+\eta gw}
+}.
+\]
+
+It satisfies
+
+\[
+\lim_{g\to\infty}g_{\mathrm{eff}}(g)
+=
+\frac{\rho}{\eta w}.
+\]
+
+\section{Threshold transport}\label{t2-transport-des-seuils}
+
+Let \(g_\star^0\) be a threshold of the continuous model R0. The
+quasi-static threshold of R1 satisfies
+
+\[
+g_{\mathrm{eff}}(g_\star^{R1})=g_\star^0.
+\]
+
+We obtain
+
+\[
+\boxed{
+g_\star^{R1}
+=
+\frac{\rho g_\star^0}
+{\rho-\eta w g_\star^0}
+}
+\]
+
+if
+
+\[
+\rho>\eta w g_\star^0.
+\]
+
+Otherwise, the threshold is unreachable: the saturation of
+\(g_{\mathrm{eff}}\) remains below \(g_\star^0\).
+
+For
+
+\[
+\rho=0.05,
+\qquad
+\eta=1,
+\]
+
+the formula gives
+
+\[
+g_c^{R1}=0.0913.
+\]
+
+The threshold observed dynamically is \(0.0863\). The difference comes from
+the initial condition \(q(0)=1\): the system benefits from a window of
+wide opening before the interface closes.
+
+\section{Resistance protection}\label{t2-protection-de-la-resistance}
+
+With the same parameters,
+
+\[
+\frac{\rho}{\eta w}=0.0510<g_H^0.
+\]
+
+Sustained effective coupling therefore cannot reach the Hopf threshold
+of the continuous model. R1 makes this loss of stability unreachable by a simple
+increase of \(g\).
+
+This protection is structural for the permeability law chosen.
+It does not prove that every dynamic interface protects the
+resistant branch.
+
+\section{Effect on exposure duration}\label{t2-effet-sur-la-duree-dexposition}
+
+R1 lengthens the duration required for appropriation:
+
+\begin{longtable}[]{@{}rrr@{}}
+\toprule\noalign{}
+\(g\) & \(T^\ast\) under R0 & \(T^\ast\) under R1 \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+0.10 & 24.8 & 88.9 \\
+0.20 & 15.0 & 32.1 \\
+0.30 & 12.3 & 26.2 \\
+\end{longtable}
+
+The minimal R1 law does not produce any hysteresis of its own in the stationary regime: for each fixed value of \(g\), the dynamics of \(q\) possesses a unique equilibrium \(q_\infty(g)\), globally stable.
+
+A hysteresis would require an additional law, for example distinct thresholds or several equilibrium branches.
+
+\chapter{R2: writing at Kairos events}\label{t2-r2-ecriture-aux-kairos}
+
+R2 does not directly reduce the amplitude. It modifies the moment at which
+the influence is written into the trace.
+
+\section{Accumulation at the interface}\label{t2-accumulation-a-linterface}
+
+The influence accumulates in a variable \(\chi\):
+
+\[
+\dot\chi
+=
+g\sigma(h_A)
+-
+\lambda_\chi\chi.
+\]
+
+It contributes to the event pressure:
+
+\[
+\dot p
+=
+\cdots
++
+\kappa_\chi\|\chi\|.
+\]
+
+At the Kairos event,
+
+\[
+\tau^+
+=
+\tau^-
++
+\kappa_Q\chi^-,
+\]
+
+\[
+\chi^+
+=
+(1-r_\chi)\chi^-,
+\]
+
+\[
+p^+
+=
+r_Pp^-.
+\]
+
+The reference parameters are
+
+\[
+\lambda_\chi=0.2,
+\qquad
+\kappa_Q=0.6,
+\qquad
+r_\chi=0.8,
+\qquad
+\kappa_\chi=2.5.
+\]
+
+This version realizes an \textbf{event-triggered writing}. It does not
+yet realize a conditional validation, since the quantum is
+written whatever its orientation.
+
+\section{Validation and appropriation are distinct}\label{t2-validation-et-appropriation-sont-distinctes}
+
+At \(g=0.10\), the protocol produces \(271\) Kairos events and a maximal
+trace above the instability threshold, without any change of autonomous
+basin.
+
+The number of events therefore does not measure appropriation. The
+events transport the load, but the outcome still depends on the
+trajectory in state space and on its position relative to the
+separatrices.
+
+\chapter{Return map of the event cycle}\label{t2-application-de-retour-du-cycle-evenementiel}
+
+\section{Cycle at rest}\label{t2-cycle-au-repos}
+
+At exact rest,
+
+\[
+x=0,
+\qquad
+v=0,
+\]
+
+the dynamics of \((\chi,p)\) is autonomous. For the parameters studied and \(g>g_K\), numerical solution brings out an attracting cycle of events of period \(\Delta(g).\)
+
+Between two Kairos events, \(\chi\) follows an exponential law. The condition
+\(p=\Theta\) defining the next event leads to a transcendental
+equation for \(\Delta\).
+
+The map is therefore explicit once \(\Delta\) is known, but \(\Delta\)
+must be computed numerically.
+
+\section{Trace map}\label{t2-carte-de-la-trace}
+
+If \(\chi_\ast^-\) denotes the load immediately before an event on the cycle, the scalar component of the trace satisfies
+
+\[
+\theta_{n+1}^+
+=
+e^{-\beta\Delta}\theta_n^+
++
+\kappa_Q\chi_\ast^-.
+\]
+
+Its fixed point is
+
+\[
+\boxed{
+\theta_\infty^+
+=
+\frac{\kappa_Q\chi_\ast^-}
+{1-e^{-\beta\Delta}}
+}.
+\]
+
+The time average of the trace over one cycle equals
+
+\[
+\boxed{
+\bar\theta
+=
+\frac{\kappa_Q\chi_\ast^-}
+{\beta\Delta}
+}.
+\]
+
+This relation gives an equivalent continuous load:
+
+\[
+\text{mean load}
+=
+\frac{\text{quantum per event}}
+{\text{event period}\times\text{forgetting rate}}.
+\]
+
+The predicted and measured values agree to about \(10^{-4}\) over
+the four strengths tested.
+
+\section{Stability of rest}\label{t2-stabilite-du-repos}
+
+In the R2 reduction considered, the linear dynamics of \((x,v)\) on the cycle is periodic. Its stability is determined by the monodromy matrix, that is, by the linear evolution over one complete period.
+
+The reduced cycle loses its stability when its dominant multiplier crosses the unit circle \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+
+The computation gives
+
+\[
+g_F=0.0763.
+\]
+
+The quasi-static criterion
+
+\[
+\bar\theta=\theta_{\mathrm{ign}}
+\]
+
+gives
+
+\[
+g_F^{qs}=0.0760.
+\]
+
+The discrepancy is \(0.4\,\%\). The event cycle is fast enough
+relative to the evolution of the trace for the averaged continuous model
+to remain a good local approximation.
+
+\chapter{The thresholds of R2}\label{t2-les-seuils-de-r2}
+
+Four phenomena must be kept separate.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3000}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.4000}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3000}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Object
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Reference value
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Meaning
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\(g_K\) & 0.03608 & onset of sustained event activity \\
+\(g_F\) & 0.0763 & local stability loss of the reduced R2 cycle \\
+\(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0.1632 & appropriation for
+the reference initial perturbation and protocol \\
+\(g_H^{R2}\) & \(>0.30\) & no loss of stability of the pulsed resistance observed up to this bound \\ & not observed up to 0.30 & possible threshold not identified \\
+\end{longtable}
+
+The threshold \(g_K\) has the formula
+
+\[
+g_K
+=
+\frac{\Theta\kappa_3\lambda_\chi}
+{\kappa_\chi\sqrt2\,w}.
+\]
+
+The value
+
+\[
+g_{\mathrm{app}}^{R2}=0.1632
+\]
+
+is not an analogue of \(g_c\). It depends on an initial condition,
+on a protocol and on the endogenous cadence of the events.
+
+Finally, the simulations show no loss of stability of the
+pulsed resistance up to \(g=0.30\). We therefore write
+
+\[
+g_H^{R2}>0.30
+\]
+
+in the sense of a numerical bound. This notation assumes neither that a threshold exists beyond it, nor that it would necessarily be a Hopf bifurcation.
+
+The computations of R1 and R2, the return map and the distinct status of the thresholds \(g_K\), \(g_F\), \(g_{\mathrm{app}}^{R2}\) and \(g_H^{R2}\) are detailed in Appendix~\ref{annexe-interfaces-r1-r2}.
+
+\chapter{Two exposures: the phase of reception}\label{t2-deux-expositions-la-phase-de-reception}
+
+\section{Protocol}\label{t2-protocole}
+
+We apply two subcritical exposures of the same intensity and the same duration. They are separated by a delay \(D\).
+
+For
+
+\[
+g=0.18,
+\qquad
+T_{\mathrm{sub}}=41.9,
+\]
+
+sweeping \(D\) brings out appropriation bands separated
+by zones of failure.
+
+The period of the bands is close to
+
+\[
+14,
+\]
+
+to be compared with the period of the free spiral around rest,
+
+\[
+\frac{2\pi}{\omega}=14.63,
+\]
+
+with
+
+\[
+\omega^2=(1-\zeta)-\frac{\gamma_0^2}{4}.
+\]
+
+\section{Three regimes}\label{t2-trois-regimes}
+
+\subsection{Load memory}\label{t2-memoire-de-charge}
+
+For
+
+\[
+D\lesssim10,
+\]
+
+the trace, the interface load and the pressure have not yet disappeared.
+Their amplitude dominates the phase effect.
+
+\subsection{Phase memory}\label{t2-memoire-de-phase}
+
+For
+
+\[
+10\lesssim D\lesssim48,
+\]
+
+the residual load is small, but the state retains a phase in its
+oscillatory relaxation.
+
+The second exposure makes rest unstable only after a loading
+time
+
+\[
+t_c=4.74,
+\]
+
+measured independently on the return map. The relevant quantity
+is therefore the free state extrapolated to time
+
+\[
+D+t_c.
+\]
+
+The predictor is
+
+\[
+\boxed{
+x_{\mathrm{lib}}(D+t_c)>0
+}.
+\]
+
+It correctly classifies \(18\) cells out of \(20\) in the phase
+regime, without any fitting performed on the delay scan.
+
+The two errors are located at the edges of the bands.
+
+\subsection{Extinction of the effect}\label{t2-extinction-de-leffet}
+
+For
+
+\[
+D\gtrsim50,
+\]
+
+the residual amplitude becomes too small. The sign alone no longer
+suffices. Capture then depends on the amplitude and on the fine structure of the
+basins.
+
+\section{Why the period equals \texorpdfstring{\(2\pi/\omega\)}{2 pi / omega}}\label{t2-pourquoi-la-periode-vaut-2piomega}
+
+In a perfectly symmetric instability, the two signs of \(x\)
+could lead toward two opposite wells. One would then expect a
+repetition every \(\pi/\omega\).
+
+That is not what happens here.
+
+In the protocol studied:
+
+\begin{itemize}
+\tightlist
+\item
+  the trajectories that appropriate reach the positive well, around
+  \(+2.30\);
+\item
+  the trajectories arriving from the negative side are captured by the
+  pulsed resistance and return toward rest.
+\end{itemize}
+
+The two half-periods are therefore not equivalent. The resistant
+branch suppresses every other alternation, which explains the complete
+period
+
+\[
+2\pi/\omega.
+\]
+
+Near extinction, a more general form becomes necessary again:
+
+\[
+A(D)\cos(\omega D+\varphi_0)
+>
+A_{\mathrm{crit}}.
+\]
+
+In the phase regime, \(A_{\mathrm{crit}}\) is close to zero and the criterion reduces to the sign. Near \(D\simeq50\), amplitude again becomes decisive.
+
+\chapter{The total dose does not determine the outcome}\label{t2-la-dose-totale-ne-determine-pas-lissue}
+
+We define the net load written during an exposure by
+
+\[
+Q_{\mathrm{net}}
+=
+\sum_n
+\kappa_Q\chi_n^-.
+\]
+
+Two delays give:
+
+\[
+Q_{\mathrm{net}}(D=14)=8.255,
+\]
+
+with appropriation, and
+
+\[
+Q_{\mathrm{net}}(D=26)=8.322,
+\]
+
+without appropriation.
+
+The second trajectory receives a slightly larger load, but returns to rest through the resistant branch.
+
+\begin{quote}
+\textbf{Result \texttt{{[}NUM{]}}.} In this protocol, the total
+quantity delivered does not suffice to explain the outcome. The phase at which
+this load meets the internal dynamics is decisive.
+\end{quote}
+
+This result does not mean that the dose is without effect. It shows
+that it is not a sufficient statistic of the protocol.
+
+\part{What remains of an interaction}
+
+\chapter{Preconditioning by a slow interface variable}\label{t2-amorcage-par-une-variable-lente-de-linterface}
+
+Minimal R2 retains nothing once \(\tau\), \(\chi\), \(p\), \(x\) and \(v\) have returned to their base state. For a non-appropriated exposure to modify a later interaction, some variable must persist after this forgetting.
+
+\section{Scalar memory}\label{t2-memoire-scalaire}
+
+We introduce
+
+\[
+\dot s
+=
+\varepsilon_s(\chi-s),
+\qquad
+\varepsilon_s=0.005.
+\]
+
+The size of the quanta becomes
+
+\[
+\kappa_Q(s)
+=
+\kappa_Q(1+c_ss),
+\qquad
+c_s=8.
+\]
+
+After a first subcritical exposure and a delay of \(300\), the transient variables have returned to negligible values, but
+
+\[
+s=0.0095.
+\]
+
+The initial gain of the quanta is then \(7.6\,\%\) above its
+base value.
+
+\section{Effect on a second exposure}\label{t2-effet-sur-une-seconde-exposition}
+
+For the durations
+
+\[
+T_2=40,\ldots,155,
+\]
+
+we observe:
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2727}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.3636}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Initial state of the interface
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Appropriated cells
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+First appropriating duration
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+without preconditioning & 17/24 & about 75 \\
+full scalar preconditioning & 24/24 & at most 40 \\
+\end{longtable}
+
+The first exposure does not immediately modify the autonomous basin,
+but it durably reduces the duration required for a later
+appropriation.
+
+\begin{quote}
+\resultheading{Definition}{def:t2-amorcage-interface}{} An exposure produces an \textbf{interface preconditioning} if, after extinction of the transient variables and without any immediate change of autonomous basin, it modifies the response to a later exposure.
+\end{quote}
+
+\section{Head start and dynamic loop}\label{t2-tete-davance-et-boucle-dynamique}
+
+A control replaces the dynamic loop by a constant gain equal to the
+initial gain produced by \(s\).
+
+The results are:
+
+\begin{longtable}[]{@{}lrr@{}}
+\toprule\noalign{}
+Model & Appropriated cells & First appropriating duration \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+without preconditioning & 17 & 75 \\
+constant gain \(+7.6\,\%\) & 23 & 45 \\
+full loop & 24 & 40 \\
+\end{longtable}
+
+The essential part of the preconditioning therefore comes from the head start present at the
+beginning of the second exposure. The feedback, in which larger
+quanta subsequently feed \(s\), adds a secondary effect.
+
+The correct formulation is:
+
+\[
+\text{preconditioning}
+=
+\text{persistent initial gain}
++
+\text{secondary dynamic amplification}.
+\]
+
+\section{Finite time and sustained contact}\label{t2-temps-fini-et-contact-soutenu}
+
+The residue of \(s\) strongly modifies the critical duration of a finite
+encounter. It modifies very little the appropriation threshold under sustained contact:
+
+\[
+\Delta g_{\mathrm{app}}\simeq-0.0014.
+\]
+
+Over a sufficiently long time, \(s\) recharges in both
+conditions. The memory of the interface therefore changes above all what is
+accessible during the duration of an interaction, not the set of
+possible behaviors under permanent contact.
+
+\chapter{Limit of scalar memory}\label{t2-limite-de-la-memoire-scalaire}
+
+The preceding variable \(s\) depends on the intensity of \(\chi\), not on
+its direction. It records that an exposure took place, without distinguishing
+what was received.
+
+The directional control confirms this limit.
+
+After a preconditioning exposure and a forgetting period, we apply a second exposure:
+
+\begin{itemize}
+\tightlist
+\item
+  in the same direction;
+\item
+  in an orthogonal direction;
+\item
+  in the opposite direction.
+\end{itemize}
+
+The initial perturbation of the state is restored at the beginning of the second exposure so that its decay during the delay does not mask the effect of the interface. This reseeding is part of the control protocol.
+
+For scalar memory:
+
+\begin{longtable}[]{@{}lr@{}}
+\toprule\noalign{}
+Second exposure & Appropriated cells \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+same direction & 5/12 \\
+orthogonal & 5/12 \\
+opposite & 5/12 \\
+baseline without preconditioning & 2/12 \\
+\end{longtable}
+
+The preconditioning is global. It facilitates the three directions in the same
+way.
+
+\chapter{Directional memory and compatibility}\label{t2-memoire-directionnelle-et-compatibilite}
+
+\section{Vector variable}\label{t2-variable-vectorielle}
+
+We replace \(s\) by a vector variable:
+
+\[
+\dot{\mathbf s}
+=
+\varepsilon_s(\boldsymbol\chi-\mathbf s).
+\]
+
+It retains a mean direction of the recent exposures.
+
+At the Kairos event, the trace receives
+
+\[
+\boxed{
+\tau^+
+=
+\tau^-
++
+\max\!\left(
+1+c_s\langle\mathbf s,\widehat{\boldsymbol\chi}\rangle,
+0
+\right)
+\kappa_Q\boldsymbol\chi^-
+}
+\]
+
+with
+
+\[
+\widehat{\boldsymbol\chi}
+=
+\frac{\boldsymbol\chi}
+{\|\boldsymbol\chi\|}
+\]
+
+when \(\boldsymbol\chi\neq0\).
+
+The compatibility factor depends on the inner product between the slow memory
+of the interface and the present exposure.
+
+\section{Three cases}\label{t2-trois-cas}
+
+If the present exposure is aligned with \(\mathbf s\),
+
+\[
+\langle\mathbf s,\widehat{\boldsymbol\chi}\rangle>0,
+\]
+
+and the quantum is increased.
+
+If it is orthogonal,
+
+\[
+\langle\mathbf s,\widehat{\boldsymbol\chi}\rangle=0,
+\]
+
+and the quantum keeps its base size.
+
+If it is opposite,
+
+\[
+\langle\mathbf s,\widehat{\boldsymbol\chi}\rangle<0,
+\]
+
+and the quantum is reduced.
+
+The lower bound at zero prevents an anti-writing in which an
+inverted quantum would artificially erase the trace.
+
+\section{Results}\label{t2-resultats}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1579}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}
+  >{\raggedleft\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2105}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Interface memory
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Same direction
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Orthogonal
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Opposite
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Baseline
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+scalar & 5/12 & 5/12 & 5/12 & 2/12 \\
+vector & 5/12 & 2/12 & 1/12 & 2/12 \\
+\end{longtable}
+
+Vector memory therefore produces:
+
+\begin{itemize}
+\tightlist
+\item
+  a facilitation for an exposure in the same direction;
+\item
+  a measured neutrality for an orthogonal exposure;
+\item
+  an inhibition for an opposite exposure.
+\end{itemize}
+
+These three effects come from a single rule. They are not
+implemented by three separate mechanisms.
+
+We shall speak here of \textbf{directional inhibition} rather
+than of habituation in the strict sense. Habituation would require showing
+that a repetition of the same signal progressively reduces the response, which
+this protocol does not show.
+
+\section{Status of conditional integration}\label{t2-statut-de-lintegration-conditionnelle}
+
+Minimal R2 wrote every quantum present at the Kairos event. The vector rule
+introduces for the first time a condition computed from
+the history of the interface.
+
+It does not merely decide whether a writing takes place. It modulates
+the future channel according to the relation between what has been received and what arrives
+now.
+
+\begin{quote}
+\textbf{Result \texttt{{[}NUM{]}}.} Two interfaces having received
+different histories respond differently to the same future intensity,
+although their fast variables have been brought back to the same starting
+condition.
+\end{quote}
+
+This result establishes a memory specific to the directional content received.
+It does not yet make it possible to distinguish two partners that would produce
+exactly the same projection.
+
+\chapter{Appropriation, preconditioning and specific memory}\label{t2-appropriation-amorcage-et-memoire-specifique}
+
+Three transformations must now be distinguished.
+
+\section{Appropriation}\label{t2-appropriation-1}
+
+An appropriation changes the autonomous basin reached after the end of
+the interaction:
+
+\[
+\mathcal A_0
+\longrightarrow
+\mathcal A_1.
+\]
+
+\section{Preconditioning}\label{t2-amorcage}
+
+A preconditioning leaves the system in the same immediate basin, but modifies the accessibility of a future transition, for example its minimum exposure duration:
+
+\[
+T_2^\ast
+\neq
+T_1^\ast.
+\]
+
+\section{Specific memory}\label{t2-memoire-specifique}
+
+A specific memory selectively modifies the future response according to the relation between the history of the interface and the present signal:
+
+\[
+T^\ast(\varphi)
+\]
+
+depends on the relative angle \(\varphi\).
+
+Appropriation bears on the attractors. Preconditioning bears on their accessibility. Directional memory makes this accessibility depend on the relation between the content received and the present exposure.
+
+\chapter{What Book II establishes}\label{t2-ce-que-le-tome-ii-etablit}
+
+The minimal dyad yields the following results.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  A conforming influence acts through the trace and does not directly displace an exact rest state.
+\item
+  A sufficient load can make rest unstable.
+\item
+  Between inertia and appropriation there exists an antiparallel resistant branch.
+\item
+    This branch is born through a transcritical bifurcation and undergoes a Hopf-type loss of stability in the continuous model.
+\item
+  The capture threshold of an initial condition is not a bifurcation; it depends on the protocol.
+\item
+  Appropriation is defined by a change of autonomous basin after decoupling.
+\item
+  The dynamic permeability R1 studied here protects by saturating the strength transmitted.
+\item
+  A writing at Kairos events creates an event cycle and separates event activity, local stability and appropriation.
+\item
+  Two identical exposures may produce different outcomes according to the phase of reception.
+\item
+  A slow interface variable can retain the effect of a non-appropriated exposure.
+\item
+  A scalar memory produces a general sensitization.
+\item
+  A vector memory produces a selective response to the direction of the content received.
+\end{enumerate}
+
+The numerical protocols supporting the \textnormal{[PROP-NUM]} values, the phase bands, and the preconditioning and directional-memory controls are gathered in Appendix~\ref{annexe-methodes-validations-numeriques}.
+
+These results do not yet show:
+
+\begin{itemize}
+\tightlist
+\item
+  that the same mechanisms persist in a dyad of networks outside
+  the homogeneous manifold;
+\item
+  that a threshold for the loss of stability of the pulsed resistance exists
+  beyond \(g=0.30\);
+\item
+  that the band predictor is exact at the edges of the windows;
+\item
+  that directional memory distinguishes partners and not
+  only projections;
+\item
+  that several preconditionings compose in a way irreducible to a
+  weighted sum;
+\item
+  that the order of exposures produces an individual trajectory that
+  does not reduce to recency.
+\end{itemize}
+
+\chapter{Passage toward Book III}\label{t2-passage-vers-le-tome-iii}
+
+Book III will have to study the composition of the preceding
+transformations.
+
+Let \(\mathcal H_1\) and \(\mathcal H_2\) be two histories. To
+each history we associate a response function
+
+\[
+\mathcal R_{\mathcal H}(u)
+=
+\left(
+T^\ast_{\mathcal H}(u),
+g_{\mathrm{app},\mathcal H}(u),
+\mathcal A_{\infty,\mathcal H}(u)
+\right).
+\]
+
+Two histories are separable by a given family of probes if they lead to different responses.
+
+The first question is that of order:
+
+\[
+\mathcal R_{\mathcal H_1\cdot\mathcal H_2}
+\stackrel{?}{=}
+\mathcal R_{\mathcal H_2\cdot\mathcal H_1}.
+\]
+
+With the present linear dynamics of \(\mathbf s\), a difference
+may come simply from recency. The problem will therefore be to
+distinguish:
+
+\begin{itemize}
+\tightlist
+\item
+  an ordinary temporal weighting;
+\item
+  a non-commutative composition of the experiments;
+\item
+  a persistent restructuring of the response function.
+\end{itemize}
+
+The starting point is now defined: an individual trajectory
+will have to be described not only by the attractors already reached, but
+by the way past interactions have modified the accessibility
+of future attractors.

@@ -1,3 +1,19 @@
 # Environnement virtuel du chantier G0 (non versionné)
 .venv-g0/
 __pycache__/
+
+# Caches et sorties de compilation LaTeX (CS, A-CS-09)
+.DS_Store
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+Volume_I/main.pdf
+Volume_I/_EN_/main.pdf

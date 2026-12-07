@@ -1,0 +1,88 @@
+\chapter*{Table of statements}
+\addcontentsline{toc}{chapter}{Table of statements}
+\markboth{\MakeUppercase{Table of statements}}{}
+
+This table gathers the numbered statements of the body and of the appendices. The status follows the taxonomy given at the beginning of Book~I; the dependency column is not an exhaustive proof graph, but indicates the main supports useful for reading.
+
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}p{0.075\textwidth}p{0.135\textwidth}p{0.46\textwidth}p{0.245\textwidth}@{}}
+\toprule
+Statement & Status & Object & Main dependencies \\
+\midrule
+\endfirsthead
+\toprule
+Statement & Status & Object & Main dependencies \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\textbf{Body of the text}}\\[1pt]
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Global existence of the flow between events & App. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Global boundedness under $(S)$ and $(Z_R^\sharp)$ & App. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence of finite-time jump accumulation & App. A.3--A.4 \\
+\ref{prop:t1-trace-modifie-futur} & \texttt{{[}PROP{]}} & The trace modifies the future & core equations \\
+\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Structural history dependence of the Kairos events & Kairos rules \\
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance of exact rest & App. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Resistant branch issuing from $g_c$ & App. D.2 + numerical computations \\
+\ref{prop:t2-rupture-hopf} & \texttt{{[}PROP-NUM{]}} & Loss of stability of the branch at $g_H$ & App. D + numerical spectra \\
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation defined by change of autonomous basin & App. D.3 \\
+\ref{def:t2-amorcage-interface} & \texttt{{[}DEF{]}} & Interface preconditioning & R2 and associated controls \\
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression of subcritical histories & App. H.4 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix A}}\\[1pt]
+\ref{prop:A-existence-unicite-locale} & \texttt{{[}PROP{]}} & Local existence and uniqueness in the sense of Carathéodory & core assumptions \\
+\ref{prop:A-non-explosion-flot} & \texttt{{[}PROP{]}} & No blow-up of the flow at fixed graph & A.1 + algebraic bounds \\
+\ref{prop:A-absence-zenon} & \texttt{{[}PROP{]}} & Absence of Zeno behavior & A.2 + pressure dynamics \\
+\ref{prop:A-execution-hybride-unique} & \texttt{{[}PROP{]}} & Existence and uniqueness of the hybrid execution & A.1--A.3 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix B}}\\[1pt]
+\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Conditional boundedness of the hybrid execution & A.3 + $(S)$ + $(Z_R^\sharp)$ \\
+\multicolumn{4}{@{}l}{\textbf{Appendix C}}\\[1pt]
+\ref{prop:C-invariance-flot-delta} & \texttt{{[}PROP{]}} & Invariance of $\Delta$ along flows & homogeneous reduction \\
+\ref{prop:C-invariance-cascade-delta} & \texttt{{[}PROP{]}} & Invariance of $\Delta$ under complete cascades & C.1 + jump rules \\
+\ref{prop:C-equilibres-structurels} & \texttt{{[}PROP{]}} & Characterization of the structural equilibria & C.1--C.2 \\
+\ref{prop:C-extinction-structurelle} & \texttt{{[}PROP{]}} & Criterion for structural extinction & C.3 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix D}}\\[1pt]
+\ref{prop:D-repos-invariant} & \texttt{{[}PROP{]}} & Invariance of exact rest & two-dimensional reduction \\
+\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Transcritical bifurcation at $g_c$ & D.1 + local expansion \\
+\ref{def:D-appropriation} & \texttt{{[}DEF{]}} & Appropriation through change of basin & autonomous landscape \\
+\multicolumn{4}{@{}l}{\textbf{Appendix E}}\\[1pt]
+\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport of a threshold by R1 & core threshold + R1 law \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Mean trace of the stationary R2 cycle & R2 return map \\
+\multicolumn{4}{@{}l}{\textbf{Appendix G}}\\[1pt]
+\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Prefix transport of the equivalence & definitions of the histories \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Nerode congruence & G.1 \\
+\ref{prop:G-c-independance-quotient} & \texttt{{[}PROP{]}} & $c$-independence of the complete quotient & G.2 \\
+\ref{prop:G-monotonie-observabilite} & \texttt{{[}PROP{]}} & Two-dimensional monotonicity of observability & equivalences at fixed budget/resolution \\
+\multicolumn{4}{@{}l}{\textbf{Appendix H}}\\[1pt]
+\ref{thm:H-contenu-survivant} & \texttt{{[}PROP{]}} & Reduction to surviving content & framework G + O1 + E1--E3 \\
+\ref{cor:H-prediction-prefixe} & \texttt{{[}PROP{]}} & Prediction after an extinguished prefix & H.1 \\
+\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Threshold equation & H.1--H.2 \\
+\ref{cor:H-compression-sous-critique} & \texttt{{[}PROP{]}} & Subcritical compression & H.1--H.2 \\
+\ref{cor:H-localisation-bascules} & \texttt{{[}PROP{]}} & Exhaustive localization of the switches & H.1 \\
+\ref{prop:H-extinction-approchee} & \texttt{{[}PROP-COND{]}} & Approximate extinction & H.1 + continuity/transversality \\
+\multicolumn{4}{@{}l}{\textbf{Appendix I}}\\[1pt]
+\ref{lem:I-invariance-alignee} & \texttt{{[}PROP{]}} & Invariance of the aligned family & symmetry and equivariance \\
+\ref{prop:I-etat-lent-aligne} & \texttt{{[}PROP{]}} & Exact parameterization by the aligned slow state & I.1 + A1--A4 \\
+\ref{cor:I-emboitement-resumes} & \texttt{{[}PROP{]}} & Nesting of the sufficient summaries & I.2 \\
+\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localization of the history switches & I.2 \\
+\ref{cor:I-factorisation-ablation} & \texttt{{[}PROP{]}} & Factorization and ablation test & I.2 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix J}}\\[1pt]
+\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Fold and seam of the boundary & cellwise factorization + regularity \\
+\ref{cor:J-axe-type} & \texttt{{[}PROP{]}} & The nature of the axis does not decide the type & J.1 \\
+\ref{cor:J-domaine-realisable} & \texttt{{[}PROP{]}} & Restriction to the realizable domain & J.1 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix K}}\\[1pt]
+\ref{lem:K-identite-executions} & \texttt{{[}PROP{]}} & Identity of the executions & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & Presentation equivalence for plasticity & K.1 + P1--P6 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} & Detectable as an active clock, ontologically underdetermined & K.2 \\
+\ref{prop:K-cinquieme-coordonnee} & \texttt{{[}PROP{]}} & Necessity of the fifth coordinate & separation criterion \\
+\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP{]}} & Invariance of the complete boundary & K.2 \\
+\multicolumn{4}{@{}l}{\textbf{Appendix L}}\\[1pt]
+\ref{def:L-profondeur-separabilite} & \texttt{{[}DEF{]}} & Separation depth & equivalence at fixed budget \\
+\ref{prop:L-inegalite-ultrametrique} & \texttt{{[}PROP{]}} & Ultrametric inequality of separability & L.1 \\
+\ref{cor:L-geometrie-ultrametrique} & \texttt{{[}PROP{]}} & Ultrametric geometry & L.2 \\
+\ref{cor:L-boules-budgets} & \texttt{{[}PROP{]}} & Balls and budgets & L.1--L.2 \\
+\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} & Invariance under renaming & L.1--L.2 \\
+\end{longtable}
+\endgroup

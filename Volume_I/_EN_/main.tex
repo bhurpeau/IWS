@@ -1,0 +1,309 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  11pt,
+  a4paper,
+  openany]{book}
+\usepackage{amsmath,amssymb}
+\usepackage{amsthm}
+\usepackage{tikz}
+\theoremstyle{definition}
+\newtheorem{proposition}{Proposition}[chapter]
+% Shared counter for formal results, reset at each chapter.
+% These two commands preserve the existing layout while keeping the
+% results numbered and stably referenceable.
+\newcommand{\resultheading}[3]{%
+  \refstepcounter{proposition}\label{#2}%
+  \textbf{#1~\theproposition#3.}%
+}
+\newcommand{\resultstep}[1]{\refstepcounter{proposition}\label{#1}}
+\renewcommand{\proofname}{Proof}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{float}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textcomp} % provide euro and other symbols
+\usepackage{lmodern}
+\usepackage{appendix}
+\usepackage[]{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+\usepackage{parskip}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[margin=2.7cm]{geometry}
+\usepackage[most]{tcolorbox}
+\tcbset{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=black!15,
+  arc=2mm,
+  boxrule=0.5pt,
+  left=2mm,right=2mm,top=1.5mm,bottom=1.5mm
+}
+\newcommand{\planche}[4]{%
+  \begin{center}\includegraphics[height=#1]{#2}\end{center}
+  \vspace{-0.15cm}
+  {\small\textsc{#3}}\\[0.10cm]
+  {\footnotesize #4}
+  \vspace{0.55cm}
+}
+\makeatletter
+
+\providecommand*{\toclevel@tome}{-2}%
+\newcommand{\l@tome}[2]{%
+  \addpenalty{-\@highpenalty}%
+  \vskip 1.5em
+  \@tempdima 1.5em
+  \begingroup
+    \parindent \z@
+    \rightskip \@pnumwidth
+    \parfillskip -\@pnumwidth
+    \leavevmode
+    \bfseries
+    \advance\leftskip\@tempdima
+    \hskip -\leftskip
+    #1\nobreak\hfill
+    \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
+  \endgroup
+}
+
+\makeatother
+
+\newcounter{tome}
+\AtBeginDocument{%
+  \renewcommand*{\theHpart}{\arabic{tome}.\arabic{part}}%
+}
+
+\newcommand{\tome}[2]{%
+  \cleardoublepage
+
+  \stepcounter{tome}%
+  \setcounter{part}{0}%
+
+  \phantomsection
+  \addcontentsline{toc}{tome}{Book #1 --- #2}
+
+  \thispagestyle{empty}
+  \begin{center}
+    \vspace*{\fill}
+    {\Large\scshape Book #1\par}
+    \vspace{1.5cm}
+    {\Huge\bfseries #2\par}
+    \vspace*{\fill}
+  \end{center}
+
+  \cleardoublepage
+}
+% Explicit regimes
+\newtcolorbox{encadre}[1][]{title=Note,#1}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{3}
+\usepackage[bidi=default]{babel}
+\babelprovide[main,import]{english}
+\let\LanguageShortHands\languageshorthands
+\def\languageshorthands#1{}
+\usepackage{iftex}
+\ifLuaTeX
+  \usepackage{selnolig} % ligature suppression reserved for LuaLaTeX
+\fi
+\usepackage{bookmark}
+\usepackage{xurl}
+\urlstyle{same}
+\title{Inner World System}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Hybrid core, open system, interface and histories}
+\author{BadH}
+\date{September 2026}
+
+\begin{document}
+\frontmatter
+\maketitle
+
+{
+\setcounter{tocdepth}{1}
+\tableofcontents
+}
+\mainmatter
+
+\chapter*{Foreword}
+\addcontentsline{toc}{chapter}{Foreword}
+
+IWS stands for \emph{Inner World System}.
+
+Here the name designates a class of dynamical systems whose present state does not necessarily suffice, on its own, to determine how they will respond to what happens to them next. Their history may modify their dynamics, their structure, their interface, or the accessibility of their future responses.
+
+The term \emph{inner world} does not designate an interior world in the psychological, phenomenological or metaphysical sense. It designates the internal organization by which the system receives, transforms and retains certain effects of what it traverses. The words \emph{trace}, \emph{memory}, \emph{resistance}, \emph{appropriation} and \emph{history} are used in the same spirit: each is given a functional or mathematical definition in the text and is not to be loaded with any further interpretation.
+
+This volume builds a minimal framework for studying this history dependence.
+
+The first book defines a hybrid dynamical core in which a trace modifies future evolution and discrete events may transform the relational structure. The second opens this core to an interaction and studies how an interface may filter, accumulate or retain the effects of an exposure. The third then shifts the question toward observation: two realizations are compared not by what is assumed of their interior, but by the responses that declared probes actually make it possible to distinguish.
+
+This progression does not constitute a general theory of memory, learning, cognition or individuation. Nor does it assume that the system pursues a goal, optimizes a function, or holds a representation of its own past. The framework seeks, more modestly, to isolate mechanisms by which a dynamics may depend on what it has traversed, and then to make precise what an observer may legitimately infer from that dependence.
+
+For this reason the document distinguishes several levels of assertion. Definitions, modeling choices, proved results, conditional results, numerical observations, conjectures and interpretations do not have the same status. The labels used in the text make these differences explicit. The appendices gather the proofs, analytical developments and numerical protocols required whenever their detail would interrupt the reading of the main body.
+
+Assertions are to be read relative to the assumptions that accompany them. An analytical result is defeated by a counterexample satisfying its assumptions. A numerical result is defeated if the declared protocol, reproduced under the same conditions, does not produce the announced phenomenon. An interpretation does not acquire the status of a result by being compatible with it. Conversely, the failure of a property in a regime that does not fall within its assumptions does not refute the statement that was actually established.
+
+This discipline matters particularly here because the vocabulary used is deliberately evocative. The model may show that a trace modifies a future without showing that a system \emph{remembers} in the ordinary sense; that an interaction leaves a persistent transformation without establishing learning; or that two realizations are separable by their responses without making it possible to reconstruct what distinguishes them internally.
+
+The proposed framework must therefore be read on two levels at once: as a concrete dynamical system, whose equations and experiments can be examined, and as an apparatus for distinguishing what is proved, what is observed, and what is only suggested by these results.
+
+It is within this limit that the term \emph{Inner World System} takes on its meaning in this volume: not as designating an interior one would claim to know, but as designating a system whose past traversals may modify the conditions of its future responses.
+
+\chapter*{Positioning in the literature}
+\addcontentsline{toc}{chapter}{Positioning in the literature}
+IWS does not introduce the mathematical objects it draws upon into a theoretical vacuum. Its core belongs explicitly to the family of hybrid dynamical systems and borrows from classical tools of differential dynamics, impulsive systems and bifurcation theory already referenced in the present volume.  The positioning that calls for more precision concerns Book III above all: history dependence, equivalences defined by future responses, observation quotients, and the hierarchical structure obtained from separability. The point is not to claim these tools as new when taken separately, but to specify the traditions with which their use in IWS engages.
+
+The dependence of present behavior on history has, in particular, a long tradition in the mathematical theory of hysteresis. The work of Krasnosel'ski\u{\i} and Pokrovski\u{\i} systematically studies systems whose response carries effects of memory and irreversibility, while Mayergoyz develops models in which memory of the past is selective: not all of the input history need remain active in order to influence future states \cite{krasnoselskii1989systems,mayergoyz1991mathematical}. This proximity matters for IWS, but it does not amount to an identification. History dependence is not reduced there to an input--output hysteresis operator. It may be carried by the trace, by a slow interface state, or by the order of discrete transformations; it may modify the subsequent dynamics, the accessibility of certain responses, or the structure itself. Moreover, what survives of a history is not assumed to constitute an archive of it: a past difference matters only for as long as it remains capable of affecting future responses.
+
+A second proximity is that of \textbf{behavioral equivalences}. Bisimulation and coinduction provide a general tradition for comparing systems by their behaviors rather than by the identity of their internal representation; Rutten's coalgebraic formulation in particular extends this viewpoint to various classes of transition systems and dynamical systems \cite{rutten2000universal,sangiorgi2011bisimulation}. IWS does not, however, claim that its response equivalence is a bisimulation in the usual sense. For a class of admissible histories \(\mathfrak B\) and a readout resolution \(\rho\), two systems are declared equivalent there when their response maps coincide on \(\mathfrak B\). This equivalence is therefore explicitly relative to the permitted experiments and to what the observer chooses to read: it asserts an indistinguishability within a declared protocol, not an identity of the systems compared.
+
+When all admissible continuations are available, this construction connects more precisely with the Nerode tradition. The idea of grouping together states that no future makes it possible to distinguish is classical in automata theory \cite{nerode1958linear}. In IWS the same principle appears at the level of histories: over the full monoid of continuations, response equivalence is stable under prefixing and defines a behavioral congruence. For this reason the manuscript reserves the term \textit{Nerode quotient} for this complete case. Classes limited by an experimental budget remain, for their part, mere observation quotients: they may be refined when the admissible histories or the readout resolution are enriched.  This distinction avoids, in particular, transposing without caution to the IWS setting the minimality results proper to finite automata.
+
+The move from a binary equivalence to a quantitative comparison likewise has antecedents. Behavioral pseudometrics have been constructed in order to measure the degree to which two systems differ, notably for probabilistic transition systems \cite{vanbreugel2005behavioural}. The quantity introduced in IWS answers a different question, however. It measures neither a physical distance between states nor the probabilistic gap between their transitions: it measures the \textbf{minimal complexity of a history capable of separating their responses}. The depth so obtained satisfies a strong inequality; after a decreasing transformation, it defines a pseudo-ultrametric on the systems and an ultrametric on their observation quotient. At this level the construction requires neither a common vector representation, nor concatenation of histories, nor binary responses.
+
+Nor is the resulting hierarchical structure specific to IWS. The correspondence between ultrametrics, families of nested partitions and dendrogram representations is classical; Carlsson and M\'emoli in particular give an explicit formulation of it in their study of hierarchical clustering methods \cite{carlsson2010characterization}. IWS does not derive from this a \textit{clustering} method. The dendrogram serves only to represent the filtration of indistinguishability classes as the complexity of the available histories is increased. Its height expresses neither a proximity of states, nor a genealogy, nor an intrinsic similarity of mechanism: it indicates up to what experimental depth two systems remain interchangeable for the declared observer. This restriction is explicit in Appendix L.
+
+The specificity of IWS therefore lies less in each of these constructions than in \textbf{their being set in continuity within a single framework}. A hybrid dynamics carries modifications inherited from history; further histories may then be used as experiments and as probes; their responses define relative equivalences; certain histories may be compressed into a surviving content or into a sufficient slow summary; responses organize observable boundaries; finally, the minimal complexity required to break an equivalence endows the corresponding quotient with a hierarchical geometry. Book III organizes precisely this chain, from histories and responses through to ultrametric separability.
+
+This articulation also fixes the scope of the claims. IWS proposes neither a new general theory of hysteresis, nor a new theory of bisimulation, nor a generalization of automata theory, nor a hierarchical clustering method. Still less does it assume that observable behaviors make it possible to reconstruct a unique internal mechanism. History dependence on its own establishes neither learning nor purpose, and equivalence remains relative to the histories and readouts actually declared. These limitations are consistent with the discipline followed in the rest of the volume: the objects introduced serve to formulate testable properties of the framework under study, not to attribute to them an interpretation broader than the results permit.
+
+
+\tome{I}{The hybrid core}
+\planche{10.6cm}{fig/planche_I_sillon.pdf}
+{Book I --- The Furrow}
+{Returns toward rest, marked at equal intervals of time. Where the system has
+already passed, the return lingers: the marks crowd together and the ink
+settles. Elsewhere nothing has changed, and no direction is reinforced.}
+\input{IWS_PART_I}
+
+\tome{II}{Open system, resistance and interface}
+\planche{10.6cm}{fig/planche_II_reste.pdf}
+{Book II --- What remains when the other leaves}
+{Two systems, two moments. Above, they are in contact; below, they are no
+longer. The first has come back identical to itself. The second has kept a
+mark --- looser, oriented otherwise: what it has become does not reproduce
+what touched it.}
+\input{IWS_PART_II}
+
+\tome{III}{The persistence of histories}
+\planche{10.6cm}{fig/planche_III_question.pdf}
+{Book III --- The question that separates}
+{Two superimposed realizations. Their paths differ everywhere, and it changes
+nothing: they reach the same states and share exactly the same boundary. One
+minute difference, invisible elsewhere, sends them toward opposite outcomes
+--- over less than one degree of questioning.}
+\input{IWS_PART_III}
+
+\chapter*{General conclusion}
+\addcontentsline{toc}{chapter}{General conclusion}
+
+At the end of this progression, an IWS is not characterized simply by the fact that it possesses a memory.
+
+A memory could be no more than an additional register of the state, a quantity conserved or gradually forgotten. What matters here is more precise: what has been undergone can modify the conditions under which what comes next will be received.
+
+An IWS is, in this sense, a system that traverses the world while gradually modifying the conditions of its own future traversals.
+
+This sentence gathers the movement of the book:
+
+\[
+\text{being affected}
+\;\longrightarrow\;
+\text{being transformed}
+\;\longrightarrow\;
+\text{responding otherwise}.
+\]
+
+Being affected does not mean being passively displaced by what comes from outside. In the core studied here, the trace modifies the future dynamics and Kairos events may modify the structure reached. Two realizations that resemble one another in their fast state may thus no longer evolve in the same way because they do not carry the same history.
+
+This dependence is not enough to recount that history. The trace is not an archive. The graph obtained after a succession of Kairos events does not by itself indicate the succession that produced it. What remains of the past is therefore not necessarily a representation of that past.
+
+When the system is opened to an interaction, this distinction becomes sharper still. An influence may be absorbed without lasting change. It may elicit a resistance. It may also lead, after the contact has disappeared, to a different autonomous basin. The interface may itself retain a modification that does not immediately change the regime reached, but that makes a later interaction easier, harder, or dependent on the content already received.
+
+What remains when the other leaves is therefore not necessarily a copy of the other. It may be a modification of what the system is henceforth able to traverse. History then acquires a functional sense. It no longer designates only the succession of the episodes undergone. It also designates what, of that succession, remains capable of affecting future responses.
+
+This distinction also makes it possible to specify what forgetting means. A difference between two histories may have existed without remaining active. It may have died out with the transients, have become inconsequential for the probes under consideration, or persist in a variable that no longer modifies any accessible response. Forgetting therefore does not require that every trace of the past disappear. It is enough that the past difference has lost its separating power.
+
+Conversely, a history need not survive in its entirety in order to keep acting. In some regimes its effect can be compressed into a surviving content. In others, the inherited state modifies the way the next episode acts. Order then counts no longer only because what comes last is more recent. It counts because an experiment may be received by a realization that the previous experiment has already transformed.
+
+History thus ceases to lie only behind the system. It becomes a property of its possible futures. This formulation leads, however, to a difficulty: an internal transformation is not directly observable as such. The realization must be questioned.
+
+A probe puts the system through an additional history. A readout decides what will be retained of that execution. Only through this protocol does a difference between two realizations become accessible.
+
+Two realizations are separable when one and the same probe leads them to different responses. They are response-equivalent when all declared probes produce the same responses. This equivalence does not say that they are identical. It says exactly that the protocol at our disposal does not make it possible to separate them.
+
+Response geometry extends this idea. In the space of probes, it organizes the regions that lead to the different responses and the boundaries where those responses change. A history may modify this organization. It may displace a boundary, open or close an accessible region, modify adjacencies, or produce more complex junctions. But this geometry belongs to the responses. It does not constitute a map of the inner world.
+
+One and the same geometry may be carried by several internal organizations. One and the same realization may produce different geometries when the probes or the readout are changed. Even the depth at which two realizations become separable remains relative to the declared history budget and resolution. This relativity takes nothing away from the result. It fixes its scope.
+
+The framework built here therefore makes it possible to speak of history without assuming that the past can be reconstructed, of memory without reducing it to storage, and of persistent transformation without confusing what is observed with the internal organization that produces it. At the same time it imposes several restraints.
+
+History dependence does not, on its own, suffice to prove an absence of purpose. A directional memory does not suffice to identify the singularity of a partner. A response geometry does not make it possible to reconstruct the interior that gives rise to it. These limits are not external to the model. They follow from the very way its assertions are built: from declared transformations, probes and responses.
+
+The three images that have accompanied this volume can then be re-read as a single movement. The furrow marks that one passage can modify the passages that follow. What remains when the other leaves shows that this modification can survive the interaction without reproducing what caused it. The question that separates shows, finally, that this history becomes accessible only at the moment when two realizations cease to respond in the same way.
+
+An IWS is therefore not defined by the conservation of its past. It is defined, in the framework built here, by the way that past
+remains capable of modifying its futures.
+
+\medskip
+
+\noindent\emph{An IWS traverses the world while modifying the conditions of its future traversals. Its history is not everything it retains of what has happened to it, but that part of the past which still acts on the way it can be affected, transformed, and respond.}
+
+
+\bibliographystyle{unsrt}
+\bibliography{IWS_TOME_I_II_REFERENCES}
+
+\appendix
+\chapter{Algebraic bounds, existence and uniqueness}\label{annexe-bornes-existence-unicite}
+\input{Annexes/IWS_ANNEXE_A}
+
+\chapter{Energy, flows and jumps}\label{annexe-energie-flots-sauts}
+\input{Annexes/IWS_ANNEXE_B}
+
+\chapter{Homogeneous reduction and autonomous landscape}\label{annexe-reduction-homogene-paysage}
+\input{Annexes/IWS_ANNEXE_C}
+
+\chapter{Resistant branch and appropriation}\label{annexe-branche-resistante-appropriation}
+\input{Annexes/IWS_ANNEXE_D}
+
+\chapter{Interfaces R1 and R2: filtering and event-triggered writing}\label{annexe-interfaces-r1-r2}
+\chaptermark{Interfaces R1 and R2}
+\input{Annexes/IWS_ANNEXE_E}
+
+\chapter{Numerical methods and validations}\label{annexe-methodes-validations-numeriques}
+\input{Annexes/IWS_ANNEXE_F}
+
+\chapter{Formal framework for histories and equivalences}\label{annexe-histoires-equivalences}
+\input{Annexes/IWS_ANNEXE_G}
+
+\chapter{Compression and reduction to surviving content}\label{annexe-reduction-contenu-survivant}
+\input{Annexes/IWS_ANNEXE_H}
+
+\chapter{Sufficiency of the aligned slow state}\label{annexe-etat-lent-aligne}
+\input{Annexes/IWS_ANNEXE_I}
+
+\chapter{Geometry of the switching boundary}\label{annexe-geometrie-frontiere-commutation}
+\input{Annexes/IWS_ANNEXE_J}
+
+\chapter{Presentation equivalence for plasticity}\label{annexe-equivalence-presentation-plasticite}
+\input{Annexes/IWS_ANNEXE_K}
+
+\chapter{Ultrametric and separability}\label{annexe-ultrametrique-separabilite}
+\input{Annexes/IWS_ANNEXE_L}
+
+\clearpage
+\input{TABLE_ENONCES}
+
+\backmatter
+\end{document}

@@ -1,0 +1,2413 @@
+\part{From histories to observation}
+\chapter{From trajectories to histories}\label{t3-des-trajectoires-aux-histoires}
+
+Book II ended on a question of composition.
+
+To each history $\mathcal H$ was associated a response function
+\[
+\mathcal R_{\mathcal H}(u)
+=
+\left(
+T^\ast_{\mathcal H}(u),
+g_{\mathrm{app},\mathcal H}(u),
+\mathcal A_{\infty,\mathcal H}(u)
+\right),
+\]
+and the possibility of a dependence on order was formulated by
+\[
+\mathcal R_{\mathcal H_1\cdot\mathcal H_2}
+\stackrel{?}{=}
+\mathcal R_{\mathcal H_2\cdot\mathcal H_1}.
+\]
+
+This notation already indicated the problem, but it was not yet enough to pose it completely.
+
+A difference between the two sides may indeed have several origins. It may result from a simple recency weighting, from an effective non-commutativity of the experiments, or from a deeper modification of the way the system now responds to future interventions. These mechanisms cannot be distinguished from the comparison of two trajectories alone.
+
+One must first make precise what is called a history, what survives of it in the present state, and under which readouts two histories may be considered functionally distinct.
+
+Book III therefore takes as its object no longer only the evolution of a system, but the relation between the transformations it has traversed and the space of its future responses.
+
+The guiding question then becomes:
+\begin{quote}
+\itshape Under what conditions do two realizations of the same initial system, subjected to different histories, remain separable by their future responses?
+\end{quote}
+The separation therefore does not bear directly on the pasts themselves, but on the transformations they have left in the realizations of the system and on the differences of response that later interventions still make it possible to reveal.
+
+This progression will lead successively to:
+
+\begin{itemize}
+\tightlist
+\item
+  defining histories and their readouts;
+\item
+  isolating their surviving content;
+\item
+  determining when a slow state suffices to summarize their effects;
+\item
+  describing the boundaries where responses change;
+\item
+  distinguishing the properties of behavior from those of its presentation;
+\item
+  building, finally, a geometry of separability between histories.
+\end{itemize}
+
+The starting point remains the one set at the end of Book II: an individual trajectory is not characterized only by the attractors already reached, but by the way past interactions have modified the accessibility of future attractors.
+
+The first step now consists in giving a formal sense to the word
+\emph{history}.
+
+\section{Why the trajectory does not suffice}
+\label{t3-pourquoi-la-trajectoire-ne-suffit-pas}
+
+A trajectory describes the effective evolution of a realization of the system. It orders the states traversed, the events encountered and the transformations produced over time.
+
+This description does not, however, suffice to characterize what the system has become.
+
+Two realizations may reach close, even identical instantaneous states with respect to the observed variables, while no longer responding in the same way to later interventions. Conversely, two very different trajectories may lead to realizations that no admissible probe can any longer distinguish.
+
+The difference between past trajectories is therefore neither a sufficient nor a necessary condition of future separability.
+
+The problem of Book III does not consist in directly comparing paths in state space. It consists in determining what those paths have left in the realizations that followed them.
+
+Let there be an initial realization $X_0$, subjected to a history $\mathcal H$. At the end of this history, one obtains a transformed realization that may provisionally be written
+\[
+X_{\mathcal H}.
+\]
+
+This notation does not assume that the whole history is encoded in an instantaneous state, nor that it can be reconstructed from it. It indicates only that the future responses of the system may depend on the history it has traversed.
+
+Subjected to a later intervention $u$, the realization
+$X_{\mathcal H}$ produces a response
+\[
+\mathcal R_{\mathcal H}(u).
+\]
+
+Two histories $\mathcal H_1$ and $\mathcal H_2$, applied to two comparable realizations of the same initial system, remain functionally separable if there exists at least one admissible intervention $u$ such that
+\[
+\mathcal R_{\mathcal H_1}(u)
+\neq
+\mathcal R_{\mathcal H_2}(u).
+\]
+
+The comparison thus bears on a diagram of the form
+\[
+X_0
+\;\xrightarrow{\;\mathcal H_j\;}\;
+X_{\mathcal H_j}
+\;\xrightarrow{\;u\;}\;
+\mathcal R_{\mathcal H_j}(u),
+\qquad j\in\{1,2\}.
+\]
+
+History therefore intervenes at two distinct levels.
+
+On the one hand, it describes an effective succession of transformations. On the other, it designates what, in that succession, remains capable of modifying future responses.
+
+These two levels must not be confused. Part of the past may have taken place without remaining functionally active. Conversely, a brief transformation may leave a persistent modification of the accessibility of future regimes.
+
+Three objects must therefore be distinguished:
+
+\begin{itemize}
+\tightlist
+\item
+  the trajectory actually traversed;
+\item
+  history as a composition of transformations;
+\item
+  the content of that history which survives in the future responses.
+\end{itemize}
+
+The first step consists in making the second of these objects precise. Surviving content can be defined only once it has been established what counts as a history, how several episodes compose within it, and under which readouts that history is interrogated.
+
+\section{Histories, episodes and composition}
+\label{t3-histoires-episodes-composition}
+
+A history is not introduced as an additional continuous trajectory. It describes the order in which a realization of the system traverses a sequence of episodes liable to transform it.
+
+Let $\mathcal E$ be the set of admissible episodes. To each episode $e\in\mathcal E$ is associated a transition map
+\[
+\Phi_e:\mathfrak X\longrightarrow\mathfrak X,
+\]
+where $\mathfrak X$ denotes the space in which the realization of the system is represented.
+
+A finite history is a word
+\[
+\mathcal H=e_1e_2\cdots e_n.
+\]
+It is read from left to right in chronological order: the system first undergoes $e_1$, then $e_2$, and so on up to $e_n$.
+
+The transformation induced by this history is
+\[
+\Phi_{\mathcal H}
+=
+\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}.
+\]
+The empty history is written $\varepsilon$ and satisfies
+\[
+\Phi_{\varepsilon}
+=
+\operatorname{Id}_{\mathfrak X}.
+\]
+
+This distinction between the order in which the history is written and the order in which the maps are composed will be preserved throughout Book III.
+
+If $\mathcal H_1$ and $\mathcal H_2$ are two histories, their concatenation
+\[
+\mathcal H_1\cdot\mathcal H_2
+\]
+denotes the history in which the system first undergoes $\mathcal H_1$, then $\mathcal H_2$. Consequently,
+\begin{equation}
+\label{eq:t3-composition-histoires}
+\boxed{
+\Phi_{\mathcal H_1\cdot\mathcal H_2}
+=
+\Phi_{\mathcal H_2}\circ\Phi_{\mathcal H_1}.
+}
+\end{equation}
+
+The history and the transition it induces must not, however, be identified.
+
+Two different histories may produce the same transformation:
+\[
+\mathcal H_1\neq\mathcal H_2,
+\qquad
+\Phi_{\mathcal H_1}
+=
+\Phi_{\mathcal H_2}.
+\]
+In that case, their chronological difference leaves no difference in the final realization, at least at the scale described by $\mathfrak X$.
+
+Conversely, two distinct transitions may fail to be distinguished by the responses one chooses to observe:
+\[
+\Phi_{\mathcal H_1}
+\neq
+\Phi_{\mathcal H_2},
+\]
+without there necessarily existing, among the admissible probes, an intervention $u$ such that
+\[
+\mathcal R_{\mathcal H_1}(u)
+\neq
+\mathcal R_{\mathcal H_2}(u).
+\]
+
+Three levels of comparison thus appear:
+
+\begin{itemize}
+\tightlist
+\item
+  the difference between the history words;
+\item
+  the difference between the transitions they induce;
+\item
+  the difference between the future responses that the probes actually
+  make it possible to reveal.
+\end{itemize}
+
+These levels do not coincide in general.
+
+The question of order formulated at the end of Book II must therefore be made precise. At the level of histories, it opposes
+\[
+\mathcal H_1\cdot\mathcal H_2
+\qquad\text{and}\qquad
+\mathcal H_2\cdot\mathcal H_1.
+\]
+At the level of transitions, it becomes
+\[
+\Phi_{\mathcal H_2}\circ\Phi_{\mathcal H_1}
+\stackrel{?}{=}
+\Phi_{\mathcal H_1}\circ\Phi_{\mathcal H_2}.
+\]
+At the level of future responses, it is written
+\[
+\mathcal R_{\mathcal H_1\cdot\mathcal H_2}(u)
+\stackrel{?}{=}
+\mathcal R_{\mathcal H_2\cdot\mathcal H_1}(u)
+\]
+for the admissible interventions $u$.
+
+A difference observed at the last level establishes that order remains functionally detectable. It does not, however, suffice to identify the mechanism that produces it.
+
+In the present model, the episode undergone last may weigh more heavily on the slow state simply because its effect has undergone less attenuation. Exchanging two episodes then modifies the response without its being necessary to invoke any lasting restructuring of the internal organization.
+
+Two assertions must therefore be distinguished:
+
+\begin{enumerate}
+\item
+  the order of the episodes modifies the future response;
+\item
+  the history has persistently modified the way the system transforms future interventions.
+\end{enumerate}
+
+The first bears on an observable difference. The second bears on the nature of what survives the history. It demands more than a mere comparison between two terminal states or between two instantaneous values of the response function.
+
+The problem is therefore no longer only to know whether
+\[
+\mathcal H_1\cdot\mathcal H_2
+\quad\text{and}\quad
+\mathcal H_2\cdot\mathcal H_1
+\]
+produce different results. It is to determine which part of that difference remains active, under which interventions it can be revealed, and whether it can be explained by the mere passage of time.
+
+The notion of history having now been set out, it remains to make precise how it is interrogated. A past difference becomes functionally relevant only through the readouts capable of revealing its effects.
+
+\section{Probes, readouts and relative separability}
+\label{t3-sondes-lectures-separabilite}
+
+A difference between two realizations becomes functionally relevant only if an intervention makes it possible to reveal it and a readout makes it possible to compare its effects.
+
+One must therefore distinguish what the system is made to undergo from what one observes of its execution.
+
+\subsection{Every probe is a history}
+
+Let
+\[
+\mathfrak M=\mathcal E^\ast
+\]
+be the monoid of finite histories introduced above. An observation protocol declares a class
+\[
+\mathfrak B\subseteq\mathfrak M
+\]
+of admissible histories.
+
+A probe is therefore not necessarily an instantaneous intervention. It may comprise an exposure, a waiting period, a reseeding, a relaxation or a composition of several of these episodes. It is itself a history.
+
+\subsection{What a probe makes it possible to read}
+
+When a realization $X$ is subjected to a probe history $\mathcal H$, it produces an execution
+\[
+\operatorname{Exec}_{\mathcal H}(X).
+\]
+
+This execution gathers everything that occurred during the probe: the continuous trajectory, the possible events, the states before and after each jump, and the terminal state.
+
+An experiment does not, however, necessarily retain all this information.
+
+It may, for example, observe only:
+
+\begin{itemize}
+\tightlist
+\item
+  the attractor finally reached;
+\item
+  the number of Kairos events produced;
+\item
+  their schedule;
+\item
+  or a particular portion of the trajectory.
+\end{itemize}
+
+We write $\rho$ for the choice of what is thus retained. In what follows, $\rho$ will therefore denote a \emph{readout}, or equivalently an observation resolution.
+
+The symbol $\rho$ does not describe an internal variable of the system. It belongs to the protocol used to interrogate it.
+
+For a fixed readout, the observed response is written
+\[
+\mathcal R_X^\rho(\mathcal H).
+\]
+
+The passage from execution to response may be represented by
+\[
+\operatorname{Exec}_{\mathcal H}(X)
+\;\xrightarrow{\;\rho\;}\;
+\mathcal R_X^\rho(\mathcal H).
+\]
+
+A terminal readout retains only what can be determined from the state reached at the end of the probe. It may in particular indicate the terminal basin or the attractor rejoined.
+
+A path readout, by contrast, retains information produced during the execution: the number of events, their order, their schedule, or certain characteristics of the trajectory.
+
+Two realizations may thus reach the same attractor while reaching it by different paths. They will be indistinguishable for a terminal readout that retains only the attractor, but may be separated by a finer path readout.
+
+Conversely, two mathematically different executions may lead to the same response when the chosen readout does not retain what distinguishes them.
+
+The response therefore depends on three elements:
+\[
+\text{the realization interrogated},
+\qquad
+\text{the probe history},
+\qquad
+\text{the readout retained}.
+\]
+
+The notation used at the end of Book II can now be made precise.
+
+When the initial state $X_0$, the readout $\rho$ and a family of probes parameterized by $u$ are left implicit, the expression
+\[
+\mathcal R_{\mathcal H_0}(u)
+\]
+denotes the response obtained after an initial realization has undergone the history $\mathcal H_0$ and has then been subjected to the probe associated with $u$.
+
+Developing the elements left implicit, this response is written
+\[
+\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\rho
+\bigl(\mathcal H_u\bigr).
+\]
+\subsection{A declared equivalence}
+\label{t3-equivalence-declaree}
+
+Once the admissible probe histories and the readout retained have been fixed, the comparison of two realizations becomes precise.
+
+Let there be two realizations
+\[
+X,Y\in\mathfrak X.
+\]
+
+They are said to be \emph{response-equivalent} relative to the probe class \(\mathfrak B\) and to the readout \(\rho\) when every admissible history produces the same response from $X$ and from $Y$:
+\begin{equation}
+\label{eq:t3-equivalence-observationnelle}
+\boxed{
+X\sim_{\mathfrak B,\rho}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathfrak B,
+\qquad
+\mathcal R_X^\rho(\mathcal H)
+=
+\mathcal R_Y^\rho(\mathcal H).
+}
+\end{equation}
+
+This definition therefore does not directly compare the internal states of $X$ and $Y$. It compares what they give to be seen when they are subjected to the same probe histories and read in the same way.
+
+Conversely, the two realizations are separable in the declared protocol if there exists at least one history
+\[
+\mathcal H\in\mathfrak B
+\]
+such that
+\[
+\mathcal R_X^\rho(\mathcal H)
+\neq
+\mathcal R_Y^\rho(\mathcal H).
+\]
+
+Such a history will be said to be \emph{separating} for $X$ and $Y$ at the readout $\rho$.
+
+Separability thus possesses an explicit witness:
+\[
+X\not\sim_{\mathfrak B,\rho}Y
+\quad\Longleftrightarrow\quad
+\exists\mathcal H\in\mathfrak B
+\ \text{such that}\
+\mathcal R_X^\rho(\mathcal H)
+\neq
+\mathcal R_Y^\rho(\mathcal H).
+\]
+
+The absence of a separating probe does not, however, allow one to conclude that the two realizations are identical.
+
+It means only that they cannot be distinguished within the limits of the protocol considered.
+
+Two realizations may thus be equivalent for a class of brief probes and cease to be so when longer histories are permitted. They may likewise be equivalent for a terminal readout retaining only the attractor reached, but become
+separable when one observes the path followed or the schedule of the events.
+
+The equivalence therefore depends jointly on two choices:
+\[
+\mathfrak B,
+\qquad
+\rho.
+\]
+
+The first determines what the system may be made to undergo. The second determines what is retained of its responses.
+
+These choices introduce no purpose into the dynamics. They designate neither an objective pursued by the system, nor a norm to which it ought to conform. They declare only the means available to observation for bringing a difference to light.
+
+There is therefore no absolute criterion of separation, given once and for all, within this framework. A difference may be inaccessible to one protocol and detectable by another.
+
+This relativity does not weaken the comparison. It makes its scope precise.
+
+To assert
+\[
+X\sim_{\mathfrak B,\rho}Y
+\]
+amounts to saying exactly that, for the declared probes and readout, $X$ and $Y$ possess the same response profile.
+
+The formal framework of admissible histories, of the prefix transport of the equivalence, and of the refinement of the quotients when the probe class or the resolution are enriched is given in Appendix~\ref{annexe-histoires-equivalences}.
+
+The game of differences therefore does not consist in assuming that a difference must necessarily be found. It consists in searching for a history capable of manifesting it, and in recognizing, when no admissible history succeeds, that the two realizations belong to the same observation class.
+
+This equivalence now makes it possible to return to the histories already undergone.
+
+If two histories lead, from the same initial realization, to indistinguishable realizations, then their difference is no longer accessible to the declared protocol. If they lead to separable realizations, part of their difference remains active.
+
+It remains to determine what, in a past history, carries this capacity for separation.
+
+\section{What survives of a history}
+\label{t3-contenu-survivant}
+
+Two different histories do not necessarily leave two durably different realizations.
+
+Let one and the same initial realization
+\[
+X_0\in\mathfrak X
+\]
+be subjected to two histories $\mathcal H_1$ and $\mathcal H_2$. At the end of these histories, one obtains
+\[
+X_1=\Phi_{\mathcal H_1}(X_0),
+\qquad
+X_2=\Phi_{\mathcal H_2}(X_0).
+\]
+
+The difference between $\mathcal H_1$ and $\mathcal H_2$ remains accessible to the declared protocol if there exists an admissible probe that produces, from $X_1$ and from $X_2$, two different responses.
+
+Conversely, if
+\[
+\Phi_{\mathcal H_1}(X_0)
+\sim_{\mathfrak B,\rho}
+\Phi_{\mathcal H_2}(X_0),
+\]
+then all admissible probes produce, under the readout retained, the same response from the two realizations.
+
+The two histories have not become identical. They remain two distinct words, composed of possibly different episodes and undergone in different orders. But their past distinction no longer has any accessible consequence in the future responses considered.
+
+When the initial realization and the protocol are fixed, one may write more simply
+\[
+\mathcal H_1\equiv\mathcal H_2
+\]
+to indicate this functional equivalence between histories.
+
+This relation therefore does not classify histories according to what actually occurred. It classifies them according to what their effects still make it possible to distinguish.
+
+\subsection{Forgetting as loss of separating power}
+
+Forgetting may then receive a first functional characterization.
+
+Forgetting a difference between two histories does not necessarily mean erasing every material trace of that difference. It is enough that the remaining traces can no longer modify the responses observed in the declared protocol.
+
+A difference may thus persist in an internal variable without being functionally active. It may also become inaccessible because the admitted probes are too weak, too brief or too little diversified to reveal it.
+
+Forgetting is therefore itself relative to
+\[
+(\mathfrak B,\rho).
+\]
+
+A distinction lost for a terminal readout may persist for a path readout. A distinction invisible under short probes may reappear when a longer history is permitted.
+
+One must therefore not confuse:
+
+\begin{itemize}
+\tightlist
+\item
+  the disappearance of a variable;
+\item
+  the functional inactivity of a difference;
+\item
+  the impossibility of detecting that difference with the protocol retained.
+\end{itemize}
+
+The first is a property of the internal dynamics. The second bears on the future effect of what remains. The third depends also on the means of intervention and readout.
+
+\subsection{A content is not a narrative}
+
+We shall call \emph{surviving content} of a history that which must be preserved in order to conserve its profile of future responses.
+
+This expression does not designate an abridged copy of the history.
+
+The surviving content does not have to indicate which episodes were undergone, in what order they were undergone, nor at what instant they occurred. It must only conserve the differences still capable of affecting later responses.
+
+Several distinct histories may thus produce the same profile of future responses:
+\[
+\mathcal H_1\neq\mathcal H_2,
+\qquad
+\mathcal H_1\equiv\mathcal H_2.
+\]
+
+The first relation indicates that the episodes undergone, or their order, differ. The second indicates that this difference no longer modifies any response accessible in the declared protocol.
+
+The surviving content will have to represent precisely what still distinguishes histories from the point of view of their future responses, without having to conserve the differences that have become functionally inert.
+
+What defines it is not its internal writing, but its sufficiency: two realizations carrying the same surviving content must respond in the same way to the declared probes.
+
+The complete history and its surviving content thus play
+different roles:
+\[
+\textit{history describes what was undergone, surviving content describes what still acts}.
+\]
+
+The passage from the one to the other constitutes a compression. This compression is legitimate when it removes no information necessary to determine the future responses.
+
+The problem then becomes precise: under what conditions does the response of a realization no longer depend on the whole of its history, but only on a simpler residual state?
+
+In the regime studied below, relaxation extinguishes certain fast components while a slow variable remains. It will have to be shown that this variable does not merely constitute a trace still present, but that it does effectively suffice to determine the response to the admissible probes.
+
+\chapter{Compression of subcritical histories}
+\label{t3-compression-histoires-sous-critiques}
+
+The preceding chapter made it possible to distinguish the history actually undergone from what remains accessible in the future responses.
+
+A first class of histories now makes it possible to study this distinction in a particularly simple setting.
+
+Consider a succession of episodes that modify the realization without making it change autonomous basin. Each episode may produce a slow writing, but the delays separating the episodes are long enough for the other components to return to their base regime.
+
+In this class, a history may leave a trace without leaving all of its transients in place.
+
+The question then becomes:
+\begin{quote}
+\itshape can the whole history be replaced by the state it leaves, without modifying the future responses?
+\end{quote}
+
+The answer will be positive under three conditions:
+
+\begin{itemize}
+\tightlist
+\item
+  the episodes remain subcritical;
+\item
+  their transients are separated by sufficient delays;
+\item
+  the writing law of the slow memory is linear in the regime
+  considered.
+\end{itemize}
+
+These conditions define a particular class of histories. They do not constitute a general description of memory in IWS. They provide a reference case in which the effect of order can be entirely understood before studying the situations in which this compression fails.
+
+\section{A class of compressible histories}
+\label{t3-classe-histoires-compressibles}
+
+Let
+\[
+\mathcal H=e_1e_2\cdots e_n
+\]
+be a history undergone from an initial realization $X_0$.
+
+In the regime studied here, each episode $e_k$ is said to be \emph{subcritical} when it does not suffice, after relaxation, to make the system leave its initial autonomous basin.
+
+We consider in addition a class of histories for which this property remains true over the entire sequence: after each prefix
+\[
+e_1e_2\cdots e_k,
+\]
+followed by the prescribed relaxation, the system still belongs to the same autonomous basin.
+
+This property forbids neither transient motions, nor the occurrence of events, nor the writing of a trace. It means only that the episode does not yet produce a persistent transformation of the autonomous regime reached.
+
+The episodes are moreover separated by delays long enough that, before the next episode or before the final probe,
+
+\begin{itemize}
+\tightlist
+\item
+  the fast state and its velocity have returned to rest;
+\item
+  the transient variables have recovered their base value;
+\item
+  only the slow component $\vec s$ may still depend on the earlier
+  episodes.
+\end{itemize}
+
+We write
+\[
+X_{\mathrm{repos}}[\vec s]
+\]
+for the realization obtained by placing all the transient components in their canonical rest state, while conserving the value $\vec s$ of the slow memory.
+
+After extinction of the non-surviving components and application of the canonical reseeding declared in the protocol, the realization has the form
+
+\[
+X_{\mathrm{repos}}[\vec s_{\mathcal H}]
+\]
+
+at the moment when the next probe begins.
+
+The reseeding returns the mechanical components to one and the same reference state without erasing the slow memory \(\vec s_{\mathcal H}\).
+
+This equality must be read within the declared regime. It does not mean that the history can be reconstructed from $\vec s_{\mathcal H}$. It means that the other differences relevant to the future response have either died out or been neutralized by the canonical reseeding before the comparison.
+
+The complete history and the state
+\[
+X_{\mathrm{repos}}[\vec s_{\mathcal H}]
+\]
+may therefore contain very different quantities of information, while giving the same future responses.
+
+It is in this sense that the history is said to be \emph{compressible}.
+
+\subsection{Subcritical does not mean without history}
+
+A subcritical episode does not necessarily leave the system unchanged.
+
+It may temporarily displace its trajectory, produce a load, trigger events or write into the slow memory. What characterizes it here is more limited: once its transients have died out, no change of basin remains, and no active variable other than $\vec s$.
+
+Two subcritical histories may therefore lead to two different
+values
+\[
+\vec s_{\mathcal H_1}
+\neq
+\vec s_{\mathcal H_2},
+\]
+and become separable by their future responses.
+
+Compression does not suppress their difference. It asserts that this difference is entirely carried, in this class, by the remaining slow memory.
+
+The summary
+\[
+\vec s_{\mathcal H}
+\]
+therefore does not recount what happened. It conserves only what the past history can still do to the future responses.
+
+\section{Superposition and recency weights}
+\label{t3-superposition-recence}
+
+In the minimal regime considered, the slow memory follows a linear law of the form
+\[
+\dot{\vec s}
+=
+\varepsilon_s
+\left(
+\vec\chi-\vec s
+\right),
+\]
+where $\vec\chi$ carries the writing produced by the episode in progress.
+
+When the episodes remain subcritical and their transients are sufficiently separated, the contribution left by each of them can be computed independently of the others.
+
+At the instant of the probe, the resulting memory is then written
+\[
+\vec s_{\mathcal H}
+=
+\sum_{k=1}^{n}
+w_k\,\vec r(e_k),
+\]
+where $\vec r(e_k)$ denotes the residual contribution of the episode $e_k$ and where the weight $w_k$ depends on the time elapsed since that episode.
+
+The oldest episodes carry the smallest weights:
+\[
+w_1\leq w_2\leq\cdots\leq w_n
+\]
+when the delays are compared within the same protocol.
+
+The order of the episodes may therefore modify the final value of $\vec s_{\mathcal H}$, even if each elementary contribution remains unchanged.
+
+For two episodes $e_A$ and $e_B$, one may thus have
+\[
+\vec s_{e_Ae_B}
+\neq
+\vec s_{e_Be_A},
+\]
+simply because the contribution of the episode undergone last has undergone less attenuation.
+
+This difference constitutes an observable order effect. It does not, however, yet express a composition proper to the experiments.
+
+It is entirely explained by linear superposition and by the recency weights.
+
+\begin{proposition}[Compression of subcritical histories]
+\label{prop:t3-compression-sous-critique}
+
+Consider a history $\mathcal H$ composed of subcritical episodes separated by delays sufficient for all the transient components to return to their base value.
+
+Suppose in addition that the evolution law of $\vec s$ is linear in the regime considered and that the writing produced by each episode does not depend on the inherited value of $\vec s$.
+
+Then:
+
+\begin{enumerate}
+\item
+  the final memory $\vec s_{\mathcal H}$ is the weighted superposition
+  of the contributions left by the episodes;
+
+\item
+    the realization issuing from the history is indistinguishable, for the declared protocol, from a realization placed at rest with the slow memory $\vec s_{\mathcal H}$ alone:
+    \[
+    \Phi_{\mathcal H}(X_0)
+    \sim_{\mathfrak B,\rho}
+    X_{\mathrm{repos}}[\vec s_{\mathcal H}] ;
+    \]
+
+\item
+  every difference between two orders of episodes is, in this class, entirely explained by their recency weighting.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+The linearity of the memory law gives the superposition of the residual contributions.
+
+By separation of time scales, all the other components have recovered the same base value at the beginning of the probe. The initial state of every future execution therefore depends on the past history only through $\vec s_{\mathcal H}$.
+
+Two realizations possessing the same rest state and the same value of $\vec s$ then produce the same executions under the same probes, and hence the same responses for the readout retained.
+
+Finally, since the elementary contributions are independent and only their temporal weights change with the order, every difference between two permutations is carried by recency.
+\end{proof}
+
+This proposition is a particular case of the reduction-to-surviving-content result established in Appendix~\ref{annexe-reduction-contenu-survivant}. Theorem~\ref{thm:H-contenu-survivant} isolates the assumptions under which the response of a probe factors exactly through the state that survives extinction and reseeding.
+
+\section{What compression makes it possible to exclude}
+\label{t3-ce-que-la-compression-exclut}
+
+The preceding result does not mean that the order of the episodes is without effect.
+
+It means that, in the class considered, this effect can come only from the temporal weighting of the contributions left in the slow memory.
+
+Consider two episodes $e_A$ and $e_B$. If $w_1$ denotes the residual weight associated with the first position in the history and $w_2$ the one associated with the second, then
+\[
+\vec s_{e_Ae_B}
+=
+w_1\vec r(e_A)+w_2\vec r(e_B),
+\]
+whereas
+\[
+\vec s_{e_Be_A}
+=
+w_1\vec r(e_B)+w_2\vec r(e_A).
+\]
+
+The difference between the two orders therefore equals
+\begin{equation}
+\label{eq:t3-difference-recence}
+\boxed{
+\vec s_{e_Ae_B}-\vec s_{e_Be_A}
+=
+(w_1-w_2)
+\left(
+\vec r(e_A)-\vec r(e_B)
+\right).
+}
+\end{equation}
+
+This expression brings out the two conditions necessary for a final difference:
+
+\begin{itemize}
+\tightlist
+\item
+  the two episodes must leave different contributions;
+\item
+  the two positions in the history must receive different weights.
+\end{itemize}
+
+If the recency effects are neutralized, so that
+\[
+w_1=w_2,
+\]
+then
+\[
+\vec s_{e_Ae_B}
+=
+\vec s_{e_Be_A}.
+\]
+
+Exchanging the episodes no longer produces any difference in the final memory.
+
+In this regime, the apparent non-commutativity therefore does not come from an interaction between the experiments. It comes from the fact that the same contribution is not conserved with the same weight according to the date at which it was written.
+
+There is in particular no additional term that would depend on the particular combination of $e_A$ and $e_B$. Each episode writes its own contribution, independently of the history preceding it, and these contributions then add up.
+
+We shall reserve the expression \emph{composition effect} for a more demanding situation: the effect produced by an episode then depends on what the preceding episodes have already done to the system.
+
+In that case, undergoing $e_B$ after $e_A$ no longer amounts to adding the usual contribution of $e_B$ to that of $e_A$. The episode $e_B$ is received by a realization that $e_A$ has already transformed.
+
+Linear compression excludes precisely this possibility.
+
+For a composition effect to appear, at least one of the assumptions of the preceding regime must therefore cease to hold. This can happen if:
+
+\begin{itemize}
+\tightlist
+\item
+  the writing produced by an episode depends on the inherited state (the residual contribution $\vec r(e;\vec s)$, and hence the final memory $\vec s^{+}$);
+\item
+  a new episode occurs before the extinction of the preceding transients (the fast state, its velocity and the variables still active, in particular $p$, $\vec\chi$ and $\theta$);
+\item
+  an episode modifies the basin or the organization from which the following episodes will be received (the autonomous basin reached and the accessibility of future responses).
+\end{itemize}
+
+In each of these cases, the history no longer reduces to a sum of independent contributions weighted by temporal factors.
+
+Order may then transform not only the quantity of memory conserved, but the very way in which later experiments act on the system.
+
+Subcritical histories have thus made it possible to locate a first negative regime: as long as the episodes write independently of one another, order produces no new structure.
+
+The following chapter studies the breakdown of this independence. There an experiment no longer acts on the initial realization alone, but on a realization already modified by what preceded it.
+
+\chapter{When experiments become conditional}
+\label{t3-experiences-conditionnelles}
+
+In the regime studied in the preceding chapter, each episode produced a contribution of its own, independent of the episodes already undergone. The history could then be compressed into a weighted sum, and every difference between two orders was explained by recency.
+
+This description ceases to be sufficient when the effect of an episode depends on the realization that receives it.
+
+One and the same episode may indeed be undergone by two realizations issuing from different histories. It may then produce different trajectories, events or slow writings, even though its external parameters have remained identical.
+
+Order no longer acts only on the duration for which a trace is conserved. It modifies the conditions under which the next episode takes effect.
+
+The question then becomes:
+\begin{quote}
+\itshape when does a past experiment transform the way a future experiment acts on the system?
+\end{quote}
+
+This situation will be called \emph{conditional}: the effect of an episode can no longer be defined independently of the state inherited from the earlier history.
+
+Conditionality opens a first possibility of genuine composition. Undergoing $e_B$ after $e_A$ no longer necessarily consists in adding the usual contribution of $e_B$ to that of $e_A$. The episode $e_B$ acts on a realization that $e_A$ has already made different.
+
+Caution will nevertheless be required. A difference between the histories
+\(
+e_Ae_B
+\text{ and }
+e_Be_A
+\)
+still does not suffice to establish a persistent restructuring. It may come from a transient overlap, from a dependence of the writing on the slow state, or from a more lasting change of the internal organization.
+
+The aim of this chapter is to distinguish these mechanisms and to make precise from what point the order of the experiments produces more than a mere temporal weighting.
+
+\section{An episode does not act on a neutral realization}
+\label{t3-episode-realisation-heritee}
+
+Let there be an initial realization
+\[
+X_0\in\mathfrak X
+\]
+and a history $\mathcal H$ already undergone. The realization that receives the next episode $e$ is
+\[
+X_{\mathcal H}
+=
+\Phi_{\mathcal H}(X_0).
+\]
+
+The execution of $e$ therefore does not in general begin from $X_0$, but from the state left by the preceding history:
+\[
+X_0
+\;\xrightarrow{\;\mathcal H\;}\;
+X_{\mathcal H}
+\;\xrightarrow{\;e\;}\;
+\Phi_e(X_{\mathcal H}).
+\]
+
+This remark is elementary from the dynamical point of view: a transition always acts on the state to which it is applied. It becomes decisive for the study of histories, however, when the inherited state modifies what the episode leaves behind it.
+
+Consider two histories $\mathcal H_1$ and $\mathcal H_2$ leading to two realizations
+\[
+X_1=\Phi_{\mathcal H_1}(X_0),
+\qquad
+X_2=\Phi_{\mathcal H_2}(X_0).
+\]
+
+Subjected to the same episode $e$, they produce
+\[
+\Phi_e(X_1)
+\qquad\text{and}\qquad
+\Phi_e(X_2).
+\]
+
+The fact that these two states are different does not yet establish a conditionality of the experiment. They could already differ before the episode, and $e$ may simply transport this difference without modifying it.
+
+The relevant question is more precise: does the episode $e$ leave the same residual effect when it is received by $X_1$ and by $X_2$?
+
+To answer this question, the two realizations must be subjected to the same episode, then to the same relaxation protocol and the same readout. One then compares not only their final states, but the way the episode has transformed the inherited differences.
+
+An episode has an effect independent of history when its residual contribution does not depend on the realization that receives it. This was the implicit assumption of the compressible regime studied above.
+
+Conversely, the episode is conditioned by history when its residual
+effect varies with the inherited state.
+
+This dependence may take several forms.
+
+The slow state already present may modify the intensity or the direction of the new writing. A transient still active may reinforce, weaken or divert the response. Finally, an earlier history may have displaced the realization into a region from which the same episode no longer accesses the same future regimes.
+
+In each of these cases, it is no longer possible to associate with $e$ a unique contribution that would then simply be added to the preceding ones.
+
+The effect of the episode must be understood as a relation between what the realization had inherited and what it can still become.
+
+\section{When inherited memory modifies the writing}
+\label{t3-memoire-heritee-modifie-ecriture}
+
+To isolate this first mechanism, consider two realizations at rest differing only in their slow memory:
+\[
+X_1=X_{\mathrm{repos}}[\vec s_1],
+\qquad
+X_2=X_{\mathrm{repos}}[\vec s_2].
+\]
+
+They are subjected to the same episode $e$, then to the same relaxation protocol.
+
+In the compressible regime studied in the preceding chapter, the episode left a contribution independent of the memory already present. If $w$ denotes the conservation weight of this memory during the protocol, the states obtained were written
+\[
+\vec s_1^{+}
+=
+w\vec s_1+\vec r(e),
+\qquad
+\vec s_2^{+}
+=
+w\vec s_2+\vec r(e).
+\]
+
+The difference after the episode was therefore
+\[
+\vec s_2^{+}-\vec s_1^{+}
+=
+w\left(\vec s_2-\vec s_1\right).
+\]
+
+The episode added the same contribution to both realizations. It could attenuate the inherited difference, but it modified neither its direction nor the way it had been produced.
+
+This description ceases to be valid when the writing left by the episode depends on the memory preceding it.
+
+One must then write
+\[
+\vec s_j^{+}
+=
+w\vec s_j+\vec r(e;\vec s_j),
+\qquad
+j\in\{1,2\},
+\]
+where
+\[
+\vec r(e;\vec s_j)
+\]
+denotes the contribution left by $e$ when it is received by a realization carrying the memory $\vec s_j$.
+
+The difference obtained after the episode becomes
+\begin{equation}
+\label{eq:t3-ecriture-conditionnee}
+\boxed{
+\vec s_2^{+}-\vec s_1^{+}
+=
+w\left(\vec s_2-\vec s_1\right)
++
+\left[
+\vec r(e;\vec s_2)-\vec r(e;\vec s_1)
+\right].
+}
+\end{equation}
+
+The first term transports the difference already present. The second measures what the episode has made of it.
+
+When it vanishes, the episode writes independently of the earlier history. When it does not, the same episode produces two different contributions because it is received by two different realizations. The order of the experiments may then act otherwise than through recency. A first episode modifies the inherited memory; this memory in turn modifies the writing produced by the next.
+
+History therefore intervenes in the effect of the episode itself. This dependence breaks the superposition of fixed contributions: it is no longer possible to associate with $e$ a unique vector $\vec r(e)$ valid whatever the earlier history.
+
+It does not, however, yet mean that the history can no longer be compressed. If the present value of $\vec s$ suffices to determine all later writings, the complete history can still be replaced by that slow state. Compression persists, but it is no longer a simple weighted sum of independent contributions.
+
+One must therefore distinguish:
+
+\begin{itemize}
+\tightlist
+\item
+  the linear superposition of the writings;
+\item
+  the possible sufficiency of the slow state;
+\item
+  the change of outcome produced by an episode.
+\end{itemize}
+
+The dependence of $\vec r(e;\vec s)$ on the inherited memory invalidates the first property. It does not suffice, on its own, to invalidate the second nor to establish the third.
+
+The case becomes stronger when the inherited state no longer modifies only the quantity or the direction of the memory written, but the very outcome of the episode. It is this case that we now examine.
+
+\section{When the same episode changes outcome}
+\label{t3-meme-episode-change-issue}
+
+The dependence of the writing on the inherited memory already constitutes a composition effect. It does not, however, necessarily produce a qualitative change of response.
+
+Two realizations may receive the same episode, conserve different final memories and nevertheless rejoin the same autonomous basin.
+
+The case becomes stronger when the inherited state modifies the very outcome of the episode.
+
+\subsection{Isolating the effect of the episode}
+
+Let there be two realizations at rest
+\[
+X_1,X_2\in\mathfrak X.
+\]
+
+We assume that they are indistinguishable for the terminal readout retained. Subjected to the same relaxation protocol $\mathcal L$, they therefore produce the same response:
+\[
+\mathcal R_{X_1}^{\rho}(\mathcal L)
+=
+\mathcal R_{X_2}^{\rho}(\mathcal L).
+\]
+
+This equality does not mean that their internal states are identical. It indicates only that their difference does not suffice, on its own, to modify the observed outcome.
+
+The same episode $e$ is now applied to them, followed by the same relaxation protocol. If
+\[
+\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+\neq
+\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L),
+\]
+then the episode reveals a difference that had until then remained silent.
+
+The criterion may be summarized by
+\begin{equation}
+\label{eq:t3-episode-change-issue}
+\boxed{
+\begin{aligned}
+\mathcal R_{X_1}^{\rho}(\mathcal L)
+&=
+\mathcal R_{X_2}^{\rho}(\mathcal L),
+\\
+\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+&\neq
+\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L).
+\end{aligned}
+}
+\end{equation}
+
+The first line rules out a difference of outcome already present before the episode. The second establishes that the same episode no longer has the same outcome according to the realization that receives it.
+
+We shall then say that the episode $e$ is \emph{conditional} relative to the realizations $X_1$, $X_2$ and to the declared protocol.
+
+This qualification is important. Conditionality is not an absolute property attached to the episode alone. It depends:
+
+\begin{itemize}
+\tightlist
+\item
+  on the realizations between which its effect is compared;
+\item
+  on the relaxation protocol that follows the episode;
+\item
+  on the readout used to distinguish the outcomes.
+\end{itemize}
+
+An episode may be conditional for a readout that distinguishes the basins reached and fail to be so for a coarser readout. It may likewise separate two particular realizations without separating all realizations carrying different histories.
+
+\subsection{A silent difference revealed after the fact}
+
+This mechanism may be produced by an earlier history that prepares the realization without immediately modifying its terminal response.
+
+Consider an initial realization $X_0$ and two preparation histories:
+
+\[
+\mathcal H_P,
+\qquad
+\mathcal H_{\text{control}}.
+\]
+
+The first contains a preconditioning episode $P$. The second constitutes a control constructed with the same delays and the same external conditions, but without this preconditioning.
+
+After relaxation, they lead to the realizations
+\[
+X_P
+=
+\Phi_{\mathcal H_P}(X_0),
+\qquad
+X_{\text{control}}
+=
+\Phi_{\mathcal H_{\text{control}}}(X_0).
+\]
+
+We assume that the preconditioning remains silent for the terminal readout retained:
+\[
+\mathcal R_{X_P}^{\rho}(\varepsilon)
+=
+\mathcal R_{X_{\text{control}}}^{\rho}(\varepsilon).
+\]
+
+The two realizations therefore appear to have rejoined the same autonomous situation.
+
+They are then subjected to the same episode $C$, followed by the same relaxation. If
+\[
+\mathcal R_{X_P}^{\rho}(C\cdot\mathcal L)
+\neq
+\mathcal R_{X_{\text{control}}}^{\rho}(C\cdot\mathcal L),
+\]
+then the preconditioning has transformed the way the episode $C$ acts.
+
+The effect of $P$ is not directly visible after $P$. It appears in the response to what comes next.
+
+The preconditioning therefore does not merely leave an additional quantity of memory. It modifies the accessibility of a future response.
+
+One obtains the chain
+\[
+P
+\longrightarrow
+\text{silent internal difference}
+\longrightarrow
+C
+\longrightarrow
+\text{difference of outcome}.
+\]
+
+This structure constitutes an elementary form of history dependence. The significance of a future episode depends on what was undergone before it, even though that preparation could remain invisible in the absence of the second experiment.
+
+\subsection{From conditionality to the order effect}
+
+When $P$ prepares a realization on which $C$ changes outcome, exchanging the two episodes may lead to different responses:
+\[
+\mathcal R_{X_0}^{\rho}
+\left(
+P\cdot\mathcal L\cdot C\cdot\mathcal L
+\right)
+\neq
+\mathcal R_{X_0}^{\rho}
+\left(
+C\cdot\mathcal L\cdot P\cdot\mathcal L
+\right).
+\]
+
+This inequality no longer necessarily comes from the fact that one of the episodes is more recent.
+
+In the first order, $C$ is received by a realization already prepared by $P$. In the second, it is received by the realization preceding the preconditioning.
+
+The two compositions therefore do not present the same episode to the same inherited state.
+
+Interpretation nevertheless requires suitable controls. The delays, the exposure durations and the time separating the last transformation from the readout must be comparable. Without this precaution, part of the difference could still be attributed to recency.
+
+Once these temporal effects have been neutralized, the asymmetry between the two orders provides a signature of composition:
+\[
+\text{the earlier episode modifies the way the next one acts.}
+\]
+
+This property is stronger than a mere difference between final states. It establishes a dependence between successive transformations.
+
+It does not, however, yet suffice to show that the organization of the system has been durably restructured. The observed conditionality may rest on a persistent slow memory, but also on a transient that has not had time to die out.
+
+One must therefore distinguish a composition carried by a genuinely surviving state from a provisional interaction between two episodes that are too close together.
+
+\section{When transients meet}
+\label{t3-transitoires-se-rencontrent}
+
+A difference of outcome between two orders of episodes may appear without any persistent transformation having been produced.
+
+It is enough that a new episode occur while the transient effects of the preceding one are still active.
+
+In that case, the next episode does not meet only an inherited memory. It meets a realization still in motion.
+
+\subsection{A history that has not finished dying out}
+
+Consider a preparation episode $P$, followed after a delay $\Delta$ by an episode $C$.
+
+We write
+\(
+\mathcal L_{\Delta}
+\)
+for the relaxation history corresponding to this delay. The realization that receives $C$ is then
+\[
+X_{P,\Delta}
+=
+\Phi_{P\cdot\mathcal L_{\Delta}}(X_0).
+\]
+
+When $\Delta$ is short, certain components produced by $P$ may still be active. Depending on the model considered, these may be in particular:
+
+\begin{itemize}
+\tightlist
+\item
+  the fast state and its velocity;
+\item
+  the load $p$;
+\item
+  the transient writing $\vec\chi$;
+\item
+  the internal clock $\theta$;
+\item
+  or events whose consequences have not yet stabilized.
+\end{itemize}
+
+The episode $C$ then acts on the whole of this transient state.
+
+A difference between
+\[
+P\cdot\mathcal L_{\Delta}\cdot C
+\qquad\text{and}\qquad
+C\cdot\mathcal L_{\Delta}\cdot P
+\]
+may therefore come from the meeting of two dynamics that are still active, without any lasting modification of the internal organization being necessary.
+
+The system does indeed depend on what has just occurred, but this dependence may exist only during a limited time window.
+
+\subsection{Separating the transient from what survives}
+
+To isolate the role of the components still active, one compares
+\(X_{P,\Delta}\) with a realization placed at rest with the same slow memory.
+We write
+
+\[
+X^{\rm repos}_{P,\Delta}
+=
+X_{\rm repos}[\vec s_{P,\Delta}].
+\]
+
+The two realizations therefore share the value of \(\vec s\) present
+at the moment of comparison. They differ only by the
+transient components that may subsist in
+\(X_{P,\Delta}\).
+
+The same episode \(C\) is applied to them, followed by the same relaxation
+protocol.
+
+If
+
+\[
+\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+\neq
+\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\]
+
+then the slow memory does not suffice, at this delay, to determine the effect
+of \(C\). The difference is carried at least in part by the
+transients still active.
+
+Conversely, if
+
+\[
+\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+=
+\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\]
+
+then the remaining transient components do not modify the
+observed response. For this probe and this readout, the present value
+of \(\vec s\) suffices to summarize the effect of the preparation.
+
+This comparison does not ask whether the two realizations are identical in all their components. It asks only whether what still distinguishes them changes the response to $C$.
+
+\subsection{Varying the delay}
+
+The role of overlap can also be studied by varying the delay $\Delta$ between the episodes.
+
+For short delays, the effect of $P$ on the response to $C$ may be strong:
+\[
+\mathcal R_{X_{P,\Delta}}^\rho
+\left(C\cdot\mathcal L\right)
+\neq
+\mathcal R_{X_{\text{control},\Delta}}^\rho
+\left(C\cdot\mathcal L\right).
+\]
+
+If this difference diminishes and then disappears as $\Delta$ increases, it may be attributed to the progressive extinction of the transient components.
+
+One then obtains a composition effect of finite range:
+\[
+\text{the preceding episode temporarily modifies the reception of the
+next.}
+\]
+
+If, on the contrary, the difference remains after the fast and transient components have returned to rest, it must be carried by a content that has survived this extinction.
+
+The delay thus plays the role of an instrument of separation. It makes it possible to distinguish:
+
+\begin{itemize}
+\tightlist
+\item
+  an immediate interaction between two episodes;
+\item
+  a conditionality conserved by the slow state;
+\item
+  a more lasting transformation of the basin or of the organization.
+\end{itemize}
+
+This distinction does not rest on an arbitrarily chosen temporal boundary. It depends on the effective return of the transient components to their base state.
+
+It is therefore not enough to wait a long time in the ordinary sense. One must verify that the variables whose activity could influence the next episode have effectively died out.
+
+\subsection{A real but provisional dependence}
+
+A transient interaction is not a false history dependence.
+
+For as long as it subsists, the response of the system does indeed depend on the order and the spacing of the episodes. A description ignoring this active state would be incomplete.
+
+It must not, however, be confused with a persistent memory.
+
+In the first case, the difference disappears with the extinction of the transient:
+\[
+\text{recent past}
+\longrightarrow
+\text{state still active}
+\longrightarrow
+\text{modified response}.
+\]
+
+In the second, a difference remains capable of modifying the responses after the return to rest:
+\[
+\text{history undergone}
+\longrightarrow
+\text{surviving content}
+\longrightarrow
+\text{modified response}.
+\]
+
+The same difference of response may therefore receive two very different dynamical explanations. It may signal that two episodes still overlap, or that the first has durably transformed the realization that receives the second.
+
+Observing an order effect does not, on its own, make it possible to choose between these interpretations. The protocol must include the delays and the controls necessary to separate them.
+
+\section{Three ways for order to count}
+\label{t3-trois-manieres-ordre}
+
+The preceding chapters have brought out three distinct origins of a difference between two orders of episodes.
+
+In the first regime, the episodes leave independent contributions, but these are conserved with different weights according to their recency:
+\[
+\text{same contributions},
+\qquad
+\text{different weights}.
+\]
+
+In the second, the inherited state modifies the writing produced by the next episode:
+\[
+\vec r(e;\vec s_1)
+\neq
+\vec r(e;\vec s_2).
+\]
+
+In the third, transient components still active temporarily modify the reception of the new episode.
+
+These mechanisms may produce outwardly similar responses. They nevertheless do not describe the same form of history dependence.
+
+Recency modifies the quantity of trace conserved.
+
+Conditionality modifies the effect produced by an experiment.
+
+Transient overlap modifies the state from which that experiment begins, but only for as long as that state remains active.
+
+One last change of regime remains to be examined. A history may modify no longer only a value or a transient, but the basin or the organization from which the following experiments will be received.
+
+History then no longer changes only the response of the system. It changes the ground on which its future responses are built.
+
+\part{From observation to geometry}
+\chapter{When history changes the ground}
+\label{t3-histoire-change-terrain}
+
+The mechanisms studied so far modified the way a realization received the following episodes.
+
+Recency changed the weight of the traces conserved. Conditionality changed the effect produced by an episode. The overlap of transients temporarily changed the state from which that episode began.
+
+A history may produce a deeper transformation.
+
+It may modify not only the values carried by the realization, but the organization that determines the way future episodes will act on it.
+
+The word \emph{ground} will designate this organization here. It does not constitute a new object added to the model. It gathers the structures already introduced that determine the accessible regimes, their relations and the transformations making it possible to pass from one to another.
+
+When this ground changes, the system no longer merely responds differently because it is in another state. The same episodes no longer meet the same organization of the possible.
+
+The question then becomes:
+\begin{quote}
+\itshape how can one recognize that a history has modified not only the state of the system, but the structure of its future responses?
+\end{quote}
+
+The difficulty comes from the fact that several transformations may produce similar differences in the short term. A displacement in state space, a change of basin and a persistent restructuring may all lead to a new terminal response.
+
+They must nevertheless not be confused.
+
+\section{Accessibility as a property of the realization}
+\label{t3-accessibilite-propriete-realisation}
+
+A realization is not characterized only by its present state.
+
+It is also characterized by the responses it can produce under the admissible probes.
+
+Let there be a realization
+\[
+X\in\mathfrak X.
+\]
+
+For a probe class $\mathfrak B$ and a readout $\rho$, we write
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X)
+\]
+for the set of responses accessible from $X$:
+\begin{equation}
+\label{eq:t3-accessibilite}
+\operatorname{Acc}_{\mathfrak B,\rho}(X)
+=
+\left\{
+\mathcal R_X^\rho(\mathcal H)
+\; ; \;
+\mathcal H\in\mathfrak B
+\right\}.
+\end{equation}
+
+This set does not describe what the system will do spontaneously.
+
+It describes what it can produce when it is subjected to the probes of the protocol.
+
+Accessibility therefore depends on three elements:
+
+\begin{itemize}
+\tightlist
+\item
+  the realization interrogated;
+\item
+  the probes permitted;
+\item
+  the readout retained.
+\end{itemize}
+
+A probe absent from $\mathfrak B$ does not contribute to the declared accessibility. Likewise, a difference invisible to $\rho$ does not create two distinct responses in this set.
+
+\subsection{Same observed state, different accessibilities}
+
+Two realizations may appear identical at rest.
+
+They may lie in the same basin. They may also carry the same values for the variables that the protocol makes it possible to align.
+
+They may nevertheless not have the same accessibility:
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\neq
+\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\]
+
+There then exists at least one response accessible from one of the realizations that is not accessible from the other.
+
+A past history has therefore been able to modify the possible futures without leaving any visible difference in the rest state retained.
+
+This situation provides a first functional signature of a persistent transformation of the ground in the sense of the declared protocol. It does not, on its own, make it possible to identify the internal support of this difference.
+
+\subsection{Same set of responses, different profiles}
+
+The equality of the accessible sets does not, however, suffice to make two realizations indistinguishable.
+
+Two realizations may permit the same responses without producing them under the same probes.
+
+One may have
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+=
+\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\]
+while having, for a probe $\mathcal H$,
+\[
+\mathcal R_{X_1}^\rho(\mathcal H)
+\neq
+\mathcal R_{X_2}^\rho(\mathcal H).
+\]
+
+The set of accessible responses indicates what can be reached.
+
+The response profile indicates which probe leads to which response.
+
+The second therefore contains more information than the first.
+
+This distinction is important. A restructuring may leave the global set of responses unchanged while modifying the paths that make it possible to reach them.
+
+\subsection{What a history can open or close}
+
+Let there be an initial realization $X_0$ and a past history
+$\mathcal H_0$.
+
+The realization obtained is
+\[
+X_{\mathcal H_0}
+=
+\Phi_{\mathcal H_0}(X_0).
+\]
+
+The history has modified accessibility when
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_{\mathcal H_0})
+\neq
+\operatorname{Acc}_{\mathfrak B,\rho}(X_0).
+\]
+
+It may have opened a response that was not open before.
+
+It may also have closed a response accessible until then.
+
+Finally, it may have conserved the same responses while changing the probes that make it possible to produce them.
+
+These three cases do not describe the same transformation:
+
+\begin{itemize}
+\tightlist
+\item
+  opening of a possibility;
+\item
+  closing of a possibility;
+\item
+  reorganization of the paths of access.
+\end{itemize}
+
+A history therefore does not modify only what the realization is.
+
+It may modify what it can still become.
+
+\subsection{A relative but persistent property}
+
+Accessibility remains relative to the declared protocol.
+
+A response may be inaccessible with short probes and become accessible with longer ones. It may also be invisible to a coarse readout and appear with a finer one.
+
+This relativity does not make the notion arbitrary.
+
+Once $\mathfrak B$ and $\rho$ are fixed, the comparison becomes precise.
+
+The modification is persistent if it remains after the extinction of the transients. It then no longer depends on an episode still active.
+
+It belongs to the realization left by the history.
+
+The ground may thus be described, at the scale of the protocol, by two complementary objects:
+
+\begin{itemize}
+\item the accessible responses,
+\item the way the probes lead to those responses.
+\end{itemize}
+
+A restructuring detectable at the scale of the protocol modifies at least one of these two objects.
+
+\section{Comparing two grounds}
+\label{t3-comparer-deux-terrains}
+
+Two realizations may be compared at several levels.
+
+The first concerns their present state.
+
+After relaxation, they may lie in the same basin and carry the same values for the variables retained.
+
+This equality does not guarantee that they will respond in the same way to future probes.
+
+One may first compare the responses accessible to them in the declared protocol:
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\qquad\text{and}\qquad
+\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\]
+
+If these sets differ, certain responses are accessible from one realization and not from the other.
+
+The two realizations therefore do not offer the same possibilities in the declared protocol.
+
+This comparison nevertheless remains incomplete.
+
+Two realizations may make the same responses accessible without the same probes leading to the same outcomes.
+
+One may thus have
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+=
+\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\]
+while there exists a history
+\[
+\mathcal H\in\mathfrak B
+\]
+such that
+\[
+\mathcal R_{X_1}^{\rho}(\mathcal H)
+\neq
+\mathcal R_{X_2}^{\rho}(\mathcal H).
+\]
+
+The possible responses then remain the same, but their organization in the space of probes has changed.
+
+The strongest comparison therefore bears on the complete response
+profile:
+\[
+\forall \mathcal H\in\mathfrak B,
+\qquad
+\mathcal R_{X_1}^{\rho}(\mathcal H)
+=
+\mathcal R_{X_2}^{\rho}(\mathcal H).
+\]
+
+When this relation is satisfied, the two realizations are
+indistinguishable for the declared protocol.
+
+When the profiles differ but the accessible sets remain identical, the same responses are possible, but the probes no longer act in the same way.
+
+When the accessible sets differ, certain possibilities have been opened or closed.
+
+A transformation of the ground may therefore appear in two ways: it may modify the accessible responses, or modify the way the probes lead to those responses.
+
+\section{Comparing before and after the history}
+\label{t3-comparer-avant-apres-histoire}
+
+To show that a history has modified the ground, it does not suffice to compare two arbitrary realizations. A contrast must be constructed.
+
+Let there be an initial realization
+\[
+X_0.
+\]
+
+A first branch undergoes the history studied $\mathcal H_0$.
+A second follows a control history $\mathcal H_{\text{control}}$:
+\[
+X_{\mathcal H_0}
+=
+\Phi_{\mathcal H_0}(X_0),
+\qquad
+X_{\text{control}}
+=
+\Phi_{\mathcal H_{\text{control}}}(X_0).
+\]
+
+The control history is chosen so as to preserve, as far as possible, the delays and the external conditions that are not part of the transformation studied. The two branches are then left at rest.
+
+This step makes it possible to extinguish the differences still carried by the active transients. It avoids attributing to the ground what belongs only to a dynamics in progress.
+
+When the protocol permits, one also aligns the variables already recognized as sufficient in the reference regime. One may in particular compare two realizations placed in the same basin and carrying the same slow memory.
+
+This alignment is not assumed to be exhaustive. It bears only on the variables that the protocol makes it possible to control or to identify, but it is performed at the declared resolution for the variables retained.
+The same probes are then applied to the two branches.
+
+If
+\[
+\forall \mathcal H\in\mathfrak B,
+\qquad
+\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+=
+\mathcal R_{X_{\text{control}}}^{\rho}(\mathcal H),
+\]
+no functional difference is detected by the declared protocol.
+
+If, on the contrary, there exists a probe
+\[
+\mathcal H\in\mathfrak B
+\]
+such that
+\[
+\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+\neq
+\mathcal R_{X_{\text{control}}}^{\rho}(\mathcal H),
+\]
+then a difference has survived the relaxation and the alignment.
+
+This probe separates the two realizations. It shows that the summary formed by the aligned variables does not suffice, in this regime and at this resolution, to determine their future responses. The result remains functional. It does not directly reveal which internal structure has been modified. It establishes only that a difference left by the history remains active beyond the variables already taken into account.
+
+The complementary case, in which the aligned slow state
+\[
+z=(p,\chi,\theta,s)
+\]
+does effectively suffice to determine the response of a declared probe, is established under closure assumptions in Appendix~\ref{annexe-etat-lent-aligne} (Proposition~\ref{prop:I-etat-lent-aligne}).
+
+\section{From the ground to response boundaries}
+\label{t3-terrain-frontieres-reponse}
+
+Comparing two response profiles makes it possible to establish that a difference
+exists. It remains to understand where this difference appears.
+
+Consider a family of probes depending on a parameter
+\[
+u\in\Omega.
+\]
+
+In what follows we assume
+\[
+\Omega\subset\mathbb R^m
+\]
+endowed with its relative topology. The notions of proximity, closure,
+boundary, component and neighborhood are always understood
+relative to \(\Omega\).
+
+To each value of $u$ corresponds a probe history
+\[
+\mathcal H_u.
+\]
+
+For a realization $X$, one then observes the response
+\[
+\mathcal R_X^\rho(\mathcal H_u).
+\]
+
+In certain regions of \(\Omega\), nearby probes produce the same response. In others, a small variation of $u$ suffices to produce a different outcome. The space of probes is thus divided into response regions. For a given response, the topological boundary of its region in \(\Omega\) constitutes a response boundary. Two realizations issuing from different histories may have the same accessible responses while not sharing the same organization of these regions. A history may thus modify the way the responses are distributed in the space of probes without creating or suppressing any. It may also open or close an entire region. In both cases, comparing the accessible sets alone no longer suffices; the geometry of their distribution must be examined.
+
+The question then becomes:
+\begin{quote}
+\itshape how do histories modify the boundaries that separate the responses in the space of probes?
+\end{quote}
+
+This geometry will give a more precise description of the way a history transforms future responses.
+
+\chapter{Geometry of response boundaries}
+\label{t3-geometrie-frontieres-reponse}
+
+Comparing two response profiles makes it possible to know whether two realizations react differently to the same probes. This comparison remains global. It does not yet say where the responses change. To understand this, one may vary a family of probes and observe how the responses are distributed in the space of parameters.
+
+Certain zones lead to the same response. Others lead to a different response. Between them, boundaries appear. These boundaries are not introduced as new objects of the system. They describe the way the observed responses are organized for a declared family of probes. Their geometry therefore depends at once on the realization interrogated, on the family of probes used and on the readout retained.
+
+A history may modify this geometry. It may displace a boundary, deform it, or modify the way several response regions meet. The aim of this chapter is to make these possibilities progressively precise.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.96\textwidth]{fig/scientifiques/figure_frontiere_reponse.png}
+\caption{Numerical example of sections of a response boundary for a fixed probe. The first section shows the threshold branch on the aligned section; the two others show its variation when residual slow variables are conserved. The construction and the numerical checks are given in Appendix~I.}
+\label{fig:t3-frontiere-reponse}
+\end{figure}
+
+\section{Response regions}
+\label{t3-regions-reponse}
+
+Consider a family of probes parameterized by $u\in\Omega$. To each value of $u$ corresponds a probe history \(\mathcal H_u\). We fix a realization $X$ and a readout $\rho$. For each $u$, the probe produces a response \(\mathcal R_X^\rho(\mathcal H_u)\).
+
+Suppose first that the readout distinguishes a discrete set of responses. These may be, for example, the basin reached after relaxation, a type of event, or a category of outcome retained by the protocol.
+
+For a response $A$, we define
+\[
+S_A(X)
+=
+\left\{
+u\in\Omega
+\; ; \;
+\mathcal R_X^\rho(\mathcal H_u)=A
+\right\}.
+\]
+
+The set $S_A(X)$ therefore gathers the probes of the family that produce the response $A$ from the realization $X$.
+
+It is a region of the space of probes. Two nearby values of $u$ may belong to the same region. They then produce the same response. They may also belong to two different regions. A small variation of the probe then suffices to change outcome. The shape of these regions gives a first description of the organization of the response profile within the family studied.
+
+\section{Comparing two boundaries}
+\label{t3-comparer-deux-frontieres}
+
+Let two realizations $X_1$ and $X_2$ be interrogated by the same family
+of probes
+\[
+u\in\Omega
+\longmapsto
+\mathcal H_u,
+\]
+with the same readout $\rho$.
+
+For a response $A$, they define two regions
+\[
+S_A(X_1)
+\qquad\text{and}\qquad
+S_A(X_2),
+\]
+and their boundaries
+\[
+\partial_\Omega S_A(X_1)
+\qquad\text{and}\qquad
+\partial_\Omega S_A(X_2).
+\]
+
+The simplest comparison consists in asking whether these regions coincide.
+
+If
+\[
+S_A(X_1)=S_A(X_2),
+\]
+the response $A$ is obtained by the same probes in both realizations.
+
+If
+\[
+S_A(X_1)\neq S_A(X_2),
+\]
+there exists on the contrary at least one probe that leads to $A$ from one realization and not from the other. This difference may appear without the response $A$ having disappeared.
+For example, the two regions may remain non-empty,
+\[
+S_A(X_1)\neq\varnothing,
+\qquad
+S_A(X_2)\neq\varnothing,
+\]
+while occupying different parts of $\Omega$.
+
+The response then remains accessible in both cases, but the conditions that make it possible to obtain it have changed.
+
+One may examine their boundaries more precisely.
+
+If
+\[
+\partial_\Omega S_A(X_1)
+\neq
+\partial_\Omega S_A(X_2),
+\]
+the switches between $A$ and the neighboring responses no longer occur at the same places in the space of probes.
+
+This comparison does not yet assume that the boundary is smooth, nor even that it can be described by a function. It requires only that the response regions be defined in the same space $\Omega$ and with the same readout.
+
+The difference between two boundaries thus constitutes a more precise description than a mere difference of accessibility. It indicates not only that a response can be obtained, but that the conditions for obtaining it have been reorganized.
+
+\section{What a boundary makes it possible to say}
+\label{t3-ce-que-frontiere-permet-dire}
+
+A response boundary is not an internal boundary of the system. It is constructed from a declared family of probes and a declared readout.
+
+Another family of probes may reveal a different organization.
+
+A coarser readout may likewise unite responses that the
+preceding readout distinguished.
+
+The boundary
+\[
+\partial_\Omega S_A(X)
+\]
+must therefore always be understood relative to
+\[
+(X,\Omega,\rho).
+\]
+
+Its modification shows that a functional difference has become visible in the family studied.
+
+It does not, on its own, make it possible to identify the internal transformation that produced it. This caution is important: two different internal mechanisms may displace a boundary in the same way.
+
+Conversely, an internal transformation may remain invisible if the
+family of probes does not meet the region where its effects appear.
+
+Boundaries therefore do not give direct access to the ground. They provide a functional image of it, constructed from the responses of the system.
+
+\section{Three levels of change}
+\label{t3-trois-niveaux-changement}
+
+A history may modify a response region in several ways. Not all of these modifications bear on the same aspect of its geometry.
+
+Three levels may be distinguished.
+
+\subsection{Displacement}
+
+The simplest case is that of a boundary that changes position without its general organization being modified.
+
+Consider a family of probes described by a scalar parameter
+\[
+u\in\Omega\subset\mathbb R.
+\]
+
+Suppose that the response $A$ is obtained for
+\[
+u<u^\ast.
+\]
+
+The boundary is then located at
+\[
+u=u^\ast.
+\]
+
+After a history $\mathcal H_0$, one may obtain a new threshold
+\[
+u=u^\ast_{\mathcal H_0}.
+\]
+
+If
+\[
+u^\ast_{\mathcal H_0}\neq u^\ast,
+\]
+the boundary has been displaced.
+
+The same switch still exists, but it no longer occurs for the same probe. This displacement suffices to show that the history has modified the conditions for obtaining the response.
+
+\subsection{Deformation}
+
+When the space of probes has several dimensions, a boundary generally no longer reduces to a threshold.
+
+For
+\[
+u\in\Omega\subset\mathbb R^m,
+\qquad m\geq 2,
+\]
+in the regular cases, the boundary may form a curve or a surface; without an additional regularity assumption, it may be a more complex set. Two realizations may then present different boundaries without this difference reducing to a uniform displacement. Certain parts may advance, others recede.
+
+The shape of the response region changes. We shall then speak of deformation. This notion remains descriptive: it indicates that the modification depends on the direction in which the family of probes is explored.
+
+\subsection{Change of organization}
+
+A deeper transformation appears when the difference no longer bears only on the position or the shape of a boundary.
+
+The number of non-empty regions may change. A region may appear or disappear. Two regions previously non-adjacent may become adjacent, or their closures may come into contact.
+
+One and the same response may also occupy several disjoint components of the space of probes.
+
+In these situations, the organization of the response regions has itself changed. We shall speak of a change of organization.
+
+This distinction does not yet constitute a complete mathematical
+classification.
+
+It separates only three questions:
+
+\begin{itemize}
+\tightlist
+\item
+  has the switch changed position?
+\item
+  has its shape changed?
+\item
+  has the organization of the regions changed?
+\end{itemize}
+
+These three levels may combine.
+
+A history may displace a boundary, deform it and at the same time modify the organization of the regions it separates.
+
+\section{Changing boundary without changing response}
+\label{t3-changer-frontiere-sans-changer-reponse}
+
+A modification of the boundaries does not necessarily imply
+the appearance of a new response.
+
+Suppose that two realizations possess the same set of accessible
+responses:
+\[
+\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+=
+\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\]
+
+This equality does not say which probes produce each of these
+responses.
+
+One may therefore have, for a response $A$,
+\[
+S_A(X_1)\neq S_A(X_2),
+\]
+even though
+\[
+S_A(X_1)\neq\varnothing,
+\qquad
+S_A(X_2)\neq\varnothing.
+\]
+
+No possibility has necessarily been created or suppressed. It is their distribution in the space of probes that has changed. This situation is important for the study of history.
+
+A persistent transformation may become visible not because the
+system possesses new responses, but because the conditions
+necessary to reach the responses already present have been
+modified.
+
+\section{Same organization, different geometry}
+\label{t3-meme-organisation-geometrie-differente}
+
+Two realizations may produce response regions of different shapes without their general organization being modified.
+
+Consider two realizations $X_1$ and $X_2$, interrogated by the same family of probes and with the same readout.
+
+For each response $A$, they define the regions
+\[
+S_A(X_1)
+\qquad\text{and}\qquad
+S_A(X_2).
+\]
+
+Suppose that the same responses are present in both cases.
+
+The regions may change size or shape. Their boundaries may likewise be displaced. This does not suffice to show that their organization has changed.
+
+For example, a region associated with $A$ may remain adjacent to the same regions, even if the boundaries separating them have been deformed. Likewise, a region may expand or contract without appearing, disappearing or splitting into several parts.
+
+In these situations, the geometry has changed, but certain relations
+between the regions have been conserved.
+
+We shall then say that the two partitions possess the same organization at the level considered.
+
+This expression remains deliberately relative.
+
+The level considered must specify which properties are retained: presence of the regions, number of components, adjacencies between responses, or any other property declared by the protocol.
+
+Two partitions may therefore be considered equivalent at one level and different at a finer level.
+
+\section{The adjacency graph}
+\label{t3-graphe-voisinages}
+
+A first description of the organization of the regions consists in retaining only their adjacencies.
+
+To a realization $X$ we associate a graph
+\[
+\mathcal G_{\Omega,\rho}(X).
+\]
+
+Its vertices correspond to the responses whose region is non-empty:
+\[
+S_A(X)\neq\varnothing.
+\]
+
+Two vertices \(A\) and \(B\) are joined when the corresponding regions are adjacent in the sense of the partition: they locally share an effective separation. A mere isolated contact of their closures is not counted as an edge.
+
+The graph conserves neither the position of the boundaries nor their shape. It retains only which responses can meet in the
+partition considered.
+
+A deformation may therefore modify the sets
+\[
+S_A(X)
+\]
+without modifying
+\[
+\mathcal G_{\Omega,\rho}(X).
+\]
+
+In that case, the geometry has changed, but the adjacencies between responses have been conserved.
+
+Conversely, if
+\[
+\mathcal G_{\Omega,\rho}(X_1)
+\not\simeq
+\mathcal G_{\Omega,\rho}(X_2),
+\]
+then the organization of the adjacencies has changed.
+
+Such a difference can no longer be described by the displacement of the boundaries alone.
+
+\section{Recognizing a change of organization}
+\label{t3-reconnaitre-changement-organisation}
+
+The adjacency graph provides a first means of detecting certain changes of organization.
+
+Others can be observed directly on the regions.
+
+For a response $A$, several situations may in particular appear:
+
+\begin{itemize}
+\tightlist
+\item
+  $S_A(X)$ becomes empty or ceases to be so;
+\item
+  the number of its components changes;
+\item
+  its adjacencies with the other regions change.
+\end{itemize}
+
+These modifications do not simply describe a boundary that is displaced. They indicate that a property of the partition retained by the protocol is no longer conserved.
+
+We shall then speak of a change of organization at the level considered. This notion does not yet seek to explain the mechanism responsible for the change.
+
+It makes it possible only to distinguish two situations:
+
+\[
+\text{the geometry changes but the organization retained remains},
+\]
+
+or
+
+\[
+\text{a retained property of the organization changes as well}.
+\]
+
+The second situation marks a qualitative change in the structure of the observed responses.
+
+\section{When the boundary ceases to be simple}
+\label{t3-frontiere-cesse-etre-simple}
+
+So far, no particular regularity has been imposed on the response
+boundaries.
+
+In the simplest situations, a boundary locally separates
+two regions and varies regularly in the space of probes.
+
+This situation is not general. A boundary may fold. Several portions of boundary may meet. One and the same response may appear on both sides of another region.
+
+These configurations require more information than the position
+of the boundary alone. They also require more than the adjacency graph.
+
+Two partitions may indeed possess the same regions and the same adjacency relations, while differing in the way their boundaries are locally organized.
+
+We shall distinguish two situations useful for what follows: the fold and the seam. These terms describe local properties of the partition in the space of probes. They do not, on their own, designate the internal mechanisms that produced them.
+
+\section{Fold of a response boundary}
+\label{t3-pli-frontiere-reponse}
+
+Consider first a one-dimensional section of the space of probes.
+
+In the simplest case, a response changes only once as the
+parameter $u$ varies.
+
+One may then encounter a succession of the type
+\[
+A \;|\; B.
+\]
+
+A different configuration appears when one and the same response is
+encountered again after having traversed another region:
+\[
+A \;|\; B \;|\; A.
+\]
+
+The region associated with $B$ is then framed, in this section, by two switches. This observation may be produced by a boundary geometry that folds with respect to the direction explored.
+
+We shall speak of a fold when such a structure results locally from the geometry of the boundary in the space of probes. The fold does not necessarily create a new response. It may modify only the way responses already accessible are distributed in $\Omega$. It also depends on the family of probes chosen.
+
+One section may reveal several switches where another direction of exploration reveals only one. The fold must therefore be interpreted as a geometric property relative to the probing protocol.
+
+The succession
+\[
+A \;|\; B \;|\; A
+\]
+thus constitutes an indication of a fold in the section considered. It does not suffice, on its own, to characterize the complete geometry of the boundary.
+
+\section{Fold and history}
+\label{t3-pli-et-histoire}
+
+A fold becomes interesting for the study of history when its presence depends on the realization interrogated.
+
+Let $X_1$ and $X_2$ be two realizations obtained before and after the
+historical contrast defined above. One and the same family of probes may produce, for $X_1$, a simple separation between two responses, then reveal for $X_2$ a region framed by two switches.
+
+The history has then not necessarily modified the set of accessible responses. It has modified their organization in the space of probes. Conversely, a fold already present may be displaced, deformed or disappear.
+
+The object of the comparison is therefore not the fold taken in isolation. It is the difference between the response geometries carried by the two realizations.
+
+\section{When regions meet}
+\label{t3-lorsque-regions-se-rencontrent}
+
+The adjacency graph indicates which response regions are in relation. It does not specify how this relation occurs.
+
+Two regions may be separated by a common portion of boundary. In the regular cases, they may also meet only at a point, or along a set of lower dimension. These situations must not be confused.
+
+Consider two responses $A$ and $B$ and their regions
+\[
+S_A(X)
+\qquad\text{and}\qquad
+S_B(X).
+\]
+
+The mere fact that their closures meet,
+\[
+\overline{S_A(X)}
+\cap
+\overline{S_B(X)}
+\neq
+\varnothing,
+\]
+establishes a contact.
+
+It does not yet suffice to describe the nature of this contact.
+
+In a regular situation, the two regions may locally share the same boundary. On either side of this boundary, the response then passes from $A$ to $B$. But a meeting may also be more localized. Several regions may reach the same point without sharing, around that point, a common portion of separation. The distinction between contact and adjacency therefore depends on the geometry retained by the protocol.
+
+In what follows, we shall reserve the term adjacency for meetings that correspond to an effective separation between two regions in the space of probes. An isolated contact will not, on its own, be considered an adjacency.
+
+\section{Meeting of several responses}
+\label{t3-rencontre-plusieurs-reponses}
+
+A regular boundary locally separates two response regions. Other configurations may involve more regions.
+
+There may exist a point
+\[
+u^\ast\in\Omega
+\]
+in a neighborhood of which several responses are present.
+
+For three responses $A$, $B$ and $C$, one may for example have
+\[
+u^\ast
+\in
+\overline{S_A(X)}
+\cap
+\overline{S_B(X)}
+\cap
+\overline{S_C(X)}.
+\]
+
+This condition indicates that the three regions reach the same point. It does not yet specify how they are organized there. The point may correspond to the meeting of several boundaries.
+It may also appear because one of the regions ends, splits or becomes too thin to persist beyond that neighborhood. The mere list of the responses present therefore no longer suffices. One must examine the way their regions join around $u^\ast$.
+
+\section{Seam of response regions}
+\label{t3-couture-regions-reponse}
+
+We shall call a seam a local configuration in which the joining between response regions can no longer be described by a single regular separation between two regions.
+
+A seam may in particular appear when several portions of boundary meet, or when a region ends in contact with other regions.
+
+The essential point is not the number of responses present. It is the way their boundaries join locally. As for the fold, the seam is defined relative to the family of probes and the readout retained.
+
+It does not directly designate an internal singularity of the system. It describes a singularity of the organization of the observed responses in the space of probes.
+A stronger formalization, based on the combinatorial signature of hybrid executions, is given in Appendix~\ref{annexe-geometrie-frontiere-commutation}. Proposition~\ref{prop:J-pli-couture} distinguishes there the deformations that remain within one and the same execution cell from the junctions that meet a change of signature.
+
+\part{What the geometry makes it possible to distinguish}
+
+\chapter{Reading a response geometry}
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.90\textwidth]{fig/scientifiques/figure_raccord_frontiere.png}
+\caption{Numerical map of a response-region junction in a plane of probes. Color encodes the event schedule and the border encodes the outcome class; changes of schedule and changes of outcome therefore do not coincide everywhere. This case serves as a control for the distinction between hybrid recomposition and continuous deformation developed in Appendix~J.}
+\label{fig:t3-raccord-frontiere}
+\end{figure}
+
+\section{What boundaries make it possible to infer}\label{t3-inference-frontieres}
+
+Response regions, their boundaries and their singularities
+constitute objects of observation. They make it possible to compare realizations, to follow the effects of a history and to describe the organization of the responses within a family of probes. They do not, however, directly describe the internal organization of the system. One and the same response geometry may be produced by several internal mechanisms.
+
+Conversely, an internal modification may remain invisible if it changes none of the responses observed in the protocol retained. Interpreting a response geometry therefore requires carefully distinguishing what is observed from what is inferred.
+
+\section{One and the same geometry does not identify a history}
+\label{t3-geometrie-n-identifie-pas-histoire}
+
+Consider two histories
+\[
+\mathcal H_1
+\qquad\text{and}\qquad
+\mathcal H_2.
+\]
+
+Applied to the same initial realization, they lead to two
+final realizations
+\[
+X_1
+=
+\Phi_{\mathcal H_1}(X_0),
+\qquad
+X_2
+=
+\Phi_{\mathcal H_2}(X_0).
+\]
+
+Suppose that, for every response \(A\),
+
+\[
+S_A(X_1)=S_A(X_2)
+\]
+
+within the family of probes considered. The two realizations then give the same response for every probe of this family. They are response-equivalent for the declared protocol, and their response geometry is identical.
+
+This does not make it possible to conclude that
+
+\[
+\mathcal H_1=\mathcal H_2.
+\]
+
+Two distinct histories may lead to realizations indistinguishable for the declared protocol.
+
+The response geometry therefore characterizes a class of observations. It does not constitute a unique signature of the history.
+
+\section{One and the same realization may produce several geometries}
+\label{t3-meme-histoire-plusieurs-geometries}
+
+The observed geometry also depends on the protocol. One and the same realization may be interrogated by two different families of probes. The regions obtained in the two experiments are then not necessarily comparable.
+
+Certain boundaries may remain invisible in a first exploration. Others may appear when the family of probes is enriched or explores other directions. A response geometry is therefore never absolute. It is always relative to the declared family of probes and readout.
+
+\paragraph*{Response geometry}
+
+Let there be a declared observation protocol \((\mathfrak B,\rho)\), in
+which the family of probes is parameterized by
+
+\[
+u\in\Omega\subset\mathbb R^m.
+\]
+
+The \emph{response geometry} of a realization \(X\) is
+the organization of the regions
+
+\[
+S_A(X)\subset\Omega
+\]
+
+and of their boundaries relative to this declared protocol.
+    
+
+\paragraph*{Principle of observational caution}
+
+
+The response geometry is an object of observation. It must not be confused with the internal organization of the system.
+
+Two fundamental properties follow from this.
+
+\begin{enumerate}
+\item \textbf{Underdetermination.}
+
+One and the same response geometry may be compatible with several internal organizations. The response geometry therefore does not, on its own, determine the inner world.
+
+\item \textbf{Non-absoluteness.}
+
+One and the same realization may lead to different response geometries when the observation protocol $(\mathfrak B,\rho)$ is modified. The response geometry is therefore never an absolute property of the system. It is always relative to the declared protocol.
+\end{enumerate}
+
+Every interpretation of a response geometry must therefore carefully distinguish what is effectively observed from what is inferred about the internal organization of the system.
+
+Plasticity provides an exact instance of this underdetermination. Under causal and Markov realizability, a plastic-law presentation and a frozen-law presentation endowed with an additional state coordinate may produce the same executions and the same responses. Their equivalence is established in Appendix~\ref{annexe-equivalence-presentation-plasticite} (Theorem~\ref{thm:K-equivalence-plasticite}).
+
+\section{Response geometry as a relative invariant}
+\label{t3-geometrie-invariant-relatif}
+
+For a declared protocol, two response-equivalent realizations produce the same response geometry. The latter may therefore be understood as an invariant of the response-equivalence class, relative to the protocol considered.
+
+This invariant does not describe the detail of the transformations undergone by the system. Several distinct histories may lead to realizations carrying the same response geometry.
+
+The response geometry may thus be understood as an invariant relative to the declared protocol. The qualifier ``relative'' is essential. It recalls that this invariant depends on the family of probes and on the readout chosen.
+
+Modifying the protocol may bring out new distinctions or, on the contrary, make some of them disappear.
+
+Invariance therefore never bears on the system alone. It bears on what remains unchanged in the observation of the system.
+
+\subsection*{Consequence}
+
+History therefore does not reduce to the sequence of episodes composing it. It may also be studied through the invariants it preserves or those it modifies.
+
+Two histories may differ without that difference being visible in the response geometry. Conversely, a modification of the response geometry attests that an observable property of the system has been transformed.
+
+\section{Histories and changes of geometry}
+\label{t3-histoires-changements-geometries}
+
+Until now, a history has been studied through the realization it produces. The response geometry makes it possible to adopt a different point of view.
+
+Instead of directly comparing two realizations, one may compare the response geometries they induce within one and the same observation protocol.
+
+For a given realization, a history makes it possible to compare the response geometry before and after the transformation it produces. The object of the comparison is no longer only the state reached, but the way the organization of the responses has been modified.
+
+Let \(\mathcal H\) be a history and \(X\) an initial realization.
+Within one and the same observation protocol, one compares the response geometry of \(X\) with that of
+
+\[
+\Phi_{\mathcal H}(X).
+\]
+
+The part of the effect of the history made visible by this geometry is contained in this comparison.
+
+Certain histories do not modify the response geometry. Others displace boundaries without modifying their organization. Others still change the very structure of the response regions.
+
+The response geometry thus provides a first classification of the
+observable effects of a history.
+
+\section{Observable transformations and preserved properties}
+\label{t3-transformations-observables}
+
+A history does not necessarily modify every aspect of a response geometry. Certain properties may be preserved while others are transformed.
+
+The study of a history therefore does not consist only in describing the changes it produces. It also consists in identifying the properties that remain unchanged. These preserved properties depend on the level of observation retained.
+
+Thus a history may displace a boundary while conserving the organization of the response regions. It may likewise modify this organization without changing the set of accessible responses.
+
+Analyzing a history therefore amounts to comparing simultaneously the conserved properties and the transformed properties of the response geometry.
+
+Several levels of transformation may be distinguished.
+
+\begin{itemize}
+\tightlist
+\item
+a transformation may leave the response geometry unchanged;
+
+\item
+it may modify the position of the boundaries while conserving their
+organization;
+
+\item
+it may modify the organization of the response regions;
+
+\item
+it may finally cause accessible responses to appear or
+disappear.
+\end{itemize}
+
+These levels do not constitute an absolute hierarchy. They simply describe increasingly structuring modifications in the response geometry relative to the protocol considered.
+
+\section{A notion of equivalence}
+\label{t3-notion-equivalence}
+
+The response geometry does not require introducing a new notion of equivalence. We take up the response equivalence defined in section~\ref{t3-equivalence-declaree}:
+
+\[
+X\sim_{\mathfrak B,\rho}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathfrak B,
+\qquad
+\mathcal R_X^\rho(\mathcal H)
+=
+\mathcal R_Y^\rho(\mathcal H).
+\]
+
+In the case of a parameterized family
+\[
+\mathfrak B_\Omega
+=
+\{\mathcal H_u\,;\,u\in\Omega\}
+\]
+and a discrete readout, this equality amounts to requiring
+
+\[
+S_A(X)=S_A(Y)
+\]
+
+for every response \(A\).
+
+Two distinct realizations may therefore belong to the same response-equivalence class. The observed geometry does not identify them as internal objects; it indicates only that no probe of the declared protocol separates them.
+
+When the admissible histories are moreover endowed with a complexity measure \(c\), this question can be graded: no longer only \emph{are the two realizations separable?}, but \emph{at what depth does a separating history appear?}
+
+The separation depth
+\[
+\ell_{c,\mathfrak B,\rho}(X,Y)
+\]
+and the ultrametric it induces on the observation quotient are constructed in Appendix~\ref{annexe-ultrametrique-separabilite}. This geometry remains relative to the declared class of histories, readout and complexity; it does not define a physical distance between states.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.88\textwidth]{fig/scientifiques/figure_separabilite_budgets.png}
+\caption{Filtration of one and the same space of contents by three history budgets. The vertical lines mark the thresholds at which the indistinguishability classes change. The nesting obtained is the numerical manifestation of the separability hierarchy formalized in Appendix~\ref{annexe-ultrametrique-separabilite}.}
+\label{fig:t3-separabilite-budgets}
+\end{figure}
+
+\section{What observation leaves open}
+
+A response equivalence does not close the description of a realization. It indicates only that, with respect to the declared protocol, no further distinction has been obtained.
+
+Two equivalent realizations may thus remain different without that difference being accessible to the probes considered. Enriching the family of probes or modifying the readout may then bring out a separation invisible until then. But nothing guarantees that such an extension exists, nor that it is accessible within the class of experiments considered.
+
+The response geometry must therefore be understood simultaneously through what it distinguishes and through what it leaves undetermined. Its boundaries separate observable responses; they do not draw the boundaries of the inner world.
+
+This limit is not an insufficiency of the apparatus. It belongs to its definition. Every response geometry is relative to a way of interrogating the system, and every conclusion drawn from this geometry remains relative to the protocol that produces it.
+
+The path travelled in this book can then be read in the other direction. A history transforms a realization; this transformation may modify what becomes accessible to it; the probes make certain of these differences observable; their responses organize a geometry; and this geometry finally determines what, within the chosen protocol, it is possible to distinguish.
+
+\medskip
+
+\noindent\emph{An interior is not given whole in its
+responses. It is distinguished from another when their responses to one and the same
+probe cease to coincide.}

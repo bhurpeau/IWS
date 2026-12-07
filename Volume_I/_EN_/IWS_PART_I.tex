@@ -1,0 +1,1458 @@
+\chapter*{Document status}\label{statut-document}
+\addcontentsline{toc}{chapter}{Document status}
+
+The first part presents the mathematical core adopted for IWS. It takes up \emph{Core Specification} 0.1 while incorporating the corrections of version 0.1.1. It does not retrace the succession of corrections: it presents directly the model that results from them.
+
+The aim of this first part is limited: to define the variables, the continuous equations, the Kairos events and the properties already established. The homogeneous reduction used in Book II is recalled at the end of the part.
+
+When a status label is used in the body of the text or in the numerical summaries, it has the meaning indicated below. This taxonomy qualifies definitions, modeling choices, results or checks; it is not systematically affixed to the formal results of the appendices. In those, the type of the statement (definition, lemma, proposition, theorem or corollary), its assumptions and its proof fix its status directly. The absence of a label in an appendix therefore does not mean that the status of the statement is undetermined.
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{{[}DEF{]}}: definition;
+\item
+  \texttt{{[}CHOICE{]}}: modeling choice;
+\item
+  \texttt{{[}PROP{]}}: proved result;
+\item
+  \texttt{{[}PROP-COND{]}}: result proved under explicit
+  conditions;
+\item
+  \texttt{{[}PROP-NUM{]}}: analytical result completed or checked
+  numerically;
+\item
+  \texttt{{[}NUM{]}}: fact observed in the protocol indicated;
+\item
+  \texttt{{[}CTRL{]}}: control experiment constructed in order to rule out a competing interpretation of a numerical result;
+\item
+  \texttt{{[}OPEN{]}}: unresolved question;
+\item
+  \texttt{{[}CONJ{]}}: conjecture;
+\item
+  \texttt{{[}INTERP{]}}: interpretation of the result, distinct from its
+  proof.
+\end{itemize}
+
+\chapter{The question addressed}\label{t1-question-traitee}
+
+IWS seeks to represent a system whose present behavior depends on its history, without reducing that history to a parameter fixed once and for all.
+
+The core rests on three ideas.
+
+First, each node possesses a fast state \(H_i\) and a velocity \(V_i\). The dynamics is therefore not a simple instantaneous displacement in state space: it involves a minimal inertia.
+
+Second, each node possesses a trace \(\tau_i\). This trace carries a dissipative memory and modifies the restoring term as well as the dissipation. Two nodes having the same values of \(H_i\) and \(V_i\) may therefore evolve differently if they do not have the same trace.
+
+Third, the relational graph does not vary continuously. It changes at discrete events, called \textbf{Kairos}, triggered when a local pressure reaches a threshold.
+
+The model thus combines a differential dynamics with discrete changes. It belongs to the family of hybrid dynamical systems \cite{goebel2012hybrid, lakshmikantham1989impulsive}.
+
+This classification is not an interpretation. It simply describes the mathematical form of the system:
+
+\[
+(\mathcal X,C,F,D,\mathcal K).
+\]
+
+In this notation:
+
+\begin{itemize}
+\tightlist
+\item
+  \(\mathcal X\) is the state space;
+\item
+  \(C\) is the set in which the continuous dynamics is permitted;
+\item
+  \(F\) denotes the vector field followed between two events;
+\item
+  \(D\) is the set in which a jump must be performed;
+\item
+  \(\mathcal K\) describes the effect of that jump.
+\end{itemize}
+
+\chapter{State of the system}\label{t1-etat-du-systeme}
+
+\section{Graph and dimensions}\label{t1-graphe-et-dimensions}
+
+The number of nodes \(N\geq 2\) is fixed in the core. The dimension of the internal state is \(d\geq 1\).
+
+We write
+
+\[
+\mathcal V=\{1,\ldots,N\}
+\]
+
+for the set of nodes. The graph is simple, undirected and loopless. Its adjacency matrix is
+
+\[
+A\in\{0,1\}^{N\times N},
+\qquad
+A^\top=A,
+\qquad
+A_{ii}=0.
+\]
+
+The number of nodes therefore does not vary in this chapter. Mechanisms for deleting or creating nodes belong to later extensions.
+
+\section{Nodal variables}\label{t1-variables-nodales}
+
+Each node \(i\) carries four variables:
+
+\[
+H_i\in\mathbb R^d,
+\qquad
+V_i\in\mathbb R^d,
+\qquad
+\tau_i\in\mathbb R^d,
+\qquad
+P_i\in\mathbb R_+.
+\]
+
+Their roles are as follows.
+
+\subsection{Fast state \texorpdfstring{\(H_i\)}{Hi}}\label{t1-etat-rapide-h_i}
+
+\(H_i\) describes the instantaneous configuration of the node. At this stage the model does not attribute any particular symbolic content to it. Depending on the intended application, its components could represent different quantities. The core requires only that they belong to a finite-dimensional vector space.
+
+\subsection{Velocity \texorpdfstring{\(V_i\)}{Vi}}\label{t1-vitesse-v_i}
+
+The relation
+
+\[
+\dot H_i=V_i
+\]
+
+introduces a second-order dynamics. \(V_i\) does not necessarily represent a physical velocity. It measures the ongoing variation of the state and makes it possible to distinguish two nodes located at the same point \(H_i\) but not arriving there with the same dynamics.
+
+\subsection{Trace \texorpdfstring{\(\tau_i\)}{tau i}}\label{t1-trace-tau_i}
+
+The trace is the history-dependent variable of the core. It is fed by the relational state received by the node and decays in the absence of new writing. It then enters two terms of the dynamics:
+
+\begin{itemize}
+\tightlist
+\item
+  the friction \(\Gamma(\tau_i)\);
+\item
+  the preconditioner \(M(\tau_i)\).
+\end{itemize}
+
+The trace therefore does not push \(H_i\) directly. It modifies the dissipation and the restoring term toward the origin.
+
+\subsection{Pressure \texorpdfstring{\(P_i\)}{Pi}}\label{t1-pression-p_i}
+
+\(P_i\) is a local accumulator used to trigger Kairos events. The word ``pressure'' does not designate a physical pressure. It summarizes here a combination of the amplitude of the state, of the velocity and of a relaxation.
+
+\begin{encadre}
+The complete state is
+
+\[
+x=(H,V,\tau,P,A)
+\]
+
+and the state space is
+
+\[
+\mathcal X
+=
+\mathbb R^{N\times d}
+\times
+\mathbb R^{N\times d}
+\times
+\mathbb R^{N\times d}
+\times
+\mathbb R_+^N
+\times
+\mathfrak G_N,
+\]
+
+where \(\mathfrak G_N\) denotes the set of simple undirected graphs
+on \(\mathcal V\).
+\end{encadre}
+
+\chapter{Influence of the graph}\label{t1-influence-du-graphe}
+
+\section{Normalized relational
+matrix}\label{t1-matrice-relationnelle-normalisee}
+
+Interactions between nodes go through the matrix
+
+\[
+\widetilde A(A)
+=
+\operatorname{Deg}(A+I)^{-1}(A+I),
+\]
+
+with
+
+\[
+\operatorname{Deg}(B)
+=
+\operatorname{diag}\!\left(\sum_j B_{ij}\right).
+\]
+
+Adding \(I\) gives each node a computational self-loop, even if the graph is empty. The matrix \(\widetilde A\) is row-stochastic:
+
+\[
+\sum_j \widetilde A_{ij}=1,
+\qquad
+\widetilde A_{ij}\geq 0.
+\]
+
+Consequently,
+
+\[
+(\widetilde A H)_i
+=
+\sum_j \widetilde A_{ij}H_j
+\]
+
+is a weighted average of the state of the node and of that of its neighbors. We immediately have the bound
+
+\[
+\|(\widetilde A H)_i\|
+\leq
+\max_j \|H_j\|.
+\]
+
+This property will be useful for the existence of solutions and for the bound on the trace.
+
+\section{What the coupling does not do}\label{t1-ce-que-le-couplage-ne-fait-pas}
+
+The relational coupling transmits neither the trace \(\tau_j\), nor the pressure \(P_j\), nor the internal parameters of the neighbor. It transmits only the states \(H_j\), through their normalized average.
+
+This distinction is important: in the core, the history of a node is not copied into another node. It acts on the neighbors only indirectly, through the effects it produces on the state \(H_i\).
+
+\chapter{Trace and preconditioner}\label{t1-trace-et-preconditionneur}
+
+\section{Trace writing}\label{t1-ecriture-de-la-trace}
+
+The trace obeys the equation
+
+\[
+\dot\tau_i
+=
+\alpha\,\tanh\!\bigl((\widetilde A H)_i\bigr)
+-
+\beta\tau_i,
+\qquad
+\alpha>0,
+\quad
+\beta>0,
+\]
+
+where \(\tanh\) is applied componentwise.
+
+The first term writes into the trace a saturated version of the relational state. The second term produces an exponential forgetting.
+
+The choice of \(\tanh\) has an immediate mathematical consequence:
+
+\[
+\left\|
+\tanh\!\bigl((\widetilde A H)_i\bigr)
+\right\|
+\leq \sqrt d.
+\]
+
+From this we deduce, almost everywhere,
+
+\[
+\frac{\mathrm d}{\mathrm dt}\|\tau_i\|
+\leq
+\alpha\sqrt d-\beta\|\tau_i\|.
+\]
+
+Thus,
+
+\[
+\|\tau_i(t)\|
+\leq
+\max\left(
+\|\tau_i(0)\|,
+\frac{\alpha\sqrt d}{\beta}
+\right)
+:=\bar\tau_i.
+\]
+
+The trace is therefore bounded independently of \(H\).
+
+This saturation is a modeling choice, not a general proved necessity. With a linear trace,
+
+\[
+\dot\tau_i=\alpha(\widetilde A H)_i-\beta\tau_i,
+\]
+
+a joint proof that \(H\) and \(\tau\) remain bounded is still possible in principle. It is simply not available in the present analysis. Saturation is adopted because it yields an autonomous bound on \(\tau\) and simplifies the proofs that follow.
+
+\section{The matrix \texorpdfstring{\(Q(\tau)\)}{Q(tau)}}\label{t1-matrice-qtau}
+
+The trace modifies the restoring term through the matrix
+
+\[
+Q(\tau)
+=
+I_d+
+\frac{\lambda}{1+\|\tau\|^2}\tau\tau^\top,
+\qquad
+\lambda\geq 0.
+\]
+
+This is a rank-one perturbation of the identity. In every direction orthogonal to \(\tau\), \(Q(\tau)\) acts as the identity. In the direction of \(\tau\), its eigenvalue is
+
+\[
+1+\frac{\lambda\|\tau\|^2}{1+\|\tau\|^2}.
+\]
+
+It equals \(1\) if \(\lambda=0\) and belongs to \([1,1+\lambda)\) if \(\lambda>0\).
+
+The core does not use \(Q\) directly, but its inverse
+
+\[
+M(\tau)=Q(\tau)^{-1}.
+\]
+
+\section{Computation of \texorpdfstring{\(M(\tau)\)}{M(tau)}}\label{t1-calcul-de-mtau}
+
+The Sherman--Morrison formula gives the inverse of a matrix modified
+by a rank-one term \cite{sherman1950adjustment}. For
+
+\[
+Q=I+c\,\tau\tau^\top,
+\qquad
+c=\frac{\lambda}{1+\|\tau\|^2},
+\]
+
+it reads
+
+\[
+Q^{-1}
+=
+I-
+\frac{c}{1+c\,\tau^\top\tau}
+\tau\tau^\top.
+\]
+
+The term \(\tau^\top\tau\) is indeed present. Since
+
+\[
+\tau^\top\tau=\|\tau\|^2,
+\]
+
+we obtain
+
+\[
+\frac{c}{1+c\|\tau\|^2}
+=
+\frac{
+\dfrac{\lambda}{1+\|\tau\|^2}
+}{
+1+
+\dfrac{\lambda\|\tau\|^2}{1+\|\tau\|^2}
+}
+=
+\frac{\lambda}
+{1+(1+\lambda)\|\tau\|^2}.
+\]
+
+Consequently,
+
+\[
+\boxed{
+M(\tau)
+=
+I_d
+-
+\frac{\lambda}
+{1+(1+\lambda)\|\tau\|^2}
+\tau\tau^\top
+}.
+\]
+
+This form makes its action directly legible.
+
+In the directions orthogonal to \(\tau\), \(M(\tau)z=z\).
+
+In the direction of \(\tau\), the eigenvalue is
+\(
+m_\parallel(\tau)
+=
+\frac{1+\|\tau\|^2}
+{1+(1+\lambda)\|\tau\|^2}.
+\)
+
+It decreases from \(1\) toward \(m_0=\frac{1}{1+\lambda}\) as \(\|\tau\|\) increases.
+
+The term \(-M(\tau_i)H_i\) therefore restores \(H_i\) toward the origin, but this restoring action is weaker in the direction of the trace. The orthogonal directions are not reinforced: they remain unchanged.
+
+For this reason, \(M\) is called the \textbf{history-dependent anisotropic preconditioner}. The word ``metric'' is not used in the mathematical statements: the dynamics does not contain the terms that a genuine Riemannian formulation would require.
+
+\section{Trace-dependent friction}\label{t1-friction-dependant-de-la-trace}
+
+The friction is:
+
+\[
+\Gamma(\tau)
+=
+\gamma_0+\gamma_1\|\tau\|,
+\qquad
+\gamma_0>0,
+\quad
+\gamma_1\geq 0.
+\]
+
+It increases with the norm of the trace. The trace therefore has two distinct effects:
+
+\begin{itemize}
+\tightlist
+\item
+  it weakens the restoring term in its own direction;
+\item
+  it increases the dissipation of the motion.
+\end{itemize}
+
+\(M\) is smooth. By contrast, \(\Gamma\) is not differentiable at \(\tau=0\), since the Euclidean norm is not. It is nevertheless globally Lipschitz, which suffices for the existence and uniqueness of solutions.
+
+\chapter{Continuous dynamics}\label{t1-dynamique-continue}
+
+\section{Equations}\label{t1-equations}
+
+Between two Kairos events, the graph remains constant and each node obeys
+
+\[
+\dot H_i=V_i,
+\]
+
+\[
+\dot V_i
+=
+-\Gamma(\tau_i)V_i
+-
+M(\tau_i)H_i
++
+\zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)
++
+u_i(t),
+\]
+
+\[
+\dot\tau_i
+=
+\alpha\,\tanh\!\bigl((\widetilde A H)_i\bigr)
+-
+\beta\tau_i,
+\]
+
+\[
+\dot P_i
+=
+\kappa_1\|H_i\|
++
+\kappa_2\|V_i\|
+-
+\kappa_3P_i,
+\]
+
+\[
+\dot A=0.
+\]
+
+The input \(u_i(t)\) is exogenous, measurable and bounded:
+
+\[
+\|u_i(t)\|\leq u_{\max}.
+\]
+
+The autonomous case corresponds to \(u\equiv 0\). A noise or a particular heterogeneous forcing may be introduced through \(u\), but it is not part of the internal mechanism of the core.
+
+\section{Term by term}\label{t1-lecture-terme-par-terme}
+
+The equation for \(V_i\) contains four contributions.
+
+\subsection{Dissipation}\label{t1-dissipation}
+
+\[
+-\Gamma(\tau_i)V_i
+\]
+
+damps the motion. The minimal dissipation equals \(\gamma_0\). It increases with the trace when \(\gamma_1>0\).
+
+\subsection{Restoring term}\label{t1-rappel}
+
+\[
+-M(\tau_i)H_i
+\]
+
+restores the state toward the origin. This restoring term is anisotropic: it is weaker in the direction of \(\tau_i\).
+
+\subsection{Relational coupling}\label{t1-couplage-relationnel}
+
+
+\[
+\zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)
+\]
+
+makes the dynamics depend on the mean neighborhood state. Saturation bounds this term by \(\zeta\sqrt d\).
+
+\subsection{External input}\label{t1-entree-exterieure}
+
+\[
+u_i(t)
+\]
+
+makes it possible to study a solicitation, an imposed noise or, later, an interaction going through an interface. The core does not assume that this input is optimized or carries a reward.
+
+\section{Kairos pressure}\label{t1-pression-de-kairos}
+
+The pressure satisfies a forced linear equation:
+
+\[
+\dot P_i
+=
+\kappa_1\|H_i\|
++
+\kappa_2\|V_i\|
+-
+\kappa_3P_i.
+\]
+
+It is fed by the amplitude of the state and of the velocity, and has a relaxation term \(-\kappa_3P_i\).
+
+The pressure does not act on the dynamics of \(H_i\), \(V_i\) or \(\tau_i\) between two events. Its only role in the core is to determine when a Kairos event must occur.
+
+\chapter{Triggering and effect of Kairos events}\label{t1-declenchement-et-effet-des-kairos}
+
+\section{Flow set and jump set}\label{t1-ensemble-de-flot-et-ensemble-de-saut}
+
+We fix a threshold \(\Theta>0\).
+
+The continuous dynamics is followed as long as
+
+\[
+P_i\leq\Theta
+\qquad
+\text{for all }i.
+\]
+
+The corresponding set is
+
+\[
+C
+=
+\{x\in\mathcal X:\ P_i\leq\Theta\ \forall i\}.
+\]
+
+A jump must be performed as soon as at least one pressure reaches the threshold:
+
+\[
+D
+=
+\{x\in\mathcal X:\ \exists i,\ P_i\geq\Theta\}.
+\]
+
+On the boundary \(C\cap D\), the jump has priority. Since \(P_i(t)\) is continuous during the flow, a first crossing occurs with \(P_i=\Theta\).
+
+The term \emph{guard} is frequent in the literature on hybrid systems. We use here \emph{trigger condition} or \emph{jump set}, which suffice to describe the model.
+
+\section{Nodal operators}\label{t1-operateurs-nodaux}
+
+For each node \(i\), we define a Kairos operator
+
+\[
+\mathcal{K}_i:\mathcal D_i\longrightarrow\mathcal X,
+\qquad
+\mathcal D_i=\{x:\ P_i\geq\Theta\}.
+\]
+
+The map actually used by the core selects the smallest index among the nodes above the threshold:
+
+\[
+\iota(x)
+=
+\min\{i:\ P_i\geq\Theta\},
+\qquad
+\mathcal{K}(x)
+=
+\mathcal{K}_{\iota(x)}(x).
+\]
+
+This tie-breaking makes the model deterministic for a given input.
+
+\section{Conservative rewiring}\label{t1-recablage-conservatif}
+
+Let \(i^\ast\) be the selected node. We write \(\mathcal N(i^\ast)\) for its neighborhood and \(\mathcal N^c(i^\ast)\) for the set of its non-neighbors, excluding \(i^\ast\).
+
+The similarity between two traces is
+
+\[
+s(i,j)
+=
+\frac{\langle\tau_i,\tau_j\rangle}
+{\|\tau_i\|\,\|\tau_j\|}
+\]
+
+when both norms are non-zero, and \(s(i,j)=0\) otherwise.
+
+The number of modified edges is
+
+\[
+m
+=
+\min\bigl(
+2,\,
+|\mathcal N(i^\ast)|,\,
+|\mathcal N^c(i^\ast)|
+\bigr).
+\]
+
+If \(m>0\), the jump:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  removes the \(m\) edges linking \(i^\ast\) to the neighbors of lowest similarity;
+\item
+  adds \(m\) edges toward the non-neighbors of highest similarity.
+\end{enumerate}
+
+Ties are broken by index order. If \(m=0\), the graph does not change.
+
+The rewiring is conservative: it removes as many edges as it adds. The total number of edges therefore remains constant.
+
+\section{Local relaxation}\label{t1-relaxation-locale}
+
+After the rewiring,
+
+\[
+P_{i^\ast}^+
+=
+r_P P_{i^\ast}^-,
+\qquad
+V_{i^\ast}^+
+=
+r_V V_{i^\ast}^-,
+\]
+
+with
+
+\[
+r_P,r_V\in[0,1).
+\]
+
+The other components do not change:
+
+\[
+H^+=H^-,
+\qquad
+\tau^+=\tau^-,
+\]
+
+and, for \(j\neq i^\ast\),
+
+\[
+P_j^+=P_j^-,
+\qquad
+V_j^+=V_j^-.
+\]
+
+A Kairos event therefore modifies the graph, releases the pressure of the node concerned and damps its velocity. It does not erase its trace and does not instantaneously displace its state.
+
+\section{Simultaneous events}\label{t1-evenements-simultanes}
+
+Several nodes may reach \(\Theta\) at the same instant. The jumps are then applied one after another, without advancing continuous time.
+
+After its jump, the selected node satisfies
+
+\[
+P_i^+=r_P\Theta<\Theta.
+\]
+
+Since the pressure of the other nodes is not modified, each jump removes at least one node from the set of pressures above the threshold. There are therefore at most \(N\) jumps at the same instant.
+
+\chapter{First mathematical properties}\label{t1-premieres-proprietes-mathematiques}
+
+\section{Existence and uniqueness between two events}\label{t1-existence-et-unicite-entre-deux-evenements}
+
+The input \(u(t)\) is only assumed measurable and bounded. The vector field is therefore not necessarily continuous in \(t\). The appropriate framework is that of Carathéodory solutions: trajectories are absolutely continuous and satisfy the equations almost everywhere \cite{filippov1988differential}.
+
+For a fixed value of the graph \(A\), the field has the following properties:
+
+\begin{itemize}
+\tightlist
+\item
+  it is measurable in \(t\), since its only explicit time dependence
+  comes from \(u(t)\);
+\item
+  it is locally Lipschitz with respect to the state;
+\item
+  it is bounded on every compact set by an integrable function of time.
+\end{itemize}
+
+The points to be verified are simple:
+
+\begin{itemize}
+\tightlist
+\item
+  \(\tanh\) is continuous and its derivative is bounded;
+\item
+  \(M(\tau)\) is continuous and its derivative is bounded;
+\item
+  \(\Gamma(\tau)\) is globally Lipschitz;
+\item
+  the products \(\Gamma(\tau)V\) and \(M(\tau)H\) are locally Lipschitz.
+\end{itemize}
+
+There therefore exists a unique local solution between two events.
+
+\section{Absence of blow-up during the flow}\label{t1-absence-dexplosion-pendant-le-flot}
+
+Set
+
+\[
+B=\zeta\sqrt d+u_{\max}.
+\]
+
+Since \(\|M(\tau)\|\leq 1\),
+
+\[
+\frac{\mathrm d}{\mathrm dt}\|V_i\|
+\leq
+\|H_i\|+B.
+\]
+
+Moreover,
+
+\[
+\frac{\mathrm d}{\mathrm dt}\|H_i\|
+\leq
+\|V_i\|.
+\]
+
+Setting
+
+\[
+Y(t)
+=
+\max_i\bigl(\|H_i(t)\|+\|V_i(t)\|\bigr),
+\]
+
+we obtain, almost everywhere,
+
+\[
+\dot{Y}(t)\leq Y(t)+B.
+\]
+
+Grönwall's inequality gives
+
+\[
+Y(t)
+\leq
+\bigl(Y(0)+B\bigr)e^t-B
+\]
+
+on every finite time interval.
+
+This bound does not say that \(H\) and \(V\) remain uniformly bounded as \(t\to\infty\). It only excludes a finite-time blow-up during a flow phase.
+
+The trace is already bounded. The pressure satisfies a linear equation whose coefficients remain bounded on every finite interval. The continuous solution can therefore be extended up to the next event, or indefinitely if no event occurs.
+
+An initial condition is said to be admissible if
+\[
+P_i(0)\in[0,\Theta]
+\qquad\text{for all }i,
+\]
+and if the initial graph belongs to \(\mathcal G_N\).
+No further constraint is imposed on
+\(H(0)\), \(V(0)\) or \(\tau(0)\).
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-existence-flot}{ \texttt{{[}PROP{]}}} For every admissible initial condition and every measurable bounded input, the continuous dynamics admits a unique global solution in the sense of Carathéodory between events.
+\end{quote}
+
+\section{Invariants and immediate bounds}\label{t1-invariants-et-bornes-immediates}
+
+The following properties hold along every execution:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  the graph remains simple and undirected;
+\item
+  the total number of edges remains constant;
+\item
+  \(P_i(t)\geq 0\);
+\item
+  during the flow, \(P_i(t)\leq\Theta\);
+\item
+  the trace satisfies \[
+  \|\tau_i(t)\|
+  \leq
+  \max\left(
+  \|\tau_i(0)\|,
+  \frac{\alpha\sqrt d}{\beta}
+  \right).
+  \]
+\end{enumerate}
+
+The positivity of \(P_i\) follows from
+
+\[
+\dot P_i\geq-\kappa_3P_i
+\]
+
+and from \(r_P\geq0\) at the jumps.
+
+The bound on the trace also implies
+
+\[
+\Gamma(\tau_i)
+\leq
+\bar\Gamma
+=
+\gamma_0+\gamma_1\bar\tau,
+\]
+
+where
+
+\[
+\bar\tau
+=
+\max_i\bar\tau_i.
+\]
+
+It finally makes it possible to bound the variation of \(M(\tau_i)\) along the
+flow.
+
+\chapter{When do trajectories remain bounded?}\label{t1-quand-les-trajectoires-restent-elles-bornees}
+
+The question is harder than existence on every finite interval. One must know whether \(H\) and \(V\) remain in a bounded set as time increases, despite the variation of \(M\) and the repeated jumps.
+
+\section{The case without history-dependent preconditioning}\label{t1-cas-sans-preconditionnement-historique}
+
+When
+
+\[
+\lambda=0,
+\qquad
+\gamma_1=0,
+\]
+
+we have
+
+\[
+M=I,
+\qquad
+\Gamma=\gamma_0.
+\]
+
+The system in \((H,V)\) is then a network of damped oscillators subject to a bounded input. An energy function with a small cross term,
+
+\[
+\mathcal L_\varepsilon
+=
+\sum_i
+\left[
+\frac12\|V_i\|^2
++
+\frac12\|H_i\|^2
++
+\varepsilon H_i\cdot V_i
+\right],
+\]
+
+makes it possible to obtain an estimate of \emph{input-to-state stability} type\footnote{\emph{Input-to-state stability} is the standard term. It designates a stability for which the size of the state is controlled by the initial condition and by the size of the input.}\cite{sontag1989smooth}. The states remain bounded.
+
+\section{The difficulty created by \texorpdfstring{\(M(\tau)\)}{M(tau)}}\label{t1-difficulte-creee-par-mtau}
+
+When \(\lambda>0\), the natural energy contains
+
+\[
+\frac12 H_i^\top M(\tau_i)H_i.
+\]
+
+Its derivative brings in
+
+\[
+\frac12 H_i^\top \dot M(\tau_i)H_i.
+\]
+
+This term may inject or remove energy depending on the trajectory of the trace. The rate of variation of \(M\) must therefore be controlled.
+
+We set
+
+\[
+m_0=\frac{1}{1+\lambda},
+\]
+
+so that
+
+\[
+H_i^\top M(\tau_i)H_i
+\geq
+m_0\|H_i\|^2.
+\]
+
+We also write
+
+\[
+\mu
+=
+L_M(\lambda)
+\bigl(\alpha\sqrt d+\beta\bar\tau\bigr),
+\]
+
+where \(L_M(\lambda)\) bounds the differential of \(M\).
+
+A sufficient condition for the dissipation to dominate the variation of \(M\) during the flow is
+
+\[
+\boxed{
+\mu
+<
+\frac{3m_0\gamma_0}
+{4\left(1+\bar\Gamma^2/m_0\right)}
+}
+\tag{S}
+\]
+
+This condition is not presented as necessary. It is deliberately uniform. It combines the global bound \(m_0\) on the coercivity of \(M\), the extreme bounds on \(\Gamma\) and a uniform bound on \(\dot M\), without exploiting the fact that these quantities depend on the same variable \(s=\|\tau\|\). It must therefore be read as a robust sufficient condition, and not as a quantitative estimate of the proximity of an instability.
+
+The conservatism of these upper bounds is discussed more precisely in Appendix~\ref{annexe-energie-limites}.
+
+\section{Lyapunov function for the flow}\label{t1-fonction-de-lyapunov-pour-le-flot}
+
+We consider
+
+\[
+\mathcal L
+=
+\sum_i
+\left[
+\frac12\|V_i\|^2
++
+\frac12 H_i^\top M(\tau_i)H_i
++
+\varepsilon H_i\cdot V_i
+\right].
+\]
+
+For a sufficiently small choice of \(\varepsilon>0\), \(\mathcal L\) is equivalent to \(\|H\|^2+\|V\|^2\).
+
+Under condition \((S)\), its evolution during the flow satisfies an estimate of the form
+
+\[
+\dot{\mathcal L}
+\leq
+-2a\mathcal L+b,
+\qquad
+a>0,
+\quad
+b>0.
+\]
+
+It therefore decreases outside a bounded set.
+
+This result bears only on the continuous phases. It is not yet sufficient to conclude for the hybrid system, since \(\mathcal L\) may increase at a jump.
+
+\section{Effect of a jump on \texorpdfstring{\(\mathcal L\)}{L}}\label{t1-effet-dun-saut-sur-mathcal-l}
+
+At a jump, only \(V_{i^\ast}\) is multiplied by \(r_V\). For the node concerned,
+
+\[
+\Delta\mathcal L
+=
+\frac12(r_V^2-1)\|V\|^2
++
+\varepsilon(r_V-1)H\cdot V.
+\]
+
+The first term is negative. The second is positive when \(H\cdot V<0\). We therefore cannot write
+
+\[
+\mathcal L^+\leq\mathcal L^-.
+\]
+
+We do, however, have the bound
+
+\[
+\Delta\mathcal L
+\leq
+\frac{1-r_V}{2(1+r_V)}
+\varepsilon^2\|H\|^2.
+\]
+
+In order to separate the control of the flow from that of the jumps, we introduce the energy without cross term
+
+\[
+E
+=
+\sum_i
+\left[
+\frac12\|V_i\|^2
++
+\frac12H_i^\top M(\tau_i)H_i
+\right].
+\]
+
+This energy cannot increase at a jump:
+
+\[
+E^+
+=
+E^-
+-
+\frac12(1-r_V^2)
+\|V_{i^\ast}\|^2
+\leq E^-.
+\]
+
+The two functions are equivalent. If
+
+\[
+c^{-}=
+1-\frac{2\varepsilon}{\sqrt{m_0}}>0,
+\]
+
+then
+
+\[
+c^{-}\,E\leq\mathcal L.
+\]
+
+From this we deduce a relative bound on the possible increase of
+\(\mathcal L\):
+
+\[
+\mathcal L^+
+\leq
+(1+q)\mathcal L^-,
+\qquad
+q=
+\frac{\varepsilon^2}{c^{-}m_0}.
+\]
+
+\section{Combining flow and jumps}
+\label{t1-combinaison-du-flot-et-des-sauts}
+
+The decrease obtained during the flow does not, on its own, suffice
+to control the hybrid dynamics. A jump can indeed increase
+\(\mathcal L\) transiently.
+
+Two levels must therefore be distinguished:
+
+\begin{itemize}
+\tightlist
+\item
+  \(R\), the target bound at the beginning and at the end of the control windows;
+\item
+  \(R_b\), the envelope permitted inside those windows.
+\end{itemize}
+
+Set
+
+\[
+r_J=(1+q)^N,
+\qquad
+C=\frac{b}{2a},
+\]
+
+and
+
+\[
+R_b=r_J(R+C).
+\]
+
+Assume
+
+\[
+\mathcal L(0)\leq R.
+\]
+
+As long as
+
+\[
+\mathcal L\leq R_b,
+\]
+
+the norm equivalences provide the bounds
+
+\[
+\|H_i\|
+\leq
+\sqrt{\frac{2R_b}{c^-m_0}},
+\qquad
+\|V_i\|
+\leq
+\sqrt{\frac{2R_b}{c^-}}.
+\]
+
+Between two jumps of the same node, its pressure must rise back from
+\(r_P\Theta\) to \(\Theta\). The continuous time required is therefore
+at least
+
+\[
+\delta(R_b)
+=
+\frac{(1-r_P)\Theta}
+{
+\kappa_1
+\sqrt{\dfrac{2R_b}{c^-m_0}}
++
+\kappa_2
+\sqrt{\dfrac{2R_b}{c^-}}
+}.
+\]
+
+In every half-open window of length \(\delta(R_b)\), each
+node jumps at most once. There are therefore at most \(N\) jumps in
+such a window.
+
+On every portion of this window, combining the flow estimate
+with the possible increases at the jumps gives
+
+\[
+\mathcal L(t)
+\leq
+r_J(R+C)
+=
+R_b.
+\]
+
+A first-crossing argument therefore shows that
+\(\mathcal L\) cannot exceed \(R_b\) inside the
+window.
+
+At the end of a complete window,
+
+\[
+\mathcal L_{\mathrm{next}}
+\leq
+r_J
+\left[
+e^{-2a\delta(R_b)}R+C
+\right].
+\]
+
+It then suffices to impose
+
+\[
+\boxed{
+r_J e^{-2a\delta(R_b)}
+\leq
+\frac12
+}
+\]
+
+and
+
+\[
+\boxed{
+R
+\geq
+2r_JC
+=
+r_J\frac{b}{a}.
+}
+\tag{\(Z_R^\sharp\)}
+\]
+
+In that case,
+
+\[
+\mathcal L_{\mathrm{next}}
+\leq
+\frac{R}{2}+r_JC
+\leq R.
+\]
+
+The argument can be repeated over all successive windows.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
+Under \((S)\) and \((Z_R^\sharp)\), every execution starting from
+\(\mathcal L(0)\leq R\) satisfies
+
+\[
+\mathcal L(t)\leq R_b
+\]
+
+for all \(t\). The hybrid system is then globally bounded.
+\end{quote}
+
+\section{Limits of the proof}\label{t1-limite-de-la-preuve}
+
+The preceding conditions are sufficient and use non-optimized global constants. For the reference parameters of the two-dimensional reduction studied numerically, condition \((S)\) is not satisfied. Its large margin of failure must not, however, be interpreted as an indication of instability of the regime under consideration.
+
+A re-evaluation of the terms entering \((S)\) shows in fact that most of this gap comes from the uniform upper bounds used in its derivation: a global bound on the differential of \(M\), coercivity replaced by its uniform minimum, extreme bounds on the friction, and the absence of any correlation between these quantities, which all depend on \(s=\|\tau\|\). In the reduction \(d=2\), a pointwise localization of these terms brings the deficit of the same quadratic family down to the order of a few percent. This computation does not, however, constitute a proof of global boundedness: the function so optimized depends on \(s\), and the control of the hybrid system must in addition include the jumps.
+
+The following distinction must therefore be maintained:
+\begin{itemize}
+\tightlist
+\item
+hybrid trajectories are proved globally bounded in an explicit region of parameter space, under the sufficient conditions \((S)\) and \((Z_R^\sharp)\);
+\item
+the global boundedness of the main regime studied numerically remains to be established, even if the failure of \((S)\) appears mainly linked to the conservatism of the present proof rather than to any instability brought to light.
+\end{itemize}
+
+This point does not prevent the model from being defined or simulated. It delimits the scope of the theory currently established.
+
+The sufficient condition for global control and the corresponding bound are established in Appendix~\ref{annexe-energie-flots-sauts}.
+
+\chapter{Absence of finite-time jump accumulation}
+\label{t1-absence-daccumulation-de-sauts-en-temps-fini}
+
+The absence of finite-time jump accumulation does not require trajectories to remain uniformly bounded as \(t\to\infty\). It suffices to have a bound on every finite time horizon.
+
+Let us fix \(T>0\).
+
+In the preceding chapter, the quantity
+
+\[
+Y(t)
+=
+\max_i
+\bigl(
+\|H_i(t)\|+\|V_i(t)\|
+\bigr)
+\]
+
+was estimated during the flow by
+
+\[
+Y(t)
+\leq
+\bigl(Y(0)+B\bigr)e^t-B,
+\qquad
+B=\zeta\sqrt d+u_{\max}.
+\]
+
+This estimate remains valid along a hybrid execution. Indeed, at a jump, \(H\) does not change and the velocity of the selected node is multiplied by \(r_V<1\). A jump therefore cannot increase \(Y\).
+
+Consequently, for every \(0\leq t\leq T\),
+
+\[
+Y(t)
+\leq
+\bigl(Y(0)+B\bigr)e^T-B
+=:R_T.
+\]
+
+This bound depends on \(T\), but not on the number of jumps already performed.
+In particular,
+
+\[
+\|H_i(t)\|\leq R_T,
+\qquad
+\|V_i(t)\|\leq R_T
+\]
+
+for every node \(i\) and every \(t\leq T\).
+
+The pressure then satisfies
+
+\[
+\dot P_i
+=
+\kappa_1\|H_i\|
++
+\kappa_2\|V_i\|
+-
+\kappa_3P_i
+\leq
+(\kappa_1+\kappa_2)R_T.
+\]
+
+Set
+
+\[
+K_T
+=
+(\kappa_1+\kappa_2)R_T.
+\]
+
+If \(K_T=0\), no pressure can rise again after a jump.
+
+Assume \(K_T>0\).
+
+After a jump of node \(i\),
+
+\[
+P_i^+=r_P\Theta.
+\]
+
+In order to reach the threshold \(\Theta\) again, its pressure must increase by at least
+
+\[
+(1-r_P)\Theta.
+\]
+
+The continuous time separating two successive jumps of the same node is therefore at least
+
+\[
+\delta_T
+=
+\frac{(1-r_P)\Theta}{K_T}
+>0.
+\]
+
+On the interval \([0,T]\), each node thus jumps at most
+
+\[
+1+\frac{T}{\delta_T}
+\]
+
+times, counting a possible initial jump. The total number of jumps is therefore bounded above by
+
+\[
+N
+\left(
+1+\frac{T}{\delta_T}
+\right),
+\]
+
+and remains finite.
+
+Since \(T>0\) was arbitrary, no execution can contain infinitely many jumps on a finite continuous-time interval. There is therefore no Zeno phenomenon \cite{goebel2012hybrid}.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-absence-zenon}{ \texttt{{[}PROP{]}}}
+Under the assumptions of the core, with \(r_P<1\), every execution starting from an admissible initial condition has a finite number of jumps on every finite continuous-time interval.
+\end{quote}
+
+Combining this result with the existence and uniqueness of the flow between two events, and with the deterministic jump rules, we obtain a unique hybrid execution for all positive continuous time.
+
+The detailed proof, including the finite-horizon bound and the assembly of the hybrid execution, is given in Appendix~\ref{annexe-bornes-existence-unicite}.
+
+This result does not assume that trajectories remain uniformly bounded as \(t\to\infty\). That question, studied in the preceding chapter, is distinct from the absence of finite-time jump accumulation.
+
+\chapter{Two forms of history dependence}\label{t1-deux-formes-de-dependance-a-lhistoire}
+
+The core contains two distinct mechanisms of history dependence. The first goes through the trace. The second goes through the order of events.
+
+\section{The trace modifies the future}\label{t1-la-trace-modifie-le-futur}
+
+Consider two initial conditions having the same values of \(H,\quad V,\quad P,\quad A,\) but different traces.
+
+If \(\gamma_1>0\), the initial values of the friction
+
+\[
+\Gamma(\tau)
+=
+\gamma_0+\gamma_1\|\tau\|
+\]
+
+may differ. The accelerations \(\dot V(0)\) then differ immediately.
+
+If \(\lambda>0\), the preconditioners \(M(\tau)\) may differ. For a state \(H_i\) having a component in the direction of one of the traces, the terms
+
+\[
+M(\tau_i)H_i
+\]
+
+are not the same. Here again, the initial accelerations differ.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-trace-modifie-futur}{ \texttt{{[}PROP{]}}} If \(\gamma_1>0\) or \(\lambda>0\), there exist two initial conditions identical in \((H,V,P,A)\) but different in \(\tau\), whose trajectories in \((H,V)\) separate immediately.
+\end{quote}
+
+This result establishes a qualitative dependence of the future on the trace. It does not yet measure the magnitude of that dependence on macroscopic observables.
+
+\section{The order of Kairos events modifies the graph}\label{t1-lordre-des-kairos-modifie-le-graphe}
+
+The nodal operators \(\mathcal K_i\) do not commute in general.
+There exist states for which
+
+\[
+\mathcal K_i\bigl(\mathcal K_j(x)\bigr)
+\neq
+\mathcal K_j\bigl(\mathcal K_i(x)\bigr).
+\]
+
+The reason is direct: the first rewiring modifies the neighborhood available for the second. Applying the same local events in a different order may therefore produce a different final graph.
+
+The deterministic core does not choose freely between these orders when they are simultaneous: it applies the increasing-index rule. On the other hand, small differences in initial conditions or in input may shift the instants at which thresholds are crossed and change the order actually realized.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-historicite-structurelle}{ \texttt{{[}PROP{]}}} The family of nodal Kairos operators is not commutative. The structure obtained depends on the order of the local events.
+\end{quote}
+
+This property will be called \textbf{structural history dependence}.
+
+It establishes that the order of local transformations may modify the structure reached. It does not, however, suffice to prove that the system is non-teleological.
+
+An optimization dynamics may likewise be path-dependent or involve non-commuting transformations. History dependence and the absence of a global objective are therefore two distinct properties.
+
+The present result establishes the first. It does not settle the second.
+
+\chapter{What this core makes it possible to assert}\label{t1-ce-que-ce-noyau-permet-daffirmer}
+
+At this stage, five points are established.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The hybrid model is defined unambiguously for a given input.
+\item
+  The continuous dynamics possesses a unique solution in the sense of Carathéodory.
+\item
+  The graph remains simple and preserves its number of edges.
+\item
+  The trace is bounded by construction.
+\item
+  The fact that the trajectories of the complete system remain bounded is proved under explicit sufficient conditions. For the reference two-dimensional reduction, these published conditions are not satisfied; their analysis nevertheless shows that they are strongly conservative. The global boundedness of the corresponding hybrid regime remains to be established.
+\end{enumerate}
+
+Two forms of history dependence are also distinguished:
+
+\begin{itemize}
+\tightlist
+\item
+  the trace modifies the future dynamics, even when the present fast
+  state is identical;
+\item
+  the order of Kairos events may modify the final structure.
+\end{itemize}
+
+These results do not yet show:
+
+\begin{itemize}
+\tightlist
+\item
+  that the core produces a differentiation starting from an exact
+  symmetry;
+\item
+  that it is non-teleological in the strong sense;
+\item
+  that it learns;
+\item
+  that it possesses an interface;
+\item
+  that it individuates.
+\end{itemize}
+
+These questions require other reductions or other variables.
+
+\chapter{Homogeneous reduction used in Book II}\label{t1-reduction-homogene-tome-ii}
+
+Book II uses the homogeneous manifold
+
+\[
+\Delta
+=
+\{
+H_i=h,\,
+V_i=v,\,
+\tau_i=\theta,\,
+P_i=p
+\text{ for all }i
+\}.
+\]
+
+This manifold is invariant during the flow when the input is uniform. During a simultaneous cascade of Kairos events, it is not necessarily preserved after each elementary jump, but it is recovered at the end of the complete cascade. If this cascade is grouped into a single composite jump, \(\Delta\) is invariant for the hybrid dynamics so grouped.
+
+For the parameters studied, the analysis of the equilibria reveals a stable rest state, several stable active states and intermediate unstable equilibria. The basins of the stable attractors contain disjoint open sets; their global geometry is not determined here.
+
+This autonomous landscape provides the framework in which Book II will define resistance and appropriation. The main experiments of Book II then specialize this reduction to \(d=2\). This specialization belongs to the regime studied numerically and not to the general definition of the core, which retains \(d\geq1\).
+
+The homogeneous reduction, its behavior during complete cascades and the analysis of the autonomous landscape are detailed in Appendix~\ref{annexe-reduction-homogene-paysage}.
