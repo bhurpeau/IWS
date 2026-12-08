@@ -994,6 +994,8 @@ Le seuil observé dynamiquement est \(0{,}0863\). La différence vient de
 la condition initiale \(q(0)=1\) : le système bénéficie d'une fenêtre de
 forte ouverture avant que l'interface ne se ferme.
 
+Ce transport est quasi-statique. Pour le receveur couplé \((q,x,v,\theta)\), sous les hypothèses du seuil \(g_c\) de l'Annexe~\ref{annexe-branche-resistante-appropriation}, le repos couplé est en outre localement exponentiellement stable lorsque \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), soit, puisque \(\rho/(\eta w)>g_c^0\) ici, \(g<g_c^{R1}\), et instable lorsque \(g_{\mathrm{eff}}^\infty(g)>g_c^0\) ; la condition spectrale de Hopf se transporte de même. Rien n'est affirmé au seuil lui-même, ni sur les bassins, ni sur l'appropriation (Annexe~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
+
 \section{Protection de la résistance}\label{t2-protection-de-la-resistance}
 
 Avec les mêmes paramètres,
@@ -1118,7 +1120,13 @@ x=0,
 v=0,
 \]
 
-la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+la dynamique de \((\chi,p)\) est autonome.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t2-existence-cycle}{ \texttt{{[}PROP{]}}} Supposons \(0\leq r_\chi\leq1\), \(r_P<1\) et \(g\geq0\). L'interface au repos admet un cycle, c'est-à-dire une période finie \(\Delta>0\), temps de premier passage de la pression au seuil \(\Theta\) depuis l'état post-événement, qui reproduit la charge après un saut, si et seulement si \(g>g_K\).
+\end{quote}
+
+La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2}) ; elle repose sur le théorème des valeurs intermédiaires appliqué à l'équation de la période. Pour \(g>g_K\), les événements se répètent aussi indéfiniment, à instants divergents, depuis toute charge de \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages}) : l'activité soutenue est ainsi établie comme suite de premiers passages dans ce modèle réduit, et non comme conséquence d'une théorie générale des exécutions hybrides. L'existence n'entraîne ni l'unicité, ni l'attractivité du cycle, ni la convergence des suites d'événements vers lui, et aucune sélection canonique ou continue en \(g\) d'un cycle n'est établie. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
 Entre deux Kairos, \(\chi\) suit une loi exponentielle. Le prochain
 événement a lieu au premier passage de \(p\) au seuil \(\Theta\), à un
@@ -1176,7 +1184,7 @@ les quatre intensités testées.
 
 \section{Stabilité du repos}\label{t2-stabilite-du-repos}
 
-Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi.
+Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi. Sous \(\gamma_0>0\), \(\gamma_1\geq0\) et \(0\leq r_V\leq1\), son déterminant vérifie \(0\leq\det\mathcal M<1\), ce qui ne suffit pas à établir la stabilité ; celle-ci équivaut, dans cette réduction, à \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), et entraîne alors une décroissance exponentielle en temps physique (Annexe~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} et~\ref{prop:E-decroissance-monodromie}).
 
 Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque le multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
 Le calcul numérique donne
@@ -1236,7 +1244,7 @@ g_K
 \frac{\Theta\kappa_3\lambda_\chi}
 {\kappa_\chi\sqrt2\,w}.
 \]
-Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent.
+Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent. Le seuil \(g_K\) admet ainsi trois caractérisations démontrées, chacune sous ses hypothèses : seuil de la pression asymptotique, seuil d'existence d'un premier passage, répété à instants divergents depuis le domaine invariant, et seuil exact d'existence d'un cycle de l'interface (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).
 
 L'ordre
 \[

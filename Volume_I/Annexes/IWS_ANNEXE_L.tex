@@ -278,6 +278,89 @@ La famille \((\equiv_b)_{b\geq0}\) forme une filtration décroissante de
 relations d'équivalence. Elle est la structure hiérarchique dont
 l'ultramétrique est l'écriture numérique.
 
+\section{Jauges admissibles, quotient métrique et cas limites}
+\label{annexe-L-jauges}
+
+On appelle \emph{jauge admissible} toute fonction
+\(\varphi:[0,+\infty]\to\mathbb R\) strictement décroissante telle que
+\(\varphi(+\infty)=0\) ; elle est alors à valeurs positives, et
+\(\varphi(r)=0\) si et seulement si \(r=+\infty\). Aucune continuité
+n'est requise. La jauge \(r\mapsto e^{-r}\) de la
+section~\ref{annexe-L-distance} en est un cas particulier.
+
+\resultstep{prop:L-jauges-filtration}
+\begin{encadre}[title={Proposition \theproposition{} --- Jauges, filtration et profondeurs extrêmes}]
+Soit \(\varphi\) une jauge admissible.
+\begin{enumerate}
+\item[\textnormal{(i)}] La fonction
+  \(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) est une
+  pseudo-ultramétrique sur \(\mathfrak X\). Pour tout
+  \(b\in[0,+\infty]\),
+  \(\varphi(\ell_{c,\mathfrak B,\IWSRes}(X,Y))\leq\varphi(b)\) si et
+  seulement si \(X\equiv_bY\). Le quotient métrique de \(\mathfrak X\),
+  obtenu en identifiant les points à distance nulle, est en bijection
+  avec \(\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}\) par
+  \([X]\mapsto[X]_{\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement
+  si \(X\equiv_bY\) pour tout \(b\) réel positif : l'intersection de la
+  filtration \((\equiv_b)_{b\geq0}\) est l'équivalence d'observation.
+\item[\textnormal{(iii)}] \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty\)
+  si et seulement si \(X\equiv_bY\) pour tout \(b\) réel positif ;
+  \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=0\) si et seulement si
+  \(X\not\equiv_bY\) pour tout \(b>0\).
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(i) La stricte décroissance donne \(\varphi(a)\leq\varphi(b)\) si et
+seulement si \(a\geq b\). La
+Proposition~\ref{prop:L-inegalite-ultrametrique} donne donc l'inégalité
+forte pour \(\varphi\circ\ell\), la symétrie vient de celle des
+séparateurs, et \(\varphi(\ell(X,X))=\varphi(+\infty)=0\). La même
+équivalence, avec le Corollaire~\ref{cor:L-boules-budgets}, donne
+\(\varphi(\ell(X,Y))\leq\varphi(b)\) si et seulement si
+\(\ell(X,Y)\geq b\), c'est-à-dire \(X\equiv_bY\). Deux points sont à
+distance nulle si et seulement si \(\ell(X,Y)=+\infty\), c'est-à-dire
+\(X\sim_{\mathfrak B,\IWSRes}Y\) : les deux quotients sont formés des
+mêmes classes.
+
+(ii) Les complexités étant finies, \(\mathfrak B\) est la réunion des
+budgets stricts \(\mathfrak B_{<b}^{c}\), \(b\) réel ; deux systèmes ont
+les mêmes réponses sur \(\mathfrak B\) si et seulement s'ils les ont sur
+chacun de ces budgets.
+
+(iii) D'après le Corollaire~\ref{cor:L-boules-budgets},
+\(X\equiv_bY\) pour tout \(b\) réel si et seulement si \(\ell(X,Y)\geq b\)
+pour tout \(b\), soit \(\ell(X,Y)=+\infty\). De même,
+\(\ell(X,Y)=0\) si et seulement si \(\ell(X,Y)<b\) pour tout \(b>0\),
+c'est-à-dire si et seulement si \(X\not\equiv_bY\) pour tout \(b>0\).
+\hfill\(\square\)
+
+\paragraph{Portée.}
+Sur l'espace des états \(\mathfrak X\) lui-même,
+\(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) n'est qu'une
+pseudo-ultramétrique : elle s'annule entre deux états distincts mais
+observationnellement équivalents. Seule sa descente au quotient
+d'observation est une ultramétrique.
+Les hypothèses sur la jauge, stricte décroissance et
+\(\varphi(+\infty)=0\), sont les seules utilisées ; elles se distinguent
+des conditions d'atteinte de l'infimum, que la formulation par budgets
+stricts évite, et ne comprennent aucune continuité. Deux jauges
+admissibles induisent les mêmes comparaisons de profondeur, les mêmes
+boules fermées, le rayon \(\varphi(b)\) étant repéré par le niveau \(b\),
+et la même filtration ; elles
+n'induisent pas nécessairement la même topologie. Ainsi, pour la jauge
+qui vaut \(1+e^{-r}\) en \(r\) fini et \(0\) en \(+\infty\), deux classes
+distinctes sont à distance au moins \(1\), et le quotient métrique est
+discret ; ce constat ne porte que sur cette jauge. La bijection de (i)
+identifie des ensembles de classes ; elle n'ajoute au quotient
+d'observation aucune structure qui ne soit transportée par une jauge
+déclarée. Une profondeur nulle n'exige pas l'existence d'une histoire
+séparatrice de complexité nulle : il suffit que des séparatrices de
+complexité arbitrairement petite existent. Ces énoncés n'introduisent ni
+géométrie intrinsèque indépendante de \((\mathfrak B,\IWSRes,c,\varphi)\),
+ni structure stratifiée, ni objet arborescent nouveau.
+
 \section{Arbre de séparabilité}
 \label{annexe-L-arbre}
 
@@ -356,7 +439,16 @@ apparaître tôt.
 
 Cette monotonie ne compare pas directement deux complexités différentes.
 Un changement de \(c\) regradue les séparateurs et peut réordonner les
-profondeurs sans modifier le quotient à budget fixé.
+profondeurs sans modifier le quotient à budget fixé. Seule une comparaison
+ponctuelle des complexités ordonne les profondeurs : si
+\(c(\mathcal H)\leq c'(\mathcal H)\) pour toute
+\(\mathcal H\in\mathfrak B\), alors
+\(\ell_{c,\mathfrak B,\IWSRes}\leq\ell_{c',\mathfrak B,\IWSRes}\) et,
+pour toute jauge admissible, les distances sont dans l'ordre inverse.
+Deux budgets non emboîtés se comparent par l'intermédiaire de leur
+réunion, qui les contient tous deux ; l'inégalité forte vaut aussi pour
+la profondeur définie à partir de toute relation d'équivalence déclarée
+entre observations, à la place de l'égalité des réponses.
 
 \section{Invariance sous changement de présentation}
 \label{annexe-L-invariance}

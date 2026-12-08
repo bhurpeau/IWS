@@ -2058,3 +2058,1058 @@ La spécificité d’IWS se situe donc moins dans chacune de ces constructions q
 La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. 
 
 La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire ; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes ; leurs réponses définissent des équivalences relatives ; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant ; les réponses organisent des frontières observables ; enfin, l’infimum des complexités des histoires capables de rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. ","introduction : profondeur de séparabilité","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","scientifique","c744e805e03a0216bed5469d75ba38435f803103","à faire"
+"CS3-B-E01","CS0-017 ; CS0-013","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-partie-quadratique","428-431","428-466","enrichissement (portée algébrique)","
+\[
+A_V\geq\frac{\gamma_0}{2}.
+\]","\[
+A_V\geq\frac{\gamma_0}{2}.
+\]
+
+\paragraph{Statut algébrique de \((S)\).}
+Posons \(D=1+\bar\Gamma^2/m_0\), avec \(m_0>0\), ce qui a lieu pour
+\(\lambda\geq0\). La condition \((S)\) équivaut à l'existence d'un
+\(\varepsilon\) dans l'intervalle précédent. En effet, cet intervalle
+est non vide si et seulement si
+\[
+\frac{2\mu}{3m_0}<\frac{\gamma_0}{2D}
+\iff
+4D\mu<3m_0\gamma_0
+\iff
+\mu<\frac{3m_0\gamma_0}{4D},
+\]
+les dénominateurs étant strictement positifs ; si \((S)\) est vraie, le
+milieu de l'intervalle convient. Cette équivalence est algébrique : elle
+porte sur la non-vacuité de l'intervalle des \(\varepsilon\) admissibles,
+et non sur la bornitude ; \((S)\) n'est pas une condition nécessaire de
+bornitude.
+
+Lorsque \(0<\gamma_0\leq\bar\Gamma\), ce qui est le cas puisque
+\(\bar\Gamma=\gamma_0+\gamma_1\bar\tau\), la borne supérieure de cet
+intervalle implique déjà la contrainte \(\varepsilon<\sqrt{m_0}/2\) de la
+section précédente : par l'inégalité arithmético-géométrique,
+\[
+2D\sqrt{m_0}
+=
+2\sqrt{m_0}+\frac{2\bar\Gamma^2}{\sqrt{m_0}}
+\geq
+4\bar\Gamma
+>
+2\gamma_0,
+\qquad\text{donc}\qquad
+\frac{\gamma_0}{2D}<\frac{\sqrt{m_0}}{2}.
+\]
+La clause \(\varepsilon<\sqrt{m_0}/2\) est donc redondante, mais
+correcte.","(S) ⇔ existence d'un ε admissible (m₀>0) ; redondance de ε<√m₀/2","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-partie-quadratique","scientifique","à renseigner","à faire"
+"CS3-B-E02","CS0-018 (A-CS-10)","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-correction-formulation","insertion après 1045","1081-1145","enrichissement (proposition)","","\section{Non-vacuité des conditions suffisantes}
+\label{annexe-energie-non-vacuite}
+
+Les conditions de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+ne sont pas vides : elles sont toutes satisfaites dans un régime
+particulier, sans forçage et sans dépendance de \(M\) envers la trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-temoin-non-vacuite}{}
+Soient \(N\geq1\) et \(d\geq1\). Prenons
+\[
+\lambda=0,\quad \gamma_0=1,\quad \gamma_1=0,\quad \alpha=\beta=1,\quad
+\zeta=0,\quad u_{\max}=0,
+\]
+\[
+\kappa_1=\kappa_2=\kappa_3=1,\quad r_P=r_V=\frac12,\quad
+\varepsilon=\frac18,
+\]
+l'entrée étant nulle. Pour tout état initial \(x_0\) de trace nulle et
+de pressions \(P_i(x_0)\geq0\), les variables \(H_i\) et \(V_i\) étant
+quelconques, il existe \(R>0\), \(T>0\) et \(\Theta>0\) tels que
+\(\nu(\widehat R)>0\), que \(P_i(x_0)\leq\Theta\) pour tout \(i\), et que
+toutes les hypothèses de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+soient satisfaites pour la fenêtre \(T\). En particulier, l'exécution
+hybride de Carathéodory issue de \(x_0\), définie pour tout
+\(t\geq t_0\), vérifie \(\mathcal L\leq\widehat R\) en tout point de son
+domaine hybride.
+\end{quote}
+
+\paragraph{Démonstration.}
+Pour \(\lambda=0\), \(m_0=1\) et \(L_M(0)=0\), donc \(\mu=0\) ; comme
+\(\gamma_1=0\), \(\bar\Gamma=1\) et \(D=2\). L'intervalle des
+\(\varepsilon\) admissibles est \((0,1/4)\), qui contient \(1/8\) ;
+\((S)\) est satisfaite, \(c^{-}=3/4>0\) et \(a>0\). La trace initiale
+étant nulle, \(\bar\tau=\max\{0,\alpha\sqrt d/\beta\}=\sqrt d\), et les
+hypothèses initiales de trace sont satisfaites. Sans forçage,
+\(B=0\), donc \(b=0\) et \(R_\infty=0\).
+
+Posons \(R=\mathcal L(x_0)+1>0\) ; alors \(\mathcal L(x_0)\leq R\) et
+\(R\geq2r_JR_\infty=0\). Comme \(\widehat R=r_JR>0\) et
+\(\kappa_1=1\), \(\nu(\widehat R)>0\). Puisque \(r_J=(1+q)^N\geq1\),
+posons
+\[
+T=\frac{\log(2r_J)}{2a}>0,
+\qquad\text{de sorte que}\qquad
+r_Je^{-2aT}=\frac12 .
+\]
+Posons enfin
+\(\Theta=2T\nu(\widehat R)+\sum_iP_i(x_0)+1>0\). Alors
+\(P_i(x_0)\leq\Theta\) et
+\((1-r_P)\Theta=\Theta/2>T\nu(\widehat R)\). Les trois conditions de
+fenêtre sont satisfaites, et la Proposition~\ref{prop:B-bornitude-conditionnelle},
+avec l'existence de l'exécution établie à l'Annexe~A, donne la
+conclusion. \hfill\(\square\)
+
+\paragraph{Portée.}
+Ce témoin établit la non-vacuité des conditions suffisantes dans un
+régime particulier : \(\lambda=0\), sans forçage (\(B=0\),
+\(R_\infty=0\)), trace initiale nulle. Les paramètres \(R\), \(T\) et
+\(\Theta\) sont choisis après l'état initial. Trois notions restent
+distinctes : la satisfaction des hypothèses, établie ici ; l'existence
+d'une exécution bornée, établie ici ; l'occurrence effective de sauts,
+qui n'est pas établie. Rien n'est conclu pour \(\lambda=2\), ni pour un
+forçage \(B>0\).
+","prop:B-temoin-non-vacuite (λ=0 ; rien pour λ=2 ni B>0)","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-correction-formulation","scientifique","à renseigner","à faire"
+"CS3-D-E01","CS0-075 ; CS0-076 ; CS0-077 (A-CS-10)","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-protocole","insertion après 1452","1453-1542","enrichissement (proposition ; mentions)","","\section{Solutions du système forcé et composition des expositions}
+\label{annexe-resistance-solutions-forcees}
+
+Les expositions et l'appropriation sont définies à partir des solutions
+du système forcé réduit de la section~\ref{annexe-resistance-systeme},
+pour une intensité constante. Notons \(u=gw\) ce forçage, \(z=(x,v,\theta)\)
+l'état, et \(r=\sqrt2\,|\theta|\), de sorte que
+\(\Gamma(r)=\gamma_0+\gamma_1 r\) et \(m(r)\) sont définis pour tout
+\(\theta\) réel.
+
+\begin{quote}
+\resultheading{Proposition}{prop:D-solutions-forcees}{}
+Supposons \(\lambda\geq0\). Les autres paramètres \(\gamma_0\),
+\(\gamma_1\), \(\alpha\), \(\beta\), \(\zeta\) et le forçage constant
+\(u\) sont des réels quelconques. Alors, pour tout état \(z\in\mathbb R^3\)
+et tout intervalle \([a,b]\), \(a\leq b\), le système forcé admet une
+solution issue de \(z\) à l'instant \(a\), définie sur \([a,b]\), et
+toute autre solution issue de \(z\) coïncide avec elle sur \([a,b]\). Il
+admet de même une unique solution sur \([a,+\infty)\).
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Unicité.} Le champ est localement lipschitzien : il est de classe
+\(C^1\) en dehors du terme \(\gamma_1\sqrt2\,|\theta|\,v\), qui est
+localement lipschitzien, et \(m\) est de classe \(C^1\) pour
+\(\lambda\geq0\). Le théorème de Cauchy--Lipschitz donne l'unicité.
+
+\emph{Borne a priori.} Soit \(z(\cdot)\) une solution sur \([a,b]\).
+Comme \(|\tanh|\leq1\),
+\(|\dot\theta|\leq|\beta|\,|\theta|+|\alpha|+|u|\), et le lemme de
+Grönwall borne \(|\theta|\) sur \([a,b]\) par une constante
+\(\Theta_{a,b}\) qui ne dépend que de \(|\theta(a)|\), de \(b-a\) et des
+paramètres. Pour \(\lambda\geq0\), \(0\leq m\leq1\) ; on en déduit
+\[
+\|\dot z\|
+\leq
+\bigl(3+|\gamma_0|+\sqrt2\,|\gamma_1|\,\Theta_{a,b}+|\beta|\bigr)\|z\|
++|\alpha|+|u|+|\zeta|,
+\]
+puis, par Grönwall, une borne \(M_{a,b}\) de \(\|z\|\) sur \([a,b]\) qui
+ne dépend que de \(\|z(a)\|\), de \(b-a\) et des paramètres. Ces deux
+estimations n'utilisent que des majorations coordonnée par coordonnée ;
+elles restent vraies, avec les mêmes constantes, pour le champ composé
+avec une troncature qui réduit chaque coordonnée en valeur absolue.
+
+\emph{Existence sur \([a,b]\).} Tronquons chaque coordonnée au niveau
+\(M_{a,b}+1\). Le champ tronqué est globalement lipschitzien et borné ;
+le théorème de Picard--Lindelöf fournit une solution tronquée sur
+\([a,b]\). La borne a priori s'applique à cette solution : elle reste
+dans le cube où la troncature est l'identité, et c'est donc une solution
+du système forcé.
+
+\emph{Existence globale.} Les solutions sur \([a,a+n]\), \(n\in\mathbb N\),
+se recollent par unicité en une solution sur \([a,+\infty)\), unique
+pour la même raison. \hfill\(\square\)
+
+\paragraph{Composition.}
+Pour un épisode \(e\), actif d'intensité \(g\) et de durée \(T\geq0\), ou
+délai de durée \(T\), notons \(\Phi_e\), comme à
+l'Annexe~\ref{annexe-histoires-equivalences}, l'application qui associe à
+\(z\) l'état à l'instant \(T\) de la solution issue de \(z\), avec
+\(u=gw\) pour un épisode actif et \(u=0\) pour un délai. Par unicité, la
+solution issue de \(z\) sur une durée \(s+t\) se prolonge, à partir de
+l'état atteint à l'instant \(s\), par la solution issue de cet état : deux
+épisodes successifs de même intensité, de durées \(s\) et \(t\), agissent
+comme un seul épisode de durée \(s+t\), et de même pour deux délais.
+Cette propriété porte sur le flot à forçage constant d'une seule
+intensité. Elle est distincte de la composition chronologique des
+épisodes, \(\Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}\)
+(équation~\eqref{eq:annexe-G-composition}), qui est une définition :
+celle-ci est bien posée ici parce que chaque \(\Phi_e\) l'est, mais elle
+ne fusionne pas des épisodes d'intensités différentes et n'en permute
+pas l'ordre. Une
+exposition abrupte, où l'intensité vaut \(g\) sur \([0,T]\) avec
+\(T\geq0\), existe, est unique, et aboutit à \(\Phi_e(z_0)\) pour
+l'épisode actif \(e\) correspondant : l'application
+\(\Phi_{g,\mathcal P}^T\) de la section suivante est bien définie pour
+ce protocole. Pour tout état \(z\), la solution autonome issue de \(z\)
+est unique et globale ; son ensemble \(\omega\)-limite \(\omega_0(z)\)
+est donc déterminé de façon unique.
+
+\paragraph{Limites.}
+La composition est algébrique. Ni la continuité de \(\Phi_e\) en
+l'état, ni la continuité conjointe en la durée de l'épisode et l'état, ni l'inversibilité ne
+sont établies ici. La borne a priori dépend de l'horizon : elle ne
+fournit aucune borne uniforme, aucune dissipation et aucune convergence
+générale du semi-flot. Seules les expositions abruptes sont traitées.
+La non-vacuité de \(\omega_0(z)\) et sa qualification comme attracteur
+ne sont pas établies.
+","prop:D-solutions-forcees ; composition des flots et des expositions ; ω₀ déterminé","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-protocole","scientifique","à renseigner","à faire"
+"CS3-E-E01","CS0-041","Volume_I/Annexes/IWS_ANNEXE_E.tex","prop:E-transport-seuil-R1","insertion après 321","322-438","enrichissement (proposition)","","
+\paragraph{Transport dynamique local du seuil \(g_c^0\).}
+Le transport précédent concerne l'interface seule. Considérons
+maintenant le receveur couplé : l'état \((q,x,v,\theta)\) obéit à la loi
+de perméabilité de la section~\ref{annexe-r1-modele} et, pour \(q\)
+donné, au système forcé réduit de
+l'Annexe~\ref{annexe-branche-resistante-appropriation}
+(section~\ref{annexe-resistance-systeme}) pris à l'intensité \(gq\),
+c'est-à-dire avec l'écriture continue \(qgw\) au lieu de \(gw\). Le
+sous-système en \(q\) est autonome. Notons \(g_c^0\) le seuil
+\(g_c=\beta\tau_{\mathrm{ign}}/(\sqrt2\,w)\) de la
+section~\ref{annexe-resistance-gc}. On appelle \emph{repos couplé}
+l'état
+\[
+\Bigl(q_\infty(g),\,0,\,0,\,\frac{g_{\mathrm{eff}}^\infty(g)\,w}{\beta}\Bigr).
+\]
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-transport-dynamique-R1}{}
+Supposons \(\rho>0\), \(\eta>0\), \(w>0\), \(g\geq0\), \(\lambda\geq0\),
+\(1<\zeta(1+\lambda)\), \(\zeta<1\) et \(\beta>0\). Alors le repos
+couplé est un équilibre du receveur couplé, et :
+\begin{enumerate}
+\item
+  si \(\gamma_0>0\), \(\gamma_1\geq0\) et
+  \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), le repos couplé est localement
+  exponentiellement stable ;
+\item
+  si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), il est instable.
+\end{enumerate}
+En particulier, lorsque \(\rho/(\eta w)>g_c^0\), le repos couplé est
+localement exponentiellement stable pour \(g<g_c^{R1}\) et instable pour
+\(g>g_c^{R1}\), où \(g_c^{R1}=\rho g_c^0/(\rho-\eta wg_c^0)\) ; lorsque
+\(\rho/(\eta w)\leq g_c^0\), il est localement exponentiellement stable
+pour tout \(g\geq0\) (sous \(\gamma_0>0\), \(\gamma_1\geq0\)).
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Équilibres.} L'équation de \(q\) ne dépend que de \(q\) ; elle
+s'annule exactement en \(q_\infty(g)\). Pour \(q=q_\infty(g)\),
+l'intensité reçue est \(gq_\infty(g)=g_{\mathrm{eff}}^\infty(g)\) : les
+équilibres du receveur couplé sont exactement les
+\((q_\infty(g),z)\), où \(z\) est un équilibre du système forcé de
+l'Annexe~\ref{annexe-branche-resistante-appropriation} à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\). Le repos de ce dernier étant
+\((0,0,g_{\mathrm{eff}}^\infty(g)w/\beta)\), le repos couplé est un
+équilibre.
+
+\emph{Jacobienne.} Puisque \(\dot q\) ne dépend pas de \((x,v,\theta)\),
+la jacobienne au repos couplé est triangulaire par blocs :
+\[
+\begin{pmatrix}
+-a_R(g) & 0\\
+(0,\,0,\,gw)^{\top} & J_D
+\end{pmatrix},
+\]
+où \(J_D\) est la jacobienne du système forcé de
+l'Annexe~\ref{annexe-branche-resistante-appropriation} en son repos, à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\). Son spectre est
+\(\{-a_R(g)\}\cup\operatorname{spec}J_D\), et \(-a_R(g)<0\) : le mode de
+perméabilité est toujours stable. D'après la
+section~\ref{annexe-resistance-gc}, \(\operatorname{spec}J_D\) est formé
+de \(-\beta\) et des racines de
+\(s^2+\Gamma(r_0)s+m(r_0)-\zeta\), avec
+\(r_0=\sqrt2\,g_{\mathrm{eff}}^\infty(g)w/\beta\). Sous les hypothèses
+faites, \(\lambda>0\) ; \(m\) est donc strictement décroissante sur
+\([0,\infty)\), et \(m(\tau_{\mathrm{ign}})=\zeta\). Comme \(r_0\geq0\),
+\(m(r_0)>\zeta\) si et seulement si \(r_0<\tau_{\mathrm{ign}}\),
+c'est-à-dire \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), et
+\(m(r_0)<\zeta\) si et seulement si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\).
+
+\emph{Stabilité.} Si \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), \(\gamma_0>0\)
+et \(\gamma_1\geq0\), on a \(\Gamma(r_0)>0\) et \(m(r_0)-\zeta>0\) : toutes
+les valeurs propres sont de partie réelle strictement négative. Le champ
+couplé n'est pas de classe \(C^1\) en général, à cause du terme
+\(|\theta|\) du frottement ; il est cependant différentiable au sens de
+Fréchet au repos couplé, y compris pour \(g=0\), où la trace au repos est
+nulle. Le principe de linéarisation, qui n'exige que cette
+différentiabilité ponctuelle, donne la stabilité exponentielle locale.
+
+\emph{Instabilité.} Si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), alors
+\(m(r_0)-\zeta<0\) et le polynôme caractéristique du bloc \((x,v)\)
+possède une racine réelle strictement positive. Comme
+\(g_{\mathrm{eff}}^\infty(g)>g_c^0>0\), la trace au repos est strictement
+positive ; le champ est de classe \(C^1\) sur une boule autour du repos,
+et une valeur propre de partie réelle strictement positive entraîne
+l'instabilité.
+
+\emph{Seuil transporté.} La fonction \(g\mapsto g_{\mathrm{eff}}^\infty(g)\)
+est strictement croissante. Lorsque \(\rho>\eta wg_c^0\), on a
+\(g_{\mathrm{eff}}^\infty(g)<g_c^0\) si et seulement si \(g<g_c^{R1}\),
+et l'inégalité inverse si et seulement si \(g>g_c^{R1}\)
+(proposition~\ref{prop:E-transport-seuil-R1}). Lorsque
+\(\rho\leq\eta wg_c^0\), \(g_{\mathrm{eff}}^\infty(g)<g_c^0\) pour tout
+\(g\geq0\). \hfill\(\square\)
+
+\paragraph{Transport spectral de la condition de Hopf.}
+La même structure triangulaire vaut en tout équilibre couplé de trace
+strictement positive : un tel équilibre s'écrit \((q_\infty(g),z)\), où
+\(z\) est un équilibre du système forcé à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\), et le spectre de la jacobienne couplée est
+\(\{-a_R(g)\}\cup\operatorname{spec}J(z)\). Une paire de valeurs propres
+imaginaires pures de \(J(z)\), telle que la caractérise la condition de
+Hopf de la section~\ref{annexe-resistance-hopf-condition}, est donc
+une paire de valeurs propres de la jacobienne couplée, et
+réciproquement. Seule cette condition spectrale est transportée.
+
+\paragraph{Portée.}
+Ces énoncés portent sur le receveur couplé et non sur l'interface seule ;
+ils complètent le transport quasi-statique sans le remplacer. Rien n'est
+affirmé au seuil critique \(g_{\mathrm{eff}}^\infty(g)=g_c^0\). Pour
+Hopf, aucune bifurcation, aucune orbite périodique et aucune stabilité
+d'orbite ne sont établies. Les bassins d'attraction, les allumages
+transitoires, l'appropriation et l'absence d'hystérésis du système couplé
+complet ne sont pas traités ; la stabilité asymptotique locale n'exclut
+pas les effets transitoires de la fenêtre initiale
+(section~\ref{annexe-r1-fenetre-initiale}).","prop:E-transport-dynamique-R1 ; transport spectral de Hopf","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label prop:E-transport-seuil-R1","scientifique","à renseigner","à faire"
+"CS3-E-E02","CS0-042 ; CS0-048 (A-CS-20)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-gk","854-864","971-1039","enrichissement (proposition) ; remplacement de la note de portée provisoire","retour \(p=r_P\Theta<\Theta\) après chaque saut ; elle n'y développe pas
+la divergence des instants.
+
+\paragraph{Note de portée provisoire.}
+Pour \(g>g_K\), \(0\leq r_P<1\) et \(0\leq r_\chi\leq1\), l'existence
+d'un cycle de l'interface et, depuis toute charge
+\(\chi_0\in[0,\chi_\infty]\), celle d'une suite infinie de premiers
+passages à instants divergents sont établies dans la formalisation
+associée à ce volume.
+Leurs démonstrations ne sont pas reproduites dans la présente version ;
+ces existences ne sont pas des questions ouvertes.","retour \(p=r_P\Theta<\Theta\) après chaque saut ; la proposition
+suivante y ajoute la divergence des instants.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-gK-premiers-passages}{}
+Supposons \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\) et \(w>0\).
+\begin{enumerate}
+\item
+  \emph{Pression asymptotique.} Pour tout \(g\) réel,
+  \(p_\infty=\Theta\) si et seulement si \(g=g_K\), et
+  \(p_\infty>\Theta\) si et seulement si \(g>g_K\).
+\item
+  \emph{Premier passage.} Soit \(p_0<\Theta\). Si \(g>g_K\), le premier
+  passage de \(p\) au seuil \(\Theta\) depuis \((\chi_0,p_0)\) existe,
+  pour toute charge \(\chi_0\) réelle. Si \(g\leq g_K\) et
+  \(\chi_0\leq\chi_\infty\), il n'existe pas.
+\item
+  \emph{Suite de premiers passages.} Supposons de plus \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\), \(g>g_K\) et \(\chi_0\in[0,\chi_\infty]\). Il
+  existe des suites \((\chi_n)_{n\geq0}\) et \((\Delta_n)_{n\geq0}\)
+  telles que \(\chi_n\in[0,\chi_\infty]\), \(\Delta_n\) est le temps de
+  premier passage depuis \((\chi_n,r_P\Theta)\),
+  \(\chi_{n+1}=(1-r_\chi)\chi(\Delta_n)\), où \(\chi(\cdot)\) est issue
+  de \(\chi_n\), et
+  \[
+  \Delta_n\geq\frac{(1-r_P)\Theta}{c_\chi\chi_\infty}>0
+  \qquad(n\geq0).
+  \]
+  En particulier, \(\sum_{k<n}\Delta_k\to+\infty\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) On a \(p_\infty-\Theta=(c_\chi w/(\kappa_3\lambda_\chi))(g-g_K)\),
+de coefficient strictement positif.
+
+(2) Si \(g>g_K\), la solution explicite de la
+section~\ref{annexe-r2-solution-pression} tend vers \(p_\infty>\Theta\),
+quel que soit \(\chi_0\) ; l'ensemble des \(t\geq0\) tels que
+\(p(t)\geq\Theta\) est donc non vide, fermé par continuité, et ne
+contient pas \(0\). Son plus petit élément \(\Delta\) est strictement
+positif, vérifie \(p(\Delta)=\Theta\) et \(p(t)<\Theta\) sur
+\([0,\Delta)\). Si \(g\leq g_K\) et \(\chi_0\leq\chi_\infty\), alors
+\(\chi(t)\leq\chi_\infty\) pour tout \(t\geq0\), et la majoration du
+paragraphe précédent donne \(p(t)<\Theta\) pour tout \(t\geq0\).
+
+(3) Comme \(r_P<1\) et \(\Theta>0\), \(r_P\Theta<\Theta\) ; d'après (2),
+un premier passage existe depuis toute charge. On définit les suites par
+récurrence, en choisissant à chaque étape le premier passage, qui est
+unique. L'intervalle \([0,\chi_\infty]\) est invariant par le flot de
+\(\chi\) et par le saut \(\chi\mapsto(1-r_\chi)\chi\) : toutes les
+charges \(\chi_n\) y restent. Sur ce domaine, avec \(p_0=r_P\Theta\geq0\),
+la pression reste positive et
+\(\dot p=c_\chi\chi-\kappa_3p\leq c_\chi\chi_\infty\) ; donc
+\(p(t)\leq r_P\Theta+c_\chi\chi_\infty t\). En \(t=\Delta_n\), on obtient
+\((1-r_P)\Theta\leq c_\chi\chi_\infty\Delta_n\). Enfin
+\(c_\chi\chi_\infty>0\), car \(g>g_K>0\) ; les temps de séjour sont
+uniformément minorés et leur somme diverge. \hfill\(\square\)
+
+\paragraph{Portée.}
+La proposition établit, pour le modèle réduit au repos, une suite infinie
+d'événements dont les instants divergent : c'est l'activité soutenue au
+sens précédent, obtenue comme suite de premiers passages. Elle ne
+recompose pas ces premiers passages en une exécution hybride du noyau,
+et la divergence des instants est démontrée par le temps de séjour
+uniforme propre à ce modèle, non déduite d'une théorie générale. Rien
+n'est affirmé pour \(\chi_0>\chi_\infty\) au-delà du premier passage, ni
+sur la convergence de la suite \((\chi_n)\) vers un cycle.","prop:E-gK-premiers-passages","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-gk","scientifique","à renseigner","à faire"
+"CS3-E-E03","CS0-043 ; CS0-048 (A-CS-06)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-cycle-fixe","1032-1037","1207-1311","enrichissement (proposition)","Pour les paramètres étudiés et \(g>g_K\), la résolution numérique
+donne un cycle de l'interface, attractif dans les simulations. L'existence du seuil \(g_K\)
+et les formules précédentes sont analytiques ; l'unicité et
+l'attractivité du cycle pour toute valeur admissible des
+paramètres ne sont pas démontrées ici
+(\S\,\ref{annexe-interfaces-limites}).","\begin{quote}
+\resultheading{Proposition}{prop:E-existence-cycle-R2}{}
+Supposons \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\), \(w>0\), \(0\leq r_\chi\leq1\) et \(r_P<1\).
+\begin{enumerate}
+\item
+  Si \(g>g_K\), l'interface admet un cycle : il existe \(\Delta>0\) tel
+  que \(\Delta\) soit le temps de premier passage depuis
+  \((\chi_\ast^+(\Delta),r_P\Theta)\) et que la charge
+  \(\chi_\ast^-(\Delta)\) soit reproduite après un saut et un flot de
+  durée \(\Delta\). La charge \(\chi_\ast^+(\Delta)\) est alors un point
+  fixe de l'application de retour \(\mathcal R_g\).
+\item
+  Pour \(g\geq0\), l'interface admet un cycle si et seulement si
+  \(g>g_K\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Réduction à l'équation de la période.} Pour \(\Delta>0\), le
+dénominateur \(1-(1-r_\chi)e^{-\lambda_\chi\Delta}\) est strictement
+positif, et la relation de fermeture de la charge a pour unique solution
+\(\chi_\ast^-(\Delta)\). Pour \(g\geq0\), \(\chi_\ast^+(\Delta)\) et
+\(\chi_\ast^-(\Delta)\) appartiennent à \([0,\chi_\infty]\). On appelle
+\emph{écart de période} la fonction
+\(\Delta\mapsto p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)-\Theta\)
+sur \((0,\infty)\). Une période \(\Delta>0\) qui annule l'écart de période
+est un temps de premier passage. En effet, pour une charge initiale
+\(\chi_0\leq\chi_\infty\), la charge reste \(\leq\chi_\infty\) et
+\[
+\frac{\mathrm d}{\mathrm dt}\Bigl(e^{\kappa_3t}\dot p(t)\Bigr)
+=
+c_\chi e^{\kappa_3t}\bigl(gw-\lambda_\chi\chi(t)\bigr)\geq0 .
+\]
+Soit \(t_1\in(0,\Delta]\) le premier instant où \(p\) atteint \(\Theta\),
+qui existe puisque \(p(0)=r_P\Theta<\Theta=p(\Delta)\). Par les
+accroissements finis, \(\dot p(s)>0\) en un point \(s\in(0,t_1)\) ; la
+quantité \(e^{\kappa_3t}\dot p(t)\) étant croissante, \(\dot p>0\) sur
+\([s,\infty)\), et \(p\) y est strictement croissante. Si l'on avait
+\(t_1<\Delta\), on aurait \(p(\Delta)>p(t_1)=\Theta\) : donc
+\(t_1=\Delta\). Ainsi, pour \(g\geq0\), les cycles sont exactement les
+zéros strictement positifs de l'écart de période, avec la charge
+\(\chi_\ast^-(\Delta)\).
+
+\emph{Existence pour \(g>g_K\).} L'écart de période est continu sur
+\((0,\infty)\). Comme \(\chi_\ast^+(\Delta)\in[0,\chi_\infty]\),
+\[
+r_P\Theta e^{-\kappa_3\Delta}
+\leq
+p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)
+\leq
+r_P\Theta e^{-\kappa_3\Delta}+p_\infty\bigl(1-e^{-\kappa_3\Delta}\bigr),
+\]
+d'où l'écart de période tend vers \(-(1-r_P)\Theta<0\) lorsque
+\(\Delta\to0^+\),
+uniformément en \(r_\chi\in[0,1]\). Lorsque \(\Delta\to\infty\), la seule
+borne \(|\chi_\ast^+(\Delta)-\chi_\infty|\leq\chi_\infty\) et la
+décroissance des termes exponentiels de la solution, dans les deux cas
+\(\kappa_3\neq\lambda_\chi\) et \(\kappa_3=\lambda_\chi\), donnent
+sa convergence vers \(p_\infty-\Theta>0\). Le théorème des valeurs
+intermédiaires fournit un zéro \(\Delta>0\). La charge
+\(\chi_\ast^+(\Delta)\) est fixe pour \(\mathcal R_g\) par construction.
+
+\emph{Absence pour \(0\leq g\leq g_K\).} Un cycle exigerait un premier
+passage depuis \((\chi_\ast^+(\Delta),r_P\Theta)\), avec
+\(\chi_\ast^+(\Delta)\leq\chi_\infty\) et \(r_P\Theta<\Theta\) ; la
+proposition~\ref{prop:E-gK-premiers-passages} l'exclut.
+\hfill\(\square\)
+
+\paragraph{Portée.}
+La proposition établit l'existence, non l'unicité : plusieurs zéros de
+l'écart de période ne sont pas exclus. Elle n'établit ni l'attractivité du
+cycle, ni la convergence de la suite de premiers passages de la
+proposition~\ref{prop:E-gK-premiers-passages} vers un cycle, ni aucune
+sélection canonique ou continue en \(g\) d'un cycle. Pour les paramètres
+étudiés et \(g>g_K\), la résolution numérique donne un cycle de
+l'interface, attractif dans les simulations. L'unicité et l'attractivité
+du cycle pour toute valeur admissible des paramètres ne sont pas
+démontrées ici (\S\,\ref{annexe-interfaces-limites}).
+
+\paragraph{Trois caractérisations de \(g_K\).}
+Le seuil \(g_K\), défini algébriquement par \(p_\infty=\Theta\), admet
+ainsi trois caractérisations démontrées, chacune sous ses hypothèses :
+\begin{itemize}
+\item
+  \emph{seuil de pression asymptotique} : \(p_\infty>\Theta\) si et
+  seulement si \(g>g_K\), pour tout \(g\) réel
+  (proposition~\ref{prop:E-gK-premiers-passages}, point~1) ;
+\item
+  \emph{seuil d'activité événementielle sur le domaine invariant} :
+  depuis \(p_0<\Theta\), un premier passage existe pour \(g>g_K\) et
+  toute charge, et n'existe pas pour \(g\leq g_K\) et
+  \(\chi_0\leq\chi_\infty\) ; sous \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\) et \(\chi_0\in[0,\chi_\infty]\), les premiers
+  passages se répètent à instants divergents (même proposition,
+  points~2 et~3) ;
+\item
+  \emph{seuil exact d'existence d'un cycle} : pour \(g\geq0\),
+  \(0\leq r_\chi\leq1\) et \(r_P<1\), un cycle existe si et seulement si
+  \(g>g_K\) (proposition~\ref{prop:E-existence-cycle-R2}).
+\end{itemize}
+Rien n'est affirmé pour \(g<0\) au-delà du premier point, ni pour
+\(\chi_0>\chi_\infty\) au-delà de l'existence du premier passage. La
+valeur \(g_K=0{,}03608\) n'est qu'une évaluation de la formule aux
+paramètres de référence.","prop:E-existence-cycle-R2 ; trois caractérisations de g_K","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-cycle-fixe","scientifique","à renseigner","à faire"
+"CS3-E-E04","CS0-044 ; CS0-045 ; CS0-046 ; CS0-049 (A-CS-10)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-portee-monodromie","insertion après 1388","1663-1815","enrichissement (propositions)","","\subsection{Déterminant, critère de Schur--Jury et décroissance}
+\label{annexe-r2-monodromie-analytique}
+
+Les énoncés de cette sous-section portent sur le modèle linéaire
+impulsif réduit, pour une période \(\Delta>0\) et une charge
+pré-événement \(\chi^-\) données : le profil de trace est
+\(\theta_\ast(t)=\theta_\infty^+e^{-\beta t}\) sur \([0,\Delta]\), avec
+\(\theta_\infty^+=\kappa_Q\chi^-/(1-e^{-\beta\Delta})\), et
+\(\mathcal M=R_V\Phi(\Delta)\). Ils valent en particulier pour un cycle de
+l'interface \((\Delta,\chi_\ast^-(\Delta))\), quel que soit le cycle
+choisi lorsque plusieurs existent ; aucune famille de monodromies indexée
+par \(g\) seul n'est introduite. Le frottement s'écrit
+\(\Gamma(\sqrt2\,|\theta_\ast|)=\gamma_0+\sqrt2\,\gamma_1|\theta_\ast|\),
+comme dans l'Annexe~\ref{annexe-reduction-homogene-paysage}, sans
+hypothèse de signe sur la trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-determinant-monodromie}{}
+Supposons \(\lambda\geq0\), \(\gamma_0>0\), \(\gamma_1\geq0\),
+\(0\leq r_V\leq1\) et \(\Delta>0\).
+\begin{enumerate}
+\item
+  \(\displaystyle
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\int_0^\Delta\Gamma\bigl(\sqrt2\,|\theta_\ast(t)|\bigr)\,\mathrm dt\Bigr)\),
+  et \(0\leq\det\mathcal M\leq r_Ve^{-\gamma_0\Delta}<1\).
+\item
+  Si \(\beta>0\), alors \(\beta\int_0^\Delta\theta_\ast(t)\,\mathrm dt
+  =\kappa_Q\chi^-\). Si de plus \(\kappa_Q\chi^-\geq0\),
+  \[
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\gamma_0\Delta-\frac{\sqrt2\,\gamma_1\kappa_Q\chi^-}{\beta}\Bigr).
+  \]
+  Sur un cycle de l'interface, les paramètres \(\lambda_\chi\),
+  \(\kappa_\chi\), \(\kappa_3\), \(\Theta\), \(w\) étant strictement
+  positifs, avec \(\kappa_Q\geq0\), \(g\geq0\) et \(r_\chi\geq0\), on a
+  \(\chi_\ast^-(\Delta)\geq0\), et cette forme s'applique.
+\item
+  \emph{Critère de Schur--Jury réduit.}
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) si et seulement si
+  \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\).
+\item
+  \emph{Multiplicateurs critiques.} Tout multiplicateur non réel est de
+  module strictement inférieur à \(1\). Un multiplicateur de module \(1\)
+  vaut \(+1\) ou \(-1\). Si tous les multiplicateurs sont de module
+  \(\leq1\) sans que \(\rho_{\mathrm{sp}}(\mathcal M)<1\), alors \(+1\)
+  ou \(-1\) est multiplicateur.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) La trace de \(A(t)\) vaut \(-\Gamma(\sqrt2\,|\theta_\ast(t)|)\), et
+\(t\mapsto A(t)\) est continue sur \([0,\Delta]\). La formule de Liouville
+donne
+\(\det\Phi(\Delta)=\exp\bigl(\int_0^\Delta\operatorname{tr}A\bigr)\), et
+\(\det R_V=r_V\). Comme
+\(\Gamma(\sqrt2\,|\theta|)\geq\gamma_0\) pour \(\gamma_1\geq0\), quel
+que soit le signe de \(\theta\), l'intégrale est au moins
+\(\gamma_0\Delta\) ; enfin \(r_V\leq1\) et \(e^{-\gamma_0\Delta}<1\).
+
+(2) On a
+\(\int_0^\Delta\theta_\ast=\theta_\infty^+(1-e^{-\beta\Delta})/\beta
+=\kappa_Q\chi^-/\beta\) : c'est l'identité de bilan, déjà sous-jacente à
+la proposition~\ref{prop:E-trace-moyenne-R2}. Si \(\kappa_Q\chi^-\geq0\),
+le profil est positif, \(|\theta_\ast|=\theta_\ast\), et l'intégrale du
+frottement vaut \(\gamma_0\Delta+\sqrt2\,\gamma_1\kappa_Q\chi^-/\beta\).
+Sur un cycle, \(\chi^-=\chi_\ast^-(\Delta)\) ; pour \(g\geq0\) et
+\(r_\chi\geq0\), son numérateur est positif et son dénominateur
+strictement positif, donc \(\chi_\ast^-(\Delta)\geq0\).
+
+(3) Soit \(\mu^2-T\mu+D\) le polynôme caractéristique d'une matrice réelle
+\(2\times2\), de trace \(T\) et de déterminant \(D\). Ses deux racines
+sont de module \(<1\) si et seulement si \(|D|<1\) et \(|T|<1+D\). Si
+les racines sont non réelles, \(|\mu|^2=D\) et \(T^2<4D\), donc
+\(|T|<2\sqrt D\leq1+D\) : la condition équivaut à \(D<1\). Si elles sont
+réelles, \((1-\mu_1)(1-\mu_2)=1-T+D\), \((1+\mu_1)(1+\mu_2)=1+T+D\) et
+\(\mu_1\mu_2=D\) ; ces trois quantités contrôlent la position des racines
+par rapport à \(1\) et à \(-1\), et \(|D|<1\) exclut que les deux
+racines soient du même côté extérieur. Ici
+\(0\leq\det\mathcal M<1\) d'après (1) : la condition se réduit à
+\(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\). Aucune hypothèse de
+diagonalisabilité, ni d'inversibilité de \(R_V\), n'est utilisée.
+
+(4) Les multiplicateurs non réels sont conjugués, de module carré
+\(\det\mathcal M<1\). Un multiplicateur de module \(1\) est donc réel,
+égal à \(\pm1\). Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\) est faux, un
+multiplicateur est de module \(\geq1\) ; sous l'hypothèse faite, il est
+de module \(1\), donc égal à \(\pm1\). \hfill\(\square\)
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-decroissance-monodromie}{}
+Supposons \(\lambda\geq0\) et \(\Delta>0\).
+\begin{enumerate}
+\item
+  Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\), il existe \(C>0\) et
+  \(\omega>0\) tels que toute solution \(y\) du modèle linéaire
+  impulsif réduit vérifie, pour tout \(k\in\mathbb N\) et tout
+  \(s\in[0,\Delta]\),
+  \[
+  \|y_k(s)\|\leq Ce^{-\omega(k\Delta+s)}\|y_0(0)\|,
+  \]
+  où \(y_k(s)\) désigne l'état à l'instant physique \(k\Delta+s\) le long
+  de la \(k\)-ième période. Pour \(s=0\), c'est l'état post-saut en
+  \(k\Delta\) ; pour \(s=\Delta\), l'état pré-saut en \((k+1)\Delta\).
+\item
+  Si une racine \(\mu\) du polynôme caractéristique de \(\mathcal M\)
+  vérifie \(|\mu|>1\), il existe un état initial réel dont la suite des
+  états post-saut n'est pas bornée.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\), il existe \(C_1>0\) et
+\(r\in(0,1)\) tels que \(\|\mathcal M^kz\|\leq C_1r^k\|z\|\). Par
+continuité de \(A\) sur \([0,\Delta]\) et Grönwall,
+\(\|\Phi(s)z\|\leq C_2\|z\|\) pour \(s\in[0,\Delta]\). Comme
+\(y_k(s)=\Phi(s)\mathcal M^ky_0(0)\), on obtient
+\(\|y_k(s)\|\leq C_1C_2r^k\|y_0(0)\|\). Avec
+\(\omega=-\log r/\Delta\) et \(C=C_1C_2e^{\omega\Delta}\), on a
+\(r^k=e^{-\omega k\Delta}\leq e^{\omega\Delta}e^{-\omega(k\Delta+s)}\).
+Les deux conventions, pré-saut et post-saut, relèvent du même énoncé.
+
+(2) Si \(\mu\) est réel, un vecteur propre réel \(z\) donne
+\(\|\mathcal M^kz\|=|\mu|^k\|z\|\). Sinon, la partie réelle ou la partie
+imaginaire d'un vecteur propre complexe fournit un état réel dont les
+itérés ne sont pas bornés. Les états post-saut sont les
+\(\mathcal M^kz\). \hfill\(\square\)
+
+\paragraph{Portée.}
+La formule de Liouville du point~1 et l'identité exacte du point~2 de la
+proposition~\ref{prop:E-determinant-monodromie} n'utilisent ni
+\(\gamma_0>0\), ni \(\gamma_1\geq0\), ni \(0\leq r_V\leq1\) ; ces
+hypothèses ne servent qu'à la borne \(\det\mathcal M<1\) et aux
+points~3 et~4. Le point~2 de la
+proposition~\ref{prop:E-decroissance-monodromie} est une instabilité du
+seul modèle linéaire impulsif réduit : aucune instabilité non linéaire
+du repos périodique n'en est déduite.
+La contraction du déterminant n'établit pas la stabilité :
+\(\det\mathcal M<1\) n'entraîne pas \(\rho_{\mathrm{sp}}(\mathcal M)<1\),
+puisqu'un multiplicateur réel peut être de module supérieur à \(1\) si
+l'autre est petit. La stabilité linéaire est caractérisée par le critère
+(3), qui reste à évaluer sur le cycle choisi ; la valeur de \(g_F\)
+ci-dessous provient de ce calcul numérique. La caractérisation des
+multiplicateurs critiques est ponctuelle : elle décrit une monodromie
+donnée et n'est pas un théorème de bifurcation. Elle ne dit ni quel
+signe \(\pm1\) apparaît, ni s'il existe un franchissement du cercle
+unité lorsque \(g\) varie, ni où il a lieu. Ces énoncés ne portent que
+sur le modèle linéaire impulsif réduit : ni la stabilité non linéaire du
+repos périodique, ni le noyau hybride complet, ni la saltation ne sont
+traités.
+","prop:E-determinant-monodromie ; prop:E-decroissance-monodromie ; identité de bilan","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-portee-monodromie","scientifique","à renseigner","à faire"
+"CS3-E-E05","CS0-041 à CS0-049 (A-CS-11)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-interfaces-limites","1727-1742","2154-2195","bilan des résultats","  l'absence d'hystérésis dans R1 minimal ;
+\item
+  les solutions explicites de \(\chi\) et \(p\) entre deux événements ;
+\item
+  la formule exacte de \(g_K\) ;
+\item
+  l'application de retour de \(\chi\) ;
+\item
+  la caractérisation transcendante de \(\Delta\) ;
+\item
+  la carte affine de la trace ;
+\item
+  la formule exacte de sa moyenne temporelle ;
+\item
+  la construction de la matrice de monodromie réduite.
+\end{itemize}","  le transport dynamique local du seuil \(g_c^0\) pour le receveur
+  couplé, stabilité exponentielle locale et instabilité de part et
+  d'autre du seuil transporté, et le transport spectral de la condition
+  de Hopf (proposition~\ref{prop:E-transport-dynamique-R1}) ;
+\item
+  l'absence d'hystérésis dans R1 minimal ;
+\item
+  les solutions explicites de \(\chi\) et \(p\) entre deux événements ;
+\item
+  la formule exacte de \(g_K\) et ses trois caractérisations : pression
+  asymptotique, premier passage, existence d'un cycle ;
+\item
+  pour \(g>g_K\), une suite infinie de premiers passages à instants
+  divergents depuis toute charge de \([0,\chi_\infty]\)
+  (proposition~\ref{prop:E-gK-premiers-passages}) ;
+\item
+  l'application de retour de \(\chi\) ;
+\item
+  la caractérisation transcendante de \(\Delta\) ;
+\item
+  l'existence d'un cycle de l'interface si et seulement si \(g>g_K\),
+  pour \(g\geq0\) (proposition~\ref{prop:E-existence-cycle-R2}) ;
+\item
+  la carte affine de la trace ;
+\item
+  la formule exacte de sa moyenne temporelle et l'identité de bilan de
+  la trace ;
+\item
+  la construction de la matrice de monodromie réduite, la formule de son
+  déterminant, le critère de Schur--Jury réduit, la caractérisation
+  ponctuelle des multiplicateurs critiques
+  (proposition~\ref{prop:E-determinant-monodromie}), la décroissance
+  exponentielle en temps physique dans le régime
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) et l'instabilité linéaire lorsqu'un
+  multiplicateur est de module \(>1\)
+  (proposition~\ref{prop:E-decroissance-monodromie}).
+\end{itemize}
+
+Ces énoncés ne règlent aucune des questions ouvertes ci-dessous. En
+particulier, \(\det\mathcal M<1\) n'établit pas la stabilité, et la
+caractérisation des multiplicateurs critiques n'est pas un théorème de
+bifurcation.","résultats analytiques de E","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-interfaces-limites","scientifique","à renseigner","à faire"
+"CS3-G-E01","CS0-079","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-equivalence","insertion après 369","370-392","enrichissement (exemple)","","\paragraph{Exemple : lecture du bassin sur la variété de repos.}
+Dans le système forcé réduit de
+l'Annexe~\ref{annexe-branche-resistante-appropriation}, prenons pour
+épisodes les épisodes actifs d'intensité \(g\) et de durée \(T\geq0\) et
+les délais, conformément à la section~\ref{annexe-resistance-solutions-forcees},
+avec \(\lambda\geq0\). La variété de repos \(\{x=0,\ v=0\}\) est
+invariante par toute histoire finie, quel que soit \(\beta\)
+(proposition~\ref{prop:D-repos-invariant}). Supposons \(\beta>0\). Depuis
+un état de repos \((0,0,\theta_0)\), la trajectoire autonome reste au
+repos et \(\theta(t)=\theta_0e^{-\beta t}\to0\) : son ensemble
+\(\omega\)-limite est \(\{0\}\). Pour la lecture terminale qui indique si
+l'ensemble \(\omega\)-limite autonome de l'état atteint est \(\{0\}\), la
+réponse vaut donc « oui » pour toute histoire depuis tout état de repos,
+et deux états de repos quelconques sont équivalents relativement à
+\((\mathfrak B,\IWSRes)\) pour \emph{toute} classe \(\mathfrak B\).
+Cette équivalence est relative à la résolution : la lecture terminale de
+la trace \(\theta\) sépare deux états de repos de traces distinctes dès
+l'histoire vide. L'exemple établit une inclusion de la variété de repos
+dans une classe, non une caractérisation de cette classe : des états
+hors de la variété peuvent relever du même bassin. L'origine n'y est pas
+qualifiée d'attracteur ; seule l'égalité des ensembles \(\omega\)-limites
+des trajectoires issues de la variété de repos est établie.
+","lecture du bassin sur la variété de repos (β>0)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-equivalence","scientifique","à renseigner","à faire"
+"CS3-G-E02","CS0-065","Volume_I/Annexes/IWS_ANNEXE_G.tex","prop:G-ancree-maximalite","insertion après 659","683-767","enrichissement (proposition ; mentions E2, E5)","","\resultstep{prop:G-ancree-maximalite}
+\paragraph{Proposition \theproposition{} --- place de l'équivalence ancrée.}
+Soit \(\IWSRes\) une lecture de chemin compatible au suffixe, sur le
+monoïde libre complet \(\mathfrak M\).
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  \emph{Maximalité.} Toute relation \(\approx\) sur \(\mathfrak X\),
+  contenue dans \(\sim_{\mathfrak M,\IWSRes}\) et compatible avec
+  l'action des histoires (\(X\approx Y\) entraîne
+  \(\Phi_{\mathcal H_1}(X)\approx\Phi_{\mathcal H_1}(Y)\) pour tout
+  \(\mathcal H_1\in\mathfrak M\)), est contenue dans
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\). L'équivalence ancrée est
+  donc la plus grande congruence contenue dans
+  \(\sim_{\mathfrak M,\IWSRes}\).
+\item[\textnormal{(ii)}]
+  \emph{Coïncidence.} Les relations
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) et
+  \(\sim_{\mathfrak M,\IWSRes}\) coïncident si et seulement si
+  \(\sim_{\mathfrak M,\IWSRes}\) est une congruence.
+\item[\textnormal{(iii)}]
+  \emph{Projection.} L'application
+  \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\to
+  \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}\), qui associe à la classe
+  ancrée de \(X\) sa classe \([X]_{\mathfrak M,\IWSRes}\), est bien définie
+  et surjective ; elle est injective si et seulement si les deux relations
+  coïncident.
+\item[\textnormal{(iv)}]
+  \emph{Inclusion stricte.} L'inclusion
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\subseteq
+  \sim_{\mathfrak M,\IWSRes}\) est stricte en général, et la projection
+  n'est alors pas injective.
+\end{enumerate}
+
+\paragraph{Démonstration.}
+Par l'identité \eqref{eq:annexe-G-identite-transport}, \(X\) et \(Y\)
+sont équivalents ancrés en \(\mathcal H_0\) sur \(\mathfrak M\) si et
+seulement si \(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y)\), puisque \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\).
+Ainsi \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) si et seulement si
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour tout \(\mathcal H_0\in\mathfrak M\).
+
+(i) Si \(X\approx Y\), alors
+\(\Phi_{\mathcal H_0}(X)\approx\Phi_{\mathcal H_0}(Y)\) pour tout
+\(\mathcal H_0\), donc
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\),
+et \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) par la caractérisation
+précédente. Avec la proposition~\ref{prop:G-congruence-nerode}~(ii),
+l'équivalence ancrée est elle-même une congruence contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+(ii) Si les deux relations coïncident,
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence par la
+proposition~\ref{prop:G-congruence-nerode}~(ii). Réciproquement, si
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence, (i) appliqué à
+\(\approx\,=\,\sim_{\mathfrak M,\IWSRes}\) donne l'inclusion manquante.
+
+(iii) L'application est bien définie par l'inclusion des relations, et
+surjective puisque toute classe \([X]_{\mathfrak M,\IWSRes}\) est l'image de la classe ancrée
+de \(X\).
+Elle est injective si et seulement si \(X\sim_{\mathfrak M,\IWSRes}Y\)
+entraîne \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\).
+
+(iv) Dans l'exemple de la remarque précédente,
+\(x\sim_{\mathfrak M,\IWSRes}y\), mais
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\) ; par la
+caractérisation, \(x\) et \(y\) ne sont pas équivalents ancrés, et leurs
+classes ancrées distinctes ont la même image.
+\hfill\(\square\)
+
+La caractérisation utilisée dans la démonstration exprime l'équivalence
+ancrée comme l'intersection des images réciproques de
+\(\sim_{\mathfrak M,\IWSRes}\) par les transformations
+\(\Phi_{\mathcal H_0}\). Sur une classe \(\mathfrak B\) stable par
+continuation (section~\ref{annexe-histoires-fermetures}), pour laquelle
+\(\mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B\) dès que
+\(\mathcal H_0\in\mathfrak B\), le transport par préfixe donne de même
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak B,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour \(\mathcal H_0\in\mathfrak B\), à partir de l'équivalence ordinaire
+pour une lecture terminale, et de l'équivalence ancrée en
+\(\mathcal H_0\) pour une lecture de chemin compatible au suffixe. Ces
+énoncés ne définissent aucun opérateur de congruence nouveau : les trois
+relations, équivalence ordinaire, équivalence ancrée en un préfixe fixé,
+équivalence ancrée en toutes les coupes, restent distinctes.
+","prop:G-ancree-maximalite","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label prop:G-ancree-maximalite","scientifique","à renseigner","à faire"
+"CS3-G-E03","CS0-066","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-monotonie","insertion après 866","975-985","mention","","Pour une complexité \(c\) fixée, la profondeur de séparation
+\eqref{eq:annexe-G-longueur-separation} est antitone sous les mêmes
+hypothèses : si \(\mathfrak B_1\subseteq\mathfrak B_2\) et
+\(\IWSRes_1\preceq\IWSRes_2\), alors
+\(\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)\leq\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y)\),
+car toute histoire de \(\mathfrak B_1\) qui sépare la paire à la
+résolution \(\IWSRes_1\) la sépare aussi dans \(\mathfrak B_2\) à la
+résolution \(\IWSRes_2\), et l'infimum est pris sur un ensemble plus
+grand. Cette antitonie ne dit rien de l'effet d'un changement de
+\(c\).
+","antitonie de ℓ","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-monotonie","scientifique","à renseigner","à faire"
+"CS3-G-E04","CS0-065","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-table-portee","insertion après 1007","1127-1131","tableau de portée","","Proposition~\ref{prop:G-ancree-maximalite}
+& Classe complète \(\mathfrak M\) ; lecture de chemin compatible au suffixe
+& Elle utilise la même égalité ; sur une classe stable par
+  continuation, seul le transport au préfixe de la classe subsiste. \\
+\addlinespace","niveau requis de prop:G-ancree-maximalite","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-table-portee","scientifique","à renseigner","à faire"
+"CS3-G-E05","CS0-065","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-table-portee","1021-1022","1145-1147","tableau de portée","Ainsi, parmi ces résultats, seule la proposition de congruence complète
+requiert la classe complète \(\mathfrak M\). Les mécanismes de seuil, les","Ainsi, parmi ces résultats, seules la proposition de congruence complète
+et la proposition qui situe l'équivalence ancrée requièrent la classe
+complète \(\mathfrak M\). Les mécanismes de seuil, les","conclusion du tableau de portée","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-table-portee","scientifique","à renseigner","à faire"
+"CS3-HK-E01","CS0-094 (B-H2)","Volume_I/Annexes/IWS_ANNEXE_H.tex","eq:annexe-H-omega-seuil","422-422","422-425","mention","commutations hors de $J$.","commutations hors de $J$. Seul compte le comportement de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ sur les contenus effectivement atteints
+par la famille préfixée : aucune caractérisation globale de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ n'est requise.","commutation unique sur les contenus atteints","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label eq:annexe-H-omega-seuil","scientifique","à renseigner","à faire"
+"CS3-HK-E02","CS0-094 (A-CS-10)","Volume_I/Annexes/IWS_ANNEXE_H.tex","eq:annexe-H-compression-equivalence","insertion après 579","583-649","enrichissement (proposition ; mention B-H1)","","
+\paragraph{Compression sous conditions structurelles.}
+L'hypothèse de linéarité de la classe précédente n'est pas abandonnée :
+elle reste celle de la Proposition~\ref{prop:t3-compression-sous-critique}
+et fournit le calcul \eqref{eq:annexe-H-superposition} du contenu. Elle
+n'est cependant pas nécessaire à l'implication
+\eqref{eq:annexe-H-compression-equivalence}, qui vaut sous les seules
+conditions structurelles suivantes.
+
+\resultstep{prop:H-compression-structurelle}
+\begin{encadre}[title={Proposition \theproposition{} --- Compression sans hypothèse de linéarité}]
+Soient deux états initiaux $X_0$ et $X_0'$, deux préfixes
+$\mathcal A_{\mathrm{act}}$ et $\mathcal A'_{\mathrm{act}}$, délais
+d'extinction compris, un épisode de
+regraine $\mathcal G$ et une classe déclarée de sondes admissibles. On
+suppose :
+\begin{enumerate}
+\item la regraine vérifie (E1) : elle impose $y_0$ et préserve les
+  variables $(p,\chi,\theta,\mathbf s)$ ;
+\item l'état atteint après $\mathcal A_{\mathrm{act}}$ depuis $X_0$, et
+  celui atteint après $\mathcal A'_{\mathrm{act}}$ depuis $X_0'$, sont
+  dans le régime d'extinction exacte \eqref{eq:annexe-H-extinction} ;
+\item ces deux états ont le même contenu $\mathbf s$ ;
+\item (E3) vaut sous la forme suivante : pour toute sonde de la classe
+  déclarée et tout contenu $\mathbf s$, la réponse depuis l'état
+  regrainé éteint $(y_0,0,0,0,\mathbf s)$ ne dépend pas des variables
+  internes omises du résumé.
+\end{enumerate}
+Alors, pour toute sonde $\mathcal P$ de cette classe et une lecture
+terminale,
+\[
+\mathcal R^{\IWSRes}_{X_0}
+(\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P)
+=
+\mathcal R^{\IWSRes}_{X_0'}
+(\mathcal A'_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P),
+\]
+et cette réponse est celle de l'état regrainé éteint
+$(y_0,0,0,0,\mathbf s)$, quelle que soit la valeur des variables omises.
+Pour une lecture de chemin compatible au suffixe, la même égalité vaut
+pour la lecture ancrée sur le segment produit par $\mathcal P$.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Par (E1) et l'extinction exacte, la regraine conduit les deux exécutions
+aux états $(y_0,0,0,0,\mathbf s,o)$ et $(y_0,0,0,0,\mathbf s,o')$, où $o$
+et $o'$ désignent les variables omises, qui peuvent différer. Pour une
+lecture terminale, la composition des transformations d'état ramène la
+réponse à $\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P$ à la
+réponse à $\mathcal P$ depuis l'état regrainé ; pour une lecture de chemin
+compatible au suffixe, l'identité de transport
+\eqref{eq:annexe-G-identite-transport} fait de même pour la lecture
+ancrée. La condition~4 rend ces deux réponses égales à celle de
+$(y_0,0,0,0,\mathbf s)$. \hfill$\square$
+
+Aucune linéarité de la loi de mémoire, aucune sous-criticalité, aucune
+condition de bassin et aucune stabilité de la classe d'histoires par
+continuation ne sont utilisées : ces hypothèses de la classe historique
+servent à garantir l'extinction exacte et à calculer $\mathbf s$, non à
+établir la compression. Il s'agit d'une compression \emph{exacte}, qui
+suppose l'extinction exacte des variables non survivantes. Elle ne dit
+rien sous extinction approchée, qui relève seulement de la proposition
+conditionnelle~\ref{prop:H-extinction-approchee}. La condition~4 est une
+condition sur les réponses ; elle n'exige pas que le résumé soit
+dynamiquement autonome. Inversement, l'autonomie dynamique du résumé
+n'est pas requise pour la suffisance observationnelle : un résumé peut
+déterminer les réponses sans déterminer seul les transitions.","prop:H-compression-structurelle","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label eq:annexe-H-compression-equivalence","scientifique","à renseigner","à faire"
+"CS3-HK-E03","CS0-094","Volume_I/Annexes/IWS_ANNEXE_I.tex","eq:annexe-I-inertie","insertion après 162","163-169","témoin","","
+L'invariance alignée n'entraîne pas la suffisance. Dans un modèle jouet
+à deux canaux appariés $a,b$, un contenu lent $s$ et une variable omise
+$c$, où l'épisode actif ajoute $u+c$ à chaque canal, la symétrie qui
+échange $a$ et $b$ est préservée, donc (A2) vaut ; mais deux états
+alignés de même résumé et de valeurs de $c$ différentes reçoivent des
+réponses distinctes à une même sonde, et (A3) est en défaut.","invariance sans suffisance ((A2) sans (A3))","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label eq:annexe-I-inertie","scientifique","à renseigner","à faire"
+"CS3-HK-E04","CS0-094 (I6(b))","Volume_I/Annexes/IWS_ANNEXE_I.tex","cor:I-localisation-bascules","insertion après 357","365-369","mention","","Dans (b), la constance locale de la lecture hors de
+$\IWSFront_{\mathcal P,\IWSRes}$ est automatique, puisque cet ensemble
+est la frontière de la région de réponse ; seules interviennent la
+continuité de $H$ et la connexité de l'intervalle $I$.
+","cor:I-localisation-bascules (b)","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label cor:I-localisation-bascules","scientifique","à renseigner","à faire"
+"CS3-HK-E05","CS0-094","Volume_I/Annexes/IWS_ANNEXE_I.tex","annexe-I-activite","417-417","429-436","témoins","que par une autre classe de sondes. Pour les tableaux de synthèse du","que par une autre classe de sondes. Deux témoins élémentaires, sur
+$Z=\mathbb R^2$ avec la coordonnée $x$ et l'ablation $x:=0$, le
+montrent. Pour la réponse $\mathbf 1[x\geq1]$, la coordonnée $x$ est
+active globalement sur $\mathbb R^2$, mais non localement en $(0,0)$ :
+la réponse est constante sur le voisinage $\{x<1\}$. Pour la réponse
+$\mathbf 1[x\leq0]$, l'ablation laisse $(0,0)$ fixe, de sorte que $x$
+n'y est pas active ponctuellement, alors qu'elle y est active
+localement, par les paires $(0,0)$, $(t,0)$ avec $t>0$ petit. Pour les tableaux de synthèse du","activité globale sans locale ; locale sans ponctuelle","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label annexe-I-activite","scientifique","à renseigner","à faire"
+"CS3-HK-E06","CS0-094","Volume_I/Annexes/IWS_ANNEXE_J.tex","annexe-J-chemins","308-308","308-313","témoin","l'adhérence d'un pli n'entraîne à elle seule aucune transition.","l'adhérence d'un pli n'entraîne à elle seule aucune transition. De même, une couture
+n'est pas une transition : pour la signature $\kappa=\mathbf 1[y\geq0]$ du plan, le
+lieu $K_\kappa$ est la droite $\{y=0\}$, et le chemin $t\mapsto(t,0)$ y
+reste sans que $\kappa$ change de valeur le long de ce chemin. Couture, frontière de réponse et transition
+effective sont trois propriétés distinctes ; les quatre combinaisons de
+couture et de frontière sont réalisées par des exemples élémentaires.","couture sans transition","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label annexe-J-chemins","scientifique","à renseigner","à faire"
+"CS3-L-E01","CS0-105 (A-CS-10)","Volume_I/Annexes/IWS_ANNEXE_L.tex","eq:annexe-L-boules","insertion après 280","281-363","enrichissement (section compacte)","","\section{Jauges admissibles, quotient métrique et cas limites}
+\label{annexe-L-jauges}
+
+On appelle \emph{jauge admissible} toute fonction
+\(\varphi:[0,+\infty]\to\mathbb R\) strictement décroissante telle que
+\(\varphi(+\infty)=0\) ; elle est alors à valeurs positives, et
+\(\varphi(r)=0\) si et seulement si \(r=+\infty\). Aucune continuité
+n'est requise. La jauge \(r\mapsto e^{-r}\) de la
+section~\ref{annexe-L-distance} en est un cas particulier.
+
+\resultstep{prop:L-jauges-filtration}
+\begin{encadre}[title={Proposition \theproposition{} --- Jauges, filtration et profondeurs extrêmes}]
+Soit \(\varphi\) une jauge admissible.
+\begin{enumerate}
+\item[\textnormal{(i)}] La fonction
+  \(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) est une
+  pseudo-ultramétrique sur \(\mathfrak X\). Pour tout
+  \(b\in[0,+\infty]\),
+  \(\varphi(\ell_{c,\mathfrak B,\IWSRes}(X,Y))\leq\varphi(b)\) si et
+  seulement si \(X\equiv_bY\). Le quotient métrique de \(\mathfrak X\),
+  obtenu en identifiant les points à distance nulle, est en bijection
+  avec \(\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}\) par
+  \([X]\mapsto[X]_{\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement
+  si \(X\equiv_bY\) pour tout \(b\) réel positif : l'intersection de la
+  filtration \((\equiv_b)_{b\geq0}\) est l'équivalence d'observation.
+\item[\textnormal{(iii)}] \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty\)
+  si et seulement si \(X\equiv_bY\) pour tout \(b\) réel positif ;
+  \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=0\) si et seulement si
+  \(X\not\equiv_bY\) pour tout \(b>0\).
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(i) La stricte décroissance donne \(\varphi(a)\leq\varphi(b)\) si et
+seulement si \(a\geq b\). La
+Proposition~\ref{prop:L-inegalite-ultrametrique} donne donc l'inégalité
+forte pour \(\varphi\circ\ell\), la symétrie vient de celle des
+séparateurs, et \(\varphi(\ell(X,X))=\varphi(+\infty)=0\). La même
+équivalence, avec le Corollaire~\ref{cor:L-boules-budgets}, donne
+\(\varphi(\ell(X,Y))\leq\varphi(b)\) si et seulement si
+\(\ell(X,Y)\geq b\), c'est-à-dire \(X\equiv_bY\). Deux points sont à
+distance nulle si et seulement si \(\ell(X,Y)=+\infty\), c'est-à-dire
+\(X\sim_{\mathfrak B,\IWSRes}Y\) : les deux quotients sont formés des
+mêmes classes.
+
+(ii) Les complexités étant finies, \(\mathfrak B\) est la réunion des
+budgets stricts \(\mathfrak B_{<b}^{c}\), \(b\) réel ; deux systèmes ont
+les mêmes réponses sur \(\mathfrak B\) si et seulement s'ils les ont sur
+chacun de ces budgets.
+
+(iii) D'après le Corollaire~\ref{cor:L-boules-budgets},
+\(X\equiv_bY\) pour tout \(b\) réel si et seulement si \(\ell(X,Y)\geq b\)
+pour tout \(b\), soit \(\ell(X,Y)=+\infty\). De même,
+\(\ell(X,Y)=0\) si et seulement si \(\ell(X,Y)<b\) pour tout \(b>0\),
+c'est-à-dire si et seulement si \(X\not\equiv_bY\) pour tout \(b>0\).
+\hfill\(\square\)
+
+\paragraph{Portée.}
+Sur l'espace des états \(\mathfrak X\) lui-même,
+\(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) n'est qu'une
+pseudo-ultramétrique : elle s'annule entre deux états distincts mais
+observationnellement équivalents. Seule sa descente au quotient
+d'observation est une ultramétrique.
+Les hypothèses sur la jauge, stricte décroissance et
+\(\varphi(+\infty)=0\), sont les seules utilisées ; elles se distinguent
+des conditions d'atteinte de l'infimum, que la formulation par budgets
+stricts évite, et ne comprennent aucune continuité. Deux jauges
+admissibles induisent les mêmes comparaisons de profondeur, les mêmes
+boules fermées, le rayon \(\varphi(b)\) étant repéré par le niveau \(b\),
+et la même filtration ; elles
+n'induisent pas nécessairement la même topologie. Ainsi, pour la jauge
+qui vaut \(1+e^{-r}\) en \(r\) fini et \(0\) en \(+\infty\), deux classes
+distinctes sont à distance au moins \(1\), et le quotient métrique est
+discret ; ce constat ne porte que sur cette jauge. La bijection de (i)
+identifie des ensembles de classes ; elle n'ajoute au quotient
+d'observation aucune structure qui ne soit transportée par une jauge
+déclarée. Une profondeur nulle n'exige pas l'existence d'une histoire
+séparatrice de complexité nulle : il suffit que des séparatrices de
+complexité arbitrairement petite existent. Ces énoncés n'introduisent ni
+géométrie intrinsèque indépendante de \((\mathfrak B,\IWSRes,c,\varphi)\),
+ni structure stratifiée, ni objet arborescent nouveau.
+","prop:L-jauges-filtration","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label eq:annexe-L-boules","scientifique","à renseigner","à faire"
+"CS3-L-E02","CS0-105","Volume_I/Annexes/IWS_ANNEXE_L.tex","eq:annexe-L-monotonie-ell","359-359","442-451","mentions","profondeurs sans modifier le quotient à budget fixé.","profondeurs sans modifier le quotient à budget fixé. Seule une comparaison
+ponctuelle des complexités ordonne les profondeurs : si
+\(c(\mathcal H)\leq c'(\mathcal H)\) pour toute
+\(\mathcal H\in\mathfrak B\), alors
+\(\ell_{c,\mathfrak B,\IWSRes}\leq\ell_{c',\mathfrak B,\IWSRes}\) et,
+pour toute jauge admissible, les distances sont dans l'ordre inverse.
+Deux budgets non emboîtés se comparent par l'intermédiaire de leur
+réunion, qui les contient tous deux ; l'inégalité forte vaut aussi pour
+la profondeur définie à partir de toute relation d'équivalence déclarée
+entre observations, à la place de l'égalité des réponses.","monotonie en coût ; budgets non emboîtés ; critère d'équivalence","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label eq:annexe-L-monotonie-ell","scientifique","à renseigner","à faire"
+"CS3-E-E06","CS0-041","Volume_I/IWS_PART_II.tex","t2-transport-des-seuils","insertion après 996","997-998","mention (livre II)","","Ce transport est quasi-statique. Pour le receveur couplé \((q,x,v,\theta)\), sous les hypothèses du seuil \(g_c\) de l'Annexe~\ref{annexe-branche-resistante-appropriation}, le repos couplé est en outre localement exponentiellement stable lorsque \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), soit, puisque \(\rho/(\eta w)>g_c^0\) ici, \(g<g_c^{R1}\), et instable lorsque \(g_{\mathrm{eff}}^\infty(g)>g_c^0\) ; la condition spectrale de Hopf se transporte de même. Rien n'est affirmé au seuil lui-même, ni sur les bassins, ni sur l'appropriation (Annexe~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
+","transport dynamique de g_c (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-transport-des-seuils","scientifique","à renseigner","à faire"
+"CS3-E-E07","CS0-043 ; CS0-042 (A-CS-06)","Volume_I/IWS_PART_II.tex","t2-cycle-au-repos","1121-1121","1123-1129","enrichissement (proposition, livre II)","la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).","la dynamique de \((\chi,p)\) est autonome.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t2-existence-cycle}{ \texttt{{[}PROP{]}}} Supposons \(0\leq r_\chi\leq1\), \(r_P<1\) et \(g\geq0\). L'interface au repos admet un cycle, c'est-à-dire une période finie \(\Delta>0\), temps de premier passage de la pression au seuil \(\Theta\) depuis l'état post-événement, qui reproduit la charge après un saut, si et seulement si \(g>g_K\).
+\end{quote}
+
+La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2}) ; elle repose sur le théorème des valeurs intermédiaires appliqué à l'équation de la période. Pour \(g>g_K\), les événements se répètent aussi indéfiniment, à instants divergents, depuis toute charge de \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages}) : l'activité soutenue est ainsi établie comme suite de premiers passages dans ce modèle réduit, et non comme conséquence d'une théorie générale des exécutions hybrides. L'existence n'entraîne ni l'unicité, ni l'attractivité du cycle, ni la convergence des suites d'événements vers lui, et aucune sélection canonique ou continue en \(g\) d'un cycle n'est établie. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).","prop:t2-existence-cycle ; activité soutenue","Volume_I/_EN_/IWS_PART_II.tex, label t2-cycle-au-repos","scientifique","à renseigner","à faire"
+"CS3-E-E08","CS0-045 ; CS0-049","Volume_I/IWS_PART_II.tex","t2-stabilite-du-repos","1179-1179","1187-1187","mention (livre II)","Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi.","Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi. Sous \(\gamma_0>0\), \(\gamma_1\geq0\) et \(0\leq r_V\leq1\), son déterminant vérifie \(0\leq\det\mathcal M<1\), ce qui ne suffit pas à établir la stabilité ; celle-ci équivaut, dans cette réduction, à \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), et entraîne alors une décroissance exponentielle en temps physique (Annexe~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} et~\ref{prop:E-decroissance-monodromie}).","det 𝓜 < 1 ; critère de Jury (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-stabilite-du-repos","scientifique","à renseigner","à faire"
+"CS3-E-E09","CS0-048","Volume_I/IWS_PART_II.tex","t2-les-seuils-de-r2","1239-1239","1247-1247","mention (livre II)","Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent.","Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent. Le seuil \(g_K\) admet ainsi trois caractérisations démontrées, chacune sous ses hypothèses : seuil de la pression asymptotique, seuil d'existence d'un premier passage, répété à instants divergents depuis le domaine invariant, et seuil exact d'existence d'un cycle de l'interface (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).","trois caractérisations de g_K (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-les-seuils-de-r2","scientifique","à renseigner","à faire"
+"CS3-HK-E07","CS0-094","Volume_I/IWS_PART_III.tex","prop:t3-compression-sous-critique","726-726","726-726","mention (livre III)","Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine.","Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine. La linéarité sert au calcul de la mémoire finale par superposition (point~1) et à l'attribution des effets d'ordre à la récence (point~3) ; elle n'est pas nécessaire à la compression elle-même. Deux histoires qui conduisent à l'extinction exacte avec le même contenu, suivies d'une regraine commune, ont la même réponse à toute sonde de la classe déclarée dès que la réponse depuis l'état regrainé éteint ne dépend pas des variables omises (Annexe~\ref{annexe-reduction-contenu-survivant}, Proposition~\ref{prop:H-compression-structurelle}). Cette compression est exacte ; elle ne s'étend pas d'elle-même à une extinction approchée.","prop:t3-compression-sous-critique","Volume_I/_EN_/IWS_PART_III.tex, label prop:t3-compression-sous-critique","scientifique","à renseigner","à faire"
+"CS3-T-E01 + CS3-T-E02","— (renumérotation) ; CS0-043 ; CS0-124","Volume_I/TABLE_ENONCES.tex","def:t2-appropriation ; prop:t2-existence-cycle","31-31","31-32","table des énoncés","\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Ann. D.3 \\","\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Ann. D.4 \\
+\ref{prop:t2-existence-cycle} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface R2 si et seulement si $g>g_K$ (ni unicité ni attractivité) & Ann. E (cycle de l'interface) \\","def:t2-appropriation (dépendance) ; prop:t2-existence-cycle","Volume_I/_EN_/TABLE_ENONCES.tex, label def:t2-appropriation ; prop:t2-existence-cycle","scientifique","à renseigner","à faire"
+"CS3-T-E03","CS0-018 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:B-temoin-non-vacuite","insertion après 40","42-42","table des énoncés","","\ref{prop:B-temoin-non-vacuite} & \texttt{{[}PROP{]}} & Non-vacuité des conditions suffisantes : témoin à $\lambda=0$, $\gamma_1=0$, $u_{\max}=0$ (rien pour $\lambda=2$ ni $B>0$) & B.1 + conditions $(S)$ et de fenêtre \\","prop:B-temoin-non-vacuite","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:B-temoin-non-vacuite","scientifique","à renseigner","à faire"
+"CS3-T-E04","CS0-075 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:D-solutions-forcees","insertion après 48","51-51","table des énoncés","","\ref{prop:D-solutions-forcees} & \texttt{{[}PROP{]}} & Existence et unicité des solutions forcées sur tout horizon fini et sur $[a,+\infty)$ ($\lambda\geq0$) & réduction bidimensionnelle + Grönwall \\","prop:D-solutions-forcees","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:D-solutions-forcees","scientifique","à renseigner","à faire"
+"CS3-T-E05","CS0-041 ; CS0-042 ; CS0-043 ; CS0-048 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:E-transport-dynamique-R1 ; prop:E-gK-premiers-passages ; prop:E-existence-cycle-R2","insertion après 51","55-57","table des énoncés","","\ref{prop:E-transport-dynamique-R1} & \texttt{{[}PROP{]}} & Transport dynamique local de $g_c$ par R1 pour le receveur couplé (stabilité, instabilité ; rien au seuil) & Ann. D (seuil $g_c$) + loi R1 \\
+\ref{prop:E-gK-premiers-passages} & \texttt{{[}PROP{]}} & Caractérisations de $g_K$ par la pression et le premier passage ; suite de premiers passages à instants divergents & solutions explicites R2 \\
+\ref{prop:E-existence-cycle-R2} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface si et seulement si $g>g_K$ ($g\geq0$) ; ni unicité ni attractivité & E.3 + valeurs intermédiaires \\","prop:E-transport-dynamique-R1 ; prop:E-gK-premiers-passages ; prop:E-existence-cycle-R2","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:E-transport-dynamique-R1 ; prop:E-gK-premiers-passages ; prop:E-existence-cycle-R2","scientifique","à renseigner","à faire"
+"CS3-T-E06","CS0-045 ; CS0-046 ; CS0-049 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:E-determinant-monodromie ; prop:E-decroissance-monodromie","insertion après 52","59-60","table des énoncés","","\ref{prop:E-determinant-monodromie} & \texttt{{[}PROP{]}} & Déterminant de la monodromie réduite, critère de Schur--Jury, multiplicateurs critiques ($\det\mathcal M<1$ n'est pas la stabilité) & E.5 + formule de Liouville \\
+\ref{prop:E-decroissance-monodromie} & \texttt{{[}PROP{]}} & Décroissance exponentielle pré- et post-saut sous $\rho_{\mathrm{sp}}(\mathcal M)<1$ ; instabilité linéaire & E.6 \\","prop:E-determinant-monodromie ; prop:E-decroissance-monodromie","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:E-determinant-monodromie ; prop:E-decroissance-monodromie","scientifique","à renseigner","à faire"
+"CS3-T-E07","CS0-065 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:G-ancree-maximalite","insertion après 55","64-64","table des énoncés","","\ref{prop:G-ancree-maximalite} & \texttt{{[}PROP{]}} & Maximalité de l'équivalence ancrée, coïncidence, projection, inclusion stricte & G.1--G.2 \\","prop:G-ancree-maximalite","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:G-ancree-maximalite","scientifique","à renseigner","à faire"
+"CS3-T-E08","CS0-094 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:H-compression-structurelle","insertion après 62","72-72","table des énoncés","","\ref{prop:H-compression-structurelle} & \texttt{{[}PROP{]}} & Compression exacte sans hypothèse de linéarité & H.1 + E1, extinction exacte, E3 sur la classe de sondes \\","prop:H-compression-structurelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:H-compression-structurelle","scientifique","à renseigner","à faire"
+"CS3-T-E09","CS0-105 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:L-jauges-filtration","insertion après 85","96-96","table des énoncés","","\ref{prop:L-jauges-filtration} & \texttt{{[}PROP{]}} & Jauges admissibles, quotient métrique, intersection de la filtration, profondeurs nulle et infinie & L.2 + L.4 \\","prop:L-jauges-filtration","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:L-jauges-filtration","scientifique","à renseigner","à faire"

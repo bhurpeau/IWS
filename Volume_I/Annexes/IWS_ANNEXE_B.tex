@@ -425,10 +425,45 @@ Un tel choix est possible si
 \]
 
 Cette condition est suffisante, non nécessaire. Les constantes utilisées ici sont uniformes sur toute la plage admissible de \(\|\tau\|\) et ne tiennent pas compte de leurs dépendances communes en \(\tau\). Leur conservatisme quantitatif est discuté à la section~\ref{annexe-energie-limites}. Le facteur \(1/2\) dans la borne supérieure imposée à \(\varepsilon\) garde une marge explicite :
-
 \[
 A_V\geq\frac{\gamma_0}{2}.
 \]
+
+\paragraph{Statut algébrique de \((S)\).}
+Posons \(D=1+\bar\Gamma^2/m_0\), avec \(m_0>0\), ce qui a lieu pour
+\(\lambda\geq0\). La condition \((S)\) équivaut à l'existence d'un
+\(\varepsilon\) dans l'intervalle précédent. En effet, cet intervalle
+est non vide si et seulement si
+\[
+\frac{2\mu}{3m_0}<\frac{\gamma_0}{2D}
+\iff
+4D\mu<3m_0\gamma_0
+\iff
+\mu<\frac{3m_0\gamma_0}{4D},
+\]
+les dénominateurs étant strictement positifs ; si \((S)\) est vraie, le
+milieu de l'intervalle convient. Cette équivalence est algébrique : elle
+porte sur la non-vacuité de l'intervalle des \(\varepsilon\) admissibles,
+et non sur la bornitude ; \((S)\) n'est pas une condition nécessaire de
+bornitude.
+
+Lorsque \(0<\gamma_0\leq\bar\Gamma\), ce qui est le cas puisque
+\(\bar\Gamma=\gamma_0+\gamma_1\bar\tau\), la borne supérieure de cet
+intervalle implique déjà la contrainte \(\varepsilon<\sqrt{m_0}/2\) de la
+section précédente : par l'inégalité arithmético-géométrique,
+\[
+2D\sqrt{m_0}
+=
+2\sqrt{m_0}+\frac{2\bar\Gamma^2}{\sqrt{m_0}}
+\geq
+4\bar\Gamma
+>
+2\gamma_0,
+\qquad\text{donc}\qquad
+\frac{\gamma_0}{2D}<\frac{\sqrt{m_0}}{2}.
+\]
+La clause \(\varepsilon<\sqrt{m_0}/2\) est donc redondante, mais
+correcte.
 
 \section{Absorption de l'entrée bornée}
 \label{annexe-energie-entree-bornee}
@@ -1042,6 +1077,71 @@ L'enveloppe \(\widehat R\) sépare désormais :
 Le résultat nécessaire au manuscrit reste le même : les trajectoires
 restent dans un ensemble borné sous des conditions suffisantes
 explicites. La borne globale est \(\widehat R\), et non \(R\).
+
+\section{Non-vacuité des conditions suffisantes}
+\label{annexe-energie-non-vacuite}
+
+Les conditions de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+ne sont pas vides : elles sont toutes satisfaites dans un régime
+particulier, sans forçage et sans dépendance de \(M\) envers la trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-temoin-non-vacuite}{}
+Soient \(N\geq1\) et \(d\geq1\). Prenons
+\[
+\lambda=0,\quad \gamma_0=1,\quad \gamma_1=0,\quad \alpha=\beta=1,\quad
+\zeta=0,\quad u_{\max}=0,
+\]
+\[
+\kappa_1=\kappa_2=\kappa_3=1,\quad r_P=r_V=\frac12,\quad
+\varepsilon=\frac18,
+\]
+l'entrée étant nulle. Pour tout état initial \(x_0\) de trace nulle et
+de pressions \(P_i(x_0)\geq0\), les variables \(H_i\) et \(V_i\) étant
+quelconques, il existe \(R>0\), \(T>0\) et \(\Theta>0\) tels que
+\(\nu(\widehat R)>0\), que \(P_i(x_0)\leq\Theta\) pour tout \(i\), et que
+toutes les hypothèses de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+soient satisfaites pour la fenêtre \(T\). En particulier, l'exécution
+hybride de Carathéodory issue de \(x_0\), définie pour tout
+\(t\geq t_0\), vérifie \(\mathcal L\leq\widehat R\) en tout point de son
+domaine hybride.
+\end{quote}
+
+\paragraph{Démonstration.}
+Pour \(\lambda=0\), \(m_0=1\) et \(L_M(0)=0\), donc \(\mu=0\) ; comme
+\(\gamma_1=0\), \(\bar\Gamma=1\) et \(D=2\). L'intervalle des
+\(\varepsilon\) admissibles est \((0,1/4)\), qui contient \(1/8\) ;
+\((S)\) est satisfaite, \(c^{-}=3/4>0\) et \(a>0\). La trace initiale
+étant nulle, \(\bar\tau=\max\{0,\alpha\sqrt d/\beta\}=\sqrt d\), et les
+hypothèses initiales de trace sont satisfaites. Sans forçage,
+\(B=0\), donc \(b=0\) et \(R_\infty=0\).
+
+Posons \(R=\mathcal L(x_0)+1>0\) ; alors \(\mathcal L(x_0)\leq R\) et
+\(R\geq2r_JR_\infty=0\). Comme \(\widehat R=r_JR>0\) et
+\(\kappa_1=1\), \(\nu(\widehat R)>0\). Puisque \(r_J=(1+q)^N\geq1\),
+posons
+\[
+T=\frac{\log(2r_J)}{2a}>0,
+\qquad\text{de sorte que}\qquad
+r_Je^{-2aT}=\frac12 .
+\]
+Posons enfin
+\(\Theta=2T\nu(\widehat R)+\sum_iP_i(x_0)+1>0\). Alors
+\(P_i(x_0)\leq\Theta\) et
+\((1-r_P)\Theta=\Theta/2>T\nu(\widehat R)\). Les trois conditions de
+fenêtre sont satisfaites, et la Proposition~\ref{prop:B-bornitude-conditionnelle},
+avec l'existence de l'exécution établie à l'Annexe~A, donne la
+conclusion. \hfill\(\square\)
+
+\paragraph{Portée.}
+Ce témoin établit la non-vacuité des conditions suffisantes dans un
+régime particulier : \(\lambda=0\), sans forçage (\(B=0\),
+\(R_\infty=0\)), trace initiale nulle. Les paramètres \(R\), \(T\) et
+\(\Theta\) sont choisis après l'état initial. Trois notions restent
+distinctes : la satisfaction des hypothèses, établie ici ; l'existence
+d'une exécution bornée, établie ici ; l'occurrence effective de sauts,
+qui n'est pas établie. Rien n'est conclu pour \(\lambda=2\), ni pour un
+forçage \(B>0\).
 
 \section{Portée et limites}\label{annexe-energie-limites}
 

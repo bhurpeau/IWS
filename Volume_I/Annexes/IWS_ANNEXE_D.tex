@@ -1450,6 +1450,96 @@ Ce résultat ne constitue pas un théorème adiabatique. Il montre
 numériquement que \(g_{\mathrm{ign}}\) est une frontière de capture,
 sensible à l'histoire du chargement.
 
+\section{Solutions du système forcé et composition des expositions}
+\label{annexe-resistance-solutions-forcees}
+
+Les expositions et l'appropriation sont définies à partir des solutions
+du système forcé réduit de la section~\ref{annexe-resistance-systeme},
+pour une intensité constante. Notons \(u=gw\) ce forçage, \(z=(x,v,\theta)\)
+l'état, et \(r=\sqrt2\,|\theta|\), de sorte que
+\(\Gamma(r)=\gamma_0+\gamma_1 r\) et \(m(r)\) sont définis pour tout
+\(\theta\) réel.
+
+\begin{quote}
+\resultheading{Proposition}{prop:D-solutions-forcees}{}
+Supposons \(\lambda\geq0\). Les autres paramètres \(\gamma_0\),
+\(\gamma_1\), \(\alpha\), \(\beta\), \(\zeta\) et le forçage constant
+\(u\) sont des réels quelconques. Alors, pour tout état \(z\in\mathbb R^3\)
+et tout intervalle \([a,b]\), \(a\leq b\), le système forcé admet une
+solution issue de \(z\) à l'instant \(a\), définie sur \([a,b]\), et
+toute autre solution issue de \(z\) coïncide avec elle sur \([a,b]\). Il
+admet de même une unique solution sur \([a,+\infty)\).
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Unicité.} Le champ est localement lipschitzien : il est de classe
+\(C^1\) en dehors du terme \(\gamma_1\sqrt2\,|\theta|\,v\), qui est
+localement lipschitzien, et \(m\) est de classe \(C^1\) pour
+\(\lambda\geq0\). Le théorème de Cauchy--Lipschitz donne l'unicité.
+
+\emph{Borne a priori.} Soit \(z(\cdot)\) une solution sur \([a,b]\).
+Comme \(|\tanh|\leq1\),
+\(|\dot\theta|\leq|\beta|\,|\theta|+|\alpha|+|u|\), et le lemme de
+Grönwall borne \(|\theta|\) sur \([a,b]\) par une constante
+\(\Theta_{a,b}\) qui ne dépend que de \(|\theta(a)|\), de \(b-a\) et des
+paramètres. Pour \(\lambda\geq0\), \(0\leq m\leq1\) ; on en déduit
+\[
+\|\dot z\|
+\leq
+\bigl(3+|\gamma_0|+\sqrt2\,|\gamma_1|\,\Theta_{a,b}+|\beta|\bigr)\|z\|
++|\alpha|+|u|+|\zeta|,
+\]
+puis, par Grönwall, une borne \(M_{a,b}\) de \(\|z\|\) sur \([a,b]\) qui
+ne dépend que de \(\|z(a)\|\), de \(b-a\) et des paramètres. Ces deux
+estimations n'utilisent que des majorations coordonnée par coordonnée ;
+elles restent vraies, avec les mêmes constantes, pour le champ composé
+avec une troncature qui réduit chaque coordonnée en valeur absolue.
+
+\emph{Existence sur \([a,b]\).} Tronquons chaque coordonnée au niveau
+\(M_{a,b}+1\). Le champ tronqué est globalement lipschitzien et borné ;
+le théorème de Picard--Lindelöf fournit une solution tronquée sur
+\([a,b]\). La borne a priori s'applique à cette solution : elle reste
+dans le cube où la troncature est l'identité, et c'est donc une solution
+du système forcé.
+
+\emph{Existence globale.} Les solutions sur \([a,a+n]\), \(n\in\mathbb N\),
+se recollent par unicité en une solution sur \([a,+\infty)\), unique
+pour la même raison. \hfill\(\square\)
+
+\paragraph{Composition.}
+Pour un épisode \(e\), actif d'intensité \(g\) et de durée \(T\geq0\), ou
+délai de durée \(T\), notons \(\Phi_e\), comme à
+l'Annexe~\ref{annexe-histoires-equivalences}, l'application qui associe à
+\(z\) l'état à l'instant \(T\) de la solution issue de \(z\), avec
+\(u=gw\) pour un épisode actif et \(u=0\) pour un délai. Par unicité, la
+solution issue de \(z\) sur une durée \(s+t\) se prolonge, à partir de
+l'état atteint à l'instant \(s\), par la solution issue de cet état : deux
+épisodes successifs de même intensité, de durées \(s\) et \(t\), agissent
+comme un seul épisode de durée \(s+t\), et de même pour deux délais.
+Cette propriété porte sur le flot à forçage constant d'une seule
+intensité. Elle est distincte de la composition chronologique des
+épisodes, \(\Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}\)
+(équation~\eqref{eq:annexe-G-composition}), qui est une définition :
+celle-ci est bien posée ici parce que chaque \(\Phi_e\) l'est, mais elle
+ne fusionne pas des épisodes d'intensités différentes et n'en permute
+pas l'ordre. Une
+exposition abrupte, où l'intensité vaut \(g\) sur \([0,T]\) avec
+\(T\geq0\), existe, est unique, et aboutit à \(\Phi_e(z_0)\) pour
+l'épisode actif \(e\) correspondant : l'application
+\(\Phi_{g,\mathcal P}^T\) de la section suivante est bien définie pour
+ce protocole. Pour tout état \(z\), la solution autonome issue de \(z\)
+est unique et globale ; son ensemble \(\omega\)-limite \(\omega_0(z)\)
+est donc déterminé de façon unique.
+
+\paragraph{Limites.}
+La composition est algébrique. Ni la continuité de \(\Phi_e\) en
+l'état, ni la continuité conjointe en la durée de l'épisode et l'état, ni l'inversibilité ne
+sont établies ici. La borne a priori dépend de l'horizon : elle ne
+fournit aucune borne uniforme, aucune dissipation et aucune convergence
+générale du semi-flot. Seules les expositions abruptes sont traitées.
+La non-vacuité de \(\omega_0(z)\) et sa qualification comme attracteur
+ne sont pas établies.
+
 \section{Définition de l'appropriation par les bassins}
 \label{annexe-resistance-definition-appropriation}
 

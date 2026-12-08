@@ -161,6 +161,13 @@ s'applique, et le Lemme d'invariance alignée sert à l'interprétation des
 coordonnées, non à la factorisation.
 \end{encadre}
 
+L'invariance alignée n'entraîne pas la suffisance. Dans un modèle jouet
+à deux canaux appariés $a,b$, un contenu lent $s$ et une variable omise
+$c$, où l'épisode actif ajoute $u+c$ à chaque canal, la symétrie qui
+échange $a$ et $b$ est préservée, donc (A2) vaut ; mais deux états
+alignés de même résumé et de valeurs de $c$ différentes reçoivent des
+réponses distinctes à une même sonde, et (A3) est en défaut.
+
 \section{Lemme d'invariance alignée}
 \label{annexe-I-lemme-invariance}
 
@@ -355,6 +362,11 @@ l'autre sans rencontrer la frontière.
 composante de réponse à une autre traverse cette frontière.
 \hfill$\square$
 
+Dans (b), la constance locale de la lecture hors de
+$\IWSFront_{\mathcal P,\IWSRes}$ est automatique, puisque cet ensemble
+est la frontière de la région de réponse ; seules interviennent la
+continuité de $H$ et la connexité de l'intervalle $I$.
+
 La section étudiée dans l'Appendice~H vérifie
 \[
 \partial A^{\mathrm{ext}}_{\mathcal P,\IWSRes}
@@ -414,7 +426,14 @@ Elle est globalement inactive sur $D$ si aucune telle paire n'existe.
 
 Ces trois niveaux ne se confondent pas. Une coordonnée peut être inactive
 au point testé, active dans un voisinage plus large, ou n'être révélée
-que par une autre classe de sondes. Pour les tableaux de synthèse du
+que par une autre classe de sondes. Deux témoins élémentaires, sur
+$Z=\mathbb R^2$ avec la coordonnée $x$ et l'ablation $x:=0$, le
+montrent. Pour la réponse $\mathbf 1[x\geq1]$, la coordonnée $x$ est
+active globalement sur $\mathbb R^2$, mais non localement en $(0,0)$ :
+la réponse est constante sur le voisinage $\{x<1\}$. Pour la réponse
+$\mathbf 1[x\leq0]$, l'ablation laisse $(0,0)$ fixe, de sorte que $x$
+n'y est pas active ponctuellement, alors qu'elle y est active
+localement, par les paires $(0,0)$, $(t,0)$ avec $t>0$ petit. Pour les tableaux de synthèse du
 Tome III, le codage est : $0$ pour aucune activité détectée, $L$ pour
 activité locale, et $P+L$ lorsqu'une activité ponctuelle par ablation est
 également observée.

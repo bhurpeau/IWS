@@ -419,7 +419,10 @@ orientation près, c'est-à-dire à l'échange des valeurs $0$ et $1$ près,
 \text{pour }s\in J.
 \end{equation}
 Cette hypothèse est locale : la même sonde peut avoir d'autres
-commutations hors de $J$.
+commutations hors de $J$. Seul compte le comportement de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ sur les contenus effectivement atteints
+par la famille préfixée : aucune caractérisation globale de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ n'est requise.
 
 \resultstep{cor:H-equation-seuil}
 \begin{encadre}[title={Corollaire \theproposition{} --- Équation de seuil}]
@@ -577,6 +580,73 @@ contenu vient du Théorème~\ref{thm:H-contenu-survivant}. Dès qu'un épisode c
 les délais laissent survivre une phase ou une pression, ou qu'une autre
 variable interne est active, la réduction à $\mathbf s$ seul n'est plus
 garantie.
+
+\paragraph{Compression sous conditions structurelles.}
+L'hypothèse de linéarité de la classe précédente n'est pas abandonnée :
+elle reste celle de la Proposition~\ref{prop:t3-compression-sous-critique}
+et fournit le calcul \eqref{eq:annexe-H-superposition} du contenu. Elle
+n'est cependant pas nécessaire à l'implication
+\eqref{eq:annexe-H-compression-equivalence}, qui vaut sous les seules
+conditions structurelles suivantes.
+
+\resultstep{prop:H-compression-structurelle}
+\begin{encadre}[title={Proposition \theproposition{} --- Compression sans hypothèse de linéarité}]
+Soient deux états initiaux $X_0$ et $X_0'$, deux préfixes
+$\mathcal A_{\mathrm{act}}$ et $\mathcal A'_{\mathrm{act}}$, délais
+d'extinction compris, un épisode de
+regraine $\mathcal G$ et une classe déclarée de sondes admissibles. On
+suppose :
+\begin{enumerate}
+\item la regraine vérifie (E1) : elle impose $y_0$ et préserve les
+  variables $(p,\chi,\theta,\mathbf s)$ ;
+\item l'état atteint après $\mathcal A_{\mathrm{act}}$ depuis $X_0$, et
+  celui atteint après $\mathcal A'_{\mathrm{act}}$ depuis $X_0'$, sont
+  dans le régime d'extinction exacte \eqref{eq:annexe-H-extinction} ;
+\item ces deux états ont le même contenu $\mathbf s$ ;
+\item (E3) vaut sous la forme suivante : pour toute sonde de la classe
+  déclarée et tout contenu $\mathbf s$, la réponse depuis l'état
+  regrainé éteint $(y_0,0,0,0,\mathbf s)$ ne dépend pas des variables
+  internes omises du résumé.
+\end{enumerate}
+Alors, pour toute sonde $\mathcal P$ de cette classe et une lecture
+terminale,
+\[
+\mathcal R^{\IWSRes}_{X_0}
+(\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P)
+=
+\mathcal R^{\IWSRes}_{X_0'}
+(\mathcal A'_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P),
+\]
+et cette réponse est celle de l'état regrainé éteint
+$(y_0,0,0,0,\mathbf s)$, quelle que soit la valeur des variables omises.
+Pour une lecture de chemin compatible au suffixe, la même égalité vaut
+pour la lecture ancrée sur le segment produit par $\mathcal P$.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Par (E1) et l'extinction exacte, la regraine conduit les deux exécutions
+aux états $(y_0,0,0,0,\mathbf s,o)$ et $(y_0,0,0,0,\mathbf s,o')$, où $o$
+et $o'$ désignent les variables omises, qui peuvent différer. Pour une
+lecture terminale, la composition des transformations d'état ramène la
+réponse à $\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P$ à la
+réponse à $\mathcal P$ depuis l'état regrainé ; pour une lecture de chemin
+compatible au suffixe, l'identité de transport
+\eqref{eq:annexe-G-identite-transport} fait de même pour la lecture
+ancrée. La condition~4 rend ces deux réponses égales à celle de
+$(y_0,0,0,0,\mathbf s)$. \hfill$\square$
+
+Aucune linéarité de la loi de mémoire, aucune sous-criticalité, aucune
+condition de bassin et aucune stabilité de la classe d'histoires par
+continuation ne sont utilisées : ces hypothèses de la classe historique
+servent à garantir l'extinction exacte et à calculer $\mathbf s$, non à
+établir la compression. Il s'agit d'une compression \emph{exacte}, qui
+suppose l'extinction exacte des variables non survivantes. Elle ne dit
+rien sous extinction approchée, qui relève seulement de la proposition
+conditionnelle~\ref{prop:H-extinction-approchee}. La condition~4 est une
+condition sur les réponses ; elle n'exige pas que le résumé soit
+dynamiquement autonome. Inversement, l'autonomie dynamique du résumé
+n'est pas requise pour la suffisance observationnelle : un résumé peut
+déterminer les réponses sans déterminer seul les transitions.
 
 \section{Structure générale des motifs}
 \label{annexe-H-motifs}

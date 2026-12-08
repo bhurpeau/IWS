@@ -367,6 +367,29 @@ famille ordonnée des quotients d'observation, non un quotient fini
 isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
 \end{encadre}
 
+\paragraph{Exemple : lecture du bassin sur la variété de repos.}
+Dans le système forcé réduit de
+l'Annexe~\ref{annexe-branche-resistante-appropriation}, prenons pour
+épisodes les épisodes actifs d'intensité \(g\) et de durée \(T\geq0\) et
+les délais, conformément à la section~\ref{annexe-resistance-solutions-forcees},
+avec \(\lambda\geq0\). La variété de repos \(\{x=0,\ v=0\}\) est
+invariante par toute histoire finie, quel que soit \(\beta\)
+(proposition~\ref{prop:D-repos-invariant}). Supposons \(\beta>0\). Depuis
+un état de repos \((0,0,\theta_0)\), la trajectoire autonome reste au
+repos et \(\theta(t)=\theta_0e^{-\beta t}\to0\) : son ensemble
+\(\omega\)-limite est \(\{0\}\). Pour la lecture terminale qui indique si
+l'ensemble \(\omega\)-limite autonome de l'état atteint est \(\{0\}\), la
+réponse vaut donc « oui » pour toute histoire depuis tout état de repos,
+et deux états de repos quelconques sont équivalents relativement à
+\((\mathfrak B,\IWSRes)\) pour \emph{toute} classe \(\mathfrak B\).
+Cette équivalence est relative à la résolution : la lecture terminale de
+la trace \(\theta\) sépare deux états de repos de traces distinctes dès
+l'histoire vide. L'exemple établit une inclusion de la variété de repos
+dans une classe, non une caractérisation de cette classe : des états
+hors de la variété peuvent relever du même bassin. L'origine n'y est pas
+qualifiée d'attracteur ; seule l'égalité des ensembles \(\omega\)-limites
+des trajectoires issues de la variété de repos est établie.
+
 \section{Transport par préfixe}
 \label{annexe-histoires-transport}
 
@@ -657,6 +680,91 @@ ancré se projette naturellement sur le quotient d'observation complet,
 puisque \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est contenue dans
 \(\sim_{\mathfrak M,\IWSRes}\).
 
+\resultstep{prop:G-ancree-maximalite}
+\paragraph{Proposition \theproposition{} --- place de l'équivalence ancrée.}
+Soit \(\IWSRes\) une lecture de chemin compatible au suffixe, sur le
+monoïde libre complet \(\mathfrak M\).
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  \emph{Maximalité.} Toute relation \(\approx\) sur \(\mathfrak X\),
+  contenue dans \(\sim_{\mathfrak M,\IWSRes}\) et compatible avec
+  l'action des histoires (\(X\approx Y\) entraîne
+  \(\Phi_{\mathcal H_1}(X)\approx\Phi_{\mathcal H_1}(Y)\) pour tout
+  \(\mathcal H_1\in\mathfrak M\)), est contenue dans
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\). L'équivalence ancrée est
+  donc la plus grande congruence contenue dans
+  \(\sim_{\mathfrak M,\IWSRes}\).
+\item[\textnormal{(ii)}]
+  \emph{Coïncidence.} Les relations
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) et
+  \(\sim_{\mathfrak M,\IWSRes}\) coïncident si et seulement si
+  \(\sim_{\mathfrak M,\IWSRes}\) est une congruence.
+\item[\textnormal{(iii)}]
+  \emph{Projection.} L'application
+  \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\to
+  \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}\), qui associe à la classe
+  ancrée de \(X\) sa classe \([X]_{\mathfrak M,\IWSRes}\), est bien définie
+  et surjective ; elle est injective si et seulement si les deux relations
+  coïncident.
+\item[\textnormal{(iv)}]
+  \emph{Inclusion stricte.} L'inclusion
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\subseteq
+  \sim_{\mathfrak M,\IWSRes}\) est stricte en général, et la projection
+  n'est alors pas injective.
+\end{enumerate}
+
+\paragraph{Démonstration.}
+Par l'identité \eqref{eq:annexe-G-identite-transport}, \(X\) et \(Y\)
+sont équivalents ancrés en \(\mathcal H_0\) sur \(\mathfrak M\) si et
+seulement si \(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y)\), puisque \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\).
+Ainsi \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) si et seulement si
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour tout \(\mathcal H_0\in\mathfrak M\).
+
+(i) Si \(X\approx Y\), alors
+\(\Phi_{\mathcal H_0}(X)\approx\Phi_{\mathcal H_0}(Y)\) pour tout
+\(\mathcal H_0\), donc
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\),
+et \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) par la caractérisation
+précédente. Avec la proposition~\ref{prop:G-congruence-nerode}~(ii),
+l'équivalence ancrée est elle-même une congruence contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+(ii) Si les deux relations coïncident,
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence par la
+proposition~\ref{prop:G-congruence-nerode}~(ii). Réciproquement, si
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence, (i) appliqué à
+\(\approx\,=\,\sim_{\mathfrak M,\IWSRes}\) donne l'inclusion manquante.
+
+(iii) L'application est bien définie par l'inclusion des relations, et
+surjective puisque toute classe \([X]_{\mathfrak M,\IWSRes}\) est l'image de la classe ancrée
+de \(X\).
+Elle est injective si et seulement si \(X\sim_{\mathfrak M,\IWSRes}Y\)
+entraîne \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\).
+
+(iv) Dans l'exemple de la remarque précédente,
+\(x\sim_{\mathfrak M,\IWSRes}y\), mais
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\) ; par la
+caractérisation, \(x\) et \(y\) ne sont pas équivalents ancrés, et leurs
+classes ancrées distinctes ont la même image.
+\hfill\(\square\)
+
+La caractérisation utilisée dans la démonstration exprime l'équivalence
+ancrée comme l'intersection des images réciproques de
+\(\sim_{\mathfrak M,\IWSRes}\) par les transformations
+\(\Phi_{\mathcal H_0}\). Sur une classe \(\mathfrak B\) stable par
+continuation (section~\ref{annexe-histoires-fermetures}), pour laquelle
+\(\mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B\) dès que
+\(\mathcal H_0\in\mathfrak B\), le transport par préfixe donne de même
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak B,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour \(\mathcal H_0\in\mathfrak B\), à partir de l'équivalence ordinaire
+pour une lecture terminale, et de l'équivalence ancrée en
+\(\mathcal H_0\) pour une lecture de chemin compatible au suffixe. Ces
+énoncés ne définissent aucun opérateur de congruence nouveau : les trois
+relations, équivalence ordinaire, équivalence ancrée en un préfixe fixé,
+équivalence ancrée en toutes les coupes, restent distinctes.
+
 La disponibilité de toutes les continuations est utilisée exactement
 ici. Les autres résultats fondamentaux de cette annexe restent valides
 sur une classe minimale.
@@ -864,6 +972,17 @@ et
 Le premier raffinement agit en sollicitant davantage le système ; le
 second en lisant plus finement une même sollicitation.
 
+Pour une complexité \(c\) fixée, la profondeur de séparation
+\eqref{eq:annexe-G-longueur-separation} est antitone sous les mêmes
+hypothèses : si \(\mathfrak B_1\subseteq\mathfrak B_2\) et
+\(\IWSRes_1\preceq\IWSRes_2\), alors
+\(\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)\leq\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y)\),
+car toute histoire de \(\mathfrak B_1\) qui sépare la paire à la
+résolution \(\IWSRes_1\) la sépare aussi dans \(\mathfrak B_2\) à la
+résolution \(\IWSRes_2\), et l'infimum est pris sur un ensemble plus
+grand. Cette antitonie ne dit rien de l'effet d'un changement de
+\(c\).
+
 \section{Système inverse des quotients d'observation}
 \label{annexe-histoires-systeme-inverse}
 
@@ -1005,6 +1124,11 @@ Proposition~\ref{prop:G-congruence-nerode}
 & Elle utilise \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) pour tout
   \(\mathcal H_0\). \\
 \addlinespace
+Proposition~\ref{prop:G-ancree-maximalite}
+& Classe complète \(\mathfrak M\) ; lecture de chemin compatible au suffixe
+& Elle utilise la même égalité ; sur une classe stable par
+  continuation, seul le transport au préfixe de la classe subsiste. \\
+\addlinespace
 Proposition~\ref{prop:G-monotonie-observabilite}
 & Classes minimales ordonnées
 & Seules l'inclusion des budgets et la projection des résolutions sont
@@ -1018,8 +1142,9 @@ Proposition~\ref{prop:G-c-independance-quotient}
 \end{longtable}
 \end{center}
 
-Ainsi, parmi ces résultats, seule la proposition de congruence complète
-requiert la classe complète \(\mathfrak M\). Les mécanismes de seuil, les
+Ainsi, parmi ces résultats, seules la proposition de congruence complète
+et la proposition qui situe l'équivalence ancrée requièrent la classe
+complète \(\mathfrak M\). Les mécanismes de seuil, les
 réductions à une sonde et les frontières construites dans les chapitres
 suivants peuvent être établis dans les classes minimales explicitement
 déclarées.
