@@ -296,4 +296,4 @@ Prochain objectif : CS3 (enrichissements validés par A-CS-10), après validatio
 | Notations | `check_notations` conforme ; `render_registry --check` OK ; `check_macros_latex` conforme |
 | Compilation | 319 pages ; 0 indéfini ; 0 overfull ; 0 erreur ; 12 underfull ; sha256 `0f052202…df54` |
 
-Commits : commit CS2, puis commit documentaire fixant `CIBLE` et `COMMIT_FR` dans `journal_cs2.py` et renseignant `commit_FR`.
+Commits : CS2 `c744e80` (« CS2 : précisions définitionnelles et rédactionnelles, limites déclarées (volume I, français) ») ; commit documentaire ultérieur fixant `CIBLE` = `COMMIT_FR` = `c744e805e03a0216bed5469d75ba38435f803103` dans `journal_cs2.py` et renseignant `commit_FR` des 94 lignes CS2 (aucun autre champ modifié). Après ce commit, `ctrl_cs2.py` reste conforme dans l'état commité (sites G0 en écart : même ensemble d'identifiants).
