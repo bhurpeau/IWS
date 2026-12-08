@@ -7,6 +7,7 @@ Les blocs de différence voisins (écart <= GAP lignes) sont regroupés en une m
 chaque modification reçoit ses métadonnées par une clé textuelle unique (META). Le script
 échoue si un bloc n'est couvert par aucune clé, ou si une clé ne couvre aucun bloc.
 
+Les extraits « après » sont lus au commit CIBLE (commit CS1), non dans l'arbre de travail.
 Usage (depuis la racine du dépôt IWS) : python3 -I audits/CS/CS1/scripts/journal_cs1.py
 """
 import csv
@@ -16,6 +17,9 @@ import subprocess
 import sys
 
 BASE = 'e6d9c77'
+# Commit portant les modifications françaises de CS1 (renseigné après validation, A-CS : commit documentaire)
+CIBLE = '3580b46304d087432c1cff78b963b5737ab9a657'
+COMMIT_FR = CIBLE
 OUT = 'audits/CS/JOURNAL_FR.csv'
 GAP = 10
 CHAMPS = ['id_mod', 'id_cs0', 'fichier_FR', 'label', 'lignes_avant', 'lignes_apres', 'nature',
@@ -182,11 +186,11 @@ REGISTRE = dict(
                  'X\\sim^{\\mathrm{anc}}_{\\mathfrak B,\\mathfrak r}Y ; aucune macro ; sorties régénérées : '
                  'canonical.yaml, NOTATIONS.md (iws-notations.sty inchangé)'),
     objet_math='I.G.ANCHORED_EQUIVALENCE', site_EN='registre commun (notation identique FR/EN, A-CS-03)',
-    traduction_requise='notationnelle', commit_FR='à attribuer (CS1 non commité)', etat_EN='à faire')
+    traduction_requise='notationnelle', commit_FR=COMMIT_FR, etat_EN='à faire')
 
 
-def git_show(path):
-    r = subprocess.run(['git', 'show', BASE + ':' + path], capture_output=True, text=True, check=True)
+def git_show(path, rev=BASE):
+    r = subprocess.run(['git', 'show', rev + ':' + path], capture_output=True, text=True, check=True)
     return r.stdout.splitlines()
 
 
@@ -221,12 +225,12 @@ def cle_ok(cle, avant, apres, label):
 
 
 def main():
-    files = subprocess.run(['git', 'diff', '--name-only', BASE, '--', 'Volume_I'], capture_output=True,
+    files = subprocess.run(['git', 'diff', '--name-only', BASE, CIBLE, '--', 'Volume_I'], capture_output=True,
                            text=True, check=True).stdout.split()
     files = [f for f in files if '/_EN_/' not in f]
     rows, used, err = [], set(), []
     for f in files:
-        a, b = git_show(f), open(f, encoding='utf-8').read().splitlines()
+        a, b = git_show(f), git_show(f, CIBLE)
         gap = 0 if f.endswith('TABLE_ENONCES.tex') else GAP
         for i1, i2, j1, j2 in clusters(a, b, gap):
             avant, apres = '\n'.join(a[i1:i2]), '\n'.join(b[j1:j2])
@@ -249,7 +253,7 @@ def main():
                 objet_math=' ; '.join(dict.fromkeys(m[5] for m in hits)),
                 site_EN='%s, label %s' % (f.replace('Volume_I/', 'Volume_I/_EN_/'), label),
                 traduction_requise=' ; '.join(dict.fromkeys(m[6] for m in hits)),
-                commit_FR='à attribuer (CS1 non commité)', etat_EN='à faire'))
+                commit_FR=COMMIT_FR, etat_EN='à faire'))
     for m in META:
         if m[2] not in used:
             err.append('clé sans bloc : %s (%s)' % (m[2], str(m[1])[:40]))

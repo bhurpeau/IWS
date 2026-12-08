@@ -250,7 +250,7 @@ Modifiés en plus à la clôture : annexe A.
 
 ## 10. Prochain objectif
 
-1. Commit du jalon CS1, puis commit documentaire renseignant `commit_FR`.
+1. Commit du jalon CS1 : `3580b46304d087432c1cff78b963b5737ab9a657`. Le champ `commit_FR` des 55 lignes du journal référence ce commit ; il est renseigné par un commit documentaire distinct (le journal est désormais généré à partir de ce commit, et non de l'arbre de travail).
 2. Ouverture de CS2 (autorisée) : tableau préalable des entrées, puis PD, PR, O, OI et HP.
 
 ## 11. Clôture : arbitrages A-CS-12 à A-CS-15 et vérifications complémentaires
