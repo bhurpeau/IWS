@@ -63,13 +63,15 @@ B,
 B:=\zeta\sqrt d+u_{\max}.
 \]
 
-Les bornes déjà établies sur la trace donnent
+L'encadrement
 
 \[
 m_0I_d\preceq M(\tau_i)\preceq I_d,
 \qquad
 m_0=\frac{1}{1+\lambda},
 \]
+vaut pour toute valeur de la trace (Annexe~A). Les bornes établies sur la
+trace donnent en outre
 
 \[
 \gamma_0
@@ -106,6 +108,12 @@ et
 L_M(\lambda)
 \bigl(\alpha\sqrt d+\beta\bar\tau\bigr).
 \]
+Ce choix de \(\bar\tau\) réalise les deux hypothèses initiales
+\(\|\tau_i(t_0)\|\leq\bar\tau\) et \(\alpha\sqrt d/\beta\leq\bar\tau\),
+dont découle la borne \(\|\tau_i\|\leq\bar\tau\) en tout point du domaine
+hybride, la trace étant inchangée aux sauts. Seules \(\bar\Gamma\) et
+\(\mu\) dépendent de \(\bar\tau\). Cette borne de trace ne dépend pas de
+la bornitude énergétique établie ci-dessous.
 
 \section{Les deux fonctionnelles}\label{annexe-energie-deux-fonctionnelles}
 
@@ -759,19 +767,41 @@ moins
 (1-r_P)\Theta.
 \]
 
-Le temps continu nécessaire est au moins
+Si ce nœud saute aux instants \(t_j<t_k\), la portion considérée
+contenant \([t_j,t_k]\), on a donc, sans division,
+
+\[
+(1-r_P)\Theta\leq\nu(K)\,(t_k-t_j).
+\]
+
+Soit \(T>0\) une durée telle que
 
 \[
 \boxed{
-\delta(K)
-=
-\frac{(1-r_P)\Theta}{\nu(K)}
+T\,\nu(K)\leq(1-r_P)\Theta
 }.
 \]
 
-Dans toute fenêtre semi-ouverte de temps continu
-\([t,t+\delta(K))\), chaque nœud saute au plus une fois. Il y a donc au
-plus \(N\) sauts dans une telle fenêtre.
+Dans toute fenêtre semi-ouverte de temps continu \([t,t+T)\), chaque nœud
+saute au plus une fois : deux sauts du même nœud dans la fenêtre
+vérifieraient \(t_k-t_j<T\), donc
+\((1-r_P)\Theta\leq\nu(K)(t_k-t_j)<(1-r_P)\Theta\) si \(\nu(K)>0\), et
+\((1-r_P)\Theta\leq0\) si \(\nu(K)=0\), ce qui est exclu puisque
+\(r_P<1\) et \(\Theta>0\). Il y a donc au plus \(N\) sauts dans une telle
+fenêtre.
+
+Lorsque \(\nu(K)>0\), la plus grande durée admissible est
+
+\[
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)} .
+\]
+
+Lorsque \(\nu(K)=0\), ce qui arrive si \(\kappa_1=\kappa_2=0\), toute
+durée \(T>0\) convient : aucun nœud ne saute deux fois tant que
+\(\mathcal L\leq K\). La quantité \(\delta(K)\) n'est définie que dans le
+premier cas.
 
 \section{Combinaison du flot et des sauts}
 \label{annexe-energie-combinaison}
@@ -832,10 +862,11 @@ Supposons
 \mathcal L(0)\leq R,
 \]
 
-et \(\nu(\widehat R)>0\), de sorte que \(\delta=\delta(\widehat R)\) est
-défini. On découpe le temps continu en fenêtres semi-ouvertes
-\(W_n=[n\delta,(n+1)\delta)\) ; un saut ayant lieu à l'instant \(n\delta\)
-appartient à \(W_n\). Pour \(s\geq0\), posons
+l'instant initial étant pris égal à \(t_0=0\), et fixons une durée \(T>0\) telle que
+\(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) ; si \(\nu(\widehat R)>0\), on
+peut prendre \(T=\delta(\widehat R)\). On découpe le temps continu en
+fenêtres semi-ouvertes \(W_n=[nT,(n+1)T)\) ; un saut ayant lieu à
+l'instant \(nT\) appartient à \(W_n\). Pour \(s\geq0\), posons
 
 \[
 F_s(R)
@@ -845,14 +876,14 @@ e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
 R+R_\infty .
 \]
 
-Supposons \(\mathcal L\leq R\) à l'instant \(n\delta\), avant les sauts
+Supposons \(\mathcal L\leq R\) à l'instant \(nT\), avant les sauts
 de cet instant. On montre qu'en tout point de l'exécution appartenant à
 \(W_n\), états intermédiaires d'une cascade compris,
 
 \[
 \mathcal L
 \leq
-(1+q)^c\,F_{t-n\delta}(R),
+(1+q)^c\,F_{t-nT}(R),
 \qquad
 c\leq N,
 \]
@@ -869,31 +900,37 @@ la préserve, puisque
 \(\mathcal L\leq r_J(R+R_\infty)=\widehat R\) sur toute la portion de
 \(W_n\) déjà parcourue ; la section~\ref{annexe-energie-temps-sejour},
 appliquée avec \(K=\widehat R\), montre qu'aucun nœud n'a sauté deux
-fois sur cette portion, de durée inférieure à \(\delta(\widehat R)\).
+fois sur cette portion, de durée inférieure à \(T\).
 Les \(c+1\) sauts portent donc sur des nœuds distincts, et
 \(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
 alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
 \(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
 
 À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
-\((n+1)\delta\),
+\((n+1)T\),
 
 \[
 \mathcal L_{\text{suivante}}
 \leq
 r_J
 \left[
-e^{-2a\delta(\widehat R)}R+R_\infty
+e^{-2aT}R+R_\infty
 \right].
 \]
 
 La quantité \(\widehat R=r_J(R+R_\infty)\) est d'abord déterminée par le
-choix de \(R\), puis \(\delta(\widehat R)\) s'en déduit. La condition
-suivante est donc une contrainte sur les paramètres vérifiée a
-posteriori, et non une équation implicite en \(R\).
+choix de \(R\), puis \(\nu(\widehat R)\) et les durées \(T\) admissibles
+s'en déduisent. La condition suivante est donc une contrainte sur les
+paramètres vérifiée a posteriori, et non une équation implicite en \(R\).
 
-Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
-des deux inégalités
+Il suffit alors que la fenêtre vérifie
+\[
+r_Je^{-2aT}\leq\frac12
+\qquad\text{et}\qquad
+R\geq2r_JR_\infty .
+\]
+Lorsque \(\nu(\widehat R)>0\), le choix \(T=\delta(\widehat R)\) conduit
+à la condition \((Z_R^\sharp)\), conjonction des deux inégalités
 
 \[
 \boxed{
@@ -911,7 +948,20 @@ r_J\frac{b}{a}
 \tag{$Z_R^\sharp$}
 \]
 
-Dans ce cas,
+On distingue deux cas.
+\begin{itemize}
+\item
+  Lorsque \(\nu(\widehat R)>0\), la contrainte de séjour borne \(T\) par
+  \(\delta(\widehat R)\), et le choix \(T=\delta(\widehat R)\) conduit à
+  \((Z_R^\sharp)\).
+\item
+  Lorsque \(\nu(\widehat R)=0\), la contrainte de séjour
+  \(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) ne limite pas \(T\). Comme
+  \(a>0\), l'inégalité \(r_Je^{-2aT}\leq\frac12\) est satisfaite pour
+  \(T\) assez grand : l'existence d'une fenêtre admissible se réduit
+  alors à la condition \(R\geq2r_JR_\infty\). La condition exponentielle
+  reste exigée pour la fenêtre \(T>0\) effectivement choisie.
+\end{itemize} Dans tous les cas,
 
 \[
 \mathcal L_{\text{suivante}}
@@ -931,19 +981,32 @@ L'argument peut être répété : par récurrence sur \(n\),
 
 \begin{quote}
 \resultheading{Proposition}{prop:B-bornitude-conditionnelle}{}
-Supposons \(\zeta\geq0\) et la condition \((S)\). Choisissons
+Supposons les hypothèses de l'Annexe~A (\(\Theta>0\), \(0\leq r_P<1\),
+\(0\leq r_V\leq1\)), \(\zeta\geq0\) et la condition \((S)\). Choisissons
 \(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
 définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
-et \(\widehat R\) comme précédemment, avec \(\nu(\widehat R)>0\). Si
-\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite,
-c'est-à-dire si
-\(r_Je^{-2a\delta(\widehat R)}\leq\frac12\) et
-\(R\geq2r_JR_\infty\), alors
+et \(\widehat R\) comme précédemment. Considérons l'exécution hybride de
+Carathéodory de l'Annexe~A issue d'un état initial \(x_0\) vérifiant
+\(0\leq P_i\leq\Theta\) et \(\mathcal L(x_0)\leq R\), la borne de trace
+\(\bar\tau\) étant définie à partir de \(x_0\) comme plus haut. S'il existe une
+durée \(T>0\) telle que
 \[
-\mathcal L(t)\leq\widehat R
+T\,\nu(\widehat R)\leq(1-r_P)\Theta,
+\qquad
+r_Je^{-2aT}\leq\frac12,
+\qquad
+R\geq2r_JR_\infty,
 \]
-pour tout temps continu \(t\). Les variables \(H_i\) et \(V_i\)
-restent donc bornées le long de toute l'exécution hybride.
+en particulier si \(\nu(\widehat R)>0\) et si \((Z_R^\sharp)\) est
+satisfaite, c'est-à-dire si \(r_Je^{-2a\delta(\widehat R)}\leq\frac12\)
+et \(R\geq2r_JR_\infty\), alors
+\[
+\mathcal L\leq\widehat R
+\]
+en tout point \((t,j)\) du domaine hybride de l'exécution, \(t\geq t_0\),
+états intermédiaires d'une cascade de sauts compris. Les variables
+\(H_i\) et \(V_i\) restent donc bornées le long de toute l'exécution
+hybride.
 \end{quote}
 
 En effet,
@@ -987,8 +1050,9 @@ La preuve repose sur deux conditions suffisantes :
 \[
 (S)
 \qquad\text{et}\qquad
-(Z_R^\sharp).
+(Z_R^\sharp),
 \]
+cette dernière sous sa forme à fenêtre lorsque \(\nu(\widehat R)=0\).
 
 Elles sont conservatrices pour plusieurs raisons :
 

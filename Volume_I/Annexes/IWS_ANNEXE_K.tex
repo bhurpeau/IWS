@@ -175,7 +175,10 @@ Théorème~\ref{thm:K-equivalence-plasticite} et le
 Corollaire~\ref{cor:K-invariance-frontiere} n'en utilisent que la
 conclusion, jointe à (P5) : ils établissent une équivalence
 observationnelle conditionnelle (\texttt{{[}PROP-COND{]}}), non l'identité
-dynamique elle-même.
+dynamique elle-même. Le choix canonique de l'identification des états des
+deux présentations, et des comparaisons d'exécutions qu'elle induit,
+n'est pas fixé non plus ; il reste une obligation ouverte, dont dépend la
+propriété d'homéomorphisme utilisée pour les frontières ambiantes.
 
 \section{Théorème d'équivalence de présentations état--loi}
 \label{annexe-K-theoreme}
@@ -221,6 +224,14 @@ exige seulement qu'elle puisse être incluse dans un état causal et
 markovien réalisable et que l'observation porte sur les exécutions.
 \end{encadre}
 
+La correspondance des exécutions utilisée ici n'est pas une comparaison
+fidèle. Une correspondance arbitraire entre les exécutions des deux
+présentations ne garantit, à elle seule, aucune richesse
+informationnelle : une comparaison qui identifie toutes les exécutions
+la satisfait trivialement. Seule une comparaison injective relie les
+relations d'égalité entre exécutions dans les deux présentations ; elle
+relie des relations, non des objets de types différents.
+
 \section{Détection de la plasticité et indécidabilité de son support}
 \label{annexe-K-detection}
 
@@ -249,8 +260,10 @@ et une sonde $\mathcal P$ pour laquelle
 \]
 Alors $z_4$ n'est pas un résumé suffisant pour cette famille et cette
 résolution. L'expérience détecte l'activité d'une coordonnée manquante.
-En revanche, le Théorème~\ref{thm:K-equivalence-plasticite} montre qu'aucune expérience fondée sur
-les exécutions ne peut décider si cette coordonnée est décrite comme un
+En revanche, sous la conclusion du Lemme~\ref{lem:K-identite-executions}
+et sous (P5), le Théorème~\ref{thm:K-equivalence-plasticite} montre
+qu'aucune propriété de la réponse restreinte à la classe commune
+$\mathfrak B$ ne peut décider si cette coordonnée est décrite comme un
 paramètre plastique de la loi ou comme une variable d'état.
 
 \resultstep{cor:K-horloge-ontologie}
@@ -262,9 +275,11 @@ ci-dessus établit l'insuffisance du résumé déclaré et l'activité
 décisionnelle d'une coordonnée supplémentaire.
 \item[\textnormal{(ii)}] \emph{Volet conditionnel.} Sous la conclusion du
 Lemme~\ref{lem:K-identite-executions}, qui reste une obligation ouverte,
-et sous (P5), l'observation ne peut pas établir, à partir des seules
-exécutions, si cette coordonnée relève intrinsèquement de la loi ou de
-l'état.
+et sous (P5), l'observation ne peut pas établir, par une propriété de
+la réponse restreinte à la classe commune $\mathfrak B$, pour des
+lectures compatibles avec (P5), si cette coordonnée relève
+intrinsèquement de la loi ou de l'état. Cette indiscernabilité n'est pas
+étendue à toute expérience concevable.
 \end{enumerate}
 \end{encadre}
 
@@ -333,6 +348,15 @@ Si une telle carte existait, les deux états auraient la même image parce
 qu'ils ont la même projection par $\pi_4$, en contradiction avec les
 issues observées. \hfill$\square$
 
+La proposition établit l'insuffisance de $\pi_4$ et l'activité
+observationnelle de $\gamma$. Elle n'établit ni le statut ontologique de
+$\gamma$, qui reste sous-déterminé
+(Corollaire~\ref{cor:K-horloge-ontologie}), ni une minimalité
+dimensionnelle : aucune dimension minimale égale à cinq n'est démontrée.
+L'existence de la carte $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
+repose sur le raccord, conditionnel, avec les hypothèses de
+l'Appendice~I appliquées à l'état augmenté.
+
 \section{Frontières de réponse sous présentation plastique}
 \label{annexe-K-frontieres}
 
@@ -366,10 +390,18 @@ côté de la loi.
 
 \resultstep{cor:K-invariance-frontiere}
 \begin{encadre}[title={Corollaire \theproposition{} --- Invariance de la frontière complète}]
-Les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
+Sous la conclusion du Lemme~\ref{lem:K-identite-executions} et sous
+(P5), les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
 d'appropriation et la même frontière dans l'état augmenté $Z_5$. Ce qui
 change est uniquement la manière de nommer la coordonnée $\gamma$.
 \end{encadre}
+
+La portée topologique doit être précisée. L'égalité des frontières
+ambiantes suppose que l'identification des états des deux présentations
+soit un homéomorphisme et que la correspondance vaille sur tout l'espace.
+Pour les frontières relatives au domaine réalisable $D$, la
+correspondance sur $D$ suffit ; un homéomorphisme ambiant en est une
+condition suffisante.
 
 \section{Décision de modélisation : frontière espèce/individu}
 \label{annexe-K-espece-individu}

@@ -578,12 +578,21 @@ transcritique \cite{kuznetsov2004elements}.
 
 \begin{quote}
 \resultheading{Proposition}{prop:D-bifurcation-transcritique}{}
-La branche résistante naît en \(g=g_c\) par une bifurcation
-transcritique. Pour \(g>g_c\) proche du seuil, elle est
-antiparallèle à l'influence :
+Supposons \(\lambda\geq0\), \(1/(1+\lambda)<\zeta<1\),
+\(\alpha,\beta,w>0\), et les conditions de friction \(\gamma_0>0\),
+\(\gamma_1\geq0\). La branche résistante naît en \(g=g_c\) par une
+bifurcation transcritique, au sens suivant : au voisinage de
+\((0,g_c)\), les équilibres sont le repos et une unique branche
+régulière \(x_{\mathrm{res}}\), qui le croise en \(g=g_c\), et la
+stabilité linéarisée s'échange entre ces deux branches en \(g_c\).
+Pour \(g>g_c\) proche du seuil, la branche résistante est antiparallèle
+à l'influence :
 \[
 x_{\mathrm{res}}(g)<0.
 \]
+L'existence, l'unicité et la pente de la branche n'utilisent pas les
+conditions de friction ; l'échange de stabilité les utilise. Aucune
+réduction à une variété centrale ni forme normale n'est mobilisée.
 \end{quote}
 
 \section{Développement au premier ordre}
@@ -1495,6 +1504,15 @@ Cette définition ne demande pas que les attracteurs soient des points
 fixes. Elle s'applique aussi aux régimes hybrides invariants décrits
 dans l'annexe précédente.
 
+La notion d'attracteur autonome y reste une hypothèse. La définition
+suppose que les ensembles \(\omega\)-limites considérés sont non vides et
+qualifiés comme attracteurs ; ces deux propriétés ne sont pas établies en
+général. Seules le sont l'existence d'une trajectoire autonome globale
+issue de l'état atteint et l'exclusion d'une vérité par vacuité de la
+lecture du bassin (section~\ref{annexe-histoires-observation}). La
+définition ne fournit donc pas, à elle seule, de verdict effectif
+d'appropriation.
+
 Elle exclut :
 
 \begin{itemize}
@@ -1827,7 +1845,20 @@ d'allumage.
 \section{Réductions exactes sous couplage mutuel}
 \label{annexe-resistance-couplage-mutuel}
 
-Considérons deux systèmes identiques, couplés symétriquement.
+Considérons deux systèmes identiques, couplés symétriquement par la
+trace. Chacun obéit, sur sa diagonale interne, à la dynamique réduite de
+la section~\ref{annexe-resistance-systeme}, sans forçage extérieur, le
+terme \(gw\) étant remplacé par l'influence de l'autre système :
+\[
+\dot x_A=v_A,
+\qquad
+\dot v_A=-\Gamma(r_A)v_A-m(r_A)x_A+\zeta\tanh x_A,
+\qquad
+\dot\theta_A=\alpha\tanh x_A+g\tanh x_B-\beta\theta_A,
+\]
+avec \(r_A=\sqrt2\,|\theta_A|\), et les mêmes équations en échangeant
+\(A\) et \(B\). Dans la suite, \(h\) désigne la position \(x\) de chaque
+système et \(\tau\) sa trace \(\theta\).
 
 \subsection{Sous-espace aligné}
 
@@ -2039,7 +2070,9 @@ Les résultats se répartissent ainsi.
 \item
   Jacobien et conditions de Routh--Hurwitz ;
 \item
-  condition algébrique de Hopf ;
+  condition spectrale de Hopf : si \(a_2a_1=a_0\) et \(a_1>0\), le
+  spectre contient \(\pm i\sqrt{a_1}\) ; la localisation \(g_H\), la
+  pulsation et la transversalité sont numériques ;
 \item
   définition de l'appropriation par les bassins ;
 \item
@@ -2101,7 +2134,9 @@ Cette annexe ne démontre pas :
 
 \begin{itemize}
 \item
-  la sous-criticité ou la sur-criticité de la bifurcation de Hopf ;
+  l'existence d'une bifurcation de Hopf au sens complet (transversalité
+  démontrée, premier coefficient de Lyapunov), ni sa sous-criticité ou
+  sa sur-criticité ;
 \item
   la géométrie globale de la séparatrice ;
 \item
@@ -2126,7 +2161,8 @@ déplace la stabilité du repos. Au premier seuil, une branche
 antiparallèle stable apparaît et produit une résistance. Une condition
 initiale peut quitter son bassin avant la rupture structurelle de cette
 branche : c'est le seuil de capture \(g_{\mathrm{ign}}\). Lorsque la
-branche perd finalement sa stabilité par Hopf, elle persiste comme
+branche perd finalement sa stabilité, par un franchissement de signature
+spectrale de Hopf établi numériquement, elle persiste comme
 configuration mais ne peut plus retenir la trajectoire.
 \end{minipage}
 }

@@ -155,7 +155,10 @@ le modèle canonique sous $\mathcal G_{\mathrm{lin}}$, $ssc$ n'apparaît
 dans aucune équation active : elle est donc inerte et
 \eqref{eq:annexe-I-inertie} est satisfaite. Sous une loi lisant $ssc$,
 le résumé devrait devenir $(p,\chi,\theta,s,ssc)$, ou la proposition
-cesserait d'être applicable.
+cesserait d'être applicable. La factorisation elle-même n'utilise que
+(A3) et (A4) ; (A2) sert seulement à rester dans le domaine où (A4)
+s'applique, et le Lemme d'invariance alignée sert à l'interprétation des
+coordonnées, non à la factorisation.
 \end{encadre}
 
 \section{Lemme d'invariance alignée}
@@ -197,12 +200,11 @@ voisinage de $\mathcal M_{\mathrm{al}}$ est une question distincte.
 \resultstep{prop:I-etat-lent-aligne}
 \begin{encadre}[title={Proposition \theproposition{} --- Paramétrage exact par l'état lent aligné}]
 Sous (A1)--(A4), pour toute sonde admissible $\mathcal P$ et toute
-résolution $\IWSRes$, il existe une application unique sur le domaine
-atteignable
+résolution $\IWSRes$, il existe une application
 \[
-\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes,
 \]
-telle que, pour tout état aligné regrainé de résumé
+unique sur l'ensemble des résumés effectivement atteints, telle que, pour tout état aligné regrainé de résumé
 $z=(p,\chi,\theta,s)$,
 \begin{equation}
 \label{eq:annexe-I-proposition}
@@ -235,9 +237,10 @@ $ssc_0$ et posons
 Par (A3), cette définition ne dépend pas du choix de $ssc_0$. Par (A1),
 l'exécution et sa lecture sont univoques. Ainsi
 $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ est bien définie et toute histoire
-qui dépose le même $z$ reçoit la même réponse. L'unicité sur le domaine
-atteignable est immédiate, puisque la valeur de la carte y est imposée
-par la réponse du système. \hfill$\square$
+qui dépose le même $z$ reçoit la même réponse. L'unicité sur l'ensemble des
+résumés atteints est immédiate, puisque la valeur de la carte y est
+imposée par la réponse du système ; hors de cet ensemble, elle n'est pas
+déterminée. \hfill$\square$
 
 \section{Relation avec la réduction au contenu survivant}
 \label{annexe-I-relation-H}
@@ -295,6 +298,16 @@ z\in Z
 \widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)=1
 \right\}.
 \]
+Pour cette lecture binaire, l'attracteur de référence du verdict est
+fixé par le protocole, comme à l'Appendice~H : il est déclaré une fois
+pour toutes, indépendamment de l'état regrainé sondé, et la lecture est
+terminale au sens de l'Appendice~G. Cette référence n'est pas un
+attracteur universel. Sa fixation est une convention de protocole,
+distincte de l'existence de l'attracteur, de la non-vacuité des
+ensembles \(\omega\)-limites et de leur qualification dynamique comme
+attracteur, qui ne sont pas établies ici. Le cadre général n'exclut pas
+d'autres lectures, dont la référence n'est pas fixée ; elles ne sont
+alors pas terminales.
 Sa frontière relative dans $Z$ est
 \begin{equation}
 \label{eq:annexe-I-Sigma}
@@ -349,11 +362,13 @@ La section étudiée dans l'Appendice~H vérifie
 \IWSFront_{\mathcal P,\IWSRes}
 \cap Z_{\mathrm{ext}}
 \]
-lorsque l'intersection est transverse et qu'aucune portion de frontière
-ne contient la section entière. En général, la frontière de la
-restriction est à comprendre relativement à $Z_{\mathrm{ext}}$ ; elle
-peut différer de la simple intersection en cas de tangence ou de
-coïncidence locale.
+si et seulement si chaque point de cette intersection est adhérent, dans
+$Z_{\mathrm{ext}}$, aux deux régions de réponse restreintes à
+$Z_{\mathrm{ext}}$ (accessibilité bilatérale). La frontière de la
+restriction, prise relativement à $Z_{\mathrm{ext}}$, est toujours
+contenue dans l'intersection ; la condition d'accessibilité bilatérale,
+nécessaire et suffisante pour l'égalité, n'est pas différentielle. Elle
+peut échouer en cas de tangence ou de coïncidence locale.
 
 \section{Activité des coordonnées lentes}
 \label{annexe-I-activite}
@@ -502,7 +517,8 @@ dans un espace plus grand.
 Pour une lecture portant sur le chemin entier, la simple égalité des
 états terminaux ne suffit pas à comparer des histoires complètes. La
 factorisation de cette annexe concerne la réponse de la sonde suffixe à
-partir de l'état regrainé ; son transport à une histoire concaténée
+partir de l'état regrainé ; son transport à une histoire concaténée,
+par l'identité de transport \eqref{eq:annexe-G-identite-transport},
 requiert la compatibilité au suffixe de l'Appendice~G.
 
 \paragraph{Extinction approchée.}
@@ -526,6 +542,14 @@ comme dans Proposition~\ref{prop:H-extinction-approchee}.
 Une coordonnée inactive à une résolution grossière peut devenir active
 à une résolution plus fine. La suffisance et l'activité sont toujours
 relatives à $(\mathfrak B,\IWSRes)$.
+
+\paragraph{Instanciation.}
+Les résultats de cette annexe sont établis sous (A1)--(A4). La
+vérification complète de (A3) dans le modèle canonique, que l'encadré
+sur l'hypothèse markovienne motive par l'inertie de $ssc$, celle de
+l'invariance des transitions par alignement et le raccord exact avec
+l'Appendice~H relèvent de l'instanciation ; elles restent des
+obligations ouvertes.
 
 \section{Dépendances logiques et usages}
 \label{annexe-I-dependances}

@@ -450,7 +450,10 @@ a_{x}<0.
 \]
 
 Comme \(a_{x}\neq0\), l'origine et la branche non nulle se croisent dans
-une bifurcation transcritique \citep{kuznetsov2004elements}.
+une bifurcation transcritique \citep{kuznetsov2004elements}, au sens de
+la structure locale des équilibres et de l'échange de stabilité
+linéarisée, sans variété centrale ni forme normale
+(Proposition~\ref{prop:D-bifurcation-transcritique}).
 
 \begin{quote}
 \resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP{]}}} Supposons \(\lambda\geq0\),
@@ -518,7 +521,7 @@ imaginaire. La pulsation mesurée est
 
 soit une période d'environ \(18{,}8\).
 
-Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. La transversalité est vérifiée numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
+Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. Seule cette signature est démontrée analytiquement : lorsque \(a_2a_1=a_0\) avec \(a_1>0\), le spectre contient la paire \(\pm i\sqrt{a_1}\) (Annexe~\ref{annexe-branche-resistante-appropriation}). La localisation \(g_H\), la pulsation \(\omega_H\) et la transversalité sont établies numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
 
 La racine résistante ne disparaît pas à \(g_H\). Elle persiste au-delà, mais devient instable. Par exemple, à \(g=0{,}145\),
 
@@ -659,6 +662,12 @@ depuis \(z_0\) si
 où \(\mathcal A_0\) et \(\mathcal A_1\) sont des attracteurs autonomes de
 \(B\).
 \end{quote}
+
+La notion d'attracteur autonome reste ici une hypothèse : la non-vacuité
+des ensembles \(\omega\)-limites et leur qualification comme attracteurs
+ne sont pas établies en général, et la définition ne fournit pas, à elle
+seule, de verdict effectif (sections~\ref{annexe-resistance-definition-appropriation}
+et~\ref{annexe-histoires-observation}).
 
 Cette définition exclut trois situations :
 
@@ -963,7 +972,9 @@ si
 \]
 
 Dans le cas contraire, le seuil est inaccessible : la saturation de
-\(g_{\mathrm{eff}}\) reste sous \(g_\star^0\).
+\(g_{\mathrm{eff}}\) reste strictement sous \(g_\star^0\) pour tout
+\(g\geq0\), y compris dans le cas d'égalité \(\rho=\eta wg_\star^0\), où
+\(g_\star^0\) n'est atteint qu'à la limite \(g\to\infty\).
 
 Pour
 
@@ -1015,7 +1026,7 @@ R1 allonge la durée nécessaire à l'appropriation :
 0,30 & 12,3 & 26,2 \\
 \end{longtable}
 
-La loi R1 minimale ne produit pas d'hystérésis propre en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un unique équilibre \(q_\infty(g)\), globalement stable.
+La loi R1 minimale ne produit pas d'hystérésis propre de l'interface en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel toute solution converge exponentiellement. Cette unicité porte sur le sous-système \(q\) ; le receveur forcé peut posséder des équilibres coexistants, qui relèvent de sa propre dynamique.
 
 Une hystérésis demanderait une loi supplémentaire, par exemple des seuils distincts ou plusieurs branches d'équilibre.
 
@@ -1107,11 +1118,12 @@ x=0,
 v=0,
 \]
 
-la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle attractif d'événements de période \(\Delta(g).\)
+la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
-Entre deux Kairos, \(\chi\) suit une loi exponentielle. La condition
-\(p=\Theta\) qui définit le prochain événement conduit à une équation
-transcendante pour \(\Delta\).
+Entre deux Kairos, \(\chi\) suit une loi exponentielle. Le prochain
+événement a lieu au premier passage de \(p\) au seuil \(\Theta\), à un
+temps \(\Delta\in(0,\infty]\) ; lorsque ce temps est fini, la condition
+\(p=\Theta\) conduit à une équation transcendante pour \(\Delta\).
 
 La carte est donc explicite une fois \(\Delta\) connu, mais \(\Delta\)
 doit être calculé numériquement.
@@ -1164,23 +1176,22 @@ les quatre intensités testées.
 
 \section{Stabilité du repos}\label{t2-stabilite-du-repos}
 
-Dans la réduction R2 considérée, la dynamique linéaire de \((x,v)\) sur le cycle est périodique. Sa stabilité est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète.
+Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi.
 
-Le cycle réduit perd sa stabilité lorsque son multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
-
-Le calcul donne
+Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque le multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+Le calcul numérique donne
 
 \[
 g_F=0{,}0763.
 \]
 
+Pour les paramètres et le domaine de couplage explorés numériquement, un seul franchissement du cercle unité a été observé ; cette observation n'est ni une preuve d'unicité globale, ni une preuve de monotonie du rayon spectral en \(g\).
+
 Le critère quasi-statique
-
 \[
-\bar\theta=\theta_{\mathrm{ign}}
+\bar\theta=\theta_{\mathrm{ign}},
 \]
-
-donne
+où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne
 
 \[
 g_F^{qs}=0{,}0760.
@@ -1211,10 +1222,10 @@ Signification
 \bottomrule\noalign{}
 \endlastfoot
 \(g_K\) & 0,03608 & apparition d'une activité événementielle soutenue \\
-\(g_F\) & 0,0763 & perte de stabilité locale du cycle R2 réduit \\
+\(g_F\) & 0,0763 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
 \(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
 la perturbation initiale et le protocole de référence \\
-\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne \\ & non observée jusqu'à 0,30 & seuil éventuel non identifié \\
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne ; seuil éventuel non identifié \\
 \end{longtable}
 
 Le seuil \(g_K\) possède la formule
@@ -1225,6 +1236,13 @@ g_K
 \frac{\Theta\kappa_3\lambda_\chi}
 {\kappa_\chi\sqrt2\,w}.
 \]
+Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent.
+
+L'ordre
+\[
+g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0{,}30<g_H^{R2},
+\]
+la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
 La valeur
 
@@ -1782,7 +1800,7 @@ La dyade minimale fournit les résultats suivants.
 \item
   La perméabilité dynamique R1 étudiée protège en saturant l'intensité transmise.
 \item
-  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité locale et appropriation.
+  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité linéaire du repos périodique et appropriation.
 \item
   Deux expositions identiques peuvent produire des issues différentes selon la phase de réception.
 \item

@@ -134,8 +134,9 @@ q_\infty(g)
 }
 \]
 
-L'équilibre \(q_\infty(g)\) est globalement exponentiellement stable,
-avec un temps caractéristique
+L'équilibre \(q_\infty(g)\) est l'équilibre unique de la dynamique de
+\(q\) ; il est globalement attractif, toute solution y convergeant
+exponentiellement, avec un temps caractéristique
 
 \[
 \boxed{
@@ -300,7 +301,8 @@ seuil en régime soutenu.
 
 \begin{quote}
 \resultheading{Proposition}{prop:E-transport-seuil-R1}{}
-R1 transporte un seuil \(g_\star^0\) par la formule précédente lorsque
+R1 transporte le seuil quasi-statique associé à \(g_\star^0\) par la
+formule précédente lorsque
 \[
 \frac{\rho}{\eta w}>g_\star^0.
 \]
@@ -308,8 +310,15 @@ Lorsque
 \[
 \frac{\rho}{\eta w}\leq g_\star^0,
 \]
-le seuil est inaccessible par une augmentation finie de \(g\).
+le seuil est inaccessible par une augmentation finie de \(g\) :
+\(g_{\mathrm{eff}}^\infty(g)<g_\star^0\) pour tout \(g\geq0\), y compris
+dans le cas d'égalité, où \(g_\star^0\) n'est atteint qu'à la limite
+\(g\to\infty\).
 \end{quote}
+
+Ce transport est quasi-statique : il porte sur le couplage effectif
+asymptotique \(g_{\mathrm{eff}}^\infty\) à \(g\) fixé, non sur la
+dynamique transitoire de la perméabilité.
 
 \section{Protection absolue et protection de la résistance}
 \label{annexe-r1-protection}
@@ -415,7 +424,10 @@ q_0-q_\infty(g)
 e^{-a_R(g)t}.
 \]
 
-Son intégrale totale est
+Sous les hypothèses du modèle, \(\rho>0\), \(\eta>0\), \(g\geq0\), et
+pour \(w>0\), on a \(a_R(g)=\rho+\eta gw>0\). Pour toute valeur initiale
+\(q_0\), l'excès est donc intégrable sur \((0,\infty)\), et son
+intégrale totale est
 
 \[
 \boxed{
@@ -458,11 +470,16 @@ l'interface.
 \label{annexe-r1-absence-hysteresis}
 
 Pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un
-équilibre unique \(q_\infty(g)\), globalement stable.
+équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel
+toute solution converge exponentiellement.
 
 Il n'existe donc ni branche ouverte ni branche fermée coexistantes à
 la même valeur de \(g\). La loi R1 minimale ne produit pas
-d'hystérésis propre.
+d'hystérésis propre de l'interface : l'unicité et l'attractivité de
+l'équilibre portent sur le sous-système \(q\). Elles ne s'étendent pas
+au receveur forcé par \(g_{\mathrm{eff}}^\infty(g)\), qui peut posséder
+des équilibres coexistants à la même valeur de \(g\) ; une telle
+coexistence relève de la dynamique du receveur, non de l'interface.
 
 Une hystérésis demanderait un mécanisme supplémentaire, par exemple :
 
@@ -719,12 +736,20 @@ Après un événement,
 p_0=r_P\Theta.
 \]
 
-Le prochain Kairos se produit au plus petit temps positif
-\(\Delta\) tel que
+Le temps de premier passage \(\Delta\in(0,\infty]\) est le plus petit
+temps \(t>0\) tel que
 
 \[
-p(\Delta)=\Theta.
+p(t)=\Theta,
 \]
+
+s'il en existe un, et \(\Delta=\infty\) sinon. Lorsque \(r_P<1\), on a
+\(p_0<\Theta\) ; l'ensemble des temps \(t>0\) où \(p(t)=\Theta\) est
+alors, s'il est non vide, fermé et éloigné de \(0\), de sorte que son
+plus petit élément existe et est strictement positif. Le prochain Kairos
+se produit à l'instant \(\Delta\) lorsque celui-ci est fini ; lorsque
+\(\Delta=\infty\), aucun nouvel événement ne se produit. Un temps de
+passage absent n'est jamais assimilé à un temps nul.
 
 Cette équation combine deux exponentielles de taux différents. Elle
 est explicite en \(p(t)\), mais transcendante en \(\Delta\).
@@ -799,6 +824,45 @@ g_K=0{,}03608.
 sans perturbation : la période diverge. Pour \(g>g_K\), la pression
 finit par franchir \(\Theta\) après chaque relaxation.
 
+\paragraph{Domaine de la caractérisation.}
+Cette caractérisation s'entend sur le domaine
+\[
+\{\,0\leq\chi\leq\chi_\infty,\ p<\Theta\,\}.
+\]
+L'intervalle \([0,\chi_\infty]\) est invariant par le flot de \(\chi\)
+et par les sauts \(\chi\mapsto(1-r_\chi)\chi\), \(0\leq r_\chi\leq1\).
+Pour \(g\leq g_K\), \(\chi_0\leq\chi_\infty\) et \(p_0<\Theta\), la
+pression vérifie
+\[
+p(t)\leq e^{-\kappa_3t}p_0+p_\infty\left(1-e^{-\kappa_3t}\right)<\Theta
+\qquad(t\geq0),
+\]
+et aucun premier passage n'a lieu. Pour \(g>g_K\), un premier passage
+fini a lieu depuis tout \(p_0<\Theta\), quelle que soit la charge
+initiale \(\chi_0\). La condition \(p<\Theta\) n'est pas invariante par
+le flot non interrompu lorsque \(g>g_K\) : la pression atteint
+\(\Theta\), ce qui déclenche un événement, après lequel
+\(p=r_P\Theta<\Theta\). Lorsque \(\chi_0>\chi_\infty\), rien n'est
+affirmé ici sur le nombre ni sur la finitude des événements, au-delà de
+ce premier passage.
+
+L'activité événementielle est dite soutenue lorsqu'elle comporte une
+infinité d'événements dont les instants divergent. Cette notion est
+distincte de la seule existence d'un premier passage depuis chaque état
+post-événement : la présente section établit cette dernière, et son
+itération, que permettent l'invariance de \([0,\chi_\infty]\) et le
+retour \(p=r_P\Theta<\Theta\) après chaque saut ; elle n'y développe pas
+la divergence des instants.
+
+\paragraph{Note de portée provisoire.}
+Pour \(g>g_K\), \(0\leq r_P<1\) et \(0\leq r_\chi\leq1\), l'existence
+d'un cycle de l'interface et, depuis toute charge
+\(\chi_0\in[0,\chi_\infty]\), celle d'une suite infinie de premiers
+passages à instants divergents sont établies dans la formalisation
+associée à ce volume.
+Leurs démonstrations ne sont pas reproduites dans la présente version ;
+ces existences ne sont pas des questions ouvertes.
+
 Cette formule caractérise l'apparition d'une activité événementielle
 soutenue. Elle ne dit rien, à elle seule, sur la stabilité du repos
 dans les variables \((x,v)\).
@@ -815,12 +879,14 @@ Notons
 la charge immédiatement après le \(n\)-ième événement.
 
 Pour une valeur donnée \(\chi_n^+\), le temps
-\(\Delta_n\) jusqu'au prochain événement est le plus petit zéro positif
-de
+\(\Delta_n\in(0,\infty]\) jusqu'au prochain événement est le temps de
+premier passage de
 
 \[
-p(t;\chi_n^+,r_P\Theta)-\Theta.
+p(t;\chi_n^+,r_P\Theta)
 \]
+
+au seuil \(\Theta\).
 
 La charge juste avant l'événement suivant vaut
 
@@ -853,7 +919,8 @@ e^{-\lambda_\chi\Delta_n}
 }
 \]
 
-Cette relation définit une application de retour scalaire
+Cette relation, définie aux charges \(\chi_n^+\) pour lesquelles
+\(\Delta_n\) est fini, définit une application de retour scalaire
 
 \[
 \chi_{n+1}^+
@@ -955,13 +1022,25 @@ r_P\Theta
 }
 \]
 
-Il s'agit d'une équation scalaire transcendante en \(\Delta\).
+Il s'agit d'une équation scalaire transcendante en \(\Delta\). Un
+cycle de l'interface est la donnée d'une période finie \(\Delta\),
+temps de premier passage depuis l'état post-événement, qui vérifie
+cette équation, et de la charge \(\chi_\ast^-(\Delta)\) associée.
+Plusieurs solutions de l'équation de période ne sont pas exclues par les
+résultats établis ici.
 
 Pour les paramètres étudiés et \(g>g_K\), la résolution numérique
-donne un cycle attractif de l'interface. L'existence du seuil \(g_K\)
+donne un cycle de l'interface, attractif dans les simulations. L'existence du seuil \(g_K\)
 et les formules précédentes sont analytiques ; l'unicité et
-l'attractivité globales du cycle pour toute valeur admissible des
-paramètres ne sont pas démontrées ici.
+l'attractivité du cycle pour toute valeur admissible des
+paramètres ne sont pas démontrées ici
+(\S\,\ref{annexe-interfaces-limites}).
+
+On réserve l'expression \emph{cycle de l'interface} à l'orbite
+périodique du sous-système \((\chi,p)\), et l'expression \emph{repos
+périodique} à la solution \(x=v=0\) portée par ce cycle. L'attractivité
+du premier et la stabilité de Floquet du second sont deux propriétés
+distinctes.
 
 \subsection{Application de retour de la trace}
 \label{annexe-r2-retour-trace}
@@ -1097,7 +1176,7 @@ est ce débit divisé par le taux d'oubli \(\beta\).
 
 \begin{quote}
 \resultheading{Proposition}{prop:E-trace-moyenne-R2}{}
-Dans le cycle événementiel stationnaire de R2,
+Sur tout cycle admissible de l'interface de R2, la trace étant en régime stationnaire, sans hypothèse d'unicité ni d'attractivité du cycle,
 \[
 \text{trace moyenne}
 =
@@ -1159,7 +1238,8 @@ r_\ast(t)
 \sqrt2\,\theta_\ast(t).
 \]
 
-La linéarisation de la dynamique de l'état autour du repos est
+Le long d'un cycle de l'interface fixé, la linéarisation de la
+dynamique de l'état autour du repos est
 
 \[
 \frac{\mathrm d}{\mathrm dt}
@@ -1190,7 +1270,7 @@ A_g(t)
 }
 \]
 
-La matrice \(A_g(t)\) est périodique de période \(\Delta(g)\).
+La matrice \(A_g(t)\) est périodique de période \(\Delta\), la période du cycle choisi.
 
 Notons \(\Phi_g(t)\) la matrice fondamentale définie par
 
@@ -1232,6 +1312,16 @@ R_V\Phi_g(\Delta(g)).
 }
 \]
 
+L'indice \(g\) est une abréviation. La matrice \(A_g\), la matrice
+fondamentale \(\Phi_g\) et la monodromie \(\mathcal M_g\) sont attachées
+à un cycle de l'interface \((\Delta,\chi_\ast^-(\Delta))\) de paramètre
+\(g\), et \(\mathcal M_g\) se lit
+\(\mathcal M(\Delta,\chi_\ast^-(\Delta))\). L'unicité du cycle n'étant
+pas démontrée, cette notation présuppose une sélection d'un cycle pour
+chaque \(g\) ; aucune sélection canonique, ni continue en \(g\), n'est
+établie. Dans les calculs, le cycle est celui que fournit la résolution
+numérique.
+
 Le repos périodique est linéairement stable dans cette réduction si
 
 \[
@@ -1248,6 +1338,11 @@ cercle unité :
 \rho_{\mathrm{sp}}(\mathcal M_{g_F})=1.
 }
 \]
+
+Pour les paramètres et le domaine de couplage explorés numériquement, un
+seul franchissement du cercle unité a été observé. Cette observation
+n'est ni une preuve d'unicité globale du franchissement, ni une preuve
+de monotonie du rayon spectral en \(g\).
 
 La période \(\Delta(g)\) et la matrice fondamentale doivent être
 calculées numériquement. Le multiplicateur de Floquet n'est donc pas
@@ -1268,6 +1363,18 @@ le Tome II :
 \item
   la relaxation de \(v\) est incluse par \(R_V\).
 \end{itemize}
+
+Au repos \(x=v=0\), les composantes \((x,v)\) du champ sont nulles pour
+toute valeur de la trace, et la variation de la trace n'entre pas, au
+premier ordre, dans les équations de \((x,v)\). À trace gelée, ces
+équations valent exactement la partie linéaire \(A_g\) augmentée d'un
+reste \(\zeta(\tanh x-x)\) d'ordre supérieur. La réduction est donc
+triangulaire : l'horaire des événements et la trace sont imposés par le
+cycle choisi, et les variables \((x,v)\) les subissent sans rétroagir.
+Que l'horaire soit fixé par \((\chi,p)\) indépendamment de \((x,v)\)
+est une hypothèse de modèle, non un théorème. Le modèle linéaire
+impulsif réduit est \(\dot y=A_g(t)y\) sur \([0,\Delta]\), recollé par
+\(y^+=R_Vy^-\) aux instants \(k\Delta\).
 
 Dans le noyau complet, la pression contient aussi des termes en
 \(\|x\|\) et \(\|v\|\). Ces normes ne sont pas différentiables au
@@ -1293,20 +1400,17 @@ g_F=0{,}0763.
 Ce seuil est l'analogue local du seuil de stabilité du repos dans un
 système à coefficients périodiques.
 
-Il est distinct de \(g_K\) :
-
+Il est distinct de \(g_K\), et la comparaison numérique donne
 \[
 g_K<g_F.
 \]
-
 Pour
-
 \[
 g_K<g<g_F,
 \]
-
-l'interface produit déjà des événements soutenus, mais le repos reste
-stable dans les variables \((x,v)\).
+l'interface produit déjà des événements soutenus, mais le repos
+périodique reste linéairement stable dans les variables \((x,v)\), dans
+la réduction considérée.
 
 \subsection{Approximation quasi-statique}
 \label{annexe-r2-quasi-statique}
@@ -1318,6 +1422,11 @@ Définissons le seuil scalaire par composante
 =
 \frac{\tau_{\mathrm{ign}}}{\sqrt2}.
 \]
+
+Cette identité est un changement de variable exact : elle découle de
+la réduction diagonale \(r_\ast=\sqrt2\,\theta_\ast\), le frottement et
+la raideur étant évalués en \(\sqrt2\,\theta\). Seul son emploi ci-dessous
+relève de l'approximation.
 
 Une approximation simple remplace la trace périodique par sa moyenne
 et impose
@@ -1382,8 +1491,8 @@ contact soutenu.
 g>g_F
 \]
 
-signifie que le cycle périodique du repos est localement instable dans
-la réduction de Floquet.
+signifie, au-delà du franchissement observé numériquement, que le repos
+périodique est linéairement instable dans la réduction de Floquet.
 
 \subsubsection{Appropriation}
 
@@ -1481,18 +1590,21 @@ au-delà de \(0{,}30\). Plusieurs possibilités restent ouvertes :
 \label{annexe-r2-hierarchie}
 
 Pour le protocole et les paramètres étudiés,
-
 \[
 \boxed{
 g_K
 <
 g_F
 <
-g_{\mathrm{app}}^{R2}
+g_{\mathrm{app}}^{R2}(x_0;\mathcal P)
 <
-g_H^{R2}.
+0{,}30
+<
+g_H^{R2},
 }
 \]
+la dernière inégalité ayant un sens si ce seuil existe. Cette chaîne est
+numérique ; l'ordre analytique des quatre seuils n'est pas établi.
 
 Les quatre objets sont :
 
@@ -1644,6 +1756,40 @@ g_F^{qs}=0{,}0760,
 
 les périodes \(\Delta(g)\), et les valeurs de
 \(T^\ast\) sous R1.
+
+\subsection{Questions ouvertes}
+
+Les questions suivantes sont ouvertes (\texttt{{[}OUVERT{]}}) ; aucune
+n'est employée comme résultat établi.
+
+\begin{itemize}
+\item
+  l'unicité du cycle de l'interface pour \(g>g_K\) : la multiplicité des
+  solutions de l'équation de période n'est pas exclue ;
+\item
+  l'attractivité du cycle de l'interface, constatée numériquement ;
+\item
+  la stabilité non linéaire du repos périodique : seul le critère
+  linéaire \(\rho_{\mathrm{sp}}(\mathcal M_g)<1\) de la réduction
+  linéaire impulsive est traité ;
+\item
+  l'existence, l'unicité et la localisation d'un franchissement
+  spectral du cercle unité en \(g\) ; \(g_F=0{,}0763\) est une valeur
+  numérique ;
+\item
+  la monotonie du rayon spectral en \(g\), qui supposerait au préalable
+  une sélection continue de cycle ;
+\item
+  l'ordre analytique des quatre seuils
+  \(g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}\), établi seulement
+  numériquement.
+\end{itemize}
+
+Cinq propriétés restent distinctes : l'existence d'un cycle de
+l'interface, son unicité, son attractivité, la sélection dynamique, au
+sens de la convergence effective des suites d'événements vers ce cycle,
+et la stabilité de Floquet du repos périodique qu'il porte. Aucune ne
+se déduit ici d'une autre.
 
 \subsection{Faits de bassin ou de protocole}
 

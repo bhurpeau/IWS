@@ -247,7 +247,9 @@ application avec la lecture $\omega_\IWSRes$, on définit
 (y_0,0,0,0,\mathbf s)
 \right).
 \end{equation}
-Il vient immédiatement
+Les variables autres que le contenu y sont fixées à la référence
+$(y_0,0,0,0)$ de l'état regrainé ; sous (E3), cette définition ne dépend
+d'aucune autre information sur l'histoire. Il vient immédiatement
 \[
 \mathcal R_X^{\IWSRes}(\mathcal P)
 =
@@ -293,7 +295,10 @@ A_{\mathcal P,\IWSRes}
 \IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)=1
 \right\}
 \]
-est l'ensemble d'appropriation de la sonde sur la section éteinte. Sa
+est l'ensemble d'appropriation de la sonde sur la section éteinte.
+L'attracteur de référence de ce verdict est fixé par le protocole :
+toute expérience part de l'état éteint $(y_0,0,0,0,\mathbf s)$, et la
+lecture est terminale au sens de l'Appendice~G. Sa
 frontière
 \[
 \partial A_{\mathcal P,\IWSRes}
@@ -810,6 +815,11 @@ la segmentation déclarée, conformément à l'Appendice~G.
 Une petite norme résiduelle ne garantit pas une même issue au voisinage
 d'une frontière. La proposition~\ref{prop:H-extinction-approchee} exige des hypothèses de
 stabilité supplémentaires.
+
+\paragraph{Instanciation.}
+Les hypothèses (E1) et (E3), l'exactitude de l'extinction et la carte
+d'écriture sont posées dans le cadre de cette annexe ; leur vérification
+dans le modèle canonique est une obligation d'instanciation ouverte.
 
 \section{Dépendances logiques et usages}
 \label{annexe-H-dependances}

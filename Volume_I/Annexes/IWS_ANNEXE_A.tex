@@ -1162,6 +1162,15 @@ Nous pouvons maintenant assembler les résultats.
   Entre deux sauts, aucune composante ne peut exploser en temps fini.
 \end{enumerate}
 
+On appelle ici \emph{exécution hybride} une suite de segments de flot,
+chacun absolument continu et satisfaisant les équations presque partout
+au sens de Carathéodory, séparés par les sauts définis ci-dessus.
+L'unicité porte sur cette classe : la seule condition de satisfaire les
+équations presque partout, sans continuité absolue, ne suffit pas, des
+fonctions de type Cantor pouvant alors s'y conformer. Une condition
+initiale est \emph{admissible} si elle vérifie \(0\leq P_i\leq\Theta\)
+pour tout \(i\).
+
 \begin{quote}
 \resultheading{Proposition}{prop:A-execution-hybride-unique}{}
 Pour toute condition initiale admissible et toute entrée mesurable
@@ -1171,7 +1180,10 @@ pour tout temps continu positif.
 
 L'unicité est entendue pour les conventions déterministes retenues :
 priorité au saut sur \(C\cap D\), choix du plus petit indice et
-départage des similarités par l'indice.
+départage des similarités par l'indice. La sémantique hors du domaine
+admissible n'est pas traitée : les conditions \(P_i=\Theta\) et
+\(P_i\geq\Theta\) de déclenchement ne coïncident que lorsque
+\(P_i\leq\Theta\).
 
 \section{Portée et limites}
 \label{annexe-existence-limites}

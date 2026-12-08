@@ -102,7 +102,8 @@ K_\kappa
 =
 D_{\mathrm r}\setminus\bigcup_k C_k.
 \end{equation}
-Il contient les points où la signature n'est pas localement constante.
+Il est exactement l'ensemble des points où la signature n'est pas
+localement constante, et il est fermé dans $D_{\mathrm r}$.
 Il peut comprendre des surfaces de changement d'événement, des coins,
 des intersections multiples ou des ensembles plus singuliers.
 
@@ -193,7 +194,8 @@ décrire le raccord éventuel entre des morceaux cellulaires distincts.
 Supposons :
 \begin{enumerate}
 \item l'exécution déterministe sur $D_{\mathrm r}$ ;
-\item une signature $\kappa$ localement constante hors de $K_\kappa$ ;
+\item une signature $\kappa$ localement constante hors de $K_\kappa$,
+ce que la définition \eqref{eq:annexe-J-K} assure ;
 \item sur chaque cellule hybride $C$, une factorisation
 $\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ ;
 \item pour la description locale par niveau, une observable pré-binaire
@@ -258,7 +260,8 @@ et $g_C=y$, on a $\mathrm dg_C\neq0$ mais $\IWSFront\cap C^\circ=\varnothing$,
 alors que le niveau zéro rencontre $C^\circ$ selon la droite $y=0$. Si
 zéro est une valeur régulière d'une observable de classe $C^1$ sur un
 ouvert ambiant, le théorème des fonctions implicites donne en outre une
-hypersurface locale.
+hypersurface locale ; cette régularité n'est pas utilisée par les
+égalités d'ensembles précédentes.
 
 Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
 de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
@@ -295,6 +298,14 @@ constante en $t_*$.
 recomposition et à l'adhérence d'un pli cellulaire qui change déjà le
 signe de l'observable.
 \end{description}
+
+Une bascule effective est en particulier un point de bascule au sens de
+l'Appendice~H : la réponse n'y est constante sur aucun voisinage. La
+réciproque est fausse, et les énoncés établis pour les points de bascule
+valent a fortiori pour les bascules effectives. Les types C et K forment
+une partition des bascules ; le caractère mixte leur est transverse.
+L'appartenance d'un point à la fois à $K_\kappa$, à la frontière et à
+l'adhérence d'un pli n'entraîne à elle seule aucune transition.
 
 Cette classification est locale au chemin et à la signature déclarée.
 Elle n'est pas une propriété absolue d'un paramètre. Une même coordonnée
@@ -480,7 +491,8 @@ formulation stable.
 
 \paragraph{Lectures historiques intégrales.}
 Si la réponse lit l'histoire entière, la factorisation cellulaire doit
-porter sur l'exécution segmentée complète. Le transport par préfixe
+porter sur l'exécution segmentée complète. Le transport par préfixe,
+c'est-à-dire l'identité de transport \eqref{eq:annexe-G-identite-transport},
 requiert la compatibilité au suffixe de l'Appendice~G.
 
 \paragraph{Changement de loi.}
@@ -488,6 +500,13 @@ Une loi plastique peut modifier à la fois les cartes $E_C$, les niveaux
 $g_C$ et le lieu $K_\kappa$. Comparer deux lois exige donc de distinguer
 déplacement de frontière à signature fixe et recomposition de la
 partition elle-même.
+
+\paragraph{Instanciation.}
+La signature $\kappa$, les cellules, le domaine $D_{\mathrm r}$, les
+observables $g_C$, la factorisation cellulaire, la continuité des
+chemins et l'accessibilité ambiante sont ici des données déclarées ;
+leur construction dans le modèle canonique est une obligation
+d'instanciation ouverte.
 
 \section{Dépendances et ouverture vers la plasticité}
 \label{annexe-J-dependances}

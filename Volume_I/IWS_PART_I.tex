@@ -1109,7 +1109,11 @@ au moins
 
 Dans toute fenêtre semi-ouverte de longueur \(\delta(\widehat R)\), chaque
 nœud saute au plus une fois. Il y a donc au plus \(N\) sauts dans
-une telle fenêtre.
+une telle fenêtre. Lorsque le dénominateur est nul, aucun nœud ne saute
+deux fois tant que \(\mathcal L\leq\widehat R\), et toute longueur de
+fenêtre convient ; l'Annexe~\ref{annexe-energie-flots-sauts} formule
+l'argument pour une fenêtre \(T\) quelconque vérifiant
+\(T\nu(\widehat R)\leq(1-r_P)\Theta\), sans division.
 
 Ce décompte suppose déjà \(\mathcal L\leq\widehat R\) ; il ne peut
 donc être invoqué qu'au moyen d'une récurrence sur les sauts successifs
@@ -1175,14 +1179,14 @@ L'argument peut être répété sur toutes les fenêtres successives.
 
 \begin{quote}
 \resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
-Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), toute exécution issue de
+Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), ou sous la forme à fenêtre de cette condition (Annexe~\ref{annexe-energie-flots-sauts}, Proposition~\ref{prop:B-bornitude-conditionnelle}), qui couvre le cas d'un dénominateur nul, toute exécution hybride de Carathéodory issue d'un état initial admissible vérifiant
 \(\mathcal L(0)\leq R\) vérifie
 
 \[
-\mathcal L(t)\leq \widehat R
+\mathcal L\leq \widehat R
 \]
 
-pour tout \(t\). Le système hybride est alors globalement borné.
+en tout point \((t,j)\) de son domaine hybride, états intermédiaires d'une cascade de sauts compris. Le système hybride est alors globalement borné.
 \end{quote}
 
 \section{Limite de la preuve}\label{t1-limite-de-la-preuve}

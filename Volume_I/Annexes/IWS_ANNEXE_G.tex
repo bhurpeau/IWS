@@ -54,7 +54,9 @@ délais :
 où \(\mathcal D\) désigne les générateurs d'attente. Un délai est donc
 une opération du protocole à part entière et non une absence d'action :
 il laisse évoluer les horloges internes et peut modifier la réponse
-ultérieure du système.
+ultérieure du système. Un épisode actif d'intensité nulle est une lettre
+distincte du délai de même durée : il induit la même transition d'état,
+mais une exécution distincte.
 
 Une histoire finie est un mot de l'ensemble
 \[
@@ -196,7 +198,11 @@ Pour une histoire \(\mathcal H\), on note
 l'exécution complète issue de \(X\). Elle peut contenir la trajectoire
 continue, les instants d'événement, les états pré- et post-saut et
 l'état terminal. Le détail de cet objet dépend du modèle, mais il est
-supposé déterminé par \(X\) et \(\mathcal H\).
+supposé déterminé par \(X\) et \(\mathcal H\). L'exécution est une
+représentation segmentée, épisode par épisode, et non la seule
+trajectoire physique : deux exécutions segmentées distinctes, par exemple
+celle d'un épisode actif et celle de sa subdivision en deux épisodes
+consécutifs, peuvent conduire au même état terminal.
 
 La composition des transformations d'état est complétée par l'axiome de
 concaténation des exécutions :
@@ -276,7 +282,11 @@ suivantes.
   la dynamique qu'elle lit.
 \item[\textnormal{(O2$'$)}]
   Toute lecture terminale est invariante par prolongation admissible de
-  la relaxation après l'atteinte du régime terminal déclaré.
+  la relaxation après l'atteinte du régime terminal déclaré. Ce régime
+  est déclaré pour chaque lecture : pour la lecture du bassin, l'espace
+  d'état entier convient ; pour une lecture de l'état lui-même, les
+  équilibres autonomes forment un régime suffisant, ni nécessaire ni
+  maximal.
 \item[\textnormal{(O3)}]
   Si \(\IWSRes_2\) raffine \(\IWSRes_1\), il existe une application
   \(\pi_{21}:\mathcal Y_{\IWSRes_2}\to\mathcal Y_{\IWSRes_1}\) telle que la
@@ -292,7 +302,17 @@ suivantes.
 
 La résolution binaire utilisée dans plusieurs chapitres est terminale :
 elle lit seulement le bassin atteint, par exemple repos ou
-appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. Une résolution plus fine peut joindre à cette issue une
+appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos.
+Cette lecture est une fonction de l'état terminal atteint en temps fini ;
+sa valeur est asymptotique, puisqu'elle désigne le bassin auquel cet état
+appartient, et elle est relative à l'ensemble de référence déclaré. Il
+faut distinguer quatre propriétés : l'existence d'une trajectoire
+autonome globale issue de l'état terminal ; l'exclusion d'une vérité par
+vacuité de la lecture du bassin ; la non-vacuité de l'ensemble
+\(\omega\)-limite ; la qualification de cet ensemble comme attracteur.
+Seules les deux premières sont établies en général. Le verdict
+d'appropriation conserve sa condition sur le bassin initial et sa
+référence ; le présent cadre n'en fournit aucun verdict effectif. Une résolution plus fine peut joindre à cette issue une
 lecture de chemin compatible au suffixe, comme le nombre de Kairos de la
 sonde ou une signature de son calendrier.
 
@@ -518,9 +538,11 @@ il suffit naturellement que
 \mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B,
 \]
 c'est-à-dire que toute histoire de \(\mathfrak B\) reste admissible
-après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite
-par la plupart des budgets finis ; l'implication peut néanmoins tenir
-pour certaines paires par coïncidence de leurs réponses.
+après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite,
+par exemple, par le budget des histoires d'au plus un épisode après un
+préfixe d'un épisode : seule l'histoire vide reste alors admissible.
+L'implication peut néanmoins tenir pour certaines paires par coïncidence
+de leurs réponses.
 
 \section{Congruence comportementale complète}
 \label{annexe-histoires-nerode}
@@ -708,15 +730,15 @@ l'équivalence sur une classe déjà déclarée.
 Pour une classe \(\mathfrak B\) et une résolution \(\IWSRes\) fixées, la
 relation \(\sim_{\mathfrak B,\IWSRes}\) ne dépend d'aucune fonction de
 complexité \(c\). En revanche, la profondeur à laquelle une paire est
-séparée dépend de \(c\).
+séparée peut dépendre de \(c\).
 
-Cette indépendance est une propriété à classe fixée. Si le budget est
+Cette indépendance directe est une propriété à classe fixée. Si le budget est
 lui-même défini par la complexité, par exemple
 \(
 \mathfrak B_b^c=\{\mathcal H:c(\mathcal H)\leq b\}
 \), changer \(c\) peut changer \(\mathfrak B_b^c\), donc le quotient
-d'observation. Ce changement passe par la classe admissible et non par
-la définition de l'équivalence sur une classe donnée.
+d'observation. Cette dépendance indirecte passe par la classe admissible
+et non par la définition de l'équivalence sur une classe donnée.
 
 \paragraph{Démonstration.}
 Par définition,
@@ -742,8 +764,9 @@ Pour une paire non équivalente, on peut en revanche définir
  \mathcal R_Y^\IWSRes(\mathcal H)
 \right\}.
 \end{equation}
-Cette valeur change lorsque \(c\) change, même si l'ensemble des
-histoires séparatrices reste identique. La séparation répond donc à la
+Cette valeur peut changer lorsque \(c\) change, même si l'ensemble des
+histoires séparatrices reste identique ; elle ne change pas
+nécessairement. La séparation répond donc à la
 question \emph{les systèmes diffèrent-ils dans ce protocole ?}, tandis
 que \(\ell\) répond à la question \emph{à quelle profondeur la mesure
 choisie rend-elle cette différence visible ?}.
@@ -754,7 +777,10 @@ convention
 \[
 \ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
-La quantité \(\ell\) est ainsi toujours relative au quadruplet
+L'infimum n'est pas nécessairement atteint, et \(\ell\) peut être nulle
+pour une paire séparée, lorsque des histoires séparatrices de complexité
+arbitrairement petite existent. Cette quantité ne doit pas être confondue avec la
+profondeur événementielle du volume~II. La quantité \(\ell\) est ainsi toujours relative au quadruplet
 \((X,Y,\mathfrak B,\IWSRes)\), puis à la graduation \(c\). Elle n'est pas
 un invariant absolu du couple de systèmes.
 
@@ -787,7 +813,8 @@ alors
 \end{equation}
 Toute augmentation de ce que l'on peut faire vivre ou de ce que l'on
 peut lire peut scinder des classes d'équivalence, mais ne peut pas en
-fusionner.
+fusionner. L'inclusion n'est pas stricte en général : une scission est
+possible, non garantie.
 
 \paragraph{Démonstration.}
 Soient \(X,Y\in\mathfrak X\) tels que
@@ -870,9 +897,10 @@ définition même de \(q_{ji}([X])=[X]\) donne automatiquement
 \[
 q_{31}=q_{21}\circ q_{32}.
 \]
-La condition (O4) assure, en amont, que les projections de lecture
-\(\pi_{ji}\) utilisées pour comparer les résolutions sont elles-mêmes
-cohérentes. Les quotients forment donc un système inverse.
+Les quotients forment donc un système inverse. Cette cohérence découle
+de la seule inclusion des relations d'équivalence ; elle ne dépend pas
+de (O4), qui concerne seulement la cohérence des projections de lecture
+\(\pi_{ji}\) utilisées pour comparer les résolutions.
 
 Un élément de la limite projective, lorsqu'on considère formellement
 tous les niveaux, est une famille cohérente
@@ -883,11 +911,21 @@ de classes telle que chaque projection d'une classe fine redonne la
 classe plus grossière correspondante. Cette limite ne suppose pas que
 la filtration se stabilise à un budget fini.
 
+Quatre objets doivent être distingués : (1) le quotient de \(\mathfrak X\)
+par l'intersection des équivalences des niveaux déclarés ; (2) l'image
+de l'application canonique qui envoie \(X\) sur la famille de ses
+classes, en bijection avec (1) ; (3) la limite projective entière des
+familles cohérentes, qui contient (2) sans que l'égalité soit établie ;
+(4) le quotient comportemental complet, dont l'équivalence coïncide avec
+celle de (1), à résolution fixée, lorsque la réunion des budgets déclarés
+est \(\mathfrak M\).
+
 \begin{encadre}[title={Lecture effective}]
 L'objet de travail du Tome III est le système inverse des quotients
 d'observation. Un quotient à budget fixé en est une coupe. Le quotient
 comportemental complet est une limite idéale lorsque toutes les
-continuations et la résolution déclarée sont prises en compte.
+continuations et la résolution déclarée sont prises en compte ; cette
+dernière expression est interprétative.
 \end{encadre}
 
 Cette formulation évite deux confusions. D'une part, l'absence de
@@ -913,8 +951,11 @@ Z_{\mathfrak B,\IWSRes}(Y)
 \quad\Longrightarrow\quad
 X\sim_{\mathfrak B,\IWSRes}Y.
 \end{equation}
-Elle ne vaut pas automatiquement après enrichissement du budget ou de
-la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
+La suffisance qualifie le résumé relativement au niveau : on dit que
+\(Z\) est suffisant pour \((\mathfrak B,\IWSRes)\), l'indice de
+\(Z_{\mathfrak B,\IWSRes}\) rappelant ce niveau, ce qui permet de
+comparer un même résumé à plusieurs niveaux. La suffisance ne vaut pas
+automatiquement après enrichissement du budget ou de la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
 dans le sens grossier : un résumé suffisant à un niveau fin reste
 suffisant après projection vers un niveau moins exigeant.
 
@@ -1090,7 +1131,7 @@ Le cadre peut être résumé par les implications suivantes :
 \[
 \text{budget plus riche ou résolution plus fine}
 \Longrightarrow
-\text{quotient plus fin},
+\text{quotient plus fin ou égal},
 \]
 \[
 \text{mesure de complexité}
@@ -1105,3 +1146,10 @@ filtration. Un résumé n'est jamais suffisant absolument, mais pour un
 couple \((\mathfrak B,\IWSRes)\) déclaré. Ces précautions formelles sont
 ce qui permet ensuite de parler rigoureusement de contenu survivant,
 d'état lent, de frontière d'appropriation et de plasticité.
+
+Ce cadre est abstrait. Les conditions (O1)--(O4), l'objet
+\(\operatorname{Exec}\), l'attracteur de référence des lectures
+binaires et la convention de lecture pré- ou post-saut sont des
+hypothèses ; leur vérification pour un modèle donné est une obligation
+de chaque instanciation. L'instanciation hybride complète de ce cadre
+sur le réseau du Tome~I n'est pas entreprise dans le présent volume.

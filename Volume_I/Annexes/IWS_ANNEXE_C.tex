@@ -443,6 +443,9 @@ avec
 Le facteur \(\zeta\Lambda(h^\ast)\) est commun à toutes les
 composantes.
 
+% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Composantes non nulles : même amplitude}\global\let\sectionmark\IWSsectionmarkorig}
 \section{Pourquoi toutes les composantes non nulles ont la même
 amplitude}
 \label{annexe-reduction-amplitude-commune}
@@ -832,6 +835,12 @@ donc
 }
 \]
 
+Ce seuil est un énoncé \emph{à trace gelée}, à \(r\) fixé : pour
+\(r<\tau_{\mathrm{ign}}\), le bloc linéaire précédent est asymptotiquement
+stable ; pour \(r>\tau_{\mathrm{ign}}\), il admet une valeur propre de
+partie réelle strictement positive. Il ne décrit pas, à lui seul, une
+bifurcation du système complet, dans lequel la trace évolue.
+
 Le seuil concerne la norme de la trace. Sur la diagonale interne
 \(\theta=(\IWSDiag,\IWSDiag)\),
 
@@ -839,6 +848,9 @@ Le seuil concerne la norme de la trace. Sur la diagonale interne
 \|\theta\|=\sqrt2\,|\IWSDiag|.
 \]
 
+% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Extinction globale sans action sur le rappel}\global\let\sectionmark\IWSsectionmarkorig}
 \section{Extinction globale lorsque la trace n'agit pas sur le rappel}
 \label{annexe-reduction-extinction-lambda-zero}
 

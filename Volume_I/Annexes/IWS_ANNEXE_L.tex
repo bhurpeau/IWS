@@ -5,7 +5,8 @@ Cette annexe ferme la grammaire formelle du Tome III. Les Appendices G à
 K ont successivement défini les histoires admissibles, la réduction au
 contenu survivant, les résumés lents suffisants, la géométrie des
 frontières et l'équivalence de présentations état--loi. Il reste à identifier la
-géométrie canonique portée par la question qui les traverse toutes :
+géométrie, canonique relativement aux données déclarées, portée par la
+question qui les traverse toutes :
 \emph{quelle profondeur de séparabilité associer à deux systèmes ?}
 
 La réponse est la profondeur de séparabilité
@@ -163,12 +164,15 @@ une fonction strictement décroissante telle que
 \(
 \varphi(+\infty)=0
 \).
-Le choix canonique utilisé ici est
+Le choix de jauge utilisé ici est
 \[
 \varphi(r)=e^{-r},
 \qquad
 \varphi(+\infty)=0.
 \]
+Une autre jauge strictement décroissante préserve les comparaisons de
+profondeur et la filtration, mais non nécessairement la topologie : la
+structure ultramétrique dépend aussi de ce choix.
 On définit
 \begin{equation}
 \label{eq:annexe-L-distance}
@@ -338,8 +342,10 @@ pour toute paire
 \leq
 \ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y),
 \end{equation}
-avec la convention que la comparaison porte sur les mêmes lectures
-après projection de \(\IWSRes_2\) vers \(\IWSRes_1\). Par conséquent,
+la relation \(\IWSRes_1\preceq\IWSRes_2\) étant l'hypothèse (O3) de
+projection de la lecture fine vers la lecture grossière ; elle porte sur
+les lectures, non sur les valeurs des profondeurs, qui se comparent
+directement dans \([0,+\infty]\). Par conséquent,
 \[
 d_{c,\mathfrak B_2,\IWSRes_2}(X,Y)
 \geq
@@ -371,12 +377,16 @@ conditions initiales.
 \begin{enumerate}
 \item[\textnormal{(i)}] \emph{Résultat général.} Toute équivalence de
 présentation qui conserve les cartes de réponse conserve
-\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\).
+\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\). Sur
+les quotients d'observation, l'application induite est une injection
+isométrique ; sa surjectivité n'est pas établie.
 \item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
 conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
 obligation ouverte, et sous (P5), les deux présentations état--loi du
-Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique
-sur leurs classes correspondantes.
+Théorème~\ref{thm:K-equivalence-plasticite} induisent, sur le domaine
+réalisable, la même pseudo-distance, et l'application induite sur les
+classes de ce domaine est une injection isométrique. Rien n'est affirmé
+hors de ce domaine.
 \end{enumerate}
 \end{encadre}
 
@@ -436,8 +446,11 @@ factorisation sur un domaine déclaré.
 \section{Exemple fondateur à trois systèmes}
 \label{annexe-L-exemple}
 
-Pour le triplet de cet exemple, avec la complexité égale au nombre
-d'épisodes,
+Considérons l'exemple suivant, construit pour l'illustration.
+L'alphabet comporte un seul épisode, la complexité d'une histoire est son
+nombre d'épisodes et la lecture est binaire. Le système \(c\) répond dès
+qu'il a reçu au moins un épisode, le système \(b\) dès qu'il en a reçu au
+moins deux, et le système \(a\) ne répond jamais. Alors
 \[
 \ell(a,b)=2,
 \qquad
@@ -456,8 +469,9 @@ ultramétrique. Au niveau \(b=1\), les trois systèmes appartiennent encore
 restent groupés jusqu'à l'apparition de leur unique histoire séparatrice
 de complexité deux dans la grille déclarée.
 
-Cet exemple valide une instance finie ; il n'intervient pas dans la
-preuve de la Proposition~\ref{prop:L-inegalite-ultrametrique}.
+Cet exemple est un témoin d'existence autonome ; il ne formalise aucun
+triplet de systèmes du modèle et n'intervient pas dans la preuve de la
+Proposition~\ref{prop:L-inegalite-ultrametrique}.
 
 \section{Limites de portée}
 \label{annexe-L-limites}
@@ -465,8 +479,18 @@ preuve de la Proposition~\ref{prop:L-inegalite-ultrametrique}.
 \paragraph{Complexité non canonique.}
 La relation d'équivalence dépend de \((\mathfrak B,\IWSRes)\), mais la
 hauteur des branches dépend de \(c\). Deux complexités peuvent produire
-le même quotient et des dendrogrammes métriquement différents. Elles ne
-sont comparables que si une transformation monotone déclarée les relie.
+les mêmes paires séparées et des ordres de profondeur différents. Quatre
+opérations doivent être distinguées. Un changement de jauge, à complexité
+fixée, préserve les comparaisons de profondeur et la filtration, non
+nécessairement la topologie. Une regraduation \(c'=g\circ c\), avec
+\(g\) croissante, donne \(\ell_{c'}=g\circ\ell_c\) lorsque \(g\) est
+continue au point de profondeur et vérifie \(g(+\infty)=+\infty\), ou
+lorsque l'infimum est atteint, ou encore, en l'absence de séparateur,
+lorsque \(g(+\infty)=+\infty\) ; la seule monotonie de \(g\) ne suffit
+pas. Un changement quelconque de complexité ne permet de comparer les
+profondeurs que si les complexités se comparent histoire par histoire
+sur \(\mathfrak B\). Enfin, un changement de budget ou de lecture relève
+de la monotonie de la section~\ref{annexe-L-monotonie}.
 
 \paragraph{Budgets non emboîtés.}
 Deux familles de sondes incomparables par inclusion ne définissent pas
@@ -484,7 +508,7 @@ Deux systèmes distincts comme objets de modélisation peuvent être à distance
 Une paire peut posséder des séparateurs de complexité arbitrairement proche de \(b\) sans séparateur minimal. Les formulations par budgets stricts et boules fermées restent exactes ; l'expression « première histoire » ne doit alors pas être utilisée.
 
 \paragraph{Sorties stochastiques.}
-Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que l'égalité de ces objets est transitive.
+Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que le critère de non-séparation déclaré est une relation d'équivalence : on se ramène alors à l'égalité dans le quotient des réponses. Un critère de tolérance non transitif peut violer l'inégalité forte. Aucune théorie probabiliste n'est introduite ici.
 
 \paragraph{Arbre non causal.}
 Le dendrogramme encode une hiérarchie d'observabilité. Il ne démontre ni ascendance, ni mécanisme commun, ni succession historique entre les systèmes comparés.
@@ -537,4 +561,4 @@ Symbole & Signification \\
 
 La profondeur de séparabilité fournit au quotient d'observation sa géométrie naturelle. Une histoire ne sert plus seulement à produire une issue : elle possède une complexité qui situe le niveau auquel deux intérieurs cessent d'être interchangeables. L'inégalité forte transforme ces niveaux en arbre, les budgets en boules emboîtées et les résumés suffisants en factorisations du quotient.
 
-Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
+La construction détermine canoniquement une géométrie ultramétrique du quotient observationnel, relativement à la classe d'histoires admissibles, à la résolution de lecture, à la complexité et à la jauge déclarées. Elle ne postule pas l'existence d'une géométrie intrinsèque indépendante de ces choix. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.

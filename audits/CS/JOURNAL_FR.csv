@@ -970,3 +970,1091 @@ interprétation ; il n'est pas établi par le corollaire.","cor:K-horloge-ontolo
 indécidable comme ontologie.","\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi (obligation de preuve ouverte).
 \item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active ;
 indécidable comme ontologie sous la conclusion du Lemme~\ref{lem:K-identite-executions} et (P5).","registre de statut de K","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label annexe-K-registre","scientifique","3580b46304d087432c1cff78b963b5737ab9a657","à faire"
+"CS2-A-E01","CS0-021 ; CS0-022","Volume_I/Annexes/IWS_ANNEXE_A.tex","annexe-existence-hybride","1165-1174","1165-1186","définition","\begin{quote}
+\resultheading{Proposition}{prop:A-execution-hybride-unique}{}
+Pour toute condition initiale admissible et toute entrée mesurable
+essentiellement bornée, le noyau définit une exécution hybride unique
+pour tout temps continu positif.
+\end{quote}
+
+L'unicité est entendue pour les conventions déterministes retenues :
+priorité au saut sur \(C\cap D\), choix du plus petit indice et
+départage des similarités par l'indice.","On appelle ici \emph{exécution hybride} une suite de segments de flot,
+chacun absolument continu et satisfaisant les équations presque partout
+au sens de Carathéodory, séparés par les sauts définis ci-dessus.
+L'unicité porte sur cette classe : la seule condition de satisfaire les
+équations presque partout, sans continuité absolue, ne suffit pas, des
+fonctions de type Cantor pouvant alors s'y conformer. Une condition
+initiale est \emph{admissible} si elle vérifie \(0\leq P_i\leq\Theta\)
+pour tout \(i\).
+
+\begin{quote}
+\resultheading{Proposition}{prop:A-execution-hybride-unique}{}
+Pour toute condition initiale admissible et toute entrée mesurable
+essentiellement bornée, le noyau définit une exécution hybride unique
+pour tout temps continu positif.
+\end{quote}
+
+L'unicité est entendue pour les conventions déterministes retenues :
+priorité au saut sur \(C\cap D\), choix du plus petit indice et
+départage des similarités par l'indice. La sémantique hors du domaine
+admissible n'est pas traitée : les conditions \(P_i=\Theta\) et
+\(P_i\geq\Theta\) de déclenchement ne coïncident que lorsque
+\(P_i\leq\Theta\).","exécution hybride de Carathéodory ; condition initiale admissible","Volume_I/_EN_/Annexes/IWS_ANNEXE_A.tex, label annexe-existence-hybride","scientifique","à renseigner","à faire"
+"CS2-B-E01","CS0-012","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-hypotheses","66-72","66-74","précision","Les bornes déjà établies sur la trace donnent
+
+\[
+m_0I_d\preceq M(\tau_i)\preceq I_d,
+\qquad
+m_0=\frac{1}{1+\lambda},
+\]","L'encadrement
+
+\[
+m_0I_d\preceq M(\tau_i)\preceq I_d,
+\qquad
+m_0=\frac{1}{1+\lambda},
+\]
+vaut pour toute valeur de la trace (Annexe~A). Les bornes établies sur la
+trace donnent en outre","encadrement m_0 I ⪯ M ⪯ I","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-hypotheses","scientifique","à renseigner","à faire"
+"CS2-B-E02","CS0-012","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-hypotheses","insertion après 108","111-116","hypothèse (explicitation)","","Ce choix de \(\bar\tau\) réalise les deux hypothèses initiales
+\(\|\tau_i(t_0)\|\leq\bar\tau\) et \(\alpha\sqrt d/\beta\leq\bar\tau\),
+dont découle la borne \(\|\tau_i\|\leq\bar\tau\) en tout point du domaine
+hybride, la trace étant inchangée aux sauts. Seules \(\bar\Gamma\) et
+\(\mu\) dépendent de \(\bar\tau\). Cette borne de trace ne dépend pas de
+la bornitude énergétique établie ci-dessous.","hypothèses initiales de trace ; propagation","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-hypotheses","scientifique","à renseigner","à faire"
+"CS2-B-E03","CS0-009","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-temps-sejour","762-774","770-804","précision définitionnelle","Le temps continu nécessaire est au moins
+
+\[
+\boxed{
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)}
+}.
+\]
+
+Dans toute fenêtre semi-ouverte de temps continu
+\([t,t+\delta(K))\), chaque nœud saute au plus une fois. Il y a donc au
+plus \(N\) sauts dans une telle fenêtre.","Si ce nœud saute aux instants \(t_j<t_k\), la portion considérée
+contenant \([t_j,t_k]\), on a donc, sans division,
+
+\[
+(1-r_P)\Theta\leq\nu(K)\,(t_k-t_j).
+\]
+
+Soit \(T>0\) une durée telle que
+
+\[
+\boxed{
+T\,\nu(K)\leq(1-r_P)\Theta
+}.
+\]
+
+Dans toute fenêtre semi-ouverte de temps continu \([t,t+T)\), chaque nœud
+saute au plus une fois : deux sauts du même nœud dans la fenêtre
+vérifieraient \(t_k-t_j<T\), donc
+\((1-r_P)\Theta\leq\nu(K)(t_k-t_j)<(1-r_P)\Theta\) si \(\nu(K)>0\), et
+\((1-r_P)\Theta\leq0\) si \(\nu(K)=0\), ce qui est exclu puisque
+\(r_P<1\) et \(\Theta>0\). Il y a donc au plus \(N\) sauts dans une telle
+fenêtre.
+
+Lorsque \(\nu(K)>0\), la plus grande durée admissible est
+
+\[
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)} .
+\]
+
+Lorsque \(\nu(K)=0\), ce qui arrive si \(\kappa_1=\kappa_2=0\), toute
+durée \(T>0\) convient : aucun nœud ne saute deux fois tant que
+\(\mathcal L\leq K\). La quantité \(\delta(K)\) n'est définie que dans le
+premier cas.","temps de séjour ; ν(K) ; δ(K) défini si ν>0","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-temps-sejour","scientifique","à renseigner","à faire"
+"CS2-B-E04","CS0-009","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","835-855","865-886","précision (démonstration)","et \(\nu(\widehat R)>0\), de sorte que \(\delta=\delta(\widehat R)\) est
+défini. On découpe le temps continu en fenêtres semi-ouvertes
+\(W_n=[n\delta,(n+1)\delta)\) ; un saut ayant lieu à l'instant \(n\delta\)
+appartient à \(W_n\). Pour \(s\geq0\), posons
+
+\[
+F_s(R)
+=
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+\leq
+R+R_\infty .
+\]
+
+Supposons \(\mathcal L\leq R\) à l'instant \(n\delta\), avant les sauts
+de cet instant. On montre qu'en tout point de l'exécution appartenant à
+\(W_n\), états intermédiaires d'une cascade compris,
+
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-n\delta}(R),","l'instant initial étant pris égal à \(t_0=0\), et fixons une durée \(T>0\) telle que
+\(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) ; si \(\nu(\widehat R)>0\), on
+peut prendre \(T=\delta(\widehat R)\). On découpe le temps continu en
+fenêtres semi-ouvertes \(W_n=[nT,(n+1)T)\) ; un saut ayant lieu à
+l'instant \(nT\) appartient à \(W_n\). Pour \(s\geq0\), posons
+
+\[
+F_s(R)
+=
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+\leq
+R+R_\infty .
+\]
+
+Supposons \(\mathcal L\leq R\) à l'instant \(nT\), avant les sauts
+de cet instant. On montre qu'en tout point de l'exécution appartenant à
+\(W_n\), états intermédiaires d'une cascade compris,
+
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-nT}(R),","fenêtre T ; W_n","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique","à renseigner","à faire"
+"CS2-B-E05","CS0-009","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","872-896","903-933","précision (démonstration)","fois sur cette portion, de durée inférieure à \(\delta(\widehat R)\).
+Les \(c+1\) sauts portent donc sur des nœuds distincts, et
+\(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
+alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
+\(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
+
+À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
+\((n+1)\delta\),
+
+\[
+\mathcal L_{\text{suivante}}
+\leq
+r_J
+\left[
+e^{-2a\delta(\widehat R)}R+R_\infty
+\right].
+\]
+
+La quantité \(\widehat R=r_J(R+R_\infty)\) est d'abord déterminée par le
+choix de \(R\), puis \(\delta(\widehat R)\) s'en déduit. La condition
+suivante est donc une contrainte sur les paramètres vérifiée a
+posteriori, et non une équation implicite en \(R\).
+
+Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités","fois sur cette portion, de durée inférieure à \(T\).
+Les \(c+1\) sauts portent donc sur des nœuds distincts, et
+\(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
+alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
+\(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
+
+À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
+\((n+1)T\),
+
+\[
+\mathcal L_{\text{suivante}}
+\leq
+r_J
+\left[
+e^{-2aT}R+R_\infty
+\right].
+\]
+
+La quantité \(\widehat R=r_J(R+R_\infty)\) est d'abord déterminée par le
+choix de \(R\), puis \(\nu(\widehat R)\) et les durées \(T\) admissibles
+s'en déduisent. La condition suivante est donc une contrainte sur les
+paramètres vérifiée a posteriori, et non une équation implicite en \(R\).
+
+Il suffit alors que la fenêtre vérifie
+\[
+r_Je^{-2aT}\leq\frac12
+\qquad\text{et}\qquad
+R\geq2r_JR_\infty .
+\]
+Lorsque \(\nu(\widehat R)>0\), le choix \(T=\delta(\widehat R)\) conduit
+à la condition \((Z_R^\sharp)\), conjonction des deux inégalités","argument de fenêtre","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique","à renseigner","à faire"
+"CS2-B-E06","CS0-009 (A-CS-18)","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","914-914","951-964","précision","Dans ce cas,","On distingue deux cas.
+\begin{itemize}
+\item
+  Lorsque \(\nu(\widehat R)>0\), la contrainte de séjour borne \(T\) par
+  \(\delta(\widehat R)\), et le choix \(T=\delta(\widehat R)\) conduit à
+  \((Z_R^\sharp)\).
+\item
+  Lorsque \(\nu(\widehat R)=0\), la contrainte de séjour
+  \(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) ne limite pas \(T\). Comme
+  \(a>0\), l'inégalité \(r_Je^{-2aT}\leq\frac12\) est satisfaite pour
+  \(T\) assez grand : l'existence d'une fenêtre admissible se réduit
+  alors à la condition \(R\geq2r_JR_\infty\). La condition exponentielle
+  reste exigée pour la fenêtre \(T>0\) effectivement choisie.
+\end{itemize} Dans tous les cas,","cas ν=0 ; (Z_R^♯) comme choix T=δ","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique","à renseigner","à faire"
+"CS2-B-E07","CS0-010 ; CS0-009","Volume_I/Annexes/IWS_ANNEXE_B.tex","prop:B-bornitude-conditionnelle","934-946","984-1009","énoncé (cadre)","Supposons \(\zeta\geq0\) et la condition \((S)\). Choisissons
+\(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+et \(\widehat R\) comme précédemment, avec \(\nu(\widehat R)>0\). Si
+\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite,
+c'est-à-dire si
+\(r_Je^{-2a\delta(\widehat R)}\leq\frac12\) et
+\(R\geq2r_JR_\infty\), alors
+\[
+\mathcal L(t)\leq\widehat R
+\]
+pour tout temps continu \(t\). Les variables \(H_i\) et \(V_i\)
+restent donc bornées le long de toute l'exécution hybride.","Supposons les hypothèses de l'Annexe~A (\(\Theta>0\), \(0\leq r_P<1\),
+\(0\leq r_V\leq1\)), \(\zeta\geq0\) et la condition \((S)\). Choisissons
+\(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+et \(\widehat R\) comme précédemment. Considérons l'exécution hybride de
+Carathéodory de l'Annexe~A issue d'un état initial \(x_0\) vérifiant
+\(0\leq P_i\leq\Theta\) et \(\mathcal L(x_0)\leq R\), la borne de trace
+\(\bar\tau\) étant définie à partir de \(x_0\) comme plus haut. S'il existe une
+durée \(T>0\) telle que
+\[
+T\,\nu(\widehat R)\leq(1-r_P)\Theta,
+\qquad
+r_Je^{-2aT}\leq\frac12,
+\qquad
+R\geq2r_JR_\infty,
+\]
+en particulier si \(\nu(\widehat R)>0\) et si \((Z_R^\sharp)\) est
+satisfaite, c'est-à-dire si \(r_Je^{-2a\delta(\widehat R)}\leq\frac12\)
+et \(R\geq2r_JR_\infty\), alors
+\[
+\mathcal L\leq\widehat R
+\]
+en tout point \((t,j)\) du domaine hybride de l'exécution, \(t\geq t_0\),
+états intermédiaires d'une cascade de sauts compris. Les variables
+\(H_i\) et \(V_i\) restent donc bornées le long de toute l'exécution
+hybride.","prop:B-bornitude-conditionnelle (forme à fenêtre ; points (t,j))","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label prop:B-bornitude-conditionnelle","scientifique","à renseigner","à faire"
+"CS2-B-E08","CS0-009","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-limites","990-991","1053-1055","limite","(Z_R^\sharp).
+\]","(Z_R^\sharp),
+\]
+cette dernière sous sa forme à fenêtre lorsque \(\nu(\widehat R)=0\).","bilan de l'annexe B","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-limites","scientifique","à renseigner","à faire"
+"CS2-C-E01","— (typographie CS2)","Volume_I/Annexes/IWS_ANNEXE_C.tex","annexe-reduction-equilibres","insertion après 445","446-448","typographie","","% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Composantes non nulles : même amplitude}\global\let\sectionmark\IWSsectionmarkorig}","titres courants des sections C.7 et C.12","Volume_I/_EN_/Annexes/IWS_ANNEXE_C.tex, label annexe-reduction-equilibres","aucune (typographie)","à renseigner","à faire"
+"CS2-C-E01 + CS2-C-E02","— (typographie CS2) ; CS0-023","Volume_I/Annexes/IWS_ANNEXE_C.tex","annexe-reduction-seuil-trace","835-841","838-853","typographie ; portée","Le seuil concerne la norme de la trace. Sur la diagonale interne
+\(\theta=(\IWSDiag,\IWSDiag)\),
+
+\[
+\|\theta\|=\sqrt2\,|\IWSDiag|.
+\]
+","Ce seuil est un énoncé \emph{à trace gelée}, à \(r\) fixé : pour
+\(r<\tau_{\mathrm{ign}}\), le bloc linéaire précédent est asymptotiquement
+stable ; pour \(r>\tau_{\mathrm{ign}}\), il admet une valeur propre de
+partie réelle strictement positive. Il ne décrit pas, à lui seul, une
+bifurcation du système complet, dans lequel la trace évolue.
+
+Le seuil concerne la norme de la trace. Sur la diagonale interne
+\(\theta=(\IWSDiag,\IWSDiag)\),
+
+\[
+\|\theta\|=\sqrt2\,|\IWSDiag|.
+\]
+
+% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Extinction globale sans action sur le rappel}\global\let\sectionmark\IWSsectionmarkorig}","titres courants des sections C.7 et C.12 ; τ_ign (trace gelée)","Volume_I/_EN_/Annexes/IWS_ANNEXE_C.tex, label annexe-reduction-seuil-trace","aucune (typographie) ; scientifique","à renseigner","à faire"
+"CS2-D-E01","CS0-025","Volume_I/Annexes/IWS_ANNEXE_D.tex","prop:D-bifurcation-transcritique","581-586","581-595","hypothèses ; portée","La branche résistante naît en \(g=g_c\) par une bifurcation
+transcritique. Pour \(g>g_c\) proche du seuil, elle est
+antiparallèle à l'influence :
+\[
+x_{\mathrm{res}}(g)<0.
+\]","Supposons \(\lambda\geq0\), \(1/(1+\lambda)<\zeta<1\),
+\(\alpha,\beta,w>0\), et les conditions de friction \(\gamma_0>0\),
+\(\gamma_1\geq0\). La branche résistante naît en \(g=g_c\) par une
+bifurcation transcritique, au sens suivant : au voisinage de
+\((0,g_c)\), les équilibres sont le repos et une unique branche
+régulière \(x_{\mathrm{res}}\), qui le croise en \(g=g_c\), et la
+stabilité linéarisée s'échange entre ces deux branches en \(g_c\).
+Pour \(g>g_c\) proche du seuil, la branche résistante est antiparallèle
+à l'influence :
+\[
+x_{\mathrm{res}}(g)<0.
+\]
+L'existence, l'unicité et la pente de la branche n'utilisent pas les
+conditions de friction ; l'échange de stabilité les utilise. Aucune
+réduction à une variété centrale ni forme normale n'est mobilisée.","prop:D-bifurcation-transcritique","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label prop:D-bifurcation-transcritique","scientifique","à renseigner","à faire"
+"CS2-D-E06","CS0-030 ; CS0-081","Volume_I/Annexes/IWS_ANNEXE_D.tex","def:D-appropriation","insertion après 1497","1507-1515","portée","","La notion d'attracteur autonome y reste une hypothèse. La définition
+suppose que les ensembles \(\omega\)-limites considérés sont non vides et
+qualifiés comme attracteurs ; ces deux propriétés ne sont pas établies en
+général. Seules le sont l'existence d'une trajectoire autonome globale
+issue de l'état atteint et l'exclusion d'une vérité par vacuité de la
+lecture du bassin (section~\ref{annexe-histoires-observation}). La
+définition ne fournit donc pas, à elle seule, de verdict effectif
+d'appropriation.
+","def:D-appropriation","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label def:D-appropriation","scientifique","à renseigner","à faire"
+"CS2-D-E02","CS0-029","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-couplage-mutuel","1830-1830","1848-1861","définition (explicitation)","Considérons deux systèmes identiques, couplés symétriquement.","Considérons deux systèmes identiques, couplés symétriquement par la
+trace. Chacun obéit, sur sa diagonale interne, à la dynamique réduite de
+la section~\ref{annexe-resistance-systeme}, sans forçage extérieur, le
+terme \(gw\) étant remplacé par l'influence de l'autre système :
+\[
+\dot x_A=v_A,
+\qquad
+\dot v_A=-\Gamma(r_A)v_A-m(r_A)x_A+\zeta\tanh x_A,
+\qquad
+\dot\theta_A=\alpha\tanh x_A+g\tanh x_B-\beta\theta_A,
+\]
+avec \(r_A=\sqrt2\,|\theta_A|\), et les mêmes équations en échangeant
+\(A\) et \(B\). Dans la suite, \(h\) désigne la position \(x\) de chaque
+système et \(\tau\) sa trace \(\theta\).","modèle à deux copies (couplage mutuel)","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-couplage-mutuel","scientifique","à renseigner","à faire"
+"CS2-D-E03","CS0-027","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-resume-statuts","2042-2042","2073-2075","statut","  condition algébrique de Hopf ;","  condition spectrale de Hopf : si \(a_2a_1=a_0\) et \(a_1>0\), le
+  spectre contient \(\pm i\sqrt{a_1}\) ; la localisation \(g_H\), la
+  pulsation et la transversalité sont numériques ;","résumé des statuts de D","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-resume-statuts","scientifique","à renseigner","à faire"
+"CS2-D-E04","CS0-027","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-limites","2104-2104","2137-2139","limite","  la sous-criticité ou la sur-criticité de la bifurcation de Hopf ;","  l'existence d'une bifurcation de Hopf au sens complet (transversalité
+  démontrée, premier coefficient de Lyapunov), ni sa sous-criticité ou
+  sa sur-criticité ;","limites de D (Hopf)","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-limites","scientifique","à renseigner","à faire"
+"CS2-D-E05","CS0-027","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-limites","2129-2129","2164-2165","statut","branche perd finalement sa stabilité par Hopf, elle persiste comme","branche perd finalement sa stabilité, par un franchissement de signature
+spectrale de Hopf établi numériquement, elle persiste comme","limites de D (encadré)","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-limites","scientifique","à renseigner","à faire"
+"CS2-E-E31","CS0-037 (A-CS-24)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r1-solution","137-138","137-139","précision","L'équilibre \(q_\infty(g)\) est globalement exponentiellement stable,
+avec un temps caractéristique","L'équilibre \(q_\infty(g)\) est l'équilibre unique de la dynamique de
+\(q\) ; il est globalement attractif, toute solution y convergeant
+exponentiellement, avec un temps caractéristique","équilibre q_∞(g) (R1)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r1-solution","scientifique","à renseigner","à faire"
+"CS2-E-E01","CS0-036","Volume_I/Annexes/IWS_ANNEXE_E.tex","prop:E-transport-seuil-R1","303-312","304-321","précision","R1 transporte un seuil \(g_\star^0\) par la formule précédente lorsque
+\[
+\frac{\rho}{\eta w}>g_\star^0.
+\]
+Lorsque
+\[
+\frac{\rho}{\eta w}\leq g_\star^0,
+\]
+le seuil est inaccessible par une augmentation finie de \(g\).
+\end{quote}","R1 transporte le seuil quasi-statique associé à \(g_\star^0\) par la
+formule précédente lorsque
+\[
+\frac{\rho}{\eta w}>g_\star^0.
+\]
+Lorsque
+\[
+\frac{\rho}{\eta w}\leq g_\star^0,
+\]
+le seuil est inaccessible par une augmentation finie de \(g\) :
+\(g_{\mathrm{eff}}^\infty(g)<g_\star^0\) pour tout \(g\geq0\), y compris
+dans le cas d'égalité, où \(g_\star^0\) n'est atteint qu'à la limite
+\(g\to\infty\).
+\end{quote}
+
+Ce transport est quasi-statique : il porte sur le couplage effectif
+asymptotique \(g_{\mathrm{eff}}^\infty\) à \(g\) fixé, non sur la
+dynamique transitoire de la perméabilité.","prop:E-transport-seuil-R1","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label prop:E-transport-seuil-R1","scientifique","à renseigner","à faire"
+"CS2-E-E33","CS0-047 (A-CS-23)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r1-fenetre-initiale","418-418","427-430","hypothèses (explicitation)","Son intégrale totale est","Sous les hypothèses du modèle, \(\rho>0\), \(\eta>0\), \(g\geq0\), et
+pour \(w>0\), on a \(a_R(g)=\rho+\eta gw>0\). Pour toute valeur initiale
+\(q_0\), l'excès est donc intégrable sur \((0,\infty)\), et son
+intégrale totale est","intégrale de l'excès (E-E-int)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r1-fenetre-initiale","scientifique","à renseigner","à faire"
+"CS2-E-E02 + CS2-E-E32","CS0-037 ; CS0-037 (A-CS-24)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r1-absence-hysteresis","461-465","473-482","portée ; précision","équilibre unique \(q_\infty(g)\), globalement stable.
+
+Il n'existe donc ni branche ouverte ni branche fermée coexistantes à
+la même valeur de \(g\). La loi R1 minimale ne produit pas
+d'hystérésis propre.","équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel
+toute solution converge exponentiellement.
+
+Il n'existe donc ni branche ouverte ni branche fermée coexistantes à
+la même valeur de \(g\). La loi R1 minimale ne produit pas
+d'hystérésis propre de l'interface : l'unicité et l'attractivité de
+l'équilibre portent sur le sous-système \(q\). Elles ne s'étendent pas
+au receveur forcé par \(g_{\mathrm{eff}}^\infty(g)\), qui peut posséder
+des équilibres coexistants à la même valeur de \(g\) ; une telle
+coexistence relève de la dynamique du receveur, non de l'interface.","absence d'hystérésis (R1)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r1-absence-hysteresis","scientifique","à renseigner","à faire"
+"CS2-E-E03","CS0-033","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-solution-pression","722-727","739-752","précision définitionnelle","Le prochain Kairos se produit au plus petit temps positif
+\(\Delta\) tel que
+
+\[
+p(\Delta)=\Theta.
+\]","Le temps de premier passage \(\Delta\in(0,\infty]\) est le plus petit
+temps \(t>0\) tel que
+
+\[
+p(t)=\Theta,
+\]
+
+s'il en existe un, et \(\Delta=\infty\) sinon. Lorsque \(r_P<1\), on a
+\(p_0<\Theta\) ; l'ensemble des temps \(t>0\) où \(p(t)=\Theta\) est
+alors, s'il est non vide, fermé et éloigné de \(0\), de sorte que son
+plus petit élément existe et est strictement positif. Le prochain Kairos
+se produit à l'instant \(\Delta\) lorsque celui-ci est fini ; lorsque
+\(\Delta=\infty\), aucun nouvel événement ne se produit. Un temps de
+passage absent n'est jamais assimilé à un temps nul.","temps de premier passage Δ","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-solution-pression","scientifique","à renseigner","à faire"
+"CS2-E-E04 + CS2-E-E30","CS0-032 ; CS0-032 ; CS0-042 ; CS0-043 (A-CS-20)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-gk","insertion après 801","827-865","précision définitionnelle ; note de portée","","\paragraph{Domaine de la caractérisation.}
+Cette caractérisation s'entend sur le domaine
+\[
+\{\,0\leq\chi\leq\chi_\infty,\ p<\Theta\,\}.
+\]
+L'intervalle \([0,\chi_\infty]\) est invariant par le flot de \(\chi\)
+et par les sauts \(\chi\mapsto(1-r_\chi)\chi\), \(0\leq r_\chi\leq1\).
+Pour \(g\leq g_K\), \(\chi_0\leq\chi_\infty\) et \(p_0<\Theta\), la
+pression vérifie
+\[
+p(t)\leq e^{-\kappa_3t}p_0+p_\infty\left(1-e^{-\kappa_3t}\right)<\Theta
+\qquad(t\geq0),
+\]
+et aucun premier passage n'a lieu. Pour \(g>g_K\), un premier passage
+fini a lieu depuis tout \(p_0<\Theta\), quelle que soit la charge
+initiale \(\chi_0\). La condition \(p<\Theta\) n'est pas invariante par
+le flot non interrompu lorsque \(g>g_K\) : la pression atteint
+\(\Theta\), ce qui déclenche un événement, après lequel
+\(p=r_P\Theta<\Theta\). Lorsque \(\chi_0>\chi_\infty\), rien n'est
+affirmé ici sur le nombre ni sur la finitude des événements, au-delà de
+ce premier passage.
+
+L'activité événementielle est dite soutenue lorsqu'elle comporte une
+infinité d'événements dont les instants divergent. Cette notion est
+distincte de la seule existence d'un premier passage depuis chaque état
+post-événement : la présente section établit cette dernière, et son
+itération, que permettent l'invariance de \([0,\chi_\infty]\) et le
+retour \(p=r_P\Theta<\Theta\) après chaque saut ; elle n'y développe pas
+la divergence des instants.
+
+\paragraph{Note de portée provisoire.}
+Pour \(g>g_K\), \(0\leq r_P<1\) et \(0\leq r_\chi\leq1\), l'existence
+d'un cycle de l'interface et, depuis toute charge
+\(\chi_0\in[0,\chi_\infty]\), celle d'une suite infinie de premiers
+passages à instants divergents sont établies dans la formalisation
+associée à ce volume.
+Leurs démonstrations ne sont pas reproduites dans la présente version ;
+ces existences ne sont pas des questions ouvertes.
+","domaine de g_K ; activité soutenue ; activité soutenue ; existence du cycle (résultats formalisés)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-gk","scientifique","à renseigner","à faire"
+"CS2-E-E05","CS0-033","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-retour-chi","818-823","882-889","précision définitionnelle","\(\Delta_n\) jusqu'au prochain événement est le plus petit zéro positif
+de
+
+\[
+p(t;\chi_n^+,r_P\Theta)-\Theta.
+\]","\(\Delta_n\in(0,\infty]\) jusqu'au prochain événement est le temps de
+premier passage de
+
+\[
+p(t;\chi_n^+,r_P\Theta)
+\]
+
+au seuil \(\Theta\).","application de retour de χ (Δ_n)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-retour-chi","scientifique","à renseigner","à faire"
+"CS2-E-E06","CS0-033","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-retour-chi","856-856","922-923","précision définitionnelle","Cette relation définit une application de retour scalaire","Cette relation, définie aux charges \(\chi_n^+\) pour lesquelles
+\(\Delta_n\) est fini, définit une application de retour scalaire","domaine de R_g","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-retour-chi","scientifique","à renseigner","à faire"
+"CS2-E-E07","CS0-035 ; CS0-039 ; CS0-051 ; CS0-052","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-cycle-fixe","958-964","1025-1043","terminologie ; limite","Il s'agit d'une équation scalaire transcendante en \(\Delta\).
+
+Pour les paramètres étudiés et \(g>g_K\), la résolution numérique
+donne un cycle attractif de l'interface. L'existence du seuil \(g_K\)
+et les formules précédentes sont analytiques ; l'unicité et
+l'attractivité globales du cycle pour toute valeur admissible des
+paramètres ne sont pas démontrées ici.","Il s'agit d'une équation scalaire transcendante en \(\Delta\). Un
+cycle de l'interface est la donnée d'une période finie \(\Delta\),
+temps de premier passage depuis l'état post-événement, qui vérifie
+cette équation, et de la charge \(\chi_\ast^-(\Delta)\) associée.
+Plusieurs solutions de l'équation de période ne sont pas exclues par les
+résultats établis ici.
+
+Pour les paramètres étudiés et \(g>g_K\), la résolution numérique
+donne un cycle de l'interface, attractif dans les simulations. L'existence du seuil \(g_K\)
+et les formules précédentes sont analytiques ; l'unicité et
+l'attractivité du cycle pour toute valeur admissible des
+paramètres ne sont pas démontrées ici
+(\S\,\ref{annexe-interfaces-limites}).
+
+On réserve l'expression \emph{cycle de l'interface} à l'orbite
+périodique du sous-système \((\chi,p)\), et l'expression \emph{repos
+périodique} à la solution \(x=v=0\) portée par ce cycle. L'attractivité
+du premier et la stabilité de Floquet du second sont deux propriétés
+distinctes.","cycle de l'interface ; repos périodique","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-cycle-fixe","scientifique","à renseigner","à faire"
+"CS2-E-E08","CS0-035 ; CS0-039 (A-CS-19)","Volume_I/Annexes/IWS_ANNEXE_E.tex","prop:E-trace-moyenne-R2","1100-1100","1179-1179","énoncé (formulation)","Dans le cycle événementiel stationnaire de R2,","Sur tout cycle admissible de l'interface de R2, la trace étant en régime stationnaire, sans hypothèse d'unicité ni d'attractivité du cycle,","prop:E-trace-moyenne-R2","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label prop:E-trace-moyenne-R2","scientifique","à renseigner","à faire"
+"CS2-E-E09","CS0-035","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-dynamique-lineaire","1162-1162","1241-1242","précision","La linéarisation de la dynamique de l'état autour du repos est","Le long d'un cycle de l'interface fixé, la linéarisation de la
+dynamique de l'état autour du repos est","linéarisation sur le cycle","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-dynamique-lineaire","scientifique","à renseigner","à faire"
+"CS2-E-E10","CS0-035","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-dynamique-lineaire","1193-1193","1273-1273","précision","La matrice \(A_g(t)\) est périodique de période \(\Delta(g)\).","La matrice \(A_g(t)\) est périodique de période \(\Delta\), la période du cycle choisi.","période de A_g","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-dynamique-lineaire","scientifique","à renseigner","à faire"
+"CS2-E-E11","CS0-035","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-dynamique-lineaire","insertion après 1234","1315-1324","précision définitionnelle","","L'indice \(g\) est une abréviation. La matrice \(A_g\), la matrice
+fondamentale \(\Phi_g\) et la monodromie \(\mathcal M_g\) sont attachées
+à un cycle de l'interface \((\Delta,\chi_\ast^-(\Delta))\) de paramètre
+\(g\), et \(\mathcal M_g\) se lit
+\(\mathcal M(\Delta,\chi_\ast^-(\Delta))\). L'unicité du cycle n'étant
+pas démontrée, cette notation présuppose une sélection d'un cycle pour
+chaque \(g\) ; aucune sélection canonique, ni continue en \(g\), n'est
+établie. Dans les calculs, le cycle est celui que fournit la résolution
+numérique.
+","monodromie 𝓜_g = 𝓜(Δ, χ*⁻(Δ))","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-dynamique-lineaire","scientifique","à renseigner","à faire"
+"CS2-E-E12","CS0-038","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-dynamique-lineaire","insertion après 1250","1341-1345","statut numérique","","
+Pour les paramètres et le domaine de couplage explorés numériquement, un
+seul franchissement du cercle unité a été observé. Cette observation
+n'est ni une preuve d'unicité globale du franchissement, ni une preuve
+de monotonie du rayon spectral en \(g\).","franchissement spectral (g_F)","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-dynamique-lineaire","scientifique","à renseigner","à faire"
+"CS2-E-E13","CS0-034","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-portee-monodromie","insertion après 1270","1366-1377","hypothèse de modèle","","
+Au repos \(x=v=0\), les composantes \((x,v)\) du champ sont nulles pour
+toute valeur de la trace, et la variation de la trace n'entre pas, au
+premier ordre, dans les équations de \((x,v)\). À trace gelée, ces
+équations valent exactement la partie linéaire \(A_g\) augmentée d'un
+reste \(\zeta(\tanh x-x)\) d'ordre supérieur. La réduction est donc
+triangulaire : l'horaire des événements et la trace sont imposés par le
+cycle choisi, et les variables \((x,v)\) les subissent sans rétroagir.
+Que l'horaire soit fixé par \((\chi,p)\) indépendamment de \((x,v)\)
+est une hypothèse de modèle, non un théorème. Le modèle linéaire
+impulsif réduit est \(\dot y=A_g(t)y\) sur \([0,\Delta]\), recollé par
+\(y^+=R_Vy^-\) aux instants \(k\Delta\).","réduction triangulaire ; modèle linéaire impulsif","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-portee-monodromie","scientifique","à renseigner","à faire"
+"CS2-E-E14","CS0-040 ; CS0-039","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-gf","1296-1309","1403-1413","statut numérique ; terminologie","Il est distinct de \(g_K\) :
+
+\[
+g_K<g_F.
+\]
+
+Pour
+
+\[
+g_K<g<g_F,
+\]
+
+l'interface produit déjà des événements soutenus, mais le repos reste
+stable dans les variables \((x,v)\).","Il est distinct de \(g_K\), et la comparaison numérique donne
+\[
+g_K<g_F.
+\]
+Pour
+\[
+g_K<g<g_F,
+\]
+l'interface produit déjà des événements soutenus, mais le repos
+périodique reste linéairement stable dans les variables \((x,v)\), dans
+la réduction considérée.","g_K < g_F ; repos périodique","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-gf","scientifique","à renseigner","à faire"
+"CS2-E-E15","CS0-058","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-quasi-statique","insertion après 1320","1425-1429","précision","","
+Cette identité est un changement de variable exact : elle découle de
+la réduction diagonale \(r_\ast=\sqrt2\,\theta_\ast\), le frottement et
+la raideur étant évalués en \(\sqrt2\,\theta\). Seul son emploi ci-dessous
+relève de l'approximation.","θ_ign = τ_ign/√2 ; g_F^qs","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-quasi-statique","scientifique","à renseigner","à faire"
+"CS2-E-E16","CS0-039 ; CS0-038","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-validation-appropriation","1385-1386","1494-1495","terminologie","signifie que le cycle périodique du repos est localement instable dans
+la réduction de Floquet.","signifie, au-delà du franchissement observé numériquement, que le repos
+périodique est linéairement instable dans la réduction de Floquet.","perte de stabilité du repos périodique","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-validation-appropriation","scientifique","à renseigner","à faire"
+"CS2-E-E17","CS0-040 ; CS0-056","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-hierarchie","1484-1495","1593-1607","statut numérique","
+\[
+\boxed{
+g_K
+<
+g_F
+<
+g_{\mathrm{app}}^{R2}
+<
+g_H^{R2}.
+}
+\]","\[
+\boxed{
+g_K
+<
+g_F
+<
+g_{\mathrm{app}}^{R2}(x_0;\mathcal P)
+<
+0{,}30
+<
+g_H^{R2},
+}
+\]
+la dernière inégalité ayant un sens si ce seuil existe. Cette chaîne est
+numérique ; l'ordre analytique des quatre seuils n'est pas établi.","hiérarchie des quatre seuils","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-hierarchie","scientifique","à renseigner","à faire"
+"CS2-E-E18","CS0-051 ; CS0-052 ; CS0-053 ; CS0-054 ; CS0-055 ; CS0-056 (A-CS-11)","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-interfaces-limites","insertion après 1647","1760-1793","limite / questions ouvertes","","\subsection{Questions ouvertes}
+
+Les questions suivantes sont ouvertes (\texttt{{[}OUVERT{]}}) ; aucune
+n'est employée comme résultat établi.
+
+\begin{itemize}
+\item
+  l'unicité du cycle de l'interface pour \(g>g_K\) : la multiplicité des
+  solutions de l'équation de période n'est pas exclue ;
+\item
+  l'attractivité du cycle de l'interface, constatée numériquement ;
+\item
+  la stabilité non linéaire du repos périodique : seul le critère
+  linéaire \(\rho_{\mathrm{sp}}(\mathcal M_g)<1\) de la réduction
+  linéaire impulsive est traité ;
+\item
+  l'existence, l'unicité et la localisation d'un franchissement
+  spectral du cercle unité en \(g\) ; \(g_F=0{,}0763\) est une valeur
+  numérique ;
+\item
+  la monotonie du rayon spectral en \(g\), qui supposerait au préalable
+  une sélection continue de cycle ;
+\item
+  l'ordre analytique des quatre seuils
+  \(g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}\), établi seulement
+  numériquement.
+\end{itemize}
+
+Cinq propriétés restent distinctes : l'existence d'un cycle de
+l'interface, son unicité, son attractivité, la sélection dynamique, au
+sens de la convergence effective des suites d'événements vers ce cycle,
+et la stabilité de Floquet du repos périodique qu'il porte. Aucune ne
+se déduit ici d'une autre.
+","limites de E ([OUVERT])","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-interfaces-limites","scientifique","à renseigner","à faire"
+"CS2-G-E01","CS0-082","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-monoide","57-57","57-59","précision","ultérieure du système.","ultérieure du système. Un épisode actif d'intensité nulle est une lettre
+distincte du délai de même durée : il induit la même transition d'état,
+mais une exécution distincte.","C13 : épisode d'intensité nulle","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-monoide","scientifique","à renseigner","à faire"
+"CS2-G-E02","CS0-082","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-observation","199-199","201-205","précision","supposé déterminé par \(X\) et \(\mathcal H\).","supposé déterminé par \(X\) et \(\mathcal H\). L'exécution est une
+représentation segmentée, épisode par épisode, et non la seule
+trajectoire physique : deux exécutions segmentées distinctes, par exemple
+celle d'un épisode actif et celle de sa subdivision en deux épisodes
+consécutifs, peuvent conduire au même état terminal.","C14 : exécution segmentée","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-observation","scientifique","à renseigner","à faire"
+"CS2-G-E03","CS0-080","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-compatibilite-suffixe","279-279","285-289","précision","  la relaxation après l'atteinte du régime terminal déclaré.","  la relaxation après l'atteinte du régime terminal déclaré. Ce régime
+  est déclaré pour chaque lecture : pour la lecture du bassin, l'espace
+  d'état entier convient ; pour une lecture de l'état lui-même, les
+  équilibres autonomes forment un régime suffisant, ni nécessaire ni
+  maximal.","C9 : régime terminal déclaré (O2′)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-compatibilite-suffixe","scientifique","à renseigner","à faire"
+"CS2-G-E05","CS0-081 ; CS0-030","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-compatibilite-suffixe","295-295","305-315","portée","appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. Une résolution plus fine peut joindre à cette issue une","appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos.
+Cette lecture est une fonction de l'état terminal atteint en temps fini ;
+sa valeur est asymptotique, puisqu'elle désigne le bassin auquel cet état
+appartient, et elle est relative à l'ensemble de référence déclaré. Il
+faut distinguer quatre propriétés : l'existence d'une trajectoire
+autonome globale issue de l'état terminal ; l'exclusion d'une vérité par
+vacuité de la lecture du bassin ; la non-vacuité de l'ensemble
+\(\omega\)-limite ; la qualification de cet ensemble comme attracteur.
+Seules les deux premières sont établies en général. Le verdict
+d'appropriation conserve sa condition sur le bassin initial et sa
+référence ; le présent cadre n'en fournit aucun verdict effectif. Une résolution plus fine peut joindre à cette issue une","C10–C12 : lecture binaire terminale","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-compatibilite-suffixe","scientifique","à renseigner","à faire"
+"CS2-G-E06","CS0-071","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-transport","521-523","541-545","précision","après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite
+par la plupart des budgets finis ; l'implication peut néanmoins tenir
+pour certaines paires par coïncidence de leurs réponses.","après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite,
+par exemple, par le budget des histoires d'au plus un épisode après un
+préfixe d'un épisode : seule l'histoire vide reste alors admissible.
+L'implication peut néanmoins tenir pour certaines paires par coïncidence
+de leurs réponses.","C7 : condition suffisante de transport","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-transport","scientifique","à renseigner","à faire"
+"CS2-G-E07","CS0-069","Volume_I/Annexes/IWS_ANNEXE_G.tex","prop:G-c-independance-quotient","711-719","733-741","précision","séparée dépend de \(c\).
+
+Cette indépendance est une propriété à classe fixée. Si le budget est
+lui-même défini par la complexité, par exemple
+\(
+\mathfrak B_b^c=\{\mathcal H:c(\mathcal H)\leq b\}
+\), changer \(c\) peut changer \(\mathfrak B_b^c\), donc le quotient
+d'observation. Ce changement passe par la classe admissible et non par
+la définition de l'équivalence sur une classe donnée.","séparée peut dépendre de \(c\).
+
+Cette indépendance directe est une propriété à classe fixée. Si le budget est
+lui-même défini par la complexité, par exemple
+\(
+\mathfrak B_b^c=\{\mathcal H:c(\mathcal H)\leq b\}
+\), changer \(c\) peut changer \(\mathfrak B_b^c\), donc le quotient
+d'observation. Cette dépendance indirecte passe par la classe admissible
+et non par la définition de l'équivalence sur une classe donnée.","C3–C4 : prop:G-c-independance-quotient","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label prop:G-c-independance-quotient","scientifique","à renseigner","à faire"
+"CS2-G-E08","CS0-070","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-longueur-separation","745-757","767-783","précision","Cette valeur change lorsque \(c\) change, même si l'ensemble des
+histoires séparatrices reste identique. La séparation répond donc à la
+question \emph{les systèmes diffèrent-ils dans ce protocole ?}, tandis
+que \(\ell\) répond à la question \emph{à quelle profondeur la mesure
+choisie rend-elle cette différence visible ?}.
+\hfill\(\square\)
+
+Si aucune histoire de \(\mathfrak B\) ne sépare la paire, on adopte la
+convention
+\[
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
+\]
+La quantité \(\ell\) est ainsi toujours relative au quadruplet","Cette valeur peut changer lorsque \(c\) change, même si l'ensemble des
+histoires séparatrices reste identique ; elle ne change pas
+nécessairement. La séparation répond donc à la
+question \emph{les systèmes diffèrent-ils dans ce protocole ?}, tandis
+que \(\ell\) répond à la question \emph{à quelle profondeur la mesure
+choisie rend-elle cette différence visible ?}.
+\hfill\(\square\)
+
+Si aucune histoire de \(\mathfrak B\) ne sépare la paire, on adopte la
+convention
+\[
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
+\]
+L'infimum n'est pas nécessairement atteint, et \(\ell\) peut être nulle
+pour une paire séparée, lorsque des histoires séparatrices de complexité
+arbitrairement petite existent. Cette quantité ne doit pas être confondue avec la
+profondeur événementielle du volume~II. La quantité \(\ell\) est ainsi toujours relative au quadruplet","C5 : longueur de séparation ℓ","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-longueur-separation","scientifique","à renseigner","à faire"
+"CS2-G-E09","CS0-071","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-monotonie","790-790","816-817","précision","fusionner.","fusionner. L'inclusion n'est pas stricte en général : une scission est
+possible, non garantie.","C8 : monotonie","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-monotonie","scientifique","à renseigner","à faire"
+"CS2-G-E10 + CS2-G-E11","CS0-067 ; CS0-068","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-projection-quotients","873-890","900-928","précision","La condition (O4) assure, en amont, que les projections de lecture
+\(\pi_{ji}\) utilisées pour comparer les résolutions sont elles-mêmes
+cohérentes. Les quotients forment donc un système inverse.
+
+Un élément de la limite projective, lorsqu'on considère formellement
+tous les niveaux, est une famille cohérente
+\[
+\left(C_{\mathfrak B,\IWSRes}\right)_{(\mathfrak B,\IWSRes)}
+\]
+de classes telle que chaque projection d'une classe fine redonne la
+classe plus grossière correspondante. Cette limite ne suppose pas que
+la filtration se stabilise à un budget fini.
+
+\begin{encadre}[title={Lecture effective}]
+L'objet de travail du Tome III est le système inverse des quotients
+d'observation. Un quotient à budget fixé en est une coupe. Le quotient
+comportemental complet est une limite idéale lorsque toutes les
+continuations et la résolution déclarée sont prises en compte.","Les quotients forment donc un système inverse. Cette cohérence découle
+de la seule inclusion des relations d'équivalence ; elle ne dépend pas
+de (O4), qui concerne seulement la cohérence des projections de lecture
+\(\pi_{ji}\) utilisées pour comparer les résolutions.
+
+Un élément de la limite projective, lorsqu'on considère formellement
+tous les niveaux, est une famille cohérente
+\[
+\left(C_{\mathfrak B,\IWSRes}\right)_{(\mathfrak B,\IWSRes)}
+\]
+de classes telle que chaque projection d'une classe fine redonne la
+classe plus grossière correspondante. Cette limite ne suppose pas que
+la filtration se stabilise à un budget fini.
+
+Quatre objets doivent être distingués : (1) le quotient de \(\mathfrak X\)
+par l'intersection des équivalences des niveaux déclarés ; (2) l'image
+de l'application canonique qui envoie \(X\) sur la famille de ses
+classes, en bijection avec (1) ; (3) la limite projective entière des
+familles cohérentes, qui contient (2) sans que l'égalité soit établie ;
+(4) le quotient comportemental complet, dont l'équivalence coïncide avec
+celle de (1), à résolution fixée, lorsque la réunion des budgets déclarés
+est \(\mathfrak M\).
+
+\begin{encadre}[title={Lecture effective}]
+L'objet de travail du Tome III est le système inverse des quotients
+d'observation. Un quotient à budget fixé en est une coupe. Le quotient
+comportemental complet est une limite idéale lorsque toutes les
+continuations et la résolution déclarée sont prises en compte ; cette
+dernière expression est interprétative.","C1 : système inverse ; C2 : quatre objets ; « limite idéale » interprétative","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-projection-quotients","scientifique","à renseigner","à faire"
+"CS2-G-E12","CS0-071","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-resume-suffisant","916-917","954-958","précision","Elle ne vaut pas automatiquement après enrichissement du budget ou de
+la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication","La suffisance qualifie le résumé relativement au niveau : on dit que
+\(Z\) est suffisant pour \((\mathfrak B,\IWSRes)\), l'indice de
+\(Z_{\mathfrak B,\IWSRes}\) rappelant ce niveau, ce qui permet de
+comparer un même résumé à plusieurs niveaux. La suffisance ne vaut pas
+automatiquement après enrichissement du budget ou de la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication","C6 : suffisance relative","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-resume-suffisant","scientifique","à renseigner","à faire"
+"CS2-G-E13","CS0-071","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-conclusion","1093-1093","1134-1134","précision","\text{quotient plus fin},","\text{quotient plus fin ou égal},","conclusion de G","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-conclusion","scientifique","à renseigner","à faire"
+"CS2-G-E14","CS0-098 ; CS0-097 ; CS0-099","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-conclusion","insertion après 1107","1149-1155","limite / obligation","","
+Ce cadre est abstrait. Les conditions (O1)--(O4), l'objet
+\(\operatorname{Exec}\), l'attracteur de référence des lectures
+binaires et la convention de lecture pré- ou post-saut sont des
+hypothèses ; leur vérification pour un modèle donné est une obligation
+de chaque instanciation. L'instanciation hybride complète de ce cadre
+sur le réseau du Tome~I n'est pas entreprise dans le présent volume.","obligations du cadre abstrait","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-conclusion","scientifique","à renseigner","à faire"
+"CS2-H-E01","CS0-089","Volume_I/Annexes/IWS_ANNEXE_H.tex","eq:annexe-H-definition-omega","250-250","250-252","précision définitionnelle","Il vient immédiatement","Les variables autres que le contenu y sont fixées à la référence
+$(y_0,0,0,0)$ de l'état regrainé ; sous (E3), cette définition ne dépend
+d'aucune autre information sur l'histoire. Il vient immédiatement","PD-H1 : Ω","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label eq:annexe-H-definition-omega","scientifique","à renseigner","à faire"
+"CS2-H-E02","CS0-073","Volume_I/Annexes/IWS_ANNEXE_H.tex","annexe-H-nature-Omega","296-296","298-301","précision","est l'ensemble d'appropriation de la sonde sur la section éteinte. Sa","est l'ensemble d'appropriation de la sonde sur la section éteinte.
+L'attracteur de référence de ce verdict est fixé par le protocole :
+toute expérience part de l'état éteint $(y_0,0,0,0,\mathbf s)$, et la
+lecture est terminale au sens de l'Appendice~G. Sa","D3 (H)","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label annexe-H-nature-Omega","scientifique","à renseigner","à faire"
+"CS2-H-E03","CS0-097","Volume_I/Annexes/IWS_ANNEXE_H.tex","annexe-H-limites","insertion après 813","819-823","limite / obligation","","\paragraph{Instanciation.}
+Les hypothèses (E1) et (E3), l'exactitude de l'extinction et la carte
+d'écriture sont posées dans le cadre de cette annexe ; leur vérification
+dans le modèle canonique est une obligation d'instanciation ouverte.
+","OI-H","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label annexe-H-limites","scientifique","à renseigner","à faire"
+"CS2-I-E01","CS0-092","Volume_I/Annexes/IWS_ANNEXE_I.tex","eq:annexe-I-inertie","158-158","158-161","précision","cesserait d'être applicable.","cesserait d'être applicable. La factorisation elle-même n'utilise que
+(A3) et (A4) ; (A2) sert seulement à rester dans le domaine où (A4)
+s'applique, et le Lemme d'invariance alignée sert à l'interprétation des
+coordonnées, non à la factorisation.","PR-I1","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label eq:annexe-I-inertie","scientifique","à renseigner","à faire"
+"CS2-I-E02","CS0-089","Volume_I/Annexes/IWS_ANNEXE_I.tex","prop:I-etat-lent-aligne","200-205","203-207","énoncé (précision)","résolution $\IWSRes$, il existe une application unique sur le domaine
+atteignable
+\[
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
+\]
+telle que, pour tout état aligné regrainé de résumé","résolution $\IWSRes$, il existe une application
+\[
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes,
+\]
+unique sur l'ensemble des résumés effectivement atteints, telle que, pour tout état aligné regrainé de résumé","PD-I2 : prop:I-etat-lent-aligne","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label prop:I-etat-lent-aligne","scientifique","à renseigner","à faire"
+"CS2-I-E03","CS0-089","Volume_I/Annexes/IWS_ANNEXE_I.tex","eq:annexe-I-definition-Omega","238-240","240-243","précision (démonstration)","qui dépose le même $z$ reçoit la même réponse. L'unicité sur le domaine
+atteignable est immédiate, puisque la valeur de la carte y est imposée
+par la réponse du système. \hfill$\square$","qui dépose le même $z$ reçoit la même réponse. L'unicité sur l'ensemble des
+résumés atteints est immédiate, puisque la valeur de la carte y est
+imposée par la réponse du système ; hors de cet ensemble, elle n'est pas
+déterminée. \hfill$\square$","PD-I2","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label eq:annexe-I-definition-Omega","scientifique","à renseigner","à faire"
+"CS2-I-E04","CS0-073 (A-CS-16)","Volume_I/Annexes/IWS_ANNEXE_I.tex","annexe-I-frontiere","insertion après 297","301-310","précision","","Pour cette lecture binaire, l'attracteur de référence du verdict est
+fixé par le protocole, comme à l'Appendice~H : il est déclaré une fois
+pour toutes, indépendamment de l'état regrainé sondé, et la lecture est
+terminale au sens de l'Appendice~G. Cette référence n'est pas un
+attracteur universel. Sa fixation est une convention de protocole,
+distincte de l'existence de l'attracteur, de la non-vacuité des
+ensembles \(\omega\)-limites et de leur qualification dynamique comme
+attracteur, qui ne sont pas établies ici. Le cadre général n'exclut pas
+d'autres lectures, dont la référence n'est pas fixée ; elles ne sont
+alors pas terminales.","D3 (I)","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label annexe-I-frontiere","scientifique","à renseigner","à faire"
+"CS2-I-E05","CS0-092","Volume_I/Annexes/IWS_ANNEXE_I.tex","cor:I-localisation-bascules","352-356","365-371","précision","lorsque l'intersection est transverse et qu'aucune portion de frontière
+ne contient la section entière. En général, la frontière de la
+restriction est à comprendre relativement à $Z_{\mathrm{ext}}$ ; elle
+peut différer de la simple intersection en cas de tangence ou de
+coïncidence locale.","si et seulement si chaque point de cette intersection est adhérent, dans
+$Z_{\mathrm{ext}}$, aux deux régions de réponse restreintes à
+$Z_{\mathrm{ext}}$ (accessibilité bilatérale). La frontière de la
+restriction, prise relativement à $Z_{\mathrm{ext}}$, est toujours
+contenue dans l'intersection ; la condition d'accessibilité bilatérale,
+nécessaire et suffisante pour l'égalité, n'est pas différentielle. Elle
+peut échouer en cas de tangence ou de coïncidence locale.","PR-I3 : cor:I-localisation-bascules","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label cor:I-localisation-bascules","scientifique","à renseigner","à faire"
+"CS2-I-E06","CS0-072","Volume_I/Annexes/IWS_ANNEXE_I.tex","annexe-I-limites","505-505","520-521","terminologie","partir de l'état regrainé ; son transport à une histoire concaténée","partir de l'état regrainé ; son transport à une histoire concaténée,
+par l'identité de transport \eqref{eq:annexe-G-identite-transport},","D2 (I)","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label annexe-I-limites","scientifique","à renseigner","à faire"
+"CS2-I-E07","CS0-097","Volume_I/Annexes/IWS_ANNEXE_I.tex","annexe-I-limites","insertion après 528","545-552","limite / obligation","","
+\paragraph{Instanciation.}
+Les résultats de cette annexe sont établis sous (A1)--(A4). La
+vérification complète de (A3) dans le modèle canonique, que l'encadré
+sur l'hypothèse markovienne motive par l'inertie de $ssc$, celle de
+l'invariance des transitions par alignement et le raccord exact avec
+l'Appendice~H relèvent de l'instanciation ; elles restent des
+obligations ouvertes.","OI-I","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label annexe-I-limites","scientifique","à renseigner","à faire"
+"CS2-J-E01","CS0-092","Volume_I/Annexes/IWS_ANNEXE_J.tex","eq:annexe-J-K","105-105","105-106","précision","Il contient les points où la signature n'est pas localement constante.","Il est exactement l'ensemble des points où la signature n'est pas
+localement constante, et il est fermé dans $D_{\mathrm r}$.","PR-J-K : K_κ","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label eq:annexe-J-K","scientifique","à renseigner","à faire"
+"CS2-J-E02","CS0-092","Volume_I/Annexes/IWS_ANNEXE_J.tex","prop:J-pli-couture","196-196","197-198","précision","\item une signature $\kappa$ localement constante hors de $K_\kappa$ ;","\item une signature $\kappa$ localement constante hors de $K_\kappa$,
+ce que la définition \eqref{eq:annexe-J-K} assure ;","PR-J-K : hypothèse 2","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label prop:J-pli-couture","scientifique","à renseigner","à faire"
+"CS2-J-E03","CS0-092","Volume_I/Annexes/IWS_ANNEXE_J.tex","prop:J-pli-couture","261-261","263-264","précision","hypersurface locale.","hypersurface locale ; cette régularité n'est pas utilisée par les
+égalités d'ensembles précédentes.","PR-J3","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label prop:J-pli-couture","scientifique","à renseigner","à faire"
+"CS2-J-E04","CS0-090","Volume_I/Annexes/IWS_ANNEXE_J.tex","annexe-J-chemins","insertion après 297","301-308","précision définitionnelle","","
+Une bascule effective est en particulier un point de bascule au sens de
+l'Appendice~H : la réponse n'y est constante sur aucun voisinage. La
+réciproque est fausse, et les énoncés établis pour les points de bascule
+valent a fortiori pour les bascules effectives. Les types C et K forment
+une partition des bascules ; le caractère mixte leur est transverse.
+L'appartenance d'un point à la fois à $K_\kappa$, à la frontière et à
+l'adhérence d'un pli n'entraîne à elle seule aucune transition.","PD-J-switch ; PD-J-mixte","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label annexe-J-chemins","scientifique","à renseigner","à faire"
+"CS2-J-E05 + CS2-J-E06","CS0-072 ; CS0-097","Volume_I/Annexes/IWS_ANNEXE_J.tex","annexe-J-limites","483-490","494-509","terminologie ; limite / obligation","porter sur l'exécution segmentée complète. Le transport par préfixe
+requiert la compatibilité au suffixe de l'Appendice~G.
+
+\paragraph{Changement de loi.}
+Une loi plastique peut modifier à la fois les cartes $E_C$, les niveaux
+$g_C$ et le lieu $K_\kappa$. Comparer deux lois exige donc de distinguer
+déplacement de frontière à signature fixe et recomposition de la
+partition elle-même.","porter sur l'exécution segmentée complète. Le transport par préfixe,
+c'est-à-dire l'identité de transport \eqref{eq:annexe-G-identite-transport},
+requiert la compatibilité au suffixe de l'Appendice~G.
+
+\paragraph{Changement de loi.}
+Une loi plastique peut modifier à la fois les cartes $E_C$, les niveaux
+$g_C$ et le lieu $K_\kappa$. Comparer deux lois exige donc de distinguer
+déplacement de frontière à signature fixe et recomposition de la
+partition elle-même.
+
+\paragraph{Instanciation.}
+La signature $\kappa$, les cellules, le domaine $D_{\mathrm r}$, les
+observables $g_C$, la factorisation cellulaire, la continuité des
+chemins et l'accessibilité ambiante sont ici des données déclarées ;
+leur construction dans le modèle canonique est une obligation
+d'instanciation ouverte.","D2 (J) ; OI-J","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label annexe-J-limites","scientifique","à renseigner","à faire"
+"CS2-K-E01","CS0-096","Volume_I/Annexes/IWS_ANNEXE_K.tex","lem:K-identite-executions","178-178","178-181","limite / obligation","dynamique elle-même.","dynamique elle-même. Le choix canonique de l'identification des états des
+deux présentations, et des comparaisons d'exécutions qu'elle induit,
+n'est pas fixé non plus ; il reste une obligation ouverte, dont dépend la
+propriété d'homéomorphisme utilisée pour les frontières ambiantes.","OI-K2","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label lem:K-identite-executions","scientifique","à renseigner","à faire"
+"CS2-K-E02","CS0-093","Volume_I/Annexes/IWS_ANNEXE_K.tex","thm:K-equivalence-plasticite","insertion après 223","227-234","précision","","La correspondance des exécutions utilisée ici n'est pas une comparaison
+fidèle. Une correspondance arbitraire entre les exécutions des deux
+présentations ne garantit, à elle seule, aucune richesse
+informationnelle : une comparaison qui identifie toutes les exécutions
+la satisfait trivialement. Seule une comparaison injective relie les
+relations d'égalité entre exécutions dans les deux présentations ; elle
+relie des relations, non des objets de types différents.
+","PR-K-comp","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label thm:K-equivalence-plasticite","scientifique","à renseigner","à faire"
+"CS2-K-E03 + CS2-K-E04","CS0-093","Volume_I/Annexes/IWS_ANNEXE_K.tex","annexe-K-detection","252-253","263-266","statut (conditionnel)","En revanche, le Théorème~\ref{thm:K-equivalence-plasticite} montre qu'aucune expérience fondée sur
+les exécutions ne peut décider si cette coordonnée est décrite comme un","En revanche, sous la conclusion du Lemme~\ref{lem:K-identite-executions}
+et sous (P5), le Théorème~\ref{thm:K-equivalence-plasticite} montre
+qu'aucune propriété de la réponse restreinte à la classe commune
+$\mathfrak B$ ne peut décider si cette coordonnée est décrite comme un","PR-K-exp : détection ; PR-K-exp : cor:K-horloge-ontologie (ii)","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label annexe-K-detection","scientifique","à renseigner","à faire"
+"CS2-K-E04","CS0-093","Volume_I/Annexes/IWS_ANNEXE_K.tex","cor:K-horloge-ontologie","265-267","278-282","statut (conditionnel)","et sous (P5), l'observation ne peut pas établir, à partir des seules
+exécutions, si cette coordonnée relève intrinsèquement de la loi ou de
+l'état.","et sous (P5), l'observation ne peut pas établir, par une propriété de
+la réponse restreinte à la classe commune $\mathfrak B$, pour des
+lectures compatibles avec (P5), si cette coordonnée relève
+intrinsèquement de la loi ou de l'état. Cette indiscernabilité n'est pas
+étendue à toute expérience concevable.","PR-K-exp : cor:K-horloge-ontologie (ii)","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label cor:K-horloge-ontologie","scientifique","à renseigner","à faire"
+"CS2-K-E05","CS0-093","Volume_I/Annexes/IWS_ANNEXE_K.tex","prop:K-cinquieme-coordonnee","insertion après 335","351-359","portée","","La proposition établit l'insuffisance de $\pi_4$ et l'activité
+observationnelle de $\gamma$. Elle n'établit ni le statut ontologique de
+$\gamma$, qui reste sous-déterminé
+(Corollaire~\ref{cor:K-horloge-ontologie}), ni une minimalité
+dimensionnelle : aucune dimension minimale égale à cinq n'est démontrée.
+L'existence de la carte $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
+repose sur le raccord, conditionnel, avec les hypothèses de
+l'Appendice~I appliquées à l'état augmenté.
+","PR-K6","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label prop:K-cinquieme-coordonnee","scientifique","à renseigner","à faire"
+"CS2-K-E06","CS0-091","Volume_I/Annexes/IWS_ANNEXE_K.tex","cor:K-invariance-frontiere","369-372","393-404","énoncé (conditionnel)","Les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
+d'appropriation et la même frontière dans l'état augmenté $Z_5$. Ce qui
+change est uniquement la manière de nommer la coordonnée $\gamma$.
+\end{encadre}","Sous la conclusion du Lemme~\ref{lem:K-identite-executions} et sous
+(P5), les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
+d'appropriation et la même frontière dans l'état augmenté $Z_5$. Ce qui
+change est uniquement la manière de nommer la coordonnée $\gamma$.
+\end{encadre}
+
+La portée topologique doit être précisée. L'égalité des frontières
+ambiantes suppose que l'identification des états des deux présentations
+soit un homéomorphisme et que la correspondance vaille sur tout l'espace.
+Pour les frontières relatives au domaine réalisable $D$, la
+correspondance sur $D$ suffit ; un homéomorphisme ambiant en est une
+condition suffisante.","PD-K7 : cor:K-invariance-frontiere","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label cor:K-invariance-frontiere","scientifique","à renseigner","à faire"
+"CS2-L-E01","CS0-104","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-objet","8-8","8-9","terminologie","géométrie canonique portée par la question qui les traverse toutes :","géométrie, canonique relativement aux données déclarées, portée par la
+question qui les traverse toutes :","PR-L-can (objet)","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-objet","scientifique","à renseigner","à faire"
+"CS2-L-E02","CS0-104","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-distance","166-171","167-175","précision","Le choix canonique utilisé ici est
+\[
+\varphi(r)=e^{-r},
+\qquad
+\varphi(+\infty)=0.
+\]","Le choix de jauge utilisé ici est
+\[
+\varphi(r)=e^{-r},
+\qquad
+\varphi(+\infty)=0.
+\]
+Une autre jauge strictement décroissante préserve les comparaisons de
+profondeur et la filtration, mais non nécessairement la topologie : la
+structure ultramétrique dépend aussi de ce choix.","PR-L-can (jauge)","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-distance","scientifique","à renseigner","à faire"
+"CS2-L-E03","CS0-103","Volume_I/Annexes/IWS_ANNEXE_L.tex","eq:annexe-L-monotonie-ell","341-342","345-348","précision","avec la convention que la comparaison porte sur les mêmes lectures
+après projection de \(\IWSRes_2\) vers \(\IWSRes_1\). Par conséquent,","la relation \(\IWSRes_1\preceq\IWSRes_2\) étant l'hypothèse (O3) de
+projection de la lecture fine vers la lecture grossière ; elle porte sur
+les lectures, non sur les valeurs des profondeurs, qui se comparent
+directement dans \([0,+\infty]\). Par conséquent,","PR-L-mon","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label eq:annexe-L-monotonie-ell","scientifique","à renseigner","à faire"
+"CS2-L-E04","CS0-102","Volume_I/Annexes/IWS_ANNEXE_L.tex","cor:L-invariance-rebapteme","374-379","380-389","précision","\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
+conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
+obligation ouverte, et sous (P5), les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique
+sur leurs classes correspondantes.","\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\). Sur
+les quotients d'observation, l'application induite est une injection
+isométrique ; sa surjectivité n'est pas établie.
+\item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
+conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
+obligation ouverte, et sous (P5), les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent, sur le domaine
+réalisable, la même pseudo-distance, et l'application induite sur les
+classes de ce domaine est une injection isométrique. Rien n'est affirmé
+hors de ce domaine.","PR-L-K : cor:L-invariance-rebapteme","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label cor:L-invariance-rebapteme","scientifique","à renseigner","à faire"
+"CS2-L-E05","CS0-101 (A-CS-07)","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-exemple","439-440","449-453","précision","Pour le triplet de cet exemple, avec la complexité égale au nombre
+d'épisodes,","Considérons l'exemple suivant, construit pour l'illustration.
+L'alphabet comporte un seul épisode, la complexité d'une histoire est son
+nombre d'épisodes et la lecture est binaire. Le système \(c\) répond dès
+qu'il a reçu au moins un épisode, le système \(b\) dès qu'il en a reçu au
+moins deux, et le système \(a\) ne répond jamais. Alors","PD-L-ex","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-exemple","scientifique","à renseigner","à faire"
+"CS2-L-E06 + CS2-L-E07","CS0-101 (A-CS-07) ; CS0-103","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-exemple","459-469","472-493","précision","Cet exemple valide une instance finie ; il n'intervient pas dans la
+preuve de la Proposition~\ref{prop:L-inegalite-ultrametrique}.
+
+\section{Limites de portée}
+\label{annexe-L-limites}
+
+\paragraph{Complexité non canonique.}
+La relation d'équivalence dépend de \((\mathfrak B,\IWSRes)\), mais la
+hauteur des branches dépend de \(c\). Deux complexités peuvent produire
+le même quotient et des dendrogrammes métriquement différents. Elles ne
+sont comparables que si une transformation monotone déclarée les relie.","Cet exemple est un témoin d'existence autonome ; il ne formalise aucun
+triplet de systèmes du modèle et n'intervient pas dans la preuve de la
+Proposition~\ref{prop:L-inegalite-ultrametrique}.
+
+\section{Limites de portée}
+\label{annexe-L-limites}
+
+\paragraph{Complexité non canonique.}
+La relation d'équivalence dépend de \((\mathfrak B,\IWSRes)\), mais la
+hauteur des branches dépend de \(c\). Deux complexités peuvent produire
+les mêmes paires séparées et des ordres de profondeur différents. Quatre
+opérations doivent être distinguées. Un changement de jauge, à complexité
+fixée, préserve les comparaisons de profondeur et la filtration, non
+nécessairement la topologie. Une regraduation \(c'=g\circ c\), avec
+\(g\) croissante, donne \(\ell_{c'}=g\circ\ell_c\) lorsque \(g\) est
+continue au point de profondeur et vérifie \(g(+\infty)=+\infty\), ou
+lorsque l'infimum est atteint, ou encore, en l'absence de séparateur,
+lorsque \(g(+\infty)=+\infty\) ; la seule monotonie de \(g\) ne suffit
+pas. Un changement quelconque de complexité ne permet de comparer les
+profondeurs que si les complexités se comparent histoire par histoire
+sur \(\mathfrak B\). Enfin, un changement de budget ou de lecture relève
+de la monotonie de la section~\ref{annexe-L-monotonie}.","PD-L-ex (Toy.R3) ; PR-L-c","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-exemple","scientifique","à renseigner","à faire"
+"CS2-L-E08","CS0-103","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-limites","487-487","511-511","précision","Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que l'égalité de ces objets est transitive.","Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que le critère de non-séparation déclaré est une relation d'équivalence : on se ramène alors à l'égalité dans le quotient des réponses. Un critère de tolérance non transitif peut violer l'inégalité forte. Aucune théorie probabiliste n'est introduite ici.","PR-L-stoch","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-limites","scientifique","à renseigner","à faire"
+"CS2-L-E09","CS0-104","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-conclusion","540-540","564-564","terminologie","Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.","La construction détermine canoniquement une géométrie ultramétrique du quotient observationnel, relativement à la classe d'histoires admissibles, à la résolution de lecture, à la complexité et à la jauge déclarées. Elle ne postule pas l'existence d'une géométrie intrinsèque indépendante de ces choix. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.","PR-L-can (conclusion)","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-conclusion","scientifique","à renseigner","à faire"
+"CS2-B-E09","CS0-009","Volume_I/IWS_PART_I.tex","t1-combinaison-du-flot-et-des-sauts","1112-1112","1112-1116","précision (démonstration)","une telle fenêtre.","une telle fenêtre. Lorsque le dénominateur est nul, aucun nœud ne saute
+deux fois tant que \(\mathcal L\leq\widehat R\), et toute longueur de
+fenêtre convient ; l'Annexe~\ref{annexe-energie-flots-sauts} formule
+l'argument pour une fenêtre \(T\) quelconque vérifiant
+\(T\nu(\widehat R)\leq(1-r_P)\Theta\), sans division.","argument de fenêtre (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-combinaison-du-flot-et-des-sauts","scientifique","à renseigner","à faire"
+"CS2-B-E10","CS0-009 ; CS0-010","Volume_I/IWS_PART_I.tex","prop:t1-bornitude-conditionnelle","1178-1185","1182-1189","énoncé (cadre)","Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), toute exécution issue de
+\(\mathcal L(0)\leq R\) vérifie
+
+\[
+\mathcal L(t)\leq \widehat R
+\]
+
+pour tout \(t\). Le système hybride est alors globalement borné.","Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), ou sous la forme à fenêtre de cette condition (Annexe~\ref{annexe-energie-flots-sauts}, Proposition~\ref{prop:B-bornitude-conditionnelle}), qui couvre le cas d'un dénominateur nul, toute exécution hybride de Carathéodory issue d'un état initial admissible vérifiant
+\(\mathcal L(0)\leq R\) vérifie
+
+\[
+\mathcal L\leq \widehat R
+\]
+
+en tout point \((t,j)\) de son domaine hybride, états intermédiaires d'une cascade de sauts compris. Le système hybride est alors globalement borné.","prop:t1-bornitude-conditionnelle","Volume_I/_EN_/IWS_PART_I.tex, label prop:t1-bornitude-conditionnelle","scientifique","à renseigner","à faire"
+"CS2-D-E07","CS0-025","Volume_I/IWS_PART_II.tex","t2-naissance-par-bifurcation-transcritique","453-453","453-456","portée","une bifurcation transcritique \citep{kuznetsov2004elements}.","une bifurcation transcritique \citep{kuznetsov2004elements}, au sens de
+la structure locale des équilibres et de l'échange de stabilité
+linéarisée, sans variété centrale ni forme normale
+(Proposition~\ref{prop:D-bifurcation-transcritique}).","transcritique (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-naissance-par-bifurcation-transcritique","scientifique","à renseigner","à faire"
+"CS2-D-E08","CS0-027","Volume_I/IWS_PART_II.tex","t2-stabilite-et-rupture-par-hopf","521-521","524-524","statut","Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. La transversalité est vérifiée numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.","Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. Seule cette signature est démontrée analytiquement : lorsque \(a_2a_1=a_0\) avec \(a_1>0\), le spectre contient la paire \(\pm i\sqrt{a_1}\) (Annexe~\ref{annexe-branche-resistante-appropriation}). La localisation \(g_H\), la pulsation \(\omega_H\) et la transversalité sont établies numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.","Hopf (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-stabilite-et-rupture-par-hopf","scientifique","à renseigner","à faire"
+"CS2-D-E09","CS0-030 ; CS0-081","Volume_I/IWS_PART_II.tex","def:t2-appropriation","insertion après 661","665-670","portée","","
+La notion d'attracteur autonome reste ici une hypothèse : la non-vacuité
+des ensembles \(\omega\)-limites et leur qualification comme attracteurs
+ne sont pas établies en général, et la définition ne fournit pas, à elle
+seule, de verdict effectif (sections~\ref{annexe-resistance-definition-appropriation}
+et~\ref{annexe-histoires-observation}).","def:t2-appropriation","Volume_I/_EN_/IWS_PART_II.tex, label def:t2-appropriation","scientifique","à renseigner","à faire"
+"CS2-E-E19","CS0-036","Volume_I/IWS_PART_II.tex","t2-transport-des-seuils","966-966","975-977","précision","\(g_{\mathrm{eff}}\) reste sous \(g_\star^0\).","\(g_{\mathrm{eff}}\) reste strictement sous \(g_\star^0\) pour tout
+\(g\geq0\), y compris dans le cas d'égalité \(\rho=\eta wg_\star^0\), où
+\(g_\star^0\) n'est atteint qu'à la limite \(g\to\infty\).","transport des seuils (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-transport-des-seuils","scientifique","à renseigner","à faire"
+"CS2-E-E20 + CS2-E-E34","CS0-037 ; CS0-037 (A-CS-24)","Volume_I/IWS_PART_II.tex","t2-effet-sur-la-duree-dexposition","1018-1018","1029-1029","portée ; précision","La loi R1 minimale ne produit pas d'hystérésis propre en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un unique équilibre \(q_\infty(g)\), globalement stable.","La loi R1 minimale ne produit pas d'hystérésis propre de l'interface en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel toute solution converge exponentiellement. Cette unicité porte sur le sous-système \(q\) ; le receveur forcé peut posséder des équilibres coexistants, qui relèvent de sa propre dynamique.","hystérésis (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-effet-sur-la-duree-dexposition","scientifique","à renseigner","à faire"
+"CS2-E-E21 + CS2-E-E22","CS0-039 ; CS0-051 ; CS0-052 ; CS0-033","Volume_I/IWS_PART_II.tex","t2-cycle-au-repos","1110-1114","1121-1126","terminologie ; limite ; précision définitionnelle","la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle attractif d'événements de période \(\Delta(g).\)
+
+Entre deux Kairos, \(\chi\) suit une loi exponentielle. La condition
+\(p=\Theta\) qui définit le prochain événement conduit à une équation
+transcendante pour \(\Delta\).","la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+
+Entre deux Kairos, \(\chi\) suit une loi exponentielle. Le prochain
+événement a lieu au premier passage de \(p\) au seuil \(\Theta\), à un
+temps \(\Delta\in(0,\infty]\) ; lorsque ce temps est fini, la condition
+\(p=\Theta\) conduit à une équation transcendante pour \(\Delta\).","cycle au repos (livre II) ; Δ (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-cycle-au-repos","scientifique","à renseigner","à faire"
+"CS2-E-E23 + CS2-E-E24 + CS2-E-E25","CS0-034 ; CS0-035 ; CS0-039 ; CS0-038 ; CS0-058","Volume_I/IWS_PART_II.tex","t2-stabilite-du-repos","1167-1183","1179-1194","hypothèse de modèle ; terminologie ; statut numérique ; précision","Dans la réduction R2 considérée, la dynamique linéaire de \((x,v)\) sur le cycle est périodique. Sa stabilité est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète.
+
+Le cycle réduit perd sa stabilité lorsque son multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+
+Le calcul donne
+
+\[
+g_F=0{,}0763.
+\]
+
+Le critère quasi-statique
+
+\[
+\bar\theta=\theta_{\mathrm{ign}}
+\]
+
+donne","Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi.
+
+Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque le multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+Le calcul numérique donne
+
+\[
+g_F=0{,}0763.
+\]
+
+Pour les paramètres et le domaine de couplage explorés numériquement, un seul franchissement du cercle unité a été observé ; cette observation n'est ni une preuve d'unicité globale, ni une preuve de monotonie du rayon spectral en \(g\).
+
+Le critère quasi-statique
+\[
+\bar\theta=\theta_{\mathrm{ign}},
+\]
+où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne","stabilité du repos (livre II) ; g_F (livre II) ; g_F^qs (livre II)","Volume_I/_EN_/IWS_PART_II.tex, label t2-stabilite-du-repos","scientifique","à renseigner","à faire"
+"CS2-E-E26 + CS2-E-E27 + CS2-E-E28 + CS2-E-E35","CS0-039 ; CS0-032 ; CS0-040 ; CS0-051 à CS0-056 (A-CS-11) ; — (A-CS-21)","Volume_I/IWS_PART_II.tex","t2-les-seuils-de-r2","1214-1227","1225-1245","tableau ; précision définitionnelle ; statut numérique ; synthèse des questions ouvertes ; tableau (correction éditoriale)","\(g_F\) & 0,0763 & perte de stabilité locale du cycle R2 réduit \\
+\(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
+la perturbation initiale et le protocole de référence \\
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne \\ & non observée jusqu'à 0,30 & seuil éventuel non identifié \\
+\end{longtable}
+
+Le seuil \(g_K\) possède la formule
+
+\[
+g_K
+=
+\frac{\Theta\kappa_3\lambda_\chi}
+{\kappa_\chi\sqrt2\,w}.
+\]","\(g_F\) & 0,0763 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
+\(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
+la perturbation initiale et le protocole de référence \\
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne ; seuil éventuel non identifié \\
+\end{longtable}
+
+Le seuil \(g_K\) possède la formule
+
+\[
+g_K
+=
+\frac{\Theta\kappa_3\lambda_\chi}
+{\kappa_\chi\sqrt2\,w}.
+\]
+Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent.
+
+L'ordre
+\[
+g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0{,}30<g_H^{R2},
+\]
+la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).","table des seuils de R2 ; g_K (livre II) ; seuils de R2 (livre II) ; table des seuils de R2 : ligne parasite fusionnée, sans perte d'information","Volume_I/_EN_/IWS_PART_II.tex, label t2-les-seuils-de-r2","scientifique","à renseigner","à faire"
+"CS2-E-E29","CS0-039","Volume_I/IWS_PART_II.tex","t2-ce-que-le-tome-ii-etablit","1785-1785","1803-1803","terminologie","  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité locale et appropriation.","  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité linéaire du repos périodique et appropriation.","conclusion du livre II","Volume_I/_EN_/IWS_PART_II.tex, label t2-ce-que-le-tome-ii-etablit","scientifique","à renseigner","à faire"
+"CS2-T-E01","CS0-009 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:t1-bornitude-conditionnelle","24-24","24-24","table des énoncés","\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et $(Z_R^\sharp)$ & Ann. B.1 \\","\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et une condition de fenêtre (en particulier $(Z_R^\sharp)$ si $\nu>0$) & Ann. B.1 \\","prop:t1-bornitude-conditionnelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:t1-bornitude-conditionnelle","scientifique","à renseigner","à faire"
+"CS2-T-E02","CS0-009 ; CS0-010 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:B-bornitude-conditionnelle","40-40","40-40","table des énoncés","\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $\zeta\geq0$ + $(S)$ + $(Z_R^\sharp)$ \\","\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $\zeta\geq0$ + $(S)$ + fenêtre $T$ (en particulier $(Z_R^\sharp)$ si $\nu>0$) \\","prop:B-bornitude-conditionnelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:B-bornitude-conditionnelle","scientifique","à renseigner","à faire"
+"CS2-T-E03","CS0-025 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:D-bifurcation-transcritique","48-48","48-48","table des énoncés","\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Bifurcation transcritique à $g_c$ & D.1 + développement local \\","\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Bifurcation transcritique à $g_c$ (structure locale ; échange de stabilité linéarisée sous $\gamma_0>0$, $\gamma_1\geq0$) & D.1 + développement local \\","prop:D-bifurcation-transcritique","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:D-bifurcation-transcritique","scientifique","à renseigner","à faire"
+"CS2-T-E04 + CS2-T-E05","CS0-036 ; CS0-124 ; CS0-035 ; CS0-039 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:E-transport-seuil-R1 ; prop:E-trace-moyenne-R2","51-52","51-52","table des énoncés","\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport d'un seuil par R1 & seuil du noyau + loi R1 \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Trace moyenne du cycle stationnaire R2 & application de retour R2 \\","\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport du seuil quasi-statique par R1 & seuil du noyau + loi R1 \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Trace moyenne sur un cycle de l'interface R2 & application de retour R2 \\","prop:E-transport-seuil-R1 ; prop:E-trace-moyenne-R2","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:E-transport-seuil-R1 ; prop:E-trace-moyenne-R2","scientifique","à renseigner","à faire"
+"CS2-L-E10","CS0-104","Volume_I/main.tex","sans label (chapitre non étiqueté)","175-179","175-179","terminologie","Le passage d’une équivalence binaire à une comparaison quantitative possède lui aussi des antécédents. Des pseudométriques comportementales ont été construites afin de mesurer à quel degré deux systèmes diffèrent, notamment pour des systèmes de transition probabilistes \cite{vanbreugel2005behavioural}. La quantité introduite dans IWS répond cependant à une question différente. Elle ne mesure ni une distance physique entre états ni l’écart probabiliste entre leurs transitions : elle mesure la \textbf{complexité minimale d’une histoire capable de séparer leurs réponses}. La profondeur ainsi obtenue satisfait une inégalité forte ; après une transformation décroissante, elle définit une pseudo-ultramétrique sur les systèmes et une ultramétrique sur leur quotient d’observation. La construction ne requiert à ce niveau ni représentation vectorielle commune, ni concaténation des histoires, ni caractère binaire des réponses. 
+
+La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. 
+
+La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire ; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes ; leurs réponses définissent des équivalences relatives ; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant ; les réponses organisent des frontières observables ; enfin, la complexité minimale nécessaire pour rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. ","Le passage d’une équivalence binaire à une comparaison quantitative possède lui aussi des antécédents. Des pseudométriques comportementales ont été construites afin de mesurer à quel degré deux systèmes diffèrent, notamment pour des systèmes de transition probabilistes \cite{vanbreugel2005behavioural}. La quantité introduite dans IWS répond cependant à une question différente. Elle ne mesure ni une distance physique entre états ni l’écart probabiliste entre leurs transitions : elle mesure l’\textbf{infimum des complexités des histoires capables de séparer leurs réponses}, qui n’est pas nécessairement atteint. La profondeur ainsi obtenue satisfait une inégalité forte ; après une transformation décroissante, elle définit une pseudo-ultramétrique sur les systèmes et une ultramétrique sur leur quotient d’observation. La construction ne requiert à ce niveau ni représentation vectorielle commune, ni concaténation des histoires, ni caractère binaire des réponses. 
+
+La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. 
+
+La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire ; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes ; leurs réponses définissent des équivalences relatives ; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant ; les réponses organisent des frontières observables ; enfin, l’infimum des complexités des histoires capables de rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. ","introduction : profondeur de séparabilité","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","scientifique","à renseigner","à faire"
