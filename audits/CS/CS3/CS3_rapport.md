@@ -151,4 +151,4 @@ Aucun énoncé, aucune hypothèse et aucune conclusion n'ont été modifiés.
 
 ## 11. Prochain objectif
 
-Commit CS3, puis commit documentaire renseignant `commit_FR`. Ouverture de CS5 (articulation entre résultats analytiques et numériques), soumise à validation avant commit ; CS4 ensuite, sur validation.
+Commits : CS3 `6edb895` (« CS3 : intégration des enrichissements retenus (volume I, français) ») ; commit documentaire ultérieur, qui fixe `CIBLE` = `COMMIT_FR` = `6edb89527e0ded4ee23185f5fb98d1c0b87ce7c4` dans `journal_cs3.py` et renseigne `commit_FR` des 34 lignes CS3, sans modifier aucun autre champ. Après ce commit, `ctrl_cs3.py` reste conforme dans l'état commité. Ouverture de CS5 (articulation entre résultats analytiques et numériques), soumise à validation avant commit ; CS4 ensuite, sur validation.
