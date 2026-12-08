@@ -453,9 +453,15 @@ Comme \(a_{x}\neq0\), l'origine et la branche non nulle se croisent dans
 une bifurcation transcritique \citep{kuznetsov2004elements}.
 
 \begin{quote}
-\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP-NUM{]}}} Une branche d'équilibres
-résistants traverse l'origine en \(g=g_c\). Elle se situe du côté
-\(x<0\) pour \(g>g_c\).
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP{]}}} Supposons \(\lambda\geq0\),
+\(1/(1+\lambda)<\zeta<1\) et \(\alpha,\beta,w>0\). Au voisinage de
+\((x,g)=(0,g_c)\), les équilibres forcés sont le repos \(x=0\) et une
+unique branche régulière d'équilibres résistants \(x=x_{\mathrm{res}}(g)\),
+qui traverse l'origine en \(g=g_c\) avec la pente \(-w/\alpha\). Elle se
+situe du côté \(x<0\) pour \(g>g_c\) voisin de \(g_c\). Ce contenu est
+local ; les valeurs numériques des coefficients des développements
+suivants, calculées pour les paramètres de référence, relèvent de
+\texttt{{[}PROP-NUM{]}}.
 \end{quote}
 
 \section{Développement local}\label{t2-developpement-local}
@@ -1768,7 +1774,7 @@ La dyade minimale fournit les résultats suivants.
 \item
   Entre l'inertie et l'appropriation existe une branche résistante antiparallèle.
 \item
-    Cette branche naît par une bifurcation transcritique et connaît une rupture de stabilité de type Hopf dans le modèle continu.
+    Cette branche naît localement par une bifurcation transcritique : son existence locale, son unicité et sa pente sont démontrées sous les hypothèses de la Proposition~\ref{prop:t2-branche-resistante}, l'échange local de stabilité sous ces mêmes hypothèses et les conditions de friction du modèle, \(\gamma_0>0\) et \(\gamma_1\geq0\) ; elle connaît une rupture de stabilité de type Hopf dans le modèle continu, établie numériquement (Proposition~\ref{prop:t2-rupture-hopf}).
 \item
   Le seuil de capture d'une condition initiale n'est pas une bifurcation ; il dépend du protocole.
 \item

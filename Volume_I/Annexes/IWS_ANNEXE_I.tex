@@ -309,22 +309,37 @@ petite, à la résolution déclarée, peut modifier l'issue.
 \begin{encadre}[title={Corollaire \theproposition{} --- Localisation des bascules d'une famille historique}]
 Soit $H:I\to Z$ la carte qui associe à un paramètre initial $a$ l'état
 lent déposé par une histoire complète avant la sonde. Sous les
-hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, les points de bascule de la famille
-sont contenus dans
+hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, la réponse de la famille est
+$f=\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$ ; un paramètre $a\in I$ en est un
+\emph{point de bascule} si $f$ n'est constante sur aucun voisinage de $a$
+relatif à $I$ (Corollaire~\ref{cor:H-localisation-bascules}).
+\begin{enumerate}
+\item[\textnormal{(a)}]
+Tout point de bascule $a$ en lequel $H$ est continue, relativement à $I$,
+appartient à
 \[
 H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
 \]
+\item[\textnormal{(b)}]
 Si $H$ est continue et si la lecture est localement constante sur chaque
 composante de $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, alors tout changement effectif d'issue se produit en un tel antécédent.
+\end{enumerate}
 \end{encadre}
 
 \paragraph{Démonstration.}
-La réponse de la famille est
-$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. Tant que $H(a)$ demeure dans
-une composante où la carte est localement constante, l'issue ne change
-pas. Une bascule exige donc que la trajectoire historique rencontre la
-frontière. Sous les hypothèses additionnelles, tout passage effectif
-d'une composante de réponse à une autre traverse cette frontière.
+(a) Soit $a\in I$ tel que $H$ soit continue en $a$ relativement à $I$ et
+$H(a)\notin\IWSFront_{\mathcal P,\IWSRes}$. La lecture étant binaire,
+$H(a)$ appartient à l'intérieur relatif dans $Z$ de
+$A_{\mathcal P,\IWSRes}$ ou de son complément : il existe un ouvert $V$ de
+$Z$ contenant $H(a)$ sur lequel $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$
+est constante. Par continuité de $H$ en $a$, il existe un voisinage $U$ de
+$a$ relatif à $I$ tel que $H(U)\subseteq V$ ; $f$ est constante sur $U$, et
+$a$ n'est pas un point de bascule. Sans continuité de $H$ au point,
+l'inclusion peut être fausse : $H$ peut sauter d'une région de réponse à
+l'autre sans rencontrer la frontière.
+
+(b) Sous les hypothèses additionnelles, tout passage effectif d'une
+composante de réponse à une autre traverse cette frontière.
 \hfill$\square$
 
 La section étudiée dans l'Appendice~H vérifie
@@ -364,11 +379,12 @@ La coordonnée $z_i$ est active au point $z$ lorsque
 Cette notion dépend du point et de l'intervention d'ablation choisie.
 
 \paragraph{Activité locale.}
-La coordonnée $z_i$ est active localement au voisinage de $z$ s'il existe
-un voisinage $U\ni z$ sur lequel la carte de réponse ne se factorise pas
-par la projection oubliant $z_i$. Équivalemment, il existe dans tout
-voisinage suffisamment petit une paire de points ne différant que selon
-$z_i$ et donnant des réponses distinctes.
+La coordonnée $z_i$ est active localement en $z$ si tout voisinage de
+$z$ contient une paire de points ne différant que selon $z_i$ et donnant
+des réponses distinctes. Équivalemment, il n'existe aucun voisinage
+$U\ni z$ sur lequel la carte de réponse, restreinte à $U$, se factorise
+par la projection oubliant $z_i$ : une telle factorisation existe
+exactement lorsque $U$ ne contient aucune paire de ce type.
 
 \paragraph{Activité globale sur une classe.}
 Pour une classe déclarée $D\subseteq Z$, la coordonnée $z_i$ est active

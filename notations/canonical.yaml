@@ -4,11 +4,11 @@ meta:
   sources:
   - notations/registry.yaml
   - notations/policy_G06.yaml
-  objets: 306
+  objets: 307
   statuts:
     cible_arbitree: 42
     conservee_arbitree: 135
-    conservee_sans_arbitrage: 128
+    conservee_sans_arbitrage: 129
     creation_G09: 1
   etat_final_G09:
     objets: 17
@@ -1274,6 +1274,20 @@ objets:
   decisions:
   - C1
   - D-A4
+- id: I.G.ANCHORED_EQUIVALENCE
+  volume: I
+  designation: Équivalences ancrées (en un préfixe fixé ; en tout préfixe) d'une lecture de chemin, relatives à
+    (\mathfrak B,\mathfrak r)
+  notations_canoniques:
+  - \mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+  - X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\mathfrak r}Y
+  - X\sim^{\mathrm{anc}}_{\mathfrak B,\mathfrak r}Y, \mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\mathfrak r}}
+  statut: conservee_sans_arbitrage
+  portee: annexe G (transport par préfixe, congruence de Nerode) ; introduction générale (mention)
+  categorie:
+  - notation_locale
+  macros: []
+  decisions: []
 - id: I.H.SLOW_SUMMARY_VARIABLES
   volume: I
   designation: 'Variables du résumé lent : charge résiduelle, interface rapide, horloge lente, contenu mnésique'

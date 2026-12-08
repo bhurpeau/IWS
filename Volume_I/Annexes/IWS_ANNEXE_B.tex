@@ -52,7 +52,8 @@ f_i(t)
 \zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)+u_i(t).
 \]
 
-Comme \(\tanh\) est bornée et \(\|u_i(t)\|\leq u_{\max}\),
+On suppose \(\zeta\geq0\). Comme chaque composante de \(\tanh\) est
+bornée par \(1\) et \(\|u_i(t)\|\leq u_{\max}\),
 
 \[
 \|f_i(t)\|
@@ -828,26 +829,54 @@ r_J(R+R_\infty)
 Supposons
 
 \[
-\mathcal L(0)\leq R.
+\mathcal L(0)\leq R,
 \]
 
-Tant que \(\mathcal L\leq\widehat R\), une fenêtre de longueur
-\(\delta(\widehat R)\) contient au plus \(N\) sauts. Sur toute portion
-d'une telle fenêtre,
+et \(\nu(\widehat R)>0\), de sorte que \(\delta=\delta(\widehat R)\) est
+défini. On découpe le temps continu en fenêtres semi-ouvertes
+\(W_n=[n\delta,(n+1)\delta)\) ; un saut ayant lieu à l'instant \(n\delta\)
+appartient à \(W_n\). Pour \(s\geq0\), posons
 
 \[
-\mathcal L(t)
-\leq
-r_J\bigl(R+R_\infty\bigr)
+F_s(R)
 =
-\widehat R.
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+\leq
+R+R_\infty .
 \]
 
-Un argument de premier franchissement montre donc que
-\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
-fenêtre.
+Supposons \(\mathcal L\leq R\) à l'instant \(n\delta\), avant les sauts
+de cet instant. On montre qu'en tout point de l'exécution appartenant à
+\(W_n\), états intermédiaires d'une cascade compris,
 
-À l'extrémité d'une fenêtre complète,
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-n\delta}(R),
+\qquad
+c\leq N,
+\]
+
+où \(c\) est le nombre de sauts déjà effectués dans \(W_n\). Le
+raisonnement procède par récurrence sur les sauts successifs de la
+fenêtre, et non sur un premier instant de franchissement. L'inégalité
+vaut au début de la fenêtre, avec \(c=0\). Pendant une phase de flot,
+l'estimation affine exacte de la section~\ref{annexe-energie-entree-bornee}
+la préserve, puisque
+\(e^{-2a\Delta}F_s(R)+R_\infty(1-e^{-2a\Delta})=F_{s+\Delta}(R)\) et
+\((1+q)^c\geq1\). Supposons-la établie jusqu'à l'état pré-saut du
+\((c+1)\)-ième saut de \(W_n\), avec \(c\leq N\). Alors
+\(\mathcal L\leq r_J(R+R_\infty)=\widehat R\) sur toute la portion de
+\(W_n\) déjà parcourue ; la section~\ref{annexe-energie-temps-sejour},
+appliquée avec \(K=\widehat R\), montre qu'aucun nœud n'a sauté deux
+fois sur cette portion, de durée inférieure à \(\delta(\widehat R)\).
+Les \(c+1\) sauts portent donc sur des nœuds distincts, et
+\(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
+alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
+\(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
+
+À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
+\((n+1)\delta\),
 
 \[
 \mathcal L_{\text{suivante}}
@@ -863,7 +892,8 @@ choix de \(R\), puis \(\delta(\widehat R)\) s'en déduit. La condition
 suivante est donc une contrainte sur les paramètres vérifiée a
 posteriori, et non une équation implicite en \(R\).
 
-Il suffit alors d'imposer
+Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités
 
 \[
 \boxed{
@@ -871,16 +901,10 @@ r_J
 e^{-2a\delta(\widehat R)}
 \leq
 \frac12
-}
-\]
-
-et
-
-\[
-\boxed{
+\qquad\text{et}\qquad
 R
 \geq
-2r_JC
+2r_JR_\infty
 =
 r_J\frac{b}{a}
 }.
@@ -894,22 +918,27 @@ Dans ce cas,
 \leq
 \frac{R}{2}
 +
-r_JC
+r_JR_\infty
 \leq R.
 \]
 
-L'argument peut être répété sur toutes les fenêtres successives.
+L'argument peut être répété : par récurrence sur \(n\),
+\(\mathcal L\leq R\) au début de chaque fenêtre et
+\(\mathcal L\leq\widehat R\) dans chacune d'elles.
 
 \section{Résultat final}
 \label{annexe-energie-resultat-final}
 
 \begin{quote}
 \resultheading{Proposition}{prop:B-bornitude-conditionnelle}{}
-Supposons la condition \((S)\). Choisissons
+Supposons \(\zeta\geq0\) et la condition \((S)\). Choisissons
 \(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
-définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R\) et
-\(\widehat R\) comme précédemment. Si
-\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite, alors
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+et \(\widehat R\) comme précédemment, avec \(\nu(\widehat R)>0\). Si
+\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite,
+c'est-à-dire si
+\(r_Je^{-2a\delta(\widehat R)}\leq\frac12\) et
+\(R\geq2r_JR_\infty\), alors
 \[
 \mathcal L(t)\leq\widehat R
 \]
@@ -993,9 +1022,10 @@ Le résultat établi reste donc :
 
 $$
 \boxed{
-\text{contrôle global démontré sous }(S)\land(Z_R^\sharp),
-\quad
+\begin{array}{c}
+\text{contrôle global démontré sous }\zeta\geq0,\ (S)\land(Z_R^\sharp),\\
 \text{question ouverte dans le régime principal}.
+\end{array}
 }
 $$
 

@@ -34,6 +34,8 @@ Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les
   démonstration.
 \end{itemize}
 
+La table des énoncés applique cette taxonomie aux énoncés numérotés des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+
 \chapter{Question traitée}\label{t1-question-traitee}
 
 IWS cherche à représenter un système dont le comportement présent dépend de son histoire, sans réduire cette histoire à un paramètre fixé une fois pour toutes.
@@ -490,7 +492,7 @@ ramène l'état vers l'origine. Ce rappel est anisotrope : il est moins fort dan
 \zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)
 \]
 
-fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne ce terme par \(\zeta\sqrt d\).
+fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne la norme de ce terme par \(|\zeta|\sqrt d\).
 
 \subsection{Entrée extérieure}\label{t1-entree-exterieure}
 
@@ -709,7 +711,7 @@ Il existe donc une solution locale unique entre deux événements.
 Posons
 
 \[
-B=\zeta\sqrt d+u_{\max}.
+B=|\zeta|\sqrt d+u_{\max}.
 \]
 
 Comme \(\|M(\tau)\|\leq 1\),
@@ -939,7 +941,7 @@ On considère
 
 Pour un choix suffisamment petit de \(\varepsilon>0\), \(\mathcal L\) est équivalente à \(\|H\|^2+\|V\|^2\).
 
-Sous la condition \((S)\), son évolution pendant le flot vérifie une estimation de la forme
+Sous la condition \((S)\), et pour \(\zeta\geq0\), de sorte que \(B=|\zeta|\sqrt d+u_{\max}=\zeta\sqrt d+u_{\max}\) majore le forçage \(\|f_i\|\), son évolution pendant le flot vérifie une estimation de la forme
 
 \[
 \dot{\mathcal L}
@@ -1088,7 +1090,8 @@ les équivalences de normes fournissent les bornes
 \]
 
 Entre deux sauts d'un même nœud, sa pression doit remonter de
-\(r_P\Theta\) à \(\Theta\). Le temps continu nécessaire est donc
+\(r_P\Theta\) à \(\Theta\). Lorsque le dénominateur ci-dessous est
+strictement positif, le temps continu nécessaire est donc
 au moins
 
 \[
@@ -1108,20 +1111,27 @@ Dans toute fenêtre semi-ouverte de longueur \(\delta(\widehat R)\), chaque
 nœud saute au plus une fois. Il y a donc au plus \(N\) sauts dans
 une telle fenêtre.
 
-Sur toute portion de cette fenêtre, la combinaison de l'estimation
-du flot et des augmentations possibles aux sauts donne
+Ce décompte suppose déjà \(\mathcal L\leq\widehat R\) ; il ne peut
+donc être invoqué qu'au moyen d'une récurrence sur les sauts successifs
+de la fenêtre, et non sur un premier instant de franchissement. Tant que
+\(c\leq N\) sauts ont eu lieu dans la fenêtre, la combinaison de
+l'estimation du flot et des augmentations possibles aux sauts donne
 
 \[
 \mathcal L(t)
 \leq
+(1+q)^c(R+R_\infty)
+\leq
 r_J(R+R_\infty)
 =
-\widehat R.
+\widehat R ;
 \]
 
-Un argument de premier franchissement montre donc que
-\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
-fenêtre.
+le décompte précédent, appliqué sur la portion déjà parcourue, montre
+alors que le saut suivant porte sur un nœud qui n'a pas encore sauté
+dans la fenêtre, de sorte que l'on a encore \(c+1\leq N\). Ainsi
+\(\mathcal L\) reste inférieure à \(\widehat R\) dans toute la fenêtre
+(Annexe~\ref{annexe-energie-flots-sauts}, section~\ref{annexe-energie-combinaison}).
 
 À l'extrémité d'une fenêtre complète,
 
@@ -1134,23 +1144,18 @@ e^{-2a\delta(\widehat R)}R+R_\infty
 \right].
 \]
 
-Il suffit alors d'imposer
+Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités
 
 \[
 \boxed{
 r_J e^{-2a\delta(\widehat R)}
 \leq
 \frac12
-}
-\]
-
-et
-
-\[
-\boxed{
+\qquad\text{et}\qquad
 R
 \geq
-2r_JC
+2r_JR_\infty
 =
 r_J\frac{b}{a}.
 }
@@ -1162,7 +1167,7 @@ Dans ce cas,
 \[
 \mathcal L_{\mathrm{suivante}}
 \leq
-\frac{R}{2}+r_JC
+\frac{R}{2}+r_JR_\infty
 \leq R.
 \]
 
@@ -1170,7 +1175,7 @@ L'argument peut être répété sur toutes les fenêtres successives.
 
 \begin{quote}
 \resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
-Sous \((S)\) et \((Z_R^\sharp)\), toute exécution issue de
+Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), toute exécution issue de
 \(\mathcal L(0)\leq R\) vérifie
 
 \[
@@ -1190,7 +1195,7 @@ Il faut donc conserver la distinction suivante :
 \begin{itemize}
 \tightlist
 \item
-les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \((S)\) et \((Z_R^\sharp)\) ;
+les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\) ;
 \item
 la bornitude globale du régime principal étudié numériquement reste à établir, même si l'échec de \((S)\) apparaît principalement lié au conservatisme de la preuve actuelle plutôt qu'à une instabilité mise en évidence.
 \end{itemize}
@@ -1224,7 +1229,7 @@ Y(t)
 \leq
 \bigl(Y(0)+B\bigr)e^t-B,
 \qquad
-B=\zeta\sqrt d+u_{\max}.
+B=|\zeta|\sqrt d+u_{\max}.
 \]
 
 Cette estimation reste valable le long d'une exécution hybride. En effet, lors d'un saut, \(H\) ne change pas et la vitesse du nœud sélectionné est multipliée par \(r_V<1\). Un saut ne peut donc pas augmenter \(Y\).

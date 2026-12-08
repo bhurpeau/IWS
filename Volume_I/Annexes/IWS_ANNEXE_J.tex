@@ -197,20 +197,28 @@ Supposons :
 \item sur chaque cellule hybride $C$, une factorisation
 $\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ ;
 \item pour la description locale par niveau, une observable pré-binaire
-continue $g_C$ sans plateau de signe au voisinage considéré.
+$g_C$ donnant l'issue par son signe sur $C$ et continue sur l'intérieur
+relatif $C^\circ=\operatorname{int}_{D_{\mathrm r}}C$.
 \end{enumerate}
 Alors :
 \begin{enumerate}
-\item dans l'intérieur d'une cellule, la frontière est entièrement
-déterminée par la déformation continue de l'exécution de type fixe ;
-localement,
+\item dans l'intérieur relatif $C^\circ$ d'une cellule, la frontière est
+entièrement déterminée par la déformation continue de l'exécution de type
+fixe ;
 \[
-\IWSFront\cap C=\partial_C\{g_C>0\},
+\IWSFront\cap C^\circ=\partial_{C^\circ}\{g_C>0\}
+=\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ},
 \]
-et, si $g_C$ est de classe $C^1$ et zéro une valeur régulière,
+où l'adhérence est prise dans $C^\circ$ ; on a
 \[
-\IWSFront\cap C=\{g_C=0\};
+\IWSFront\cap C^\circ=\{q\in C^\circ\mid g_C(q)=0\}
 \]
+si et seulement si tout zéro de $g_C$ dans $C^\circ$ est adhérent, dans
+$C^\circ$, à $\{g_C>0\}$. Cette condition est satisfaite notamment si,
+en chaque zéro $q$ de $g_C$ dans $C^\circ$, $D_{\mathrm r}$ contient un
+voisinage de $q$ dans l'espace ambiant et $g_C$ est différentiable en
+$q$, de différentielle non nulle ; la régularité seule, sans cette
+condition de voisinage, ne suffit pas sur un domaine relatif ;
 \item toute transition d'issue le long d'un chemin continu qui reste dans
 une même cellule est de type C ;
 \item si $\kappa\circ\gamma$ n'est pas localement constante au point de
@@ -218,8 +226,10 @@ bascule $t_*$, la transition est de type K ; l'appartenance
 $\gamma(t_*)\in K_\kappa$ est nécessaire, mais non suffisante. Si la
 transition est simultanément portée par l'adhérence d'un pli cellulaire,
 elle est mixte ;
-\item les morceaux de frontière provenant de cellules de signatures
-différentes ne peuvent être raccordés qu'à travers leur adhérence sur
+\item si $C$ et $C'$ sont deux cellules de signatures différentes,
+$\overline C\cap\overline{C'}\subseteq K_\kappa$, les adhérences étant
+prises dans $D_{\mathrm r}$ ; les morceaux de frontière provenant de ces
+deux cellules ne peuvent donc être raccordés qu'en des points de
 $K_\kappa$.
 \end{enumerate}
 \end{encadre}
@@ -227,11 +237,28 @@ $K_\kappa$.
 \paragraph{Démonstration.}
 Dans une cellule $C$, $\kappa$ est constante. Toute variation de la
 réponse y provient donc de la variation de $E_C(q)$ et de sa lecture par
-$L_C$, non d'un changement d'ordre ou de type des événements. Pour une
-observable pré-binaire continue, la frontière relative de l'ensemble
-positif est contenue dans le niveau zéro ; en l'absence de plateau de
-signe, elle lui est égale localement. Si zéro est une valeur régulière,
-le théorème des fonctions implicites donne une hypersurface locale.
+$L_C$, non d'un changement d'ordre ou de type des événements. Comme
+$C^\circ$ est ouvert dans $D_{\mathrm r}$, la trace sur $C^\circ$ de la
+frontière relative de $A$ est la frontière, relative à $C^\circ$, de
+$A\cap C^\circ=\{g_C>0\}$. Cet ensemble est ouvert dans $C^\circ$ par
+continuité de $g_C$ ; sa frontière est donc son adhérence privée de
+lui-même, et cette adhérence est contenue dans $\{g_C\geq0\}$. On obtient
+$\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ}$, qui coïncide avec le
+niveau zéro exactement lorsque chaque zéro est adhérent à l'ensemble
+positif. Si, en un zéro $q$, $D_{\mathrm r}$ contient un voisinage ambiant
+de $q$ et $\mathrm dg_C(q)\neq0$, choisissons $v$ tel que
+$\mathrm dg_C(q)v>0$. Comme $C^\circ$ est ouvert dans $D_{\mathrm r}$
+et que $D_{\mathrm r}$ contient un voisinage ambiant de $q$, $C^\circ$
+contient lui-même un voisinage ambiant de $q$ ; pour $t>0$ petit,
+$q+tv\in C^\circ$ et
+$g_C(q+tv)=t\,\mathrm dg_C(q)v+o(t)>0$, donc $q$ est adhérent à
+$\{g_C>0\}$. Sans la condition de voisinage, la cellule peut ne contenir
+que le côté négatif : pour $D_{\mathrm r}=\{y\leq0\}$, $\kappa$ constante
+et $g_C=y$, on a $\mathrm dg_C\neq0$ mais $\IWSFront\cap C^\circ=\varnothing$,
+alors que le niveau zéro rencontre $C^\circ$ selon la droite $y=0$. Si
+zéro est une valeur régulière d'une observable de classe $C^1$ sur un
+ouvert ambiant, le théorème des fonctions implicites donne en outre une
+hypersurface locale.
 
 Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
 de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
@@ -242,10 +269,15 @@ type K. La réciproque est fausse : un chemin peut toucher ou longer
 $K_\kappa$ tout en conservant une signature constante. Si le point est
 aussi porté par l'adhérence d'un niveau cellulaire de bascule, les deux
 mécanismes coexistent et la transition est mixte.
-Enfin, deux cellules distinctes ne se rencontrent pas dans leur intérieur ;
-tout raccord entre leurs frontières relatives passe donc par leurs
-adhérences, incluses dans le complément des intérieurs, donc sur
-$K_\kappa$. \hfill$\square$
+Enfin, soient $C$ et $C'$ deux cellules de signatures différentes $k$ et
+$k'$, et $q$ un point commun à leurs adhérences. Si $q\notin K_\kappa$,
+il appartient à l'un des ouverts $C_j$ de $D_{\mathrm r}$ définis plus
+haut, sur lequel la signature vaut constamment $j$ ; ce voisinage de $q$
+rencontre $C$ et $C'$, puisque $q$ est adhérent à l'une et à l'autre, d'où $j=k$ et
+$j=k'$, ce qui est impossible. Donc $\overline C\cap\overline{C'}\subseteq K_\kappa$,
+et tout raccord entre les morceaux de frontière issus de ces deux
+cellules a lieu en des points de $K_\kappa$. L'adhérence d'une cellule n'est pas pour autant contenue dans
+le complément des intérieurs : elle contient la cellule elle-même. \hfill$\square$
 
 \section{Transitions le long d'une famille unidimensionnelle}
 \label{annexe-J-chemins}

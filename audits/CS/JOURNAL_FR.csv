@@ -1,0 +1,972 @@
+"id_mod","id_cs0","fichier_FR","label","lignes_avant","lignes_apres","nature","texte_avant","texte_apres","objet_math","site_EN","traduction_requise","commit_FR","etat_EN"
+"CS1-L1-E01","CS0-062","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-fermetures","163-163","163-163","correction (propagation)","Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est elle qui permet de transformer l'équivalence en réponse en congruence comportementale complète.","Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est sur la classe complète \(\mathfrak M\) que la Proposition~\ref{prop:G-congruence-nerode} établit la congruence comportementale complète : pour l'équivalence en réponse si la lecture est terminale, pour l'équivalence ancrée de la section~\ref{annexe-histoires-transport} si la lecture est de chemin compatible au suffixe.","I.G.OBS_EQUIVALENCE ; I.G.ANCHORED_EQUIVALENCE","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-fermetures","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E02 + CS1-L1-E03","CS0-062 ; CS0-061","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-equivalence","344-355","344-401","terminologie ; définition","continuations admissibles, pour laquelle l'équivalence devient une
+congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la
+famille ordonnée des quotients d'observation, non un quotient fini
+isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
+\end{encadre}
+
+\section{Transport par préfixe}
+\label{annexe-histoires-transport}
+
+Le transport repose sur la composition des états pour les lectures
+terminales et, pour les lectures de chemin, sur la concaténation des
+exécutions jointe à la compatibilité au suffixe.","continuations admissibles, lorsque l'équivalence considérée y est une
+congruence comportementale : l'équivalence ordinaire pour une lecture terminale, l'équivalence ancrée pour une lecture de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le quotient ordinaire sur toutes les histoires est, en général, le quotient d'observation complet. Le système effectif du Tome III est la
+famille ordonnée des quotients d'observation, non un quotient fini
+isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
+\end{encadre}
+
+\section{Transport par préfixe}
+\label{annexe-histoires-transport}
+
+Le transport repose sur la composition des états pour les lectures
+terminales et, pour les lectures de chemin, sur la concaténation des
+exécutions jointe à la compatibilité au suffixe.
+
+\paragraph{Équivalences ancrées.}
+Soit \(\IWSRes\) une lecture de chemin munie de sa lecture ancrée
+\(\omega_\IWSRes^{\mathrm{fin}}\). Pour \(X\in\mathfrak X\) et
+\(\mathcal H_0,\mathcal H\in\mathfrak M\), on note
+\[
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\omega_\IWSRes^{\mathrm{fin}}\!\left(
+\operatorname{Exec}_{\mathcal H_0}(X)
+\frown
+\operatorname{Exec}_{\mathcal H}\!\left(\Phi_{\mathcal H_0}(X)\right)
+\right)
+\]
+la lecture du segment terminal produit par \(\mathcal H\) dans
+l'exécution de \(\mathcal H_0\cdot\mathcal H\), découpée en
+\(\mathcal H_0\) selon \eqref{eq:annexe-G-concatenation-executions}.
+Deux systèmes \(X,Y\in\mathfrak X\) sont \emph{équivalents ancrés en
+\(\mathcal H_0\)} sur \(\mathfrak B\) si
+\begin{equation}
+\label{eq:annexe-G-equivalence-ancree}
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathcal H_0^{-1}\mathfrak B,
+\qquad
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_Y^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H).
+\end{equation}
+Ils sont \emph{équivalents ancrés} sur \(\mathfrak B\), ce que l'on note
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\), s'ils le sont en tout
+préfixe \(\mathcal H_0\in\mathfrak M\), c'est-à-dire pour toutes les
+coupes \((\mathcal H_0,\mathcal H)\) des histoires de \(\mathfrak B\).
+Comme \(\sim_{\mathfrak B,\IWSRes}\), ces deux relations sont des
+égalités de fonctions sur un même domaine, donc des relations
+d'équivalence. Elles sont distinctes de l'équivalence ordinaire
+\eqref{eq:annexe-G-equivalence} ; sous la compatibilité au suffixe,
+l'équivalence ancrée en \(\varepsilon\) coïncide avec elle, puisque
+\eqref{eq:annexe-G-compatibilite-suffixe} et
+\(\Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}\) donnent
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\varepsilon\cdot\mathcal H\,;\mathcal H)
+=\omega_\IWSRes\bigl(\operatorname{Exec}_{\mathcal H}(X)\bigr)
+=\mathcal R_X^\IWSRes(\mathcal H)\).","I.G.OBS_EQUIVALENCE ; I.G.ANCHORED_EQUIVALENCE ; I.G.ANCHORED_EQUIVALENCE","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-equivalence","scientifique ; scientifique ; notationnelle","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E04","CS0-060","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-identite-transport","385-396","431-451","correction","Par conséquent,
+\begin{equation}
+\label{eq:annexe-G-transport}
+X\sim_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y),
+\end{equation}
+à condition que, lorsqu'il s'agit d'une lecture de chemin,
+l'équivalence sur \(\mathfrak B\) soit définie avec la même convention
+d'ancrage terminal pour les histoires préfixées.","Par conséquent, pour une lecture terminale,
+\begin{equation}
+\label{eq:annexe-G-transport}
+X\sim_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\end{equation}
+Pour une lecture de chemin compatible au suffixe, l'hypothèse
+\(X\sim_{\mathfrak B,\IWSRes}Y\) est remplacée par l'équivalence ancrée
+en \(\mathcal H_0\) sur \(\mathfrak B\) :
+\[
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\]
+L'équivalence ordinaire ne suffit pas en général (remarque suivant la
+Proposition~\ref{prop:G-congruence-nerode}).","I.G.ANCHORED_EQUIVALENCE (transport, eq:annexe-G-transport)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-identite-transport","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E05","CS0-060","Volume_I/Annexes/IWS_ANNEXE_G.tex","eq:annexe-G-transport","423-435","478-497","correction (démonstration)","Supposons maintenant \(X\sim_{\mathfrak B,\IWSRes}Y\), et prenons
+\(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). Par définition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). L'égalité des réponses
+sur cette histoire, avec la convention terminale déclarée, puis
+l'identité précédente appliquée à \(X\) et à \(Y\), donnent
+\[
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
+\]
+Cette égalité valant pour toute continuation de
+\(\mathcal H_0^{-1}\mathfrak B\),
+\eqref{eq:annexe-G-transport} est démontrée.","Prenons \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\) ; par définition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). Pour une lecture
+terminale, supposons \(X\sim_{\mathfrak B,\IWSRes}Y\) : l'égalité des
+réponses sur l'histoire \(\mathcal H_0\cdot\mathcal H\), soit
+\(\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(X))
+=\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(Y))\), puis l'identité
+précédente appliquée à \(X\) et à \(Y\), donnent
+\[
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
+\]
+Pour une lecture de chemin compatible au suffixe, supposons
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\) : l'égalité
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=\mathcal R_Y^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+et l'identité \eqref{eq:annexe-G-identite-transport} appliquée à \(X\)
+et à \(Y\) donnent la même égalité. Celle-ci valant pour toute
+continuation de \(\mathcal H_0^{-1}\mathfrak B\), les deux implications
+sont démontrées.","I.G.ANCHORED_EQUIVALENCE","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label eq:annexe-G-transport","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E06","CS0-059 ; CS0-062","Volume_I/Annexes/IWS_ANNEXE_G.tex","prop:G-congruence-nerode","472-511","534-636","correction","Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible
+au suffixe. La relation
+\[
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathfrak M,
+\quad
+\mathcal R_X^\IWSRes(\mathcal H)
+=
+\mathcal R_Y^\IWSRes(\mathcal H)
+\]
+est une congruence pour l'action des histoires : pour tout
+\(\mathcal H_0\in\mathfrak M\),
+\begin{equation}
+\label{eq:annexe-G-nerode-congruence}
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\end{equation}
+
+\paragraph{Démonstration.}
+Puisque \(\mathfrak M\) est le monoïde libre complet,
+\[
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M.
+\]
+Le lemme de transport par préfixe
+\eqref{eq:annexe-G-transport} donne alors directement
+\eqref{eq:annexe-G-nerode-congruence}.
+\hfill\(\square\)
+
+Le quotient
+\[
+\mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
+\]
+est le quotient comportemental complet à la résolution \(\IWSRes\). Deux
+classes distinctes possèdent nécessairement une histoire séparatrice ;
+deux représentants d'une même classe restent indiscernables après
+toute histoire préalable et sous toute continuation admissible.","\begin{enumerate}
+\item[\textnormal{(i)}]
+  Soit \(\IWSRes\) une lecture terminale. La relation
+  \[
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longleftrightarrow\quad
+  \forall\mathcal H\in\mathfrak M,
+  \quad
+  \mathcal R_X^\IWSRes(\mathcal H)
+  =
+  \mathcal R_Y^\IWSRes(\mathcal H)
+  \]
+  est une congruence pour l'action des histoires : pour tout
+  \(\mathcal H_0\in\mathfrak M\),
+  \begin{equation}
+  \label{eq:annexe-G-nerode-congruence}
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_0}(X)
+  \sim_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_0}(Y).
+  \end{equation}
+\item[\textnormal{(ii)}]
+  Soit \(\IWSRes\) une lecture de chemin compatible au suffixe.
+  L'équivalence ancrée \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est
+  une congruence pour l'action des histoires : pour tout
+  \(\mathcal H_1\in\mathfrak M\),
+  \[
+  X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_1}(X)
+  \sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_1}(Y),
+  \]
+  et elle est contenue dans \(\sim_{\mathfrak M,\IWSRes}\).
+\end{enumerate}
+
+\paragraph{Remarque.}
+Pour une lecture de chemin, \(\sim_{\mathfrak M,\IWSRes}\) n'est pas une
+congruence en général. Soient quatre états \(x,y,x',y'\) et un épisode
+unique \(e\), avec \(\Phi_e(x)=x'\), \(\Phi_e(y)=y'\), \(x'\) et \(y'\)
+fixes. L'exécution enregistre, épisode par épisode, si un événement est
+produit, ce qui a lieu depuis \(x\), \(y\) et \(x'\) mais non depuis
+\(y'\) ; la lecture est « au moins un événement », ancrée sur le segment
+terminal, donc compatible au suffixe. Toute histoire non vide produit un
+événement depuis \(x\) comme depuis \(y\), et l'histoire vide n'en
+produit aucun : \(x\sim_{\mathfrak M,\IWSRes}y\). L'histoire \(e\)
+produit en revanche un événement depuis \(x'\) et non depuis \(y'\) :
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\).
+
+\paragraph{Démonstration.}
+Puisque \(\mathfrak M\) est le monoïde libre complet,
+\[
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M
+\qquad\text{pour tout }\mathcal H_0\in\mathfrak M.
+\]
+(i) Le lemme de transport par préfixe
+\eqref{eq:annexe-G-transport} donne alors directement
+\eqref{eq:annexe-G-nerode-congruence}.
+
+(ii) Supposons \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) et
+soient \(\mathcal H_1,\mathcal H_0,\mathcal H\in\mathfrak M\). L'identité
+\eqref{eq:annexe-G-identite-transport}, appliquée à
+\(\Phi_{\mathcal H_1}(X)\) avec le préfixe \(\mathcal H_0\), puis la
+convention de composition \eqref{eq:annexe-G-composition}, puis la même
+identité appliquée à \(X\) avec le préfixe
+\(\mathcal H_1\cdot\mathcal H_0\), donnent
+\[
+\mathcal R_{\Phi_{\mathcal H_1}(X)}^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_1\cdot\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_1\cdot\mathcal H_0\cdot\mathcal H\,;\mathcal H),
+\]
+et de même pour \(Y\). L'équivalence ancrée de \(X\) et \(Y\) au préfixe
+\(\mathcal H_1\cdot\mathcal H_0\) rend égaux les membres de droite ; donc
+\(\Phi_{\mathcal H_1}(X)\) et \(\Phi_{\mathcal H_1}(Y)\) sont équivalents
+ancrés en tout préfixe \(\mathcal H_0\). L'inclusion résulte de la
+coïncidence de l'équivalence ancrée en \(\varepsilon\) avec
+l'équivalence ordinaire (section~\ref{annexe-histoires-transport}).
+\hfill\(\square\)
+
+Le quotient
+\[
+\mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
+\]
+est le \emph{quotient d'observation complet} à la résolution
+\(\IWSRes\) ; deux classes distinctes possèdent nécessairement une
+histoire séparatrice. Il est le \emph{quotient comportemental complet}
+lorsque son équivalence est une congruence, ce qui est toujours le cas
+pour une lecture terminale. Pour une lecture de chemin compatible au
+suffixe, le quotient
+\(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\) est le
+\emph{quotient comportemental complet ancré} ; deux de ses classes
+distinctes possèdent une coupe séparatrice
+\((\mathcal H_0,\mathcal H)\). Dans ces deux derniers cas, deux
+représentants d'une même classe restent indiscernables après toute
+histoire préalable et sous toute continuation admissible. Le quotient
+ancré se projette naturellement sur le quotient d'observation complet,
+puisque \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).","I.G.OBS_EQUIVALENCE ; I.G.ANCHORED_EQUIVALENCE (congruence de Nerode)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label prop:G-congruence-nerode","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E07","CS0-062","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-table-portee","832-840","957-965","tableau","& Le résultat transporte l'équivalence vers la classe de continuations
+  \(\mathcal H_0^{-1}\mathfrak B\), sans supposer qu'il coïncide avec
+  \(\mathfrak B\). \\
+\addlinespace
+Proposition~\ref{prop:G-congruence-nerode}
+& Stabilité par continuation
+& Elle assure
+  \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) et transforme le
+  transport par préfixe en congruence sur la même classe. \\","& Le résultat transporte l'équivalence (ancrée en \(\mathcal H_0\)
+  pour une lecture de chemin) vers la classe de continuations
+  \(\mathcal H_0^{-1}\mathfrak B\), sans supposer qu'il coïncide avec
+  \(\mathfrak B\). \\
+\addlinespace
+Proposition~\ref{prop:G-congruence-nerode}
+& Classe complète \(\mathfrak M\) ; équivalence ancrée pour une lecture de chemin
+& Elle utilise \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) pour tout
+  \(\mathcal H_0\). \\","niveaux de classe requis (annexe-histoires-table-portee)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-table-portee","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E08","CS0-061","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-notations","insertion après 918","1044-1054","notation","","\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+& Lecture ancrée du segment terminal produit par \(\mathcal H\) dans
+  l'exécution de \(\mathcal H_0\cdot\mathcal H\) (lecture de chemin). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en \(\mathcal H_0\) : égalité des lectures ancrées
+  pour toute \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en tout préfixe \(\mathcal H_0\in\mathfrak M\). \\
+\addlinespace","I.G.ANCHORED_EQUIVALENCE","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-notations","notationnelle","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E09","CS0-062","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-conclusion","947-949","1083-1088","correction","\text{stabilité par continuation}
+\Longrightarrow
+\text{congruence de Nerode},","\begin{gathered}
+\text{classe complète des continuations}
+\Longrightarrow
+\text{congruence de Nerode}\\
+\text{(ordinaire : lecture terminale ; ancrée : lecture de chemin)},
+\end{gathered}","conclusion de l'annexe G","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-conclusion","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E10","CS0-063","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-resumes","405-406","425-428","terminologie","comportemental minimal au sens ensembliste ; il coïncide avec le
+quotient de Nerode lorsque le budget est complet : la classe \([X]\) contient exactement","comportemental minimal au sens ensembliste ; lorsque le budget est
+complet, c'est le quotient d'observation complet, qui coïncide avec le
+quotient de Nerode lorsque son équivalence est une congruence, en
+particulier pour une lecture terminale : la classe \([X]\) contient exactement","I.G.OBS_EQUIVALENCE (quotient d'observation complet)","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-resumes","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E11","CS0-064","Volume_I/main.tex","sans label (chapitre non étiqueté)","173-173","173-173","correction","Lorsque toutes les continuations admissibles sont disponibles, cette construction rejoint plus précisément la tradition de Nerode. L’idée de regrouper des états qu’aucun futur ne permet de distinguer est classique dans la théorie des automates \cite{nerode1958linear}. Dans IWS, le même principe apparaît au niveau des histoires : sur le monoïde complet des continuations, l’équivalence en réponse est stable par préfixage et définit une congruence comportementale. Le manuscrit réserve pour cette raison le terme de \textit{quotient de Nerode} à ce cas complet. Les classes limitées par un budget expérimental restent, elles, de simples quotients d’observation : elles peuvent être raffinées lorsque l’on enrichit les histoires admissibles ou la résolution de lecture.  Cette distinction évite en particulier de transposer sans précaution au cadre d’IWS les résultats de minimalité propres aux automates finis.","Lorsque toutes les continuations admissibles sont disponibles, cette construction rejoint plus précisément la tradition de Nerode. L’idée de regrouper des états qu’aucun futur ne permet de distinguer est classique dans la théorie des automates \cite{nerode1958linear}. Dans IWS, le même principe apparaît au niveau des histoires : sur le monoïde complet des continuations, l’équivalence en réponse est stable par préfixage et définit une congruence comportementale lorsque la lecture est terminale ; pour une lecture de chemin compatible au suffixe, ce rôle revient à une équivalence plus fine, ancrée à toutes les coupures des histoires, l’équivalence en réponse n’étant pas en général une congruence. Le manuscrit réserve le terme de \textit{quotient de Nerode} à ce cas complet, lorsque l’équivalence considérée y est une congruence ; le quotient en réponse d’une lecture de chemin reste, sur le monoïde complet, un quotient d’observation complet. Les classes limitées par un budget expérimental restent, elles, de simples quotients d’observation : elles peuvent être raffinées lorsque l’on enrichit les histoires admissibles ou la résolution de lecture.  Cette distinction évite en particulier de transposer sans précaution au cadre d’IWS les résultats de minimalité propres aux automates finis.","I.G.OBS_EQUIVALENCE ; I.G.ANCHORED_EQUIVALENCE","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E12","CS0-059 ; CS0-060","Volume_I/TABLE_ENONCES.tex","lem:G-transport-prefixe","54-55","54-55","table des énoncés","\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Transport de l'équivalence par préfixe & définitions des histoires \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Congruence de Nerode & G.1 \\","\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Transport de l'équivalence par préfixe (ancrée en \(\mathcal H_0\) : lecture de chemin) & définitions des histoires \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Congruence de Nerode (ordinaire : lecture terminale ; ancrée : lecture de chemin) & G.1 \\","lem:G-transport-prefixe ; prop:G-congruence-nerode","Volume_I/_EN_/TABLE_ENONCES.tex, label lem:G-transport-prefixe","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E13","CS0-061","notations/registry.yaml","I.G.ANCHORED_EQUIVALENCE","—","objet inséré après I.G.OBS_EQUIVALENCE","notation","(absent)","objet I.G.ANCHORED_EQUIVALENCE (phase CS1) : \mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H) ; X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\mathfrak r}Y ; X\sim^{\mathrm{anc}}_{\mathfrak B,\mathfrak r}Y ; aucune macro ; sorties régénérées : canonical.yaml, NOTATIONS.md (iws-notations.sty inchangé)","I.G.ANCHORED_EQUIVALENCE","registre commun (notation identique FR/EN, A-CS-03)","notationnelle","à attribuer (CS1 non commité)","à faire"
+"CS1-L1-E14","CS0-062","Volume_I/Annexes/IWS_ANNEXE_G.tex","annexe-histoires-table-portee","856-856","981-981","correction (propagation)","requiert la stabilité par continuation. Les mécanismes de seuil, les","requiert la classe complète \(\mathfrak M\). Les mécanismes de seuil, les","niveaux de classe requis (annexe-histoires-table-portee)","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, label annexe-histoires-table-portee","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E01","CS0-007","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-hypotheses","55-55","55-56","hypothèse","Comme \(\tanh\) est bornée et \(\|u_i(t)\|\leq u_{\max}\),","On suppose \(\zeta\geq0\). Comme chaque composante de \(\tanh\) est
+bornée par \(1\) et \(\|u_i(t)\|\leq u_{\max}\),","borne du forçage B","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-hypotheses","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E02","CS0-011 (anticipée en CS1) ; CS0-009 (anticipée en CS1, partiellement)","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","831-850","832-879","correction (démonstration)","\mathcal L(0)\leq R.
+\]
+
+Tant que \(\mathcal L\leq\widehat R\), une fenêtre de longueur
+\(\delta(\widehat R)\) contient au plus \(N\) sauts. Sur toute portion
+d'une telle fenêtre,
+
+\[
+\mathcal L(t)
+\leq
+r_J\bigl(R+R_\infty\bigr)
+=
+\widehat R.
+\]
+
+Un argument de premier franchissement montre donc que
+\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
+fenêtre.
+
+À l'extrémité d'une fenêtre complète,","\mathcal L(0)\leq R,
+\]
+
+et \(\nu(\widehat R)>0\), de sorte que \(\delta=\delta(\widehat R)\) est
+défini. On découpe le temps continu en fenêtres semi-ouvertes
+\(W_n=[n\delta,(n+1)\delta)\) ; un saut ayant lieu à l'instant \(n\delta\)
+appartient à \(W_n\). Pour \(s\geq0\), posons
+
+\[
+F_s(R)
+=
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+\leq
+R+R_\infty .
+\]
+
+Supposons \(\mathcal L\leq R\) à l'instant \(n\delta\), avant les sauts
+de cet instant. On montre qu'en tout point de l'exécution appartenant à
+\(W_n\), états intermédiaires d'une cascade compris,
+
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-n\delta}(R),
+\qquad
+c\leq N,
+\]
+
+où \(c\) est le nombre de sauts déjà effectués dans \(W_n\). Le
+raisonnement procède par récurrence sur les sauts successifs de la
+fenêtre, et non sur un premier instant de franchissement. L'inégalité
+vaut au début de la fenêtre, avec \(c=0\). Pendant une phase de flot,
+l'estimation affine exacte de la section~\ref{annexe-energie-entree-bornee}
+la préserve, puisque
+\(e^{-2a\Delta}F_s(R)+R_\infty(1-e^{-2a\Delta})=F_{s+\Delta}(R)\) et
+\((1+q)^c\geq1\). Supposons-la établie jusqu'à l'état pré-saut du
+\((c+1)\)-ième saut de \(W_n\), avec \(c\leq N\). Alors
+\(\mathcal L\leq r_J(R+R_\infty)=\widehat R\) sur toute la portion de
+\(W_n\) déjà parcourue ; la section~\ref{annexe-energie-temps-sejour},
+appliquée avec \(K=\widehat R\), montre qu'aucun nœud n'a sauté deux
+fois sur cette portion, de durée inférieure à \(\delta(\widehat R)\).
+Les \(c+1\) sauts portent donc sur des nœuds distincts, et
+\(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
+alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
+\(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
+
+À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
+\((n+1)\delta\),","argument de franchissement ; R_\infty ; \nu(\widehat R)","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E03","CS0-006 ; CS0-008 (anticipée en CS1)","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","866-883","895-907","correction","Il suffit alors d'imposer
+
+\[
+\boxed{
+r_J
+e^{-2a\delta(\widehat R)}
+\leq
+\frac12
+}
+\]
+
+et
+
+\[
+\boxed{
+R
+\geq
+2r_JC","Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités
+
+\[
+\boxed{
+r_J
+e^{-2a\delta(\widehat R)}
+\leq
+\frac12
+\qquad\text{et}\qquad
+R
+\geq
+2r_JR_\infty","(Z_R^\sharp) ; R_\infty","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique ; notationnelle","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E04","CS0-006 ; CS0-007 ; CS0-009 (anticipée en CS1, partiellement)","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-combinaison","897-912","921-941","hypothèse","r_JC
+\leq R.
+\]
+
+L'argument peut être répété sur toutes les fenêtres successives.
+
+\section{Résultat final}
+\label{annexe-energie-resultat-final}
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-bornitude-conditionnelle}{}
+Supposons la condition \((S)\). Choisissons
+\(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R\) et
+\(\widehat R\) comme précédemment. Si
+\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite, alors","r_JR_\infty
+\leq R.
+\]
+
+L'argument peut être répété : par récurrence sur \(n\),
+\(\mathcal L\leq R\) au début de chaque fenêtre et
+\(\mathcal L\leq\widehat R\) dans chacune d'elles.
+
+\section{Résultat final}
+\label{annexe-energie-resultat-final}
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-bornitude-conditionnelle}{}
+Supposons \(\zeta\geq0\) et la condition \((S)\). Choisissons
+\(\varepsilon<\sqrt{m_0}/2\) dans l'intervalle indiqué plus haut, et
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+et \(\widehat R\) comme précédemment, avec \(\nu(\widehat R)>0\). Si
+\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite,
+c'est-à-dire si
+\(r_Je^{-2a\delta(\widehat R)}\leq\frac12\) et
+\(R\geq2r_JR_\infty\), alors","prop:B-bornitude-conditionnelle","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-combinaison","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E05","CS0-007","Volume_I/Annexes/IWS_ANNEXE_B.tex","annexe-energie-limites","996-998","1025-1028","limite / obligation","\text{contrôle global démontré sous }(S)\land(Z_R^\sharp),
+\quad
+\text{question ouverte dans le régime principal}.","\begin{array}{c}
+\text{contrôle global démontré sous }\zeta\geq0,\ (S)\land(Z_R^\sharp),\\
+\text{question ouverte dans le régime principal}.
+\end{array}","bilan de l'annexe B","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, label annexe-energie-limites","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E06 + CS1-L7-E06","CS0-007 ; CN-A-ζ (découverte CS1, A-CS-12) ; CS0-007","Volume_I/IWS_PART_I.tex","t1-fonction-de-lyapunov-pour-le-flot","942-942","944-944","hypothèse ; correction","Sous la condition \((S)\), son évolution pendant le flot vérifie une estimation de la forme","Sous la condition \((S)\), et pour \(\zeta\geq0\), de sorte que \(B=|\zeta|\sqrt d+u_{\max}=\zeta\sqrt d+u_{\max}\) majore le forçage \(\|f_i\|\), son évolution pendant le flot vérifie une estimation de la forme","estimation de flot (livre I) ; constante B sous ζ≥0 (bornitude, livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-fonction-de-lyapunov-pour-le-flot","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E07","CS0-011 (anticipée en CS1) ; CS0-009 (anticipée en CS1, partiellement)","Volume_I/IWS_PART_I.tex","t1-combinaison-du-flot-et-des-sauts","1091-1091","1093-1094","correction (démonstration)","\(r_P\Theta\) à \(\Theta\). Le temps continu nécessaire est donc","\(r_P\Theta\) à \(\Theta\). Lorsque le dénominateur ci-dessous est
+strictement positif, le temps continu nécessaire est donc","argument de franchissement (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-combinaison-du-flot-et-des-sauts","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E08","CS0-006 ; CS0-008 (anticipée en CS1) ; CS0-007","Volume_I/IWS_PART_I.tex","t1-combinaison-du-flot-et-des-sauts","1137-1153","1147-1158","correction","Il suffit alors d'imposer
+
+\[
+\boxed{
+r_J e^{-2a\delta(\widehat R)}
+\leq
+\frac12
+}
+\]
+
+et
+
+\[
+\boxed{
+R
+\geq
+2r_JC","Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités
+
+\[
+\boxed{
+r_J e^{-2a\delta(\widehat R)}
+\leq
+\frac12
+\qquad\text{et}\qquad
+R
+\geq
+2r_JR_\infty","(Z_R^\sharp) ; prop:t1-bornitude-conditionnelle","Volume_I/_EN_/IWS_PART_I.tex, label t1-combinaison-du-flot-et-des-sauts","scientifique ; notationnelle","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E09","CS0-006 ; CS0-007","Volume_I/IWS_PART_I.tex","t1-limite-de-la-preuve","1193-1193","1198-1198","limite / obligation","les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \((S)\) et \((Z_R^\sharp)\) ;","les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\) ;","bilan du livre I (t1-limite-de-la-preuve)","Volume_I/_EN_/IWS_PART_I.tex, label t1-limite-de-la-preuve","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E10","CS0-006 ; CS0-007","Volume_I/TABLE_ENONCES.tex","prop:t1-bornitude-conditionnelle","24-24","24-24","table des énoncés","\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $(S)$ et $(Z_R^\sharp)$ & Ann. B.1 \\","\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et $(Z_R^\sharp)$ & Ann. B.1 \\","prop:t1-bornitude-conditionnelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:t1-bornitude-conditionnelle","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E11","CS0-006 ; CS0-007","Volume_I/TABLE_ENONCES.tex","prop:B-bornitude-conditionnelle","40-40","40-40","table des énoncés","\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $(S)$ + $(Z_R^\sharp)$ \\","\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $\zeta\geq0$ + $(S)$ + $(Z_R^\sharp)$ \\","prop:B-bornitude-conditionnelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:B-bornitude-conditionnelle","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E12","CS0-011 (anticipée en CS1)","Volume_I/IWS_PART_I.tex","t1-combinaison-du-flot-et-des-sauts","1111-1124","1114-1134","correction (démonstration)","Sur toute portion de cette fenêtre, la combinaison de l'estimation
+du flot et des augmentations possibles aux sauts donne
+
+\[
+\mathcal L(t)
+\leq
+r_J(R+R_\infty)
+=
+\widehat R.
+\]
+
+Un argument de premier franchissement montre donc que
+\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
+fenêtre.","Ce décompte suppose déjà \(\mathcal L\leq\widehat R\) ; il ne peut
+donc être invoqué qu'au moyen d'une récurrence sur les sauts successifs
+de la fenêtre, et non sur un premier instant de franchissement. Tant que
+\(c\leq N\) sauts ont eu lieu dans la fenêtre, la combinaison de
+l'estimation du flot et des augmentations possibles aux sauts donne
+
+\[
+\mathcal L(t)
+\leq
+(1+q)^c(R+R_\infty)
+\leq
+r_J(R+R_\infty)
+=
+\widehat R ;
+\]
+
+le décompte précédent, appliqué sur la portion déjà parcourue, montre
+alors que le saut suivant porte sur un nœud qui n'a pas encore sauté
+dans la fenêtre, de sorte que l'on a encore \(c+1\leq N\). Ainsi
+\(\mathcal L\) reste inférieure à \(\widehat R\) dans toute la fenêtre
+(Annexe~\ref{annexe-energie-flots-sauts}, section~\ref{annexe-energie-combinaison}).","argument de franchissement (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-combinaison-du-flot-et-des-sauts","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L2-E13","CS0-006 ; CS0-007 ; CS0-008 (anticipée en CS1) ; CS0-009 (anticipée en CS1, partiellement)","Volume_I/IWS_PART_I.tex","t1-combinaison-du-flot-et-des-sauts","1165-1173","1170-1178","hypothèse","\frac{R}{2}+r_JC
+\leq R.
+\]
+
+L'argument peut être répété sur toutes les fenêtres successives.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
+Sous \((S)\) et \((Z_R^\sharp)\), toute exécution issue de","\frac{R}{2}+r_JR_\infty
+\leq R.
+\]
+
+L'argument peut être répété sur toutes les fenêtres successives.
+
+\begin{quote}
+\resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
+Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), toute exécution issue de","prop:t1-bornitude-conditionnelle","Volume_I/_EN_/IWS_PART_I.tex, label t1-combinaison-du-flot-et-des-sauts","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E01","CS0-083","Volume_I/Annexes/IWS_ANNEXE_H.tex","annexe-H-commutation-unique","407-407","407-407","hypothèse","orientation près,","orientation près, c'est-à-dire à l'échange des valeurs $0$ et $1$ près,","eq:annexe-H-omega-seuil (orientation)","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label annexe-H-commutation-unique","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E02","CS0-083","Volume_I/Annexes/IWS_ANNEXE_H.tex","cor:H-equation-seuil","422-450","422-480","correction","\eqref{eq:annexe-H-omega-seuil}, les points de bascule $b$ de la famille
+préfixée sont les solutions de
+\begin{equation}
+\label{eq:annexe-H-seuil-general}
+\boxed{
+S_{\mathcal A}(b)=s^{\star},
+\qquad
+b+\delta_{\mathcal A}(b)=s^{\star}.
+}
+\end{equation}
+Si, de plus, l'écriture est constante sur la famille,
+$\delta_{\mathcal A}(s_0)=\delta$, alors $\delta$ est un invariant du
+préfixe complet et l'équation prend sa forme historique
+\begin{equation}
+\label{eq:annexe-H-seuil-translation}
+\boxed{
+b+\delta=s^{\star}.
+}
+\end{equation}
+\end{encadre}
+
+\paragraph{Démonstration.}
+Par le Corollaire~\ref{cor:H-prediction-prefixe}, la réponse préfixée vaut
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Dans la plage où
+\eqref{eq:annexe-H-omega-seuil} est valide, la valeur de la réponse
+change exactement lorsque l'argument de $\IWSRespMap$ traverse
+$s^{\star}$. Les points de bascule sont donc les antécédents de
+$s^{\star}$ par $S_{\mathcal A}$. Le cas constant donne
+\eqref{eq:annexe-H-seuil-translation}. \hfill$\square$","\eqref{eq:annexe-H-omega-seuil}, l'intervalle $J$ contenant les contenus
+$S_{\mathcal A}(s_0)$, $s_0\in I$, considérons la réponse préfixée
+$f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$ de la famille
+$(X_0(s_0))_{s_0\in I}$. Un paramètre $b\in I$ est un \emph{point de
+bascule} si $f$ n'est constante sur aucun voisinage de $b$ relatif à $I$
+(Corollaire~\ref{cor:H-localisation-bascules}). Si $S_{\mathcal A}$ est
+continue en $b$ relativement à $I$, alors $b$ est un point de bascule si
+et seulement si
+\begin{equation}
+\label{eq:annexe-H-seuil-general}
+\boxed{
+S_{\mathcal A}(b)=s^{\star},
+\qquad
+b+\delta_{\mathcal A}(b)=s^{\star},
+}
+\end{equation}
+et $b$ est adhérent à $\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$.
+Si, de plus, l'écriture est constante sur la famille,
+$\delta_{\mathcal A}(s_0)=\delta$, et si $I$ est un intervalle, alors
+$\delta$ est un invariant du préfixe complet, et $b\in I$ est un point de
+bascule si et seulement si l'équation prend sa forme historique
+\begin{equation}
+\label{eq:annexe-H-seuil-translation}
+\boxed{
+b+\delta=s^{\star}
+}
+\end{equation}
+et $b$ n'est pas l'extrémité gauche de $I$.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Par le Corollaire~\ref{cor:H-prediction-prefixe}, la réponse préfixée vaut
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Échanger les
+valeurs $0$ et $1$ ne modifie pas les points de bascule ; on peut donc
+supposer $f(u)=1$ si et seulement si $S_{\mathcal A}(u)\geq s^{\star}$,
+pour $u\in I$. Si $b$ est un point de bascule et $S_{\mathcal A}(b)\neq
+s^{\star}$, la continuité de $S_{\mathcal A}$ en $b$ fournit un voisinage
+de $b$ relatif à $I$ sur lequel $S_{\mathcal A}-s^{\star}$ garde un signe
+strict, donc sur lequel $f$ est constante : contradiction. Ainsi
+$S_{\mathcal A}(b)=s^{\star}$ et $f(b)=1$ ; tout voisinage de $b$ relatif
+à $I$ contient alors un point $u$ où $f(u)=0$, c'est-à-dire
+$S_{\mathcal A}(u)<s^{\star}$. Réciproquement, si
+$S_{\mathcal A}(b)=s^{\star}$ et si $b$ est adhérent à
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$, tout voisinage de $b$
+relatif à $I$ contient un point où $f$ vaut $0$, alors que $f(b)=1$ ;
+cette implication n'utilise pas la continuité. Dans le cas constant,
+$S_{\mathcal A}(u)=u+\delta$ est continue et, si $b+\delta=s^{\star}$,
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}=\{u\in I\mid u<b\}$ ; lorsque
+$I$ est un intervalle, $b$ est adhérent à cet ensemble si et seulement
+s'il n'est pas vide, c'est-à-dire si $b$ n'est pas l'extrémité gauche de
+$I$. \hfill$\square$
+
+Une solution de \eqref{eq:annexe-H-seuil-general} n'est donc pas
+nécessairement un point de bascule : si $S_{\mathcal A}$ atteint
+$s^{\star}$ en $b$ sans prendre de valeur inférieure au voisinage de $b$,
+par exemple par tangence, la réponse reste constante. Sans continuité de
+$S_{\mathcal A}$, un point de bascule peut au contraire n'être solution
+d'aucune des deux équations, si $S_{\mathcal A}$ saute par-dessus
+$s^{\star}$.","cor:H-equation-seuil","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, label cor:H-equation-seuil","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E03","CS0-083","Volume_I/TABLE_ENONCES.tex","cor:H-equation-seuil","61-61","61-61","table des énoncés","\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Équation de seuil & H.1--H.2 \\","\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Équation de seuil (caractérisation des bascules, \(S_{\mathcal A}\) continue au point) & H.1--H.2 \\","cor:H-equation-seuil","Volume_I/_EN_/TABLE_ENONCES.tex, label cor:H-equation-seuil","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E04","CS0-084","Volume_I/Annexes/IWS_ANNEXE_I.tex","cor:I-localisation-bascules","312-327","312-342","correction","hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, les points de bascule de la famille
+sont contenus dans
+\[
+H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
+\]
+Si $H$ est continue et si la lecture est localement constante sur chaque
+composante de $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, alors tout changement effectif d'issue se produit en un tel antécédent.
+\end{encadre}
+
+\paragraph{Démonstration.}
+La réponse de la famille est
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. Tant que $H(a)$ demeure dans
+une composante où la carte est localement constante, l'issue ne change
+pas. Une bascule exige donc que la trajectoire historique rencontre la
+frontière. Sous les hypothèses additionnelles, tout passage effectif
+d'une composante de réponse à une autre traverse cette frontière.","hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, la réponse de la famille est
+$f=\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$ ; un paramètre $a\in I$ en est un
+\emph{point de bascule} si $f$ n'est constante sur aucun voisinage de $a$
+relatif à $I$ (Corollaire~\ref{cor:H-localisation-bascules}).
+\begin{enumerate}
+\item[\textnormal{(a)}]
+Tout point de bascule $a$ en lequel $H$ est continue, relativement à $I$,
+appartient à
+\[
+H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
+\]
+\item[\textnormal{(b)}]
+Si $H$ est continue et si la lecture est localement constante sur chaque
+composante de $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, alors tout changement effectif d'issue se produit en un tel antécédent.
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(a) Soit $a\in I$ tel que $H$ soit continue en $a$ relativement à $I$ et
+$H(a)\notin\IWSFront_{\mathcal P,\IWSRes}$. La lecture étant binaire,
+$H(a)$ appartient à l'intérieur relatif dans $Z$ de
+$A_{\mathcal P,\IWSRes}$ ou de son complément : il existe un ouvert $V$ de
+$Z$ contenant $H(a)$ sur lequel $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$
+est constante. Par continuité de $H$ en $a$, il existe un voisinage $U$ de
+$a$ relatif à $I$ tel que $H(U)\subseteq V$ ; $f$ est constante sur $U$, et
+$a$ n'est pas un point de bascule. Sans continuité de $H$ au point,
+l'inclusion peut être fausse : $H$ peut sauter d'une région de réponse à
+l'autre sans rencontrer la frontière.
+
+(b) Sous les hypothèses additionnelles, tout passage effectif d'une
+composante de réponse à une autre traverse cette frontière.","cor:I-localisation-bascules","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label cor:I-localisation-bascules","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E05","CS0-085","Volume_I/Annexes/IWS_ANNEXE_I.tex","annexe-I-activite","367-371","382-387","définition","La coordonnée $z_i$ est active localement au voisinage de $z$ s'il existe
+un voisinage $U\ni z$ sur lequel la carte de réponse ne se factorise pas
+par la projection oubliant $z_i$. Équivalemment, il existe dans tout
+voisinage suffisamment petit une paire de points ne différant que selon
+$z_i$ et donnant des réponses distinctes.","La coordonnée $z_i$ est active localement en $z$ si tout voisinage de
+$z$ contient une paire de points ne différant que selon $z_i$ et donnant
+des réponses distinctes. Équivalemment, il n'existe aucun voisinage
+$U\ni z$ sur lequel la carte de réponse, restreinte à $U$, se factorise
+par la projection oubliant $z_i$ : une telle factorisation existe
+exactement lorsque $U$ ne contient aucune paire de ce type.","activité locale (annexe-I-activite)","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, label annexe-I-activite","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L3-E06","CS0-084","Volume_I/TABLE_ENONCES.tex","cor:I-localisation-bascules","69-69","69-69","table des énoncés","\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localisation des bascules historiques & I.2 \\","\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localisation des bascules historiques (\(H\) continue au point pour (a)) & I.2 \\","cor:I-localisation-bascules","Volume_I/_EN_/TABLE_ENONCES.tex, label cor:I-localisation-bascules","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L4-E01 + CS1-L4-E02 + CS1-L4-E03 + CS1-L7-E12 + CS1-L7-E13","CS0-086 ; CS0-087 ; CS0-089 (PD-J1, PD-J2 : anticipées en CS1) ; CS0-086 ; CS0-087 ; CS0-088 ; CS0-088 (vérification de clôture) ; CS0-086 (vérification de clôture)","Volume_I/Annexes/IWS_ANNEXE_J.tex","prop:J-pli-couture","200-248","200-280","correction ; correction (démonstration) ; précision ; précision (démonstration)","continue $g_C$ sans plateau de signe au voisinage considéré.
+\end{enumerate}
+Alors :
+\begin{enumerate}
+\item dans l'intérieur d'une cellule, la frontière est entièrement
+déterminée par la déformation continue de l'exécution de type fixe ;
+localement,
+\[
+\IWSFront\cap C=\partial_C\{g_C>0\},
+\]
+et, si $g_C$ est de classe $C^1$ et zéro une valeur régulière,
+\[
+\IWSFront\cap C=\{g_C=0\};
+\]
+\item toute transition d'issue le long d'un chemin continu qui reste dans
+une même cellule est de type C ;
+\item si $\kappa\circ\gamma$ n'est pas localement constante au point de
+bascule $t_*$, la transition est de type K ; l'appartenance
+$\gamma(t_*)\in K_\kappa$ est nécessaire, mais non suffisante. Si la
+transition est simultanément portée par l'adhérence d'un pli cellulaire,
+elle est mixte ;
+\item les morceaux de frontière provenant de cellules de signatures
+différentes ne peuvent être raccordés qu'à travers leur adhérence sur
+$K_\kappa$.
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+Dans une cellule $C$, $\kappa$ est constante. Toute variation de la
+réponse y provient donc de la variation de $E_C(q)$ et de sa lecture par
+$L_C$, non d'un changement d'ordre ou de type des événements. Pour une
+observable pré-binaire continue, la frontière relative de l'ensemble
+positif est contenue dans le niveau zéro ; en l'absence de plateau de
+signe, elle lui est égale localement. Si zéro est une valeur régulière,
+le théorème des fonctions implicites donne une hypersurface locale.
+
+Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
+de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
+signature reste constante autour de $t_*$ : la transition est de type C.
+Si $\kappa\circ\gamma$ n'est pas localement constante en $t_*$,
+alors nécessairement $\gamma(t_*)\in K_\kappa$ et la transition est de
+type K. La réciproque est fausse : un chemin peut toucher ou longer
+$K_\kappa$ tout en conservant une signature constante. Si le point est
+aussi porté par l'adhérence d'un niveau cellulaire de bascule, les deux
+mécanismes coexistent et la transition est mixte.
+Enfin, deux cellules distinctes ne se rencontrent pas dans leur intérieur ;
+tout raccord entre leurs frontières relatives passe donc par leurs
+adhérences, incluses dans le complément des intérieurs, donc sur
+$K_\kappa$. \hfill$\square$","$g_C$ donnant l'issue par son signe sur $C$ et continue sur l'intérieur
+relatif $C^\circ=\operatorname{int}_{D_{\mathrm r}}C$.
+\end{enumerate}
+Alors :
+\begin{enumerate}
+\item dans l'intérieur relatif $C^\circ$ d'une cellule, la frontière est
+entièrement déterminée par la déformation continue de l'exécution de type
+fixe ;
+\[
+\IWSFront\cap C^\circ=\partial_{C^\circ}\{g_C>0\}
+=\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ},
+\]
+où l'adhérence est prise dans $C^\circ$ ; on a
+\[
+\IWSFront\cap C^\circ=\{q\in C^\circ\mid g_C(q)=0\}
+\]
+si et seulement si tout zéro de $g_C$ dans $C^\circ$ est adhérent, dans
+$C^\circ$, à $\{g_C>0\}$. Cette condition est satisfaite notamment si,
+en chaque zéro $q$ de $g_C$ dans $C^\circ$, $D_{\mathrm r}$ contient un
+voisinage de $q$ dans l'espace ambiant et $g_C$ est différentiable en
+$q$, de différentielle non nulle ; la régularité seule, sans cette
+condition de voisinage, ne suffit pas sur un domaine relatif ;
+\item toute transition d'issue le long d'un chemin continu qui reste dans
+une même cellule est de type C ;
+\item si $\kappa\circ\gamma$ n'est pas localement constante au point de
+bascule $t_*$, la transition est de type K ; l'appartenance
+$\gamma(t_*)\in K_\kappa$ est nécessaire, mais non suffisante. Si la
+transition est simultanément portée par l'adhérence d'un pli cellulaire,
+elle est mixte ;
+\item si $C$ et $C'$ sont deux cellules de signatures différentes,
+$\overline C\cap\overline{C'}\subseteq K_\kappa$, les adhérences étant
+prises dans $D_{\mathrm r}$ ; les morceaux de frontière provenant de ces
+deux cellules ne peuvent donc être raccordés qu'en des points de
+$K_\kappa$.
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+Dans une cellule $C$, $\kappa$ est constante. Toute variation de la
+réponse y provient donc de la variation de $E_C(q)$ et de sa lecture par
+$L_C$, non d'un changement d'ordre ou de type des événements. Comme
+$C^\circ$ est ouvert dans $D_{\mathrm r}$, la trace sur $C^\circ$ de la
+frontière relative de $A$ est la frontière, relative à $C^\circ$, de
+$A\cap C^\circ=\{g_C>0\}$. Cet ensemble est ouvert dans $C^\circ$ par
+continuité de $g_C$ ; sa frontière est donc son adhérence privée de
+lui-même, et cette adhérence est contenue dans $\{g_C\geq0\}$. On obtient
+$\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ}$, qui coïncide avec le
+niveau zéro exactement lorsque chaque zéro est adhérent à l'ensemble
+positif. Si, en un zéro $q$, $D_{\mathrm r}$ contient un voisinage ambiant
+de $q$ et $\mathrm dg_C(q)\neq0$, choisissons $v$ tel que
+$\mathrm dg_C(q)v>0$. Comme $C^\circ$ est ouvert dans $D_{\mathrm r}$
+et que $D_{\mathrm r}$ contient un voisinage ambiant de $q$, $C^\circ$
+contient lui-même un voisinage ambiant de $q$ ; pour $t>0$ petit,
+$q+tv\in C^\circ$ et
+$g_C(q+tv)=t\,\mathrm dg_C(q)v+o(t)>0$, donc $q$ est adhérent à
+$\{g_C>0\}$. Sans la condition de voisinage, la cellule peut ne contenir
+que le côté négatif : pour $D_{\mathrm r}=\{y\leq0\}$, $\kappa$ constante
+et $g_C=y$, on a $\mathrm dg_C\neq0$ mais $\IWSFront\cap C^\circ=\varnothing$,
+alors que le niveau zéro rencontre $C^\circ$ selon la droite $y=0$. Si
+zéro est une valeur régulière d'une observable de classe $C^1$ sur un
+ouvert ambiant, le théorème des fonctions implicites donne en outre une
+hypersurface locale.
+
+Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
+de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
+signature reste constante autour de $t_*$ : la transition est de type C.
+Si $\kappa\circ\gamma$ n'est pas localement constante en $t_*$,
+alors nécessairement $\gamma(t_*)\in K_\kappa$ et la transition est de
+type K. La réciproque est fausse : un chemin peut toucher ou longer
+$K_\kappa$ tout en conservant une signature constante. Si le point est
+aussi porté par l'adhérence d'un niveau cellulaire de bascule, les deux
+mécanismes coexistent et la transition est mixte.
+Enfin, soient $C$ et $C'$ deux cellules de signatures différentes $k$ et
+$k'$, et $q$ un point commun à leurs adhérences. Si $q\notin K_\kappa$,
+il appartient à l'un des ouverts $C_j$ de $D_{\mathrm r}$ définis plus
+haut, sur lequel la signature vaut constamment $j$ ; ce voisinage de $q$
+rencontre $C$ et $C'$, puisque $q$ est adhérent à l'une et à l'autre, d'où $j=k$ et
+$j=k'$, ce qui est impossible. Donc $\overline C\cap\overline{C'}\subseteq K_\kappa$,
+et tout raccord entre les morceaux de frontière issus de ces deux
+cellules a lieu en des points de $K_\kappa$. L'adhérence d'une cellule n'est pas pour autant contenue dans
+le complément des intérieurs : elle contient la cellule elle-même. \hfill$\square$","prop:J-pli-couture (1), hypothèse 4 ; prop:J-pli-couture (1) ; prop:J-pli-couture (4) ; prop:J-pli-couture (1), condition différentielle","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, label prop:J-pli-couture","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L4-E04","CS0-086","Volume_I/TABLE_ENONCES.tex","prop:J-pli-couture","72-72","72-72","table des énoncés","\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Pli et couture de la frontière & factorisation cellulaire + régularité \\","\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Pli et couture de la frontière & factorisation cellulaire + continuité de $g_C$ sur l'intérieur relatif \\","prop:J-pli-couture","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:J-pli-couture","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L5-E01 + CS1-L7-E14","CS0-100 ; CS0-100 (vérification de clôture)","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-arbre","290-292","290-302","correction ; précision","\item une bifurcation marque l'apparition d'une histoire séparatrice de
+complexité correspondante.
+\end{itemize}","\item une bifurcation à la hauteur \(a\) marque le \emph{seuil de
+séparation} des classes qu'elle distingue : leurs éléments sont
+équivalents pour tout budget strict \(\mathfrak B_{<b}^{c}\) avec
+\(b\leq a\), et séparés pour \(b>a\) (Corollaire~\ref{cor:L-boules-budgets}).
+\end{itemize}
+Le seuil de séparation ne doit pas être confondu avec une histoire
+séparatrice minimale : une histoire séparatrice de complexité exactement
+\(a\) n'existe que si l'infimum définissant la profondeur est atteint.
+C'est le cas, par exemple, lorsque l'ensemble des histoires séparatrices
+de ces classes est non vide et que l'ensemble de leurs complexités est
+bien fondé, en particulier lorsque les complexités sont des entiers
+naturels ou en nombre fini. Sans séparatrice, la profondeur est infinie et aucune
+histoire ne la réalise.","dendrogramme (annexe-L-arbre) ; atteinte de l'infimum (annexe-L-arbre)","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-arbre","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E01","CS0-095 (A-CS-01, A-CS-14)","Volume_I/Annexes/IWS_ANNEXE_K.tex","lem:K-identite-executions","140-140","140-140","limite / obligation","\paragraph{Démonstration.}","\paragraph{Argument de correspondance --- obligation de preuve ouverte.}","lem:K-identite-executions","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label lem:K-identite-executions","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E02","CS0-095","Volume_I/Annexes/IWS_ANNEXE_K.tex","lem:K-identite-executions","160-160","160-178","limite / obligation","l'exécution entière par exhaustion du temps. \hfill$\square$","l'exécution entière par exhaustion du temps.
+
+\paragraph{Statut.}
+Cet argument n'est pas une démonstration. Il suppose une sémantique
+hybride commune aux deux présentations (flot entre événements, prédicats
+d'événement et règles de mise à jour) dont l'instanciation dans le modèle
+hybride canonique n'est pas établie ; l'hypothèse (P4) paraît en outre
+supposer une partie de l'identité qu'il s'agit d'établir. Il reste à
+démontrer : (a) que les deux présentations s'instancient dans une même
+sémantique hybride, avec unicité locale entre événements, mêmes instants
+et mêmes types d'événements ; (b) l'identité des exécutions à partir
+d'hypothèses qui ne la contiennent pas déjà. L'identité dynamique des
+exécutions entre les deux présentations reste donc une obligation
+ouverte (\texttt{{[}OUVERT{]}}). Le
+Théorème~\ref{thm:K-equivalence-plasticite} et le
+Corollaire~\ref{cor:K-invariance-frontiere} n'en utilisent que la
+conclusion, jointe à (P5) : ils établissent une équivalence
+observationnelle conditionnelle (\texttt{{[}PROP-COND{]}}), non l'identité
+dynamique elle-même.","lem:K-identite-executions ; thm:K-equivalence-plasticite ; cor:K-invariance-frontiere","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label lem:K-identite-executions","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E03 + CS1-L7-E11","CS0-095 ; CS0-102 (partiellement) ; CS0-095 ; CS0-102 (A-CS-13)","Volume_I/Annexes/IWS_ANNEXE_L.tex","cor:L-invariance-rebapteme","361-376","371-396","limite / obligation ; statut","Toute équivalence de présentation qui conserve les cartes de réponse
+conserve \(\ell_{c,\mathfrak B,\IWSRes}\), donc
+\(d_{c,\mathfrak B,\IWSRes}\). En particulier, les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique sur leurs classes
+correspondantes.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Les cartes de réponse étant identiques, les relations
+\(
+\mathcal R_X^\IWSRes(\mathcal H)\neq
+\mathcal R_Y^\IWSRes(\mathcal H)
+\)
+sont identiques histoire par histoire. Les ensembles de séparateurs,
+leurs infima par \(c\), puis leurs images par \(r\mapsto e^{-r}\)
+coïncident. \hfill\(\square\)","\begin{enumerate}
+\item[\textnormal{(i)}] \emph{Résultat général.} Toute équivalence de
+présentation qui conserve les cartes de réponse conserve
+\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
+conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
+obligation ouverte, et sous (P5), les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique
+sur leurs classes correspondantes.
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(i) Les cartes de réponse étant identiques, les relations
+\(
+\mathcal R_X^\IWSRes(\mathcal H)\neq
+\mathcal R_Y^\IWSRes(\mathcal H)
+\)
+sont identiques histoire par histoire. Les ensembles de séparateurs,
+leurs infima par \(c\), puis leurs images par \(r\mapsto e^{-r}\)
+coïncident.
+
+(ii) Sous ces hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite}
+fournit l'égalité des cartes de réponse des deux présentations ; (i)
+s'applique. Ce volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill\(\square\)","cor:L-invariance-rebapteme","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label cor:L-invariance-rebapteme","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E04","CS0-095 ; CS0-102 (partiellement)","Volume_I/Annexes/IWS_ANNEXE_L.tex","annexe-L-conclusion","518-518","540-540","limite / obligation","Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.","Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.","conclusion de l'annexe L","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, label annexe-L-conclusion","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E05","CS0-095","Volume_I/IWS_PART_III.tex","t3-meme-histoire-plusieurs-geometries","2275-2275","2275-2275","limite / obligation","La plasticité fournit une instance exacte de cette sous-détermination. Sous réalisabilité causale et markovienne, une présentation à loi plastique et une présentation à loi figée munie d'une coordonnée d'état supplémentaire peuvent produire les mêmes exécutions et les mêmes réponses. Leur équivalence est établie à l'Annexe~\ref{annexe-equivalence-presentation-plasticite} (Théorème~\ref{thm:K-equivalence-plasticite}).","La plasticité fournit une instance conditionnelle de cette sous-détermination. Sous réalisabilité causale et markovienne, une présentation à loi plastique et une présentation à loi figée munie d'une coordonnée d'état supplémentaire sont construites pour produire les mêmes exécutions ; cette identité dynamique des exécutions n'est pas démontrée et reste une obligation ouverte (Lemme~\ref{lem:K-identite-executions}). Lorsqu'elle est acquise, et pour des lectures qui ne dépendent que des exécutions, les deux présentations donnent les mêmes réponses : cette équivalence observationnelle conditionnelle est établie à l'Annexe~\ref{annexe-equivalence-presentation-plasticite} (Théorème~\ref{thm:K-equivalence-plasticite}).","thm:K-equivalence-plasticite (livre III)","Volume_I/_EN_/IWS_PART_III.tex, label t3-meme-histoire-plusieurs-geometries","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E06","CS0-124","Volume_I/IWS_PART_I.tex","statut-document","insertion après 35","36-37","définition","","
+La table des énoncés applique cette taxonomie aux énoncés numérotés des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.","taxonomie des statuts ([OUVERT], [PROP-COND])","Volume_I/_EN_/IWS_PART_I.tex, label statut-document","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E07","CS0-026","Volume_I/IWS_PART_II.tex","prop:t2-branche-resistante","456-458","456-464","hypothèse","\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP-NUM{]}}} Une branche d'équilibres
+résistants traverse l'origine en \(g=g_c\). Elle se situe du côté
+\(x<0\) pour \(g>g_c\).","\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP{]}}} Supposons \(\lambda\geq0\),
+\(1/(1+\lambda)<\zeta<1\) et \(\alpha,\beta,w>0\). Au voisinage de
+\((x,g)=(0,g_c)\), les équilibres forcés sont le repos \(x=0\) et une
+unique branche régulière d'équilibres résistants \(x=x_{\mathrm{res}}(g)\),
+qui traverse l'origine en \(g=g_c\) avec la pente \(-w/\alpha\). Elle se
+situe du côté \(x<0\) pour \(g>g_c\) voisin de \(g_c\). Ce contenu est
+local ; les valeurs numériques des coefficients des développements
+suivants, calculées pour les paramètres de référence, relèvent de
+\texttt{{[}PROP-NUM{]}}.","prop:t2-branche-resistante (statut [PROP])","Volume_I/_EN_/IWS_PART_II.tex, label prop:t2-branche-resistante","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E08 + CS1-L7-E15","CS0-026 ; CS0-026 ; CS0-025 (vérification de clôture)","Volume_I/IWS_PART_II.tex","t2-ce-que-le-tome-ii-etablit","1771-1771","1777-1777","correction ; hypothèse","    Cette branche naît par une bifurcation transcritique et connaît une rupture de stabilité de type Hopf dans le modèle continu.","    Cette branche naît localement par une bifurcation transcritique : son existence locale, son unicité et sa pente sont démontrées sous les hypothèses de la Proposition~\ref{prop:t2-branche-resistante}, l'échange local de stabilité sous ces mêmes hypothèses et les conditions de friction du modèle, \(\gamma_0>0\) et \(\gamma_1\geq0\) ; elle connaît une rupture de stabilité de type Hopf dans le modèle continu, établie numériquement (Proposition~\ref{prop:t2-rupture-hopf}).","conclusion du livre II ; conclusion du livre II (transcritique, échange de stabilité)","Volume_I/_EN_/IWS_PART_II.tex, label t2-ce-que-le-tome-ii-etablit","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E09","CS0-026 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:t2-branche-resistante","29-29","29-29","table des énoncés","\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Branche résistante issue de $g_c$ & Ann. D.2 + calculs numériques \\","\ref{prop:t2-branche-resistante} & \texttt{{[}PROP{]}} & Branche résistante issue de $g_c$ (existence et unicité locales, pente ; valeurs numériques : \texttt{{[}PROP-NUM{]}}) & Ann. D.2 \\","prop:t2-branche-resistante","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:t2-branche-resistante","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E10 + CS1-L7-E10","CS0-095 ; CS0-124 ; CS0-095 ; CS0-124 (A-CS-14)","Volume_I/TABLE_ENONCES.tex","lem:K-identite-executions","76-78","76-78","table des énoncés","\ref{lem:K-identite-executions} & \texttt{{[}PROP{]}} & Identité des exécutions & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & Équivalence de présentations état--loi de la plasticité & K.1 + P1--P6 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} & Détectable comme horloge, indécidable comme ontologie & K.2 \\","\ref{lem:K-identite-executions} & \texttt{{[}OUVERT{]}} & Identité des exécutions (obligation dynamique ouverte ; argument de correspondance) & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP-COND{]}} & Équivalence de présentations état--loi de la plasticité (observationnelle, conditionnelle) & conclusion de K.1 + P5 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} ; volet (ii) : \texttt{{[}PROP-COND{]}} & Détectable comme horloge (i), indécidable comme ontologie (ii, conditionnel à K.1) & critère de séparation ; (ii) : K.2 \\","lem:K-identite-executions ; thm:K-equivalence-plasticite ; cor:K-horloge-ontologie","Volume_I/_EN_/TABLE_ENONCES.tex, label lem:K-identite-executions","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E11","CS0-095 ; CS0-124","Volume_I/TABLE_ENONCES.tex","cor:K-invariance-frontiere","80-80","80-80","table des énoncés","\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP{]}} & Invariance de la frontière complète & K.2 \\","\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP-COND{]}} & Invariance de la frontière complète & K.2 \\","cor:K-invariance-frontiere","Volume_I/_EN_/TABLE_ENONCES.tex, label cor:K-invariance-frontiere","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L6-E12","CS0-095 ; CS0-102 ; CS0-124","Volume_I/TABLE_ENONCES.tex","cor:L-invariance-rebapteme","86-86","86-86","table des énoncés","\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} & Invariance par rebaptême & L.1--L.2 \\","\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} ; cas K : \texttt{{[}PROP-COND{]}} & Invariance par rebaptême (cas K conditionnel à K.2) & L.1--L.2 \\","cor:L-invariance-rebapteme","Volume_I/_EN_/TABLE_ENONCES.tex, label cor:L-invariance-rebapteme","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E01","CN-A-ζ (découverte CS1, A-CS-12)","Volume_I/Annexes/IWS_ANNEXE_A.tex","annexe-existence-non-explosion","732-732","732-732","correction","B=\zeta\sqrt d+u_{\max}.","B=|\zeta|\sqrt d+u_{\max}.","constante B de non-explosion (annexe A)","Volume_I/_EN_/Annexes/IWS_ANNEXE_A.tex, label annexe-existence-non-explosion","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E02","CN-A-ζ (découverte CS1, A-CS-12)","Volume_I/Annexes/IWS_ANNEXE_A.tex","annexe-existence-non-explosion","779-779","779-780","correction (démonstration)","\(\|\tanh(\cdot)\|_2\leq\sqrt d\),","\(\|\tanh(\cdot)\|_2\leq\sqrt d\), le terme de couplage est majoré par
+\(|\zeta|\sqrt d\), quel que soit le signe de \(\zeta\), et","majoration du couplage (annexe A)","Volume_I/_EN_/Annexes/IWS_ANNEXE_A.tex, label annexe-existence-non-explosion","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E03","CN-A-ζ (découverte CS1, A-CS-12)","Volume_I/IWS_PART_I.tex","t1-couplage-relationnel","493-493","495-495","correction","fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne ce terme par \(\zeta\sqrt d\).","fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne la norme de ce terme par \(|\zeta|\sqrt d\).","couplage relationnel (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-couplage-relationnel","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E04","CN-A-ζ (découverte CS1, A-CS-12)","Volume_I/IWS_PART_I.tex","t1-absence-dexplosion-pendant-le-flot","712-712","714-714","correction","B=\zeta\sqrt d+u_{\max}.","B=|\zeta|\sqrt d+u_{\max}.","constante B de non-explosion pendant le flot (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-absence-dexplosion-pendant-le-flot","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E05","CN-A-ζ (découverte CS1, A-CS-12)","Volume_I/IWS_PART_I.tex","t1-absence-daccumulation-de-sauts-en-temps-fini","1227-1227","1232-1232","correction","B=\zeta\sqrt d+u_{\max}.","B=|\zeta|\sqrt d+u_{\max}.","non-explosion hybride (livre I)","Volume_I/_EN_/IWS_PART_I.tex, label t1-absence-daccumulation-de-sauts-en-temps-fini","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E07","CS0-095 (A-CS-14)","Volume_I/Annexes/IWS_ANNEXE_K.tex","cor:K-horloge-ontologie","240-248","258-283","statut","À $(\mathfrak B,\IWSRes)$ fixés, l'observation peut établir :
+\begin{enumerate}
+\item l'insuffisance d'un résumé déclaré ;
+\item l'activité décisionnelle d'une coordonnée supplémentaire ;
+\item éventuellement sa loi d'usage et son échelle de temps.
+\end{enumerate}
+Elle ne peut pas établir, à partir des seules exécutions, si cette
+coordonnée relève intrinsèquement de la loi ou de l'état.
+\end{encadre}","À $(\mathfrak B,\IWSRes)$ fixés :
+\begin{enumerate}
+\item[\textnormal{(i)}] \emph{Volet structurel.} Une paire témoin comme
+ci-dessus établit l'insuffisance du résumé déclaré et l'activité
+décisionnelle d'une coordonnée supplémentaire.
+\item[\textnormal{(ii)}] \emph{Volet conditionnel.} Sous la conclusion du
+Lemme~\ref{lem:K-identite-executions}, qui reste une obligation ouverte,
+et sous (P5), l'observation ne peut pas établir, à partir des seules
+exécutions, si cette coordonnée relève intrinsèquement de la loi ou de
+l'état.
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(i) La paire témoin réfute la suffisance de $z_4$, donc la factorisation
+de la carte de réponse par la projection oubliant $\gamma$ ; elle exhibe
+deux états de même $z_4$ et de réponses distinctes. (ii) Sous ces
+hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite} donne l'égalité
+des cartes de réponse des deux présentations sur $\mathfrak B$ : toute
+propriété de la réponse prend la même valeur dans l'une et l'autre. Ce
+volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill$\square$
+
+L'observation peut en outre, éventuellement, renseigner sur la loi
+d'usage et l'échelle de temps de cette coordonnée. Ce point est une
+interprétation ; il n'est pas établi par le corollaire.","cor:K-horloge-ontologie","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label cor:K-horloge-ontologie","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E08","CS0-095 (A-CS-14)","Volume_I/Annexes/IWS_ANNEXE_K.tex","annexe-K-instance","396-396","431-431","statut","Cette validation numérique est un témoin du Corollaire~\ref{cor:K-horloge-ontologie} et de la","Cette validation numérique est un témoin du volet structurel (i) du Corollaire~\ref{cor:K-horloge-ontologie} et de la","cor:K-horloge-ontologie (validation numérique)","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label annexe-K-instance","scientifique","à attribuer (CS1 non commité)","à faire"
+"CS1-L7-E09","CS0-095 (A-CS-01, A-CS-14)","Volume_I/Annexes/IWS_ANNEXE_K.tex","annexe-K-registre","460-462","495-497","statut","\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi.
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active et
+indécidable comme ontologie.","\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi (obligation de preuve ouverte).
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active ;
+indécidable comme ontologie sous la conclusion du Lemme~\ref{lem:K-identite-executions} et (P5).","registre de statut de K","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, label annexe-K-registre","scientifique","à attribuer (CS1 non commité)","à faire"

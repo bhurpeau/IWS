@@ -13,7 +13,7 @@ Référentiel canonique généré à partir du registre consolidé (G0.5e, état
 |---|---|
 | cible_arbitree | 42 |
 | conservee_arbitree | 135 |
-| conservee_sans_arbitrage | 128 |
+| conservee_sans_arbitrage | 129 |
 | creation_G09 | 1 |
 
 ## Conventions
@@ -233,6 +233,7 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | I.G.ADMISSIBLE_CLASS | Classe admissible d'histoires (déclarée) et continuations après un préfixe | $\mathfrak B\subseteq\mathfrak M$ ; $\mathcal H_0^{-1}\mathfrak B$ | conservee_arbitree | `\IWSClass` |
 | I.G.RESOLUTION | Résolution : lecture terminale, lecture de chemin, espace d'observation | $\mathcal Y_{\mathfrak r}$ ; $\tau_{\mathfrak r}:\mathfrak X\to\mathcal Y_{\mathfrak r}$ ; $\omega_{\mathfrak r}:\operatorname{Exec}\to\mathcal Y_{\mathfrak r}, \omega_{\mathfrak r}^{\mathrm{fin}}$ | cible_arbitree |  |
 | I.G.OBS_EQUIVALENCE | Équivalence observationnelle relative à (\mathfrak B,ρ) et quotient d'observation | $X\sim_{\mathfrak B,\mathfrak r}Y$ ; $\mathfrak X/{\sim_{\mathfrak B,\mathfrak r}}, [X]_{\mathfrak B,\mathfrak r}$ | cible_arbitree | `\IWSEquiv` |
+| I.G.ANCHORED_EQUIVALENCE | Équivalences ancrées (en un préfixe fixé ; en tout préfixe) d'une lecture de chemin, relatives à (\mathfrak B,\mathfrak r) | $\mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)$ ; $X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\mathfrak r}Y$ ; $X\sim^{\mathrm{anc}}_{\mathfrak B,\mathfrak r}Y, \mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\mathfrak r}}$ | conservee_sans_arbitrage |  |
 | I.H.SLOW_SUMMARY_VARIABLES | Variables du résumé lent : charge résiduelle, interface rapide, horloge lente, contenu mnésique | $p, \chi, \theta, \mathbf s$ ; $z_4=(p,\chi,\theta,s)$ | conservee_sans_arbitrage |  |
 | I.I.OBSERVATION_DISTANCE | distance déclarée sur \mathcal Y_𝔯, locale à l'extinction approchée, non canonique | $d_{\mathfrak r}$ | cible_arbitree |  |
 | I.K.CLASS_RESPONSE | application globale de réponse sur 𝔅 | $\mathcal R^{\mathfrak B,\mathfrak r}:\mathfrak X\to(\mathcal Y_{\mathfrak r})^{\mathfrak B},\ X\mapsto(\mathcal R_X^{\mathfrak r}(\mathcal H))_{\mathcal H\in\mathfrak B}$ | cible_arbitree | `\IWSGlobResp` |

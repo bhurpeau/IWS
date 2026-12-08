@@ -137,7 +137,7 @@ après l'identification canonique de la variable interne $\gamma$ avec la
 coordonnée supplémentaire de l'état augmenté.
 \end{encadre}
 
-\paragraph{Démonstration.}
+\paragraph{Argument de correspondance --- obligation de preuve ouverte.}
 Entre deux événements, les deux présentations satisfont par construction
 le même système couplé
 \[
@@ -157,7 +157,25 @@ sont alors identiques :
 \]
 Par (P6), une induction sur les événements rencontrés sur tout intervalle
 compact donne l'identité de l'exécution sur cet intervalle, puis sur
-l'exécution entière par exhaustion du temps. \hfill$\square$
+l'exécution entière par exhaustion du temps.
+
+\paragraph{Statut.}
+Cet argument n'est pas une démonstration. Il suppose une sémantique
+hybride commune aux deux présentations (flot entre événements, prédicats
+d'événement et règles de mise à jour) dont l'instanciation dans le modèle
+hybride canonique n'est pas établie ; l'hypothèse (P4) paraît en outre
+supposer une partie de l'identité qu'il s'agit d'établir. Il reste à
+démontrer : (a) que les deux présentations s'instancient dans une même
+sémantique hybride, avec unicité locale entre événements, mêmes instants
+et mêmes types d'événements ; (b) l'identité des exécutions à partir
+d'hypothèses qui ne la contiennent pas déjà. L'identité dynamique des
+exécutions entre les deux présentations reste donc une obligation
+ouverte (\texttt{{[}OUVERT{]}}). Le
+Théorème~\ref{thm:K-equivalence-plasticite} et le
+Corollaire~\ref{cor:K-invariance-frontiere} n'en utilisent que la
+conclusion, jointe à (P5) : ils établissent une équivalence
+observationnelle conditionnelle (\texttt{{[}PROP-COND{]}}), non l'identité
+dynamique elle-même.
 
 \section{Théorème d'équivalence de présentations état--loi}
 \label{annexe-K-theoreme}
@@ -237,15 +255,32 @@ paramètre plastique de la loi ou comme une variable d'état.
 
 \resultstep{cor:K-horloge-ontologie}
 \begin{encadre}[title={Corollaire \theproposition{} --- Détectable comme horloge, indécidable comme ontologie}]
-À $(\mathfrak B,\IWSRes)$ fixés, l'observation peut établir :
+À $(\mathfrak B,\IWSRes)$ fixés :
 \begin{enumerate}
-\item l'insuffisance d'un résumé déclaré ;
-\item l'activité décisionnelle d'une coordonnée supplémentaire ;
-\item éventuellement sa loi d'usage et son échelle de temps.
+\item[\textnormal{(i)}] \emph{Volet structurel.} Une paire témoin comme
+ci-dessus établit l'insuffisance du résumé déclaré et l'activité
+décisionnelle d'une coordonnée supplémentaire.
+\item[\textnormal{(ii)}] \emph{Volet conditionnel.} Sous la conclusion du
+Lemme~\ref{lem:K-identite-executions}, qui reste une obligation ouverte,
+et sous (P5), l'observation ne peut pas établir, à partir des seules
+exécutions, si cette coordonnée relève intrinsèquement de la loi ou de
+l'état.
 \end{enumerate}
-Elle ne peut pas établir, à partir des seules exécutions, si cette
-coordonnée relève intrinsèquement de la loi ou de l'état.
 \end{encadre}
+
+\paragraph{Démonstration.}
+(i) La paire témoin réfute la suffisance de $z_4$, donc la factorisation
+de la carte de réponse par la projection oubliant $\gamma$ ; elle exhibe
+deux états de même $z_4$ et de réponses distinctes. (ii) Sous ces
+hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite} donne l'égalité
+des cartes de réponse des deux présentations sur $\mathfrak B$ : toute
+propriété de la réponse prend la même valeur dans l'une et l'autre. Ce
+volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill$\square$
+
+L'observation peut en outre, éventuellement, renseigner sur la loi
+d'usage et l'échelle de temps de cette coordonnée. Ce point est une
+interprétation ; il n'est pas établi par le corollaire.
 
 \section{Fermeture du résumé étendu}
 \label{annexe-K-fermeture}
@@ -393,7 +428,7 @@ $\gamma$. Une différence ultérieure de carte de sondes établit que
 $z_4$ ne ferme plus le comportement, tandis que l'injection de
 $z_5=(p,\chi,\theta,s,\gamma)$ reproduit la réponse.
 
-Cette validation numérique est un témoin du Corollaire~\ref{cor:K-horloge-ontologie} et de la
+Cette validation numérique est un témoin du volet structurel (i) du Corollaire~\ref{cor:K-horloge-ontologie} et de la
 Proposition~\ref{prop:K-cinquieme-coordonnee}. Elle n'entre pas dans la preuve du Théorème~\ref{thm:K-equivalence-plasticite},
 laquelle repose uniquement sur l'identité des exécutions.
 
@@ -457,9 +492,9 @@ présentation établis ici.
 \begin{description}
 \item[Théorème~\ref{thm:K-equivalence-plasticite}.] Équivalence de présentations état--loi de la plasticité sous
 réalisabilité causale et markovienne.
-\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi.
-\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active et
-indécidable comme ontologie.
+\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi (obligation de preuve ouverte).
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active ;
+indécidable comme ontologie sous la conclusion du Lemme~\ref{lem:K-identite-executions} et (P5).
 \item[Proposition~\ref{prop:K-cinquieme-coordonnee}.] Critère de nécessité d'une coordonnée
 supplémentaire.
 \item[Corollaire~\ref{cor:K-invariance-frontiere}.] Invariance de l'ensemble d'appropriation et de la

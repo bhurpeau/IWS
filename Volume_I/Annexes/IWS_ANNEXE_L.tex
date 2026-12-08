@@ -287,9 +287,19 @@ On peut donc représenter un ensemble fini de classes par un dendrogramme :
 \begin{itemize}
 \item les feuilles sont les classes finales du quotient ;
 \item un nœud de hauteur \(b\) représente une classe de \(\equiv_b\) ;
-\item une bifurcation marque l'apparition d'une histoire séparatrice de
-complexité correspondante.
+\item une bifurcation à la hauteur \(a\) marque le \emph{seuil de
+séparation} des classes qu'elle distingue : leurs éléments sont
+équivalents pour tout budget strict \(\mathfrak B_{<b}^{c}\) avec
+\(b\leq a\), et séparés pour \(b>a\) (Corollaire~\ref{cor:L-boules-budgets}).
 \end{itemize}
+Le seuil de séparation ne doit pas être confondu avec une histoire
+séparatrice minimale : une histoire séparatrice de complexité exactement
+\(a\) n'existe que si l'infimum définissant la profondeur est atteint.
+C'est le cas, par exemple, lorsque l'ensemble des histoires séparatrices
+de ces classes est non vide et que l'ensemble de leurs complexités est
+bien fondé, en particulier lorsque les complexités sont des entiers
+naturels ou en nombre fini. Sans séparatrice, la profondeur est infinie et aucune
+histoire ne la réalise.
 
 \begin{encadre}[title={Interprétation --- profondeur commune de décision}]
 La hauteur commune de deux feuilles n'est ni une proximité d'état, ni
@@ -358,22 +368,32 @@ conditions initiales.
 
 \resultstep{cor:L-invariance-rebapteme}
 \begin{encadre}[title={Corollaire \theproposition{} --- Invariance par rebaptême}]
-Toute équivalence de présentation qui conserve les cartes de réponse
-conserve \(\ell_{c,\mathfrak B,\IWSRes}\), donc
-\(d_{c,\mathfrak B,\IWSRes}\). En particulier, les deux présentations état--loi du
-Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique sur leurs classes
-correspondantes.
+\begin{enumerate}
+\item[\textnormal{(i)}] \emph{Résultat général.} Toute équivalence de
+présentation qui conserve les cartes de réponse conserve
+\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
+conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
+obligation ouverte, et sous (P5), les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique
+sur leurs classes correspondantes.
+\end{enumerate}
 \end{encadre}
 
 \paragraph{Démonstration.}
-Les cartes de réponse étant identiques, les relations
+(i) Les cartes de réponse étant identiques, les relations
 \(
 \mathcal R_X^\IWSRes(\mathcal H)\neq
 \mathcal R_Y^\IWSRes(\mathcal H)
 \)
 sont identiques histoire par histoire. Les ensembles de séparateurs,
 leurs infima par \(c\), puis leurs images par \(r\mapsto e^{-r}\)
-coïncident. \hfill\(\square\)
+coïncident.
+
+(ii) Sous ces hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite}
+fournit l'égalité des cartes de réponse des deux présentations ; (i)
+s'applique. Ce volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill\(\square\)
 
 L'invariance est donc immédiate, mais conceptuellement décisive : la
 géométrie de séparabilité appartient au comportement observable, non au
@@ -402,8 +422,10 @@ z(X)=z(Y)
 Le résumé contracte donc seulement des paires à distance nulle.
 
 Réciproquement, le quotient d'observation fournit le résumé
-comportemental minimal au sens ensembliste ; il coïncide avec le
-quotient de Nerode lorsque le budget est complet : la classe \([X]\) contient exactement
+comportemental minimal au sens ensembliste ; lorsque le budget est
+complet, c'est le quotient d'observation complet, qui coïncide avec le
+quotient de Nerode lorsque son équivalence est une congruence, en
+particulier pour une lecture terminale : la classe \([X]\) contient exactement
 l'information nécessaire pour reproduire la carte de réponse sur
 \(\mathfrak B\). Cette minimalité ne fournit pas automatiquement une
 coordonnée finie, régulière ou physiquement interprétable. Les
@@ -515,4 +537,4 @@ Symbole & Signification \\
 
 La profondeur de séparabilité fournit au quotient d'observation sa géométrie naturelle. Une histoire ne sert plus seulement à produire une issue : elle possède une complexité qui situe le niveau auquel deux intérieurs cessent d'être interchangeables. L'inégalité forte transforme ces niveaux en arbre, les budgets en boules emboîtées et les résumés suffisants en factorisations du quotient.
 
-Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
+Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.

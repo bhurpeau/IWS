@@ -404,7 +404,7 @@ nécessaire pour déterminer sa réponse.
 Supposons la lecture binaire et considérons un intervalle $J$ de
 contenus parcouru par $S_{\mathcal A}$. On dit que la sonde possède une
 commutation unique sur $J$ s'il existe $s^{\star}\in J$ tel que, à une
-orientation près,
+orientation près, c'est-à-dire à l'échange des valeurs $0$ et $1$ près,
 \begin{equation}
 \label{eq:annexe-H-omega-seuil}
 \IWSRespMap_{\mathcal P,\IWSRes}(s)
@@ -419,35 +419,65 @@ commutations hors de $J$.
 \resultstep{cor:H-equation-seuil}
 \begin{encadre}[title={Corollaire \theproposition{} --- Équation de seuil}]
 Sous l'hypothèse de commutation unique
-\eqref{eq:annexe-H-omega-seuil}, les points de bascule $b$ de la famille
-préfixée sont les solutions de
+\eqref{eq:annexe-H-omega-seuil}, l'intervalle $J$ contenant les contenus
+$S_{\mathcal A}(s_0)$, $s_0\in I$, considérons la réponse préfixée
+$f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$ de la famille
+$(X_0(s_0))_{s_0\in I}$. Un paramètre $b\in I$ est un \emph{point de
+bascule} si $f$ n'est constante sur aucun voisinage de $b$ relatif à $I$
+(Corollaire~\ref{cor:H-localisation-bascules}). Si $S_{\mathcal A}$ est
+continue en $b$ relativement à $I$, alors $b$ est un point de bascule si
+et seulement si
 \begin{equation}
 \label{eq:annexe-H-seuil-general}
 \boxed{
 S_{\mathcal A}(b)=s^{\star},
 \qquad
-b+\delta_{\mathcal A}(b)=s^{\star}.
+b+\delta_{\mathcal A}(b)=s^{\star},
 }
 \end{equation}
+et $b$ est adhérent à $\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$.
 Si, de plus, l'écriture est constante sur la famille,
-$\delta_{\mathcal A}(s_0)=\delta$, alors $\delta$ est un invariant du
-préfixe complet et l'équation prend sa forme historique
+$\delta_{\mathcal A}(s_0)=\delta$, et si $I$ est un intervalle, alors
+$\delta$ est un invariant du préfixe complet, et $b\in I$ est un point de
+bascule si et seulement si l'équation prend sa forme historique
 \begin{equation}
 \label{eq:annexe-H-seuil-translation}
 \boxed{
-b+\delta=s^{\star}.
+b+\delta=s^{\star}
 }
 \end{equation}
+et $b$ n'est pas l'extrémité gauche de $I$.
 \end{encadre}
 
 \paragraph{Démonstration.}
 Par le Corollaire~\ref{cor:H-prediction-prefixe}, la réponse préfixée vaut
-$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Dans la plage où
-\eqref{eq:annexe-H-omega-seuil} est valide, la valeur de la réponse
-change exactement lorsque l'argument de $\IWSRespMap$ traverse
-$s^{\star}$. Les points de bascule sont donc les antécédents de
-$s^{\star}$ par $S_{\mathcal A}$. Le cas constant donne
-\eqref{eq:annexe-H-seuil-translation}. \hfill$\square$
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Échanger les
+valeurs $0$ et $1$ ne modifie pas les points de bascule ; on peut donc
+supposer $f(u)=1$ si et seulement si $S_{\mathcal A}(u)\geq s^{\star}$,
+pour $u\in I$. Si $b$ est un point de bascule et $S_{\mathcal A}(b)\neq
+s^{\star}$, la continuité de $S_{\mathcal A}$ en $b$ fournit un voisinage
+de $b$ relatif à $I$ sur lequel $S_{\mathcal A}-s^{\star}$ garde un signe
+strict, donc sur lequel $f$ est constante : contradiction. Ainsi
+$S_{\mathcal A}(b)=s^{\star}$ et $f(b)=1$ ; tout voisinage de $b$ relatif
+à $I$ contient alors un point $u$ où $f(u)=0$, c'est-à-dire
+$S_{\mathcal A}(u)<s^{\star}$. Réciproquement, si
+$S_{\mathcal A}(b)=s^{\star}$ et si $b$ est adhérent à
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$, tout voisinage de $b$
+relatif à $I$ contient un point où $f$ vaut $0$, alors que $f(b)=1$ ;
+cette implication n'utilise pas la continuité. Dans le cas constant,
+$S_{\mathcal A}(u)=u+\delta$ est continue et, si $b+\delta=s^{\star}$,
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}=\{u\in I\mid u<b\}$ ; lorsque
+$I$ est un intervalle, $b$ est adhérent à cet ensemble si et seulement
+s'il n'est pas vide, c'est-à-dire si $b$ n'est pas l'extrémité gauche de
+$I$. \hfill$\square$
+
+Une solution de \eqref{eq:annexe-H-seuil-general} n'est donc pas
+nécessairement un point de bascule : si $S_{\mathcal A}$ atteint
+$s^{\star}$ en $b$ sans prendre de valeur inférieure au voisinage de $b$,
+par exemple par tangence, la réponse reste constante. Sans continuité de
+$S_{\mathcal A}$, un point de bascule peut au contraire n'être solution
+d'aucune des deux équations, si $S_{\mathcal A}$ saute par-dessus
+$s^{\star}$.
 
 L'équation $b+\delta=s^{\star}$ n'est donc pas le résultat fondamental.
 Elle est la forme particulière de

@@ -160,7 +160,7 @@ pour tous \(\mathcal H_0,\mathcal H\in\mathfrak B\),
 \[
 \mathcal H_0\cdot\mathcal H\in\mathfrak B.
 \]
-Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est elle qui permet de transformer l'équivalence en réponse en congruence comportementale complète.
+Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est sur la classe complète \(\mathfrak M\) que la Proposition~\ref{prop:G-congruence-nerode} établit la congruence comportementale complète : pour l'équivalence en réponse si la lecture est terminale, pour l'équivalence ancrée de la section~\ref{annexe-histoires-transport} si la lecture est de chemin compatible au suffixe.
 
 Les deux dernières propriétés sont distinctes. La fermeture par préfixes permet de remonter vers le passé d'une histoire admise ; la stabilité par continuation permet de prolonger un état atteint sans sortir de la classe déclarée.
 
@@ -341,8 +341,8 @@ résolution et séparée à une autre.
 \begin{encadre}[title={Vocabulaire}]
 À budget fini, on parle de \emph{quotient d'observation}. Le terme
 \emph{quotient de Nerode} est réservé à la classe complète des
-continuations admissibles, pour laquelle l'équivalence devient une
-congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la
+continuations admissibles, lorsque l'équivalence considérée y est une
+congruence comportementale : l'équivalence ordinaire pour une lecture terminale, l'équivalence ancrée pour une lecture de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le quotient ordinaire sur toutes les histoires est, en général, le quotient d'observation complet. Le système effectif du Tome III est la
 famille ordonnée des quotients d'observation, non un quotient fini
 isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
 \end{encadre}
@@ -353,6 +353,52 @@ isolé supposé définitif. Le volume~II emploie le terme pour une équivalence 
 Le transport repose sur la composition des états pour les lectures
 terminales et, pour les lectures de chemin, sur la concaténation des
 exécutions jointe à la compatibilité au suffixe.
+
+\paragraph{Équivalences ancrées.}
+Soit \(\IWSRes\) une lecture de chemin munie de sa lecture ancrée
+\(\omega_\IWSRes^{\mathrm{fin}}\). Pour \(X\in\mathfrak X\) et
+\(\mathcal H_0,\mathcal H\in\mathfrak M\), on note
+\[
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\omega_\IWSRes^{\mathrm{fin}}\!\left(
+\operatorname{Exec}_{\mathcal H_0}(X)
+\frown
+\operatorname{Exec}_{\mathcal H}\!\left(\Phi_{\mathcal H_0}(X)\right)
+\right)
+\]
+la lecture du segment terminal produit par \(\mathcal H\) dans
+l'exécution de \(\mathcal H_0\cdot\mathcal H\), découpée en
+\(\mathcal H_0\) selon \eqref{eq:annexe-G-concatenation-executions}.
+Deux systèmes \(X,Y\in\mathfrak X\) sont \emph{équivalents ancrés en
+\(\mathcal H_0\)} sur \(\mathfrak B\) si
+\begin{equation}
+\label{eq:annexe-G-equivalence-ancree}
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathcal H_0^{-1}\mathfrak B,
+\qquad
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_Y^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H).
+\end{equation}
+Ils sont \emph{équivalents ancrés} sur \(\mathfrak B\), ce que l'on note
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\), s'ils le sont en tout
+préfixe \(\mathcal H_0\in\mathfrak M\), c'est-à-dire pour toutes les
+coupes \((\mathcal H_0,\mathcal H)\) des histoires de \(\mathfrak B\).
+Comme \(\sim_{\mathfrak B,\IWSRes}\), ces deux relations sont des
+égalités de fonctions sur un même domaine, donc des relations
+d'équivalence. Elles sont distinctes de l'équivalence ordinaire
+\eqref{eq:annexe-G-equivalence} ; sous la compatibilité au suffixe,
+l'équivalence ancrée en \(\varepsilon\) coïncide avec elle, puisque
+\eqref{eq:annexe-G-compatibilite-suffixe} et
+\(\Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}\) donnent
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\varepsilon\cdot\mathcal H\,;\mathcal H)
+=\omega_\IWSRes\bigl(\operatorname{Exec}_{\mathcal H}(X)\bigr)
+=\mathcal R_X^\IWSRes(\mathcal H)\).
 
 \resultstep{lem:G-transport-prefixe}
 \paragraph{Lemme \theproposition{} --- transport par préfixe.}
@@ -382,18 +428,27 @@ et l'identité se réduit à
 \right).
 \]
 
-Par conséquent,
+Par conséquent, pour une lecture terminale,
 \begin{equation}
 \label{eq:annexe-G-transport}
 X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
 \sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
-\Phi_{\mathcal H_0}(Y),
+\Phi_{\mathcal H_0}(Y).
 \end{equation}
-à condition que, lorsqu'il s'agit d'une lecture de chemin,
-l'équivalence sur \(\mathfrak B\) soit définie avec la même convention
-d'ancrage terminal pour les histoires préfixées.
+Pour une lecture de chemin compatible au suffixe, l'hypothèse
+\(X\sim_{\mathfrak B,\IWSRes}Y\) est remplacée par l'équivalence ancrée
+en \(\mathcal H_0\) sur \(\mathfrak B\) :
+\[
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\]
+L'équivalence ordinaire ne suffit pas en général (remarque suivant la
+Proposition~\ref{prop:G-congruence-nerode}).
 
 \paragraph{Démonstration.}
 Pour une lecture terminale, la convention de composition donne
@@ -420,19 +475,26 @@ La compatibilité au suffixe
 segment terminal à celle de l'exécution de \(\mathcal H\) depuis
 \(\Phi_{\mathcal H_0}(X)\), ce qui établit la même identité.
 
-Supposons maintenant \(X\sim_{\mathfrak B,\IWSRes}Y\), et prenons
-\(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). Par définition,
-\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). L'égalité des réponses
-sur cette histoire, avec la convention terminale déclarée, puis
-l'identité précédente appliquée à \(X\) et à \(Y\), donnent
+Prenons \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\) ; par définition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). Pour une lecture
+terminale, supposons \(X\sim_{\mathfrak B,\IWSRes}Y\) : l'égalité des
+réponses sur l'histoire \(\mathcal H_0\cdot\mathcal H\), soit
+\(\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(X))
+=\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(Y))\), puis l'identité
+précédente appliquée à \(X\) et à \(Y\), donnent
 \[
 \mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
 \mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
 \]
-Cette égalité valant pour toute continuation de
-\(\mathcal H_0^{-1}\mathfrak B\),
-\eqref{eq:annexe-G-transport} est démontrée.
+Pour une lecture de chemin compatible au suffixe, supposons
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\) : l'égalité
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=\mathcal R_Y^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+et l'identité \eqref{eq:annexe-G-identite-transport} appliquée à \(X\)
+et à \(Y\) donnent la même égalité. Celle-ci valant pour toute
+continuation de \(\mathcal H_0^{-1}\mathfrak B\), les deux implications
+sont démontrées.
 \hfill\(\square\)
 
 \paragraph{Portée.}
@@ -469,46 +531,109 @@ de sa définition.
 
 \resultstep{prop:G-congruence-nerode}
 \paragraph{Proposition \theproposition{} --- congruence de Nerode.}
-Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible
-au suffixe. La relation
-\[
-X\sim_{\mathfrak M,\IWSRes}Y
-\quad\Longleftrightarrow\quad
-\forall\mathcal H\in\mathfrak M,
-\quad
-\mathcal R_X^\IWSRes(\mathcal H)
-=
-\mathcal R_Y^\IWSRes(\mathcal H)
-\]
-est une congruence pour l'action des histoires : pour tout
-\(\mathcal H_0\in\mathfrak M\),
-\begin{equation}
-\label{eq:annexe-G-nerode-congruence}
-X\sim_{\mathfrak M,\IWSRes}Y
-\quad\Longrightarrow\quad
-\Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak M,\IWSRes}
-\Phi_{\mathcal H_0}(Y).
-\end{equation}
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  Soit \(\IWSRes\) une lecture terminale. La relation
+  \[
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longleftrightarrow\quad
+  \forall\mathcal H\in\mathfrak M,
+  \quad
+  \mathcal R_X^\IWSRes(\mathcal H)
+  =
+  \mathcal R_Y^\IWSRes(\mathcal H)
+  \]
+  est une congruence pour l'action des histoires : pour tout
+  \(\mathcal H_0\in\mathfrak M\),
+  \begin{equation}
+  \label{eq:annexe-G-nerode-congruence}
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_0}(X)
+  \sim_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_0}(Y).
+  \end{equation}
+\item[\textnormal{(ii)}]
+  Soit \(\IWSRes\) une lecture de chemin compatible au suffixe.
+  L'équivalence ancrée \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est
+  une congruence pour l'action des histoires : pour tout
+  \(\mathcal H_1\in\mathfrak M\),
+  \[
+  X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_1}(X)
+  \sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_1}(Y),
+  \]
+  et elle est contenue dans \(\sim_{\mathfrak M,\IWSRes}\).
+\end{enumerate}
+
+\paragraph{Remarque.}
+Pour une lecture de chemin, \(\sim_{\mathfrak M,\IWSRes}\) n'est pas une
+congruence en général. Soient quatre états \(x,y,x',y'\) et un épisode
+unique \(e\), avec \(\Phi_e(x)=x'\), \(\Phi_e(y)=y'\), \(x'\) et \(y'\)
+fixes. L'exécution enregistre, épisode par épisode, si un événement est
+produit, ce qui a lieu depuis \(x\), \(y\) et \(x'\) mais non depuis
+\(y'\) ; la lecture est « au moins un événement », ancrée sur le segment
+terminal, donc compatible au suffixe. Toute histoire non vide produit un
+événement depuis \(x\) comme depuis \(y\), et l'histoire vide n'en
+produit aucun : \(x\sim_{\mathfrak M,\IWSRes}y\). L'histoire \(e\)
+produit en revanche un événement depuis \(x'\) et non depuis \(y'\) :
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\).
 
 \paragraph{Démonstration.}
 Puisque \(\mathfrak M\) est le monoïde libre complet,
 \[
-\mathcal H_0^{-1}\mathfrak M=\mathfrak M.
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M
+\qquad\text{pour tout }\mathcal H_0\in\mathfrak M.
 \]
-Le lemme de transport par préfixe
+(i) Le lemme de transport par préfixe
 \eqref{eq:annexe-G-transport} donne alors directement
 \eqref{eq:annexe-G-nerode-congruence}.
+
+(ii) Supposons \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) et
+soient \(\mathcal H_1,\mathcal H_0,\mathcal H\in\mathfrak M\). L'identité
+\eqref{eq:annexe-G-identite-transport}, appliquée à
+\(\Phi_{\mathcal H_1}(X)\) avec le préfixe \(\mathcal H_0\), puis la
+convention de composition \eqref{eq:annexe-G-composition}, puis la même
+identité appliquée à \(X\) avec le préfixe
+\(\mathcal H_1\cdot\mathcal H_0\), donnent
+\[
+\mathcal R_{\Phi_{\mathcal H_1}(X)}^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_1\cdot\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_1\cdot\mathcal H_0\cdot\mathcal H\,;\mathcal H),
+\]
+et de même pour \(Y\). L'équivalence ancrée de \(X\) et \(Y\) au préfixe
+\(\mathcal H_1\cdot\mathcal H_0\) rend égaux les membres de droite ; donc
+\(\Phi_{\mathcal H_1}(X)\) et \(\Phi_{\mathcal H_1}(Y)\) sont équivalents
+ancrés en tout préfixe \(\mathcal H_0\). L'inclusion résulte de la
+coïncidence de l'équivalence ancrée en \(\varepsilon\) avec
+l'équivalence ordinaire (section~\ref{annexe-histoires-transport}).
 \hfill\(\square\)
 
 Le quotient
 \[
 \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
 \]
-est le quotient comportemental complet à la résolution \(\IWSRes\). Deux
-classes distinctes possèdent nécessairement une histoire séparatrice ;
-deux représentants d'une même classe restent indiscernables après
-toute histoire préalable et sous toute continuation admissible.
+est le \emph{quotient d'observation complet} à la résolution
+\(\IWSRes\) ; deux classes distinctes possèdent nécessairement une
+histoire séparatrice. Il est le \emph{quotient comportemental complet}
+lorsque son équivalence est une congruence, ce qui est toujours le cas
+pour une lecture terminale. Pour une lecture de chemin compatible au
+suffixe, le quotient
+\(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\) est le
+\emph{quotient comportemental complet ancré} ; deux de ses classes
+distinctes possèdent une coupe séparatrice
+\((\mathcal H_0,\mathcal H)\). Dans ces deux derniers cas, deux
+représentants d'une même classe restent indiscernables après toute
+histoire préalable et sous toute continuation admissible. Le quotient
+ancré se projette naturellement sur le quotient d'observation complet,
+puisque \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).
 
 La disponibilité de toutes les continuations est utilisée exactement
 ici. Les autres résultats fondamentaux de cette annexe restent valides
@@ -829,15 +954,15 @@ Définition de
 \addlinespace
 Lemme~\ref{lem:G-transport-prefixe}
 & Classe minimale
-& Le résultat transporte l'équivalence vers la classe de continuations
+& Le résultat transporte l'équivalence (ancrée en \(\mathcal H_0\)
+  pour une lecture de chemin) vers la classe de continuations
   \(\mathcal H_0^{-1}\mathfrak B\), sans supposer qu'il coïncide avec
   \(\mathfrak B\). \\
 \addlinespace
 Proposition~\ref{prop:G-congruence-nerode}
-& Stabilité par continuation
-& Elle assure
-  \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) et transforme le
-  transport par préfixe en congruence sur la même classe. \\
+& Classe complète \(\mathfrak M\) ; équivalence ancrée pour une lecture de chemin
+& Elle utilise \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) pour tout
+  \(\mathcal H_0\). \\
 \addlinespace
 Proposition~\ref{prop:G-monotonie-observabilite}
 & Classes minimales ordonnées
@@ -853,7 +978,7 @@ Proposition~\ref{prop:G-c-independance-quotient}
 \end{center}
 
 Ainsi, parmi ces résultats, seule la proposition de congruence complète
-requiert la stabilité par continuation. Les mécanismes de seuil, les
+requiert la classe complète \(\mathfrak M\). Les mécanismes de seuil, les
 réductions à une sonde et les frontières construites dans les chapitres
 suivants peuvent être établis dans les classes minimales explicitement
 déclarées.
@@ -916,6 +1041,17 @@ Notation & Signification \\
 & Égalité des réponses de \(X\) et \(Y\) sur tout
   \(\mathfrak B\), à la résolution \(\IWSRes\). \\
 \addlinespace
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+& Lecture ancrée du segment terminal produit par \(\mathcal H\) dans
+  l'exécution de \(\mathcal H_0\cdot\mathcal H\) (lecture de chemin). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en \(\mathcal H_0\) : égalité des lectures ancrées
+  pour toute \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en tout préfixe \(\mathcal H_0\in\mathfrak M\). \\
+\addlinespace
 \([X]_{\mathfrak B,\IWSRes}\)
 & Classe d'équivalence observationnelle de \(X\). \\
 \addlinespace
@@ -944,9 +1080,12 @@ Le cadre peut être résumé par les implications suivantes :
 \text{transport par préfixe},
 \]
 \[
-\text{stabilité par continuation}
+\begin{gathered}
+\text{classe complète des continuations}
 \Longrightarrow
-\text{congruence de Nerode},
+\text{congruence de Nerode}\\
+\text{(ordinaire : lecture terminale ; ancrée : lecture de chemin)},
+\end{gathered}
 \]
 \[
 \text{budget plus riche ou résolution plus fine}

@@ -4560,6 +4560,52 @@ objets:
       source: table (crosswalk_relations.yaml)
       decisions:
       - D-A4
+- id: I.G.ANCHORED_EQUIVALENCE
+  phase: CS1
+  designation: Équivalences ancrées (en un préfixe fixé ; en tout préfixe) d'une lecture de chemin, relatives à
+    (\mathfrak B,\mathfrak r)
+  notations:
+  - forme: \mathcal R_X^{\mathfrak r,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+    portee: lecture ancrée du segment terminal (annexe G)
+  - forme: X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\mathfrak r}Y
+    portee: équivalence ancrée au préfixe fixé \mathcal H_0 (annexe G)
+  - forme: X\sim^{\mathrm{anc}}_{\mathfrak B,\mathfrak r}Y, \mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\mathfrak
+      r}}
+    portee: équivalence ancrée à toutes les coupures admissibles ; quotient comportemental complet ancré (annexe
+      G)
+  nature: relations d'équivalence ; ensemble quotient
+  type: null
+  domaine: \mathfrak X × \mathfrak X
+  codomaine: null
+  definition:
+    fichier: Volume_I/Annexes/IWS_ANNEXE_G.tex
+    lignes:
+    - 357
+    - 399
+    label: eq:annexe-G-equivalence-ancree
+    environnement: equation
+  hypotheses:
+  - lecture de chemin munie de sa lecture ancrée \omega_{\mathfrak r}^{\mathrm{fin}} ; propriétés de congruence
+    et d'inclusion sous compatibilité au suffixe (eq:annexe-G-compatibilite-suffixe)
+  portee: annexe G (transport par préfixe, congruence de Nerode) ; introduction générale (mention)
+  dependances:
+  - I.G.OBS_EQUIVALENCE
+  - I.G.ADMISSIBLE_CLASS
+  selecteurs: []
+  statut_definition: EXPLICIT
+  motif_statut: définie par égalité des lectures ancrées pour toute \mathcal H\in\mathcal H_0^{-1}\mathfrak B (en
+    \mathcal H_0), puis pour tout \mathcal H_0\in\mathfrak M
+  confiance: haute
+  notation_canonique: ''
+  granularite: element
+  revisions:
+  - phase: CS1
+    nature: ajout
+    motif: 'correction S1 (N3), arbitrage A-CS-03 : notation dérivée de \sim_{\mathfrak B,\mathfrak r} avec exposant
+      anc ; trois relations distinguées (ordinaire ; ancrée en un préfixe fixé ; ancrée à toutes les coupures) ;
+      notation identique en français et en anglais ; aucune macro créée ; IWS-Lean : AnchoredEquiv, AnchoredEquivAll,
+      anchoredResponse (IWS/AnnexG/PrefixTransport.lean, Readouts.lean)'
+  provenance_definition: DERIVED
 - id: I.H.SLOW_SUMMARY_VARIABLES
   phase: G0.2d
   designation: 'Variables du résumé lent : charge résiduelle, interface rapide, horloge lente, contenu mnésique'
