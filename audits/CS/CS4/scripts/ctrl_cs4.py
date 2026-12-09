@@ -67,8 +67,14 @@ def main():
         ok &= d and s
     br = run(['git', 'rev-parse', '--abbrev-ref', 'HEAD']).stdout.strip()
     hd = run(['git', 'rev-parse', '--short', 'HEAD']).stdout.strip()
-    print('  branche : %s ; HEAD : %s (attendu %s, aucun commit CS4)' % (br, hd, BASE))
-    ok &= br == 'consolidation/cs' and hd == BASE
+    if journal_cs4.CIBLE:
+        meme = run(['git', 'diff', '--quiet', journal_cs4.CIBLE, '--', 'Volume_I']).returncode == 0
+        print('  branche : %s ; HEAD : %s ; Volume_I identique au commit CS4 %s : %s'
+              % (br, hd, journal_cs4.CIBLE, meme))
+        ok &= br == 'consolidation/cs' and meme
+    else:
+        print('  branche : %s ; HEAD : %s (attendu %s, aucun commit CS4)' % (br, hd, BASE))
+        ok &= br == 'consolidation/cs' and hd == BASE
     for dep, (head, admis) in REPOS.items():
         h = run(['git', '-C', dep, 'rev-parse', '--short', 'HEAD']).stdout.strip()
         mods = {m.strip() for m in run(['git', '-C', dep, 'status', '--short']).stdout.split('\n') if m.strip()}

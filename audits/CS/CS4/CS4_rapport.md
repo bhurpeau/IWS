@@ -287,3 +287,8 @@ Aucun renommage n'a été fait : la décision G0 (S2/D-A2) est conservée. Aucun
   - C7 : `ctrl_cs5.py`, inchangé, rend le code 1 avec trois lignes C5 (E, F, Tome II). ctrl_cs4 les classe une à une : l'écart entre valeurs constatées et attendues y est exactement le différentiel CS4 déclaré. Aucun autre écart ; ctrl_cs3, ctrl_cs2, la suite G0 et verif_cs5 donnent les mêmes résultats qu'à la clôture de CS5.
 - **Notations.** Conformes (`check_notations`, `render_registry --check`, `check_macros_latex`).
 - **Compilation.** 334 pages, 0 erreur, 0 indéfini, 0 overfull, 14 underfull. SHA-256 du PDF de clôture : `5dd801e1b77e8e98e277d6c7b7d405a2628679ec9904b764d993204925f40fdf`.
+
+### 11.6 Commits
+
+- Commit CS4 : `90c20bf` (« CS4 : cohérence scientifique transversale du volume I (FR) »).
+- Commit documentaire : il fixe `CIBLE = '90c20bf'` dans `journal_cs4.py`, renseigne commit_FR dans `JOURNAL_FR.csv` et adapte le contrôle C0 à l'état commité (Volume_I identique à `90c20bf`).
