@@ -1,14 +1,14 @@
 C0 intégrité
-  fichiers modifiés depuis ae032a1 : 18 dans Volume_I, 20 hors volume ; exclus inchangés : OK
+  fichiers modifiés depuis ae032a1 : 19 dans Volume_I, 19 hors volume ; exclus inchangés : OK
   /Users/lamquiem/Documents/Recherches/iws-lean           19ce946 ['M lakefile.toml'] OK
   /Users/lamquiem/Documents/Recherches/IWS_1              4240233 [] OK
   /Users/lamquiem/Documents/Recherches/IWS_2              a39c2d2 [] OK
   /Users/lamquiem/Documents/Recherches/IWS_minimality_package b1a9738 [] OK
   branche : consolidation/cs OK
 C1 différentiel classé
-  blocs : 667 typographiques, 33 terminologiques, 12 de fond ['CS6-TYPO-ENTETE-I', 'CS6-CERT-01 + CS6-CERT-02 + CS6-CERT-03', 'CS6-BIB-01', 'CS6-TAB-01 + CS6-TAB-02 + CS6-TAB-03 + CS6-TAB-04 + CS6-TAB-05 + CS6-TAB-06', 'CS6-TYPO-ENTETE-M1', 'CS6-TYPO-ENTETE-M2', 'CS6-TYPO-ENTETE-M3', 'CS6-BIB-02', 'CS6-BIB-03', 'CS6-REG-02', 'CS6-REG-03', 'CS6-REG-01']
+  blocs : 667 typographiques, 33 terminologiques, 12 de fond ['CS6-TYPO-ENTETE-I', 'CS6-CERT-01 + CS6-CERT-02 + CS6-CERT-03', 'CS6-BIB-01', 'CS6-TAB-01 + CS6-TAB-02 + CS6-TAB-03 + CS6-TAB-04 + CS6-TAB-05 + CS6-TAB-06', 'CS6-BIB-03', 'CS6-TYPO-ENTETE-M1', 'CS6-TYPO-ENTETE-M2', 'CS6-TYPO-ENTETE-M3', 'CS6-BIB-02', 'CS6-REG-02', 'CS6-REG-03', 'CS6-REG-01']
   journal CS6 : 33 lignes ; à jour : True
-  traçabilité depuis e6d9c77 : lignes par chantier {'CS1': 55, 'CS2': 94, 'CS3': 34, 'CS5': 25, 'CS4': 18, 'CS6': 33} ; fichiers modifiés sans ligne : aucun ; commits incohérents : aucun ; commit CS6 : ['à renseigner']
+  traçabilité depuis e6d9c77 : lignes par chantier {'CS1': 55, 'CS2': 94, 'CS3': 34, 'CS5': 25, 'CS4': 18, 'CS6': 33} ; fichiers modifiés sans ligne : aucun ; commits incohérents : aucun ; commit CS6 : ['461e28e']
 C2 terminologie et typographie
   occurrences de « appendice » : 0 []
   espaces sécables avant « : ; ! ? » (mode texte) : 0
@@ -48,7 +48,7 @@ C7 non-régression (ctrl_cs4.py, inchangé)
     classé : Volume_I/Annexes/IWS_ANNEXE_L.tex    MODIFIÉ
     classé : Volume_I/main.tex                    MODIFIÉ
     classé : notations                            MODIFIÉ
-    classé : branche : consolidation/cs ; HEAD : ae032a1 ; Volume_I identique au commit CS4 90c20bf : False
+    classé : branche : consolidation/cs ; HEAD : 461e28e ; Volume_I identique au commit CS4 90c20bf : False
     classé : clés du journal : 18 ; absentes ou multiples : ['CS4-III-03']
     classé : corrections : 18 ; non appliquées exactement une fois : ['CS4-02', 'CS4-03', 'CS4-05', 'CS4-06', 'CS4-08', 'CS4-09', 'CS4-11', 'CS4-17', 'CS4-18']
     classé : TABLE_ENONCES.tex inchangée : False
