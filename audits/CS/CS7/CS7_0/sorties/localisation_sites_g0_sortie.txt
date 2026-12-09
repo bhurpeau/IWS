@@ -1,0 +1,5 @@
+sites : 755
+statuts : {('substitution', 'localisé'): 677, ('redactionnel', 'localisé par alignement'): 77, ('substitution', 'localisé (±1)'): 1}
+nature CS7a : {'substitution notationnelle': 678, 'intervention rédactionnelle': 62, 'correction scientifique historique': 15}
+substitutions dont la forme est dans le catalogue des collisions : 665
+couples (fichier, forme) : 31 ; avec occurrences anglaises non visées : 10 (total 55)

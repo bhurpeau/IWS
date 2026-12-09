@@ -1,0 +1,20 @@
+fichier                              FR     EN   concord.   blocs longueur marqueurs
+main.tex                            325    309        306       4        0         3
+IWS_PART_I.tex                     1459   1458       1456       3        0         5
+IWS_PART_II.tex                    1858   1857       1857       1        0         4
+IWS_PART_III.tex                   2413   2413       2410       2        0        10
+TABLE_ENONCES.tex                    88     88         88       0        0         1
+IWS_TOME_I_II_REFERENCES.bib        134    134        134       0        0         0
+Annexes/IWS_ANNEXE_A.tex           1190   1190       1188       1        0         1
+Annexes/IWS_ANNEXE_B.tex           1001    998        996       3        0         3
+Annexes/IWS_ANNEXE_C.tex           1954   1954       1952       3        0         2
+Annexes/IWS_ANNEXE_D.tex           2092   2092       2085       1        0         2
+Annexes/IWS_ANNEXE_E.tex           1686   1687       1686       1        0         2
+Annexes/IWS_ANNEXE_F.tex           1385   1385       1376       1        0         4
+Annexes/IWS_ANNEXE_G.tex            962    962        960       1        0         2
+Annexes/IWS_ANNEXE_H.tex            881    881        880       1        0        12
+Annexes/IWS_ANNEXE_I.tex            581    581        581       0        0         2
+Annexes/IWS_ANNEXE_J.tex            520    520        520       0        0         0
+Annexes/IWS_ANNEXE_K.tex            486    486        483       5        0         2
+Annexes/IWS_ANNEXE_L.tex            518    519        518       0        0         1
+catégories : {'marqueur': 56, 'texte_suppression': 8, 'texte_insertion': 5, 'math': 10, 'ordre': 2, 'insertion': 1, 'suppression': 1}

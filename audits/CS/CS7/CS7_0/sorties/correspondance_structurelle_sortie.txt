@@ -1,0 +1,5 @@
+fichiers : FR 29, EN 29, communs 29, identiques 12
+absents EN : [] ; absents FR : []
+sources comparées : 21 ; écarts structurels : {}
+labels même ordre : 21/21 ; renvois identiques : 21/21 ; citations identiques : 21/21
+totaux FR : {'chapitres': 55, 'sections': 318, 'sous_sections': 115, 'paragraphes': 88, 'tomes': 3, 'enonces': 52, 'encadres': 42, 'equations': 50, 'affichages': 1383, 'figures': 6, 'tableaux': 17, 'citations': 18, 'renvois': 149}

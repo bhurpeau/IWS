@@ -1,0 +1,4 @@
+empreintes : 29 identiques à EN_reference.md
+_EN_ inchangé entre e6d9c77 et HEAD (arbre 47734a43a2c72c1dd2fffd7b73a2c199002598fb)
+compilation 1 : 1b0bb25c0847dc9954af1769c5ebd9b0de01cc16369d8ef7a7596322890f1d16 ; 303 pages ; erreurs 0 ; indéfinis 0 ; overfull 6 ; underfull 8
+compilation 2 : 1b0bb25c0847dc9954af1769c5ebd9b0de01cc16369d8ef7a7596322890f1d16 ; 303 pages ; erreurs 0 ; indéfinis 0 ; overfull 6 ; underfull 8

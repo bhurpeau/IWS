@@ -1,0 +1,6 @@
+lignes du journal : 259
+catégories : {'à harmoniser scientifiquement': 227, 'à traduire': 9, 'nécessitant un arbitrage': 2, "sans objet pour l'anglais": 16, 'déjà couverte': 5}
+par chantier : {('CS1', 'à harmoniser scientifiquement'): 55, ('CS2', 'à harmoniser scientifiquement'): 92, ('CS2', 'à traduire'): 2, ('CS3', 'à harmoniser scientifiquement'): 34, ('CS5', 'à harmoniser scientifiquement'): 25, ('CS4', 'à harmoniser scientifiquement'): 16, ('CS4', 'nécessitant un arbitrage'): 2, ('CS6', 'à traduire'): 7, ('CS6', 'à harmoniser scientifiquement'): 5, ('CS6', "sans objet pour l'anglais"): 16, ('CS6', 'déjà couverte'): 5}
+sites : {'label présent': 201, 'passage sans label': 8, 'renvoi présent': 15, 'sans site anglais': 4, "label absent de l'anglais historique": 2, 'label non résolu': 7, "fichier nouveau, absent de l'anglais": 1, 'ligne agrégée : sites multiples du fichier': 21}
+couverture possible (segments nouveaux déjà dans l'anglais) : 7
+anglais historique : « Appendix/Appendices » 61 ; « Annex(es) » 0
