@@ -1,0 +1,13 @@
+{
+ "python": "3.13.13 (v3.13.13:01104ce1beb, Apr  7 2026, 14:43:30) [Clang 16.0.0 (clang-1600.0.26.6)]",
+ "executable": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3.13",
+ "options": "-I (isolé)",
+ "numpy": "2.4.4",
+ "numpy_chemin": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/site-packages/numpy/__init__.py",
+ "plateforme": "macOS-27.3-arm64-arm-64bit-Mach-O",
+ "machine": "arm64",
+ "reference": "IWS_2@a39c2d2b6284964134fdb1052e4556ca6ae5eab3",
+ "fii11_cycle.py_sha256": "0cb66325de45545d89254ad2516a414bed5f401acf37cb3e7a19f72c08026021",
+ "IWS_2_HEAD": "a39c2d2b6284964134fdb1052e4556ca6ae5eab3",
+ "note": "numpy n'est utilisé que par le script historique et par ce script (version) ; cs5b_lib et cs5b_run n'importent que la bibliothèque standard"
+}

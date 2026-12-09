@@ -1,0 +1,28 @@
+PART A -- cycle au repos et seuils g_K, g_F
+  g_K (formule) = Theta k3 lchi/(kchi sqrt2 w) = 0.03608
+  g=0.05: Delta= 7.816  chi-=0.2022  theta_bar mesure=0.1288 / predit kQ chi-/(b Delta)=0.1293  m(sqrt2 th)=0.9397
+  g=0.08: Delta= 4.254  chi-=0.2456  theta_bar mesure=0.2885 / predit kQ chi-/(b Delta)=0.2886  m(sqrt2 th)=0.7779
+  g=0.10: Delta= 3.408  chi-=0.2694  theta_bar mesure=0.3952 / predit kQ chi-/(b Delta)=0.3953  m(sqrt2 th)=0.6775
+  g=0.16: Delta= 2.274  chi-=0.3282  theta_bar mesure=0.7216 / predit kQ chi-/(b Delta)=0.7216  m(sqrt2 th)=0.4950
+  g_F (quasi-statique, theta_bar = th_ign) = 0.0760
+  g_F (Floquet exact) = 0.0763   [hierarchie attendue : g_K=0.0361 < g_F < g_app=0.1632]
+PART B -- resistance pulsee et g_H^R2
+  g=0.12 : resistance pulsee x_bar=-0.0644  m(sqrt2 theta_bar)=0.79760 (zeta=0.8)  -> pinning pulse
+  g_H^R2 (rampe lente depuis la resistance pulsee) ~ 0.3000
+PART C -- fenetres de sommation : scan fin en D (g=0.18, T_sub=41.9)
+  D=2..60 pas 2 : [S.....SSSS....SSS....SSS......]
+    D= 2: S  x=-8.64e-03 v=-1.54e-03 phase=-2.96  p=0.406  chi=0.045  th=0.722
+    D= 8: .  x=-2.17e-02 v=-2.06e-03 phase=-3.05  p=0.175  chi=0.014  th=0.321
+    D=14: S  x=-1.62e-02 v=+4.13e-03 phase=+2.89  p=0.074  chi=0.004  th=0.114
+    D=20: S  x=+3.56e-03 v=+7.90e-04 phase=+0.22  p=0.021  chi=0.001  th=0.049
+    D=26: .  x=-2.85e-04 v=-7.41e-04 phase=-1.94  p=0.007  chi=0.000  th=0.028
+    D=32: S  x=-3.36e-04 v=+3.57e-04 phase=+2.33  p=0.003  chi=0.000  th=0.012
+    D=38: .  x=+3.07e-04 v=-1.24e-04 phase=-0.38  p=0.001  chi=0.000  th=0.006
+    D=44: S  x=-1.68e-04 v=+2.15e-05 phase=+3.01  p=0.000  chi=0.000  th=0.003
+    D=50: .  x=+6.67e-05 v=+9.67e-06 phase=+0.14  p=0.000  chi=0.000  th=0.001
+    D=56: .  x=-1.60e-05 v=-1.24e-05 phase=-2.48  p=0.000  chi=0.000  th=0.001
+PART D -- QO-34 : peau qui se souvient (variable lente s, kQ(s))
+  apres amorce 30u + gap 300 : |x|=1.3e-19 th=2.0e-16 chi=1.1e-27 p=2.7e-19  MAIS s=0.0074 (persiste)
+  T1* (nu) = 77.5   T2* (apres amorce oubliee) = 240.4   -> pas d amorcage
+  controle CS=0 : T2* = 230.3 (attendu : >= T1*, erosion de graine)
+-> output_theory/fii11_report.json

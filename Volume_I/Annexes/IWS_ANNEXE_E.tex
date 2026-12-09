@@ -1613,10 +1613,17 @@ cercle unité :
 }
 \]
 
-Pour les paramètres et le domaine de couplage explorés numériquement, un
-seul franchissement du cercle unité a été observé. Cette observation
-n'est ni une preuve d'unicité globale du franchissement, ni une preuve
-de monotonie du rayon spectral en \(g\).
+La valeur numérique de \(g_F\) (Annexe~\ref{annexe-num-objet}, section~\ref{annexe-num-floquet})
+est calculée selon un protocole de référence déclaré : \(r_V=0{,}5\),
+\(w=0{,}98006\), cycle donné par l'équation de la période et monodromie
+\(R_V\Phi(\Delta)\). Sur une grille finie de valeurs de \(g\), un seul
+changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, avec un
+multiplicateur critique réel égal à \(+1\) ; ce constat n'exclut pas
+d'autres franchissements, et le rayon spectral calculé n'est pas
+monotone en \(g\) sur cette grille. L'existence d'un franchissement
+n'est ainsi établie que numériquement ; son unicité, sa localisation
+analytique et la monotonie du rayon spectral en \(g\) ne sont pas
+établies.
 
 La période \(\Delta(g)\) et la matrice fondamentale doivent être
 calculées numériquement. Le multiplicateur de Floquet n'est donc pas
@@ -1816,13 +1823,19 @@ traités.
 \subsection{Seuil de Floquet}
 \label{annexe-r2-gf}
 
-Le calcul numérique du multiplicateur dominant donne
+Le calcul numérique du multiplicateur dominant, selon le protocole de
+référence de l'Annexe~\ref{annexe-num-objet}
+(section~\ref{annexe-num-floquet}), donne
 
 \[
 \boxed{
-g_F=0{,}0763.
+g_F\simeq0{,}0753.
 }
 \]
+
+La valeur historique \(0{,}0763\), reproduite, correspond à un calcul
+sans relaxation de la vitesse au Kairos (\(r_V=1\)) ; sa provenance est
+documentée dans la même section.
 
 Ce seuil est l'analogue local du seuil de stabilité du repos dans un
 système à coefficients périodiques.
@@ -1835,9 +1848,12 @@ Pour
 \[
 g_K<g<g_F,
 \]
-l'interface produit déjà des événements soutenus, mais le repos
-périodique reste linéairement stable dans les variables \((x,v)\), dans
-la réduction considérée.
+l'interface produit déjà des événements soutenus. Aux points de la
+grille examinée dans cet intervalle, le multiplicateur dominant calculé
+est inférieur à \(1\) : le repos périodique y est linéairement stable
+dans les variables \((x,v)\), dans la réduction considérée. Ce constat
+ne vaut que pour ces points ; aucune stabilité n'est établie sur tout
+l'intervalle.
 
 \subsection{Approximation quasi-statique}
 \label{annexe-r2-quasi-statique}
@@ -1868,32 +1884,38 @@ Le seuil obtenu est
 
 \[
 \boxed{
-g_F^{qs}=0{,}0760.
+g_F^{qs}\simeq0{,}0760.
 }
 \]
 
-L'écart relatif avec le calcul de Floquet est d'environ
+Évalué avec les paramètres du protocole de référence de \(g_F\), ce
+seuil approché ne dépend pas de \(r_V\). L'écart relatif avec le calcul
+de Floquet est d'environ
 
 \[
-0{,}4\,\%.
+\frac{g_F^{qs}-g_F}{g_F}\simeq+1\,\%.
 \]
 
-Cette proximité s'explique par la séparation des temps :
+La séparation des temps n'en donne qu'une justification heuristique.
+Au seuil,
 
 \[
-\Delta(g)
-\simeq3\text{ à }4,
+\Delta(g_F)
+\simeq4{,}54,
 \]
 
 alors que
 
 \[
 \frac{1}{\beta}
-\simeq8{,}3.
+\simeq8{,}3 ;
 \]
 
-La trace varie peu à l'échelle d'un cycle. La moyenne conserve donc
-l'information locale essentielle.
+le rapport \(\beta\Delta\simeq0{,}55\) n'est pas petit. Sur un cycle, la
+trace varie d'un facteur \(e^{\beta\Delta}\simeq1{,}7\) et passe de part
+et d'autre de \(\theta_{\mathrm{ign}}\). La proximité de \(g_F^{qs}\) et
+de \(g_F\) est donc un constat numérique aux paramètres de référence ;
+aucune estimation analytique de l'erreur quasi-statique n'est établie.
 
 Le symbole \(g_F^{qs}\) ne désigne pas un cinquième seuil. Il s'agit
 d'une approximation de \(g_F\).
@@ -1918,8 +1940,13 @@ contact soutenu.
 g>g_F
 \]
 
-signifie, au-delà du franchissement observé numériquement, que le repos
-périodique est linéairement instable dans la réduction de Floquet.
+signifie que le couplage dépasse la valeur numérique \(g_F\)
+(Annexe~\ref{annexe-num-objet}). Aux points de la grille examinée
+au-delà de \(g_F\), le multiplicateur dominant calculé dépasse \(1\).
+Aucune instabilité linéaire du repos périodique dans la réduction de
+Floquet n'en découle en général pour \(g>g_F\) : ni l'unicité du
+franchissement, ni l'absence d'autres franchissements, ni la monotonie
+du rayon spectral en \(g\) ne sont établies.
 
 \subsubsection{Appropriation}
 
@@ -2052,7 +2079,7 @@ g_K
 \\
 g_F
 &
-0{,}0763
+0{,}0753
 &
 \text{perte de stabilité du repos périodique}
 \\
@@ -2073,10 +2100,14 @@ g_H^{R2}
 Le seuil quasi-statique
 
 \[
-g_F^{qs}=0{,}0760
+g_F^{qs}\simeq0{,}0760
 \]
 
-est une approximation de \(g_F\), pas un objet supplémentaire.
+est une approximation de \(g_F\), pas un objet supplémentaire. Les
+valeurs de \(g_{\mathrm{app}}^{R2}\) et la borne sur \(g_H^{R2}\)
+proviennent d'expériences historiques qui n'ont pas été recalculées
+sous le protocole de référence de \(g_F\) ; la chaîne ci-dessus compare
+donc des valeurs issues de protocoles différents.
 
 \section{Comparaison structurale de R1 et R2}
 \label{annexe-interfaces-comparaison}
@@ -2200,11 +2231,11 @@ Les valeurs suivantes demandent une résolution ou une intégration
 numérique :
 
 \[
-g_F=0{,}0763,
+g_F\simeq0{,}0753,
 \]
 
 \[
-g_F^{qs}=0{,}0760,
+g_F^{qs}\simeq0{,}0760,
 \]
 
 les périodes \(\Delta(g)\), et les valeurs de
@@ -2227,8 +2258,8 @@ n'est employée comme résultat établi.
   linéaire impulsive est traité ;
 \item
   l'existence, l'unicité et la localisation d'un franchissement
-  spectral du cercle unité en \(g\) ; \(g_F=0{,}0763\) est une valeur
-  numérique ;
+  spectral du cercle unité en \(g\) ; \(g_F\simeq0{,}0753\) est une
+  valeur numérique, localisée sur une grille finie ;
 \item
   la monotonie du rayon spectral en \(g\), qui supposerait au préalable
   une sélection continue de cycle ;

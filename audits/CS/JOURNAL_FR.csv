@@ -3113,3 +3113,540 @@ La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~
 "CS3-T-E07","CS0-065 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:G-ancree-maximalite","insertion après 55","64-64","table des énoncés","","\ref{prop:G-ancree-maximalite} & \texttt{{[}PROP{]}} & Maximalité de l'équivalence ancrée, coïncidence, projection, inclusion stricte & G.1--G.2 \\","prop:G-ancree-maximalite","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:G-ancree-maximalite","scientifique","6edb89527e0ded4ee23185f5fb98d1c0b87ce7c4","à faire"
 "CS3-T-E08","CS0-094 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:H-compression-structurelle","insertion après 62","72-72","table des énoncés","","\ref{prop:H-compression-structurelle} & \texttt{{[}PROP{]}} & Compression exacte sans hypothèse de linéarité & H.1 + E1, extinction exacte, E3 sur la classe de sondes \\","prop:H-compression-structurelle","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:H-compression-structurelle","scientifique","6edb89527e0ded4ee23185f5fb98d1c0b87ce7c4","à faire"
 "CS3-T-E09","CS0-105 ; CS0-124","Volume_I/TABLE_ENONCES.tex","prop:L-jauges-filtration","insertion après 85","96-96","table des énoncés","","\ref{prop:L-jauges-filtration} & \texttt{{[}PROP{]}} & Jauges admissibles, quotient métrique, intersection de la filtration, profondeurs nulle et infinie & L.2 + L.4 \\","prop:L-jauges-filtration","Volume_I/_EN_/TABLE_ENONCES.tex, label prop:L-jauges-filtration","scientifique","6edb89527e0ded4ee23185f5fb98d1c0b87ce7c4","à faire"
+"CS5-D-N03","CS5 AN-5","Volume_I/Annexes/IWS_ANNEXE_D.tex","annexe-resistance-comparaison-Tstar","1878-1879","1878-1882","articulation numérique (provenance)","L'écart relatif reste inférieur à \(0{,}5\,\%\) pour les valeurs
+finies testées.","Le compte rendu historique de ce calcul indique un écart relatif
+inférieur à \(0{,}5\,\%\) pour les valeurs finies testées ; les
+données brutes correspondantes n'ont pas été retrouvées, et les valeurs
+arrondies au dixième du tableau ne permettent ni de vérifier ni
+d'infirmer cette borne.","borne < 0,5 % attribuée au compte rendu historique ; non vérifiable sur les valeurs arrondies ; ni vérifiée ni infirmée","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, label annexe-resistance-comparaison-Tstar","scientifique","à renseigner","à faire"
+"CS5-E-N10","CS0-038 (PR-E-gF) ; CS5 AN-6 ; A-CS-29","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-dynamique-lineaire","1616-1619","1616-1626","articulation numérique (protocole ; statut)","Pour les paramètres et le domaine de couplage explorés numériquement, un
+seul franchissement du cercle unité a été observé. Cette observation
+n'est ni une preuve d'unicité globale du franchissement, ni une preuve
+de monotonie du rayon spectral en \(g\).","La valeur numérique de \(g_F\) (Annexe~\ref{annexe-num-objet}, section~\ref{annexe-num-floquet})
+est calculée selon un protocole de référence déclaré : \(r_V=0{,}5\),
+\(w=0{,}98006\), cycle donné par l'équation de la période et monodromie
+\(R_V\Phi(\Delta)\). Sur une grille finie de valeurs de \(g\), un seul
+changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, avec un
+multiplicateur critique réel égal à \(+1\) ; ce constat n'exclut pas
+d'autres franchissements, et le rayon spectral calculé n'est pas
+monotone en \(g\) sur cette grille. L'existence d'un franchissement
+n'est ainsi établie que numériquement ; son unicité, sa localisation
+analytique et la monotonie du rayon spectral en \(g\) ne sont pas
+établies.","« un seul franchissement observé » (sans source) remplacé par le constat de la grille CS5b sous P4 ; existence seulement numérique ; unicité, localisation analytique, monotonie non établies","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-dynamique-lineaire","scientifique","à renseigner","à faire"
+"CS5-E-N17","CS0-038 (PR-E-gF) ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-gf","1819-1825","1826-1838","articulation numérique (valeur ; provenance)","Le calcul numérique du multiplicateur dominant donne
+
+\[
+\boxed{
+g_F=0{,}0763.
+}
+\]","Le calcul numérique du multiplicateur dominant, selon le protocole de
+référence de l'Annexe~\ref{annexe-num-objet}
+(section~\ref{annexe-num-floquet}), donne
+
+\[
+\boxed{
+g_F\simeq0{,}0753.
+}
+\]
+
+La valeur historique \(0{,}0763\), reproduite, correspond à un calcul
+sans relaxation de la vitesse au Kairos (\(r_V=1\)) ; sa provenance est
+documentée dans la même section.","E : g_F 0,0763 → ≃ 0,0753 (P4) ; renvoi à la note de provenance de F","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-gf","scientifique","à renseigner","à faire"
+"CS5-E-N18","CS0-039 (PR-E-stab) ; A-CS-29","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-gf","1838-1840","1851-1856","articulation numérique (statut)","l'interface produit déjà des événements soutenus, mais le repos
+périodique reste linéairement stable dans les variables \((x,v)\), dans
+la réduction considérée.","l'interface produit déjà des événements soutenus. Aux points de la
+grille examinée dans cet intervalle, le multiplicateur dominant calculé
+est inférieur à \(1\) : le repos périodique y est linéairement stable
+dans les variables \((x,v)\), dans la réduction considérée. Ce constat
+ne vaut que pour ces points ; aucune stabilité n'est établie sur tout
+l'intervalle.","g_K < g < g_F : stabilité aux seuls points de la grille","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-gf","scientifique","à renseigner","à faire"
+"CS5-E-N19","CS0-058 (HP-E-22) ; A-CS-30 ; § 6","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-quasi-statique","1871-1896","1887-1918","articulation numérique (valeur ; justification)","g_F^{qs}=0{,}0760.
+}
+\]
+
+L'écart relatif avec le calcul de Floquet est d'environ
+
+\[
+0{,}4\,\%.
+\]
+
+Cette proximité s'explique par la séparation des temps :
+
+\[
+\Delta(g)
+\simeq3\text{ à }4,
+\]
+
+alors que
+
+\[
+\frac{1}{\beta}
+\simeq8{,}3.
+\]
+
+La trace varie peu à l'échelle d'un cycle. La moyenne conserve donc
+l'information locale essentielle.","g_F^{qs}\simeq0{,}0760.
+}
+\]
+
+Évalué avec les paramètres du protocole de référence de \(g_F\), ce
+seuil approché ne dépend pas de \(r_V\). L'écart relatif avec le calcul
+de Floquet est d'environ
+
+\[
+\frac{g_F^{qs}-g_F}{g_F}\simeq+1\,\%.
+\]
+
+La séparation des temps n'en donne qu'une justification heuristique.
+Au seuil,
+
+\[
+\Delta(g_F)
+\simeq4{,}54,
+\]
+
+alors que
+
+\[
+\frac{1}{\beta}
+\simeq8{,}3 ;
+\]
+
+le rapport \(\beta\Delta\simeq0{,}55\) n'est pas petit. Sur un cycle, la
+trace varie d'un facteur \(e^{\beta\Delta}\simeq1{,}7\) et passe de part
+et d'autre de \(\theta_{\mathrm{ign}}\). La proximité de \(g_F^{qs}\) et
+de \(g_F\) est donc un constat numérique aux paramètres de référence ;
+aucune estimation analytique de l'erreur quasi-statique n'est établie.","A-CS-30 / § 6 : écart 0,4 % → ≈ +1 % (P4) ; Δ(g_F) ≃ 4,54 au lieu de « 3 à 4 » ; βΔ ≃ 0,55 ; justification heuristique, aucune borne analytique","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-quasi-statique","scientifique","à renseigner","à faire"
+"CS5-E-N11","CS0-039 (PR-E-stab) ; CS0-038 ; CS5 AN-6 ; A-CS-29","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-validation-appropriation","1921-1922","1943-1949","articulation numérique (statut)","signifie, au-delà du franchissement observé numériquement, que le repos
+périodique est linéairement instable dans la réduction de Floquet.","signifie que le couplage dépasse la valeur numérique \(g_F\)
+(Annexe~\ref{annexe-num-objet}). Aux points de la grille examinée
+au-delà de \(g_F\), le multiplicateur dominant calculé dépasse \(1\).
+Aucune instabilité linéaire du repos périodique dans la réduction de
+Floquet n'en découle en général pour \(g>g_F\) : ni l'unicité du
+franchissement, ni l'absence d'autres franchissements, ni la monotonie
+du rayon spectral en \(g\) ne sont établies.","g > g_F : μ > 1 aux points de la grille seulement ; aucune instabilité générale ; unicité, absence d'autres franchissements, monotonie non établies","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-validation-appropriation","scientifique","à renseigner","à faire"
+"CS5-E-N20","CS0-040 (PR-E-hier) ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-hierarchie","2055-2055","2082-2082","articulation numérique (valeur)","0{,}0763","0{,}0753","tableau des quatre seuils : g_F ≃ 0,0753","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-hierarchie","scientifique","à renseigner","à faire"
+"CS5-E-N29","CS0-040 (PR-E-hier) ; CS0-056 ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-r2-hierarchie","2076-2079","2103-2110","articulation numérique (valeur ; protocole)","g_F^{qs}=0{,}0760
+\]
+
+est une approximation de \(g_F\), pas un objet supplémentaire.","g_F^{qs}\simeq0{,}0760
+\]
+
+est une approximation de \(g_F\), pas un objet supplémentaire. Les
+valeurs de \(g_{\mathrm{app}}^{R2}\) et la borne sur \(g_H^{R2}\)
+proviennent d'expériences historiques qui n'ont pas été recalculées
+sous le protocole de référence de \(g_F\) ; la chaîne ci-dessus compare
+donc des valeurs issues de protocoles différents.","g_F^qs ≃ 0,0760 (P4) ; g_app et g_H historiques, non recalculés sous P4 : chaîne inter-protocoles","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-r2-hierarchie","scientifique","à renseigner","à faire"
+"CS5-E-N21","CS0-038 ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-interfaces-limites","2203-2207","2234-2238","articulation numérique (valeur)","g_F=0{,}0763,
+\]
+
+\[
+g_F^{qs}=0{,}0760,","g_F\simeq0{,}0753,
+\]
+
+\[
+g_F^{qs}\simeq0{,}0760,","liste des valeurs complétées numériquement : g_F ≃ 0,0753","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-interfaces-limites","scientifique","à renseigner","à faire"
+"CS5-E-N22","CS0-054 (O-E-franch) ; A-CS-29","Volume_I/Annexes/IWS_ANNEXE_E.tex","annexe-interfaces-limites","2230-2231","2261-2262","articulation numérique (valeur ; statut)","  spectral du cercle unité en \(g\) ; \(g_F=0{,}0763\) est une valeur
+  numérique ;","  spectral du cercle unité en \(g\) ; \(g_F\simeq0{,}0753\) est une
+  valeur numérique, localisée sur une grille finie ;","question ouverte du franchissement : g_F ≃ 0,0753 localisée sur une grille finie","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, label annexe-interfaces-limites","scientifique","à renseigner","à faire"
+"CS5-E-N15","CS5 AN-3 (P-AN3)","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-conventions","123-123","123-131","articulation numérique (provenance)","présentation.","présentation. Cette mesure n'est pas archivée dans le dépôt de
+référence, qui signale qu'aucune racine exacte ne reproduit \(0{,}98006\)
+et en suppose l'origine dans l'arrondi \(x_A\simeq2{,}300\) ; ni l'une ni
+l'autre origine n'est établie. Les scripts du cycle R2 de ce dépôt
+utilisent une autre valeur,
+\(w=\tanh(2{,}2959)\simeq0{,}97993\). L'écart, de l'ordre de
+\(1{,}3\cdot10^{-4}\), ne modifie que la cinquième décimale de \(g_K\) :
+\(0{,}03607\) avec \(0{,}98006\), \(0{,}03608\) avec la valeur des
+scripts.","deux valeurs de w (0,98006 déclarée ; tanh(2,2959) des scripts) et leur origine ; effet sur la 5ᵉ décimale de g_K","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-conventions","scientifique","à renseigner","à faire"
+"CS5-D-N01","CS0-121 (A-CS-05)","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-continuation-resistance","237-238","245-251","articulation numérique (statut)","La continuation numérique suit la racine négative issue de la
+bifurcation transcritique en","L'existence et l'unicité locales de cette branche au voisinage de
+\(g_c\), ainsi que sa pente, sont démontrées
+(proposition~\ref{prop:D-bifurcation-transcritique}). La continuation
+numérique complète ce résultat local : elle prolonge la branche au-delà
+du voisinage où il s'applique et en contrôle la forme, sans en tenir
+lieu. Elle suit la racine négative issue de la bifurcation
+transcritique en","continuation numérique comme complément de prop:D-bifurcation-transcritique","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-continuation-resistance","scientifique","à renseigner","à faire"
+"CS5-D-N02 + CS5-D-N06","CS0-121 ; CS5 AN-4 (P-AN4)","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-continuation-resistance","insertion après 287","301-309","articulation numérique (statut) ; articulation numérique (provenance)","","
+C'est la valeur du balayage historique où la plus grande partie réelle
+s'annule à la précision affichée ; elle est conservée comme telle. La
+racine de la condition spectrale, recalculée de façon déterministe aux
+paramètres de référence, vaut \(0{,}12856\). Seule la condition spectrale de Hopf est
+démontrée (section~\ref{annexe-resistance-hopf-condition}). La
+localisation de \(g_H\), la pulsation et la transversalité sont
+numériques ; le premier coefficient de Lyapunov n'est pas calculé, et
+la nature de la bifurcation n'est pas déterminée.","g_H localisé sur le balayage ; condition spectrale seule démontrée ; transversalité et pulsation numériques ; coefficient de Lyapunov non calculé ; g_H = 0,1285 conservé comme point du balayage historique ; racine recalculée 0,12856 distinguée ; pas de bifurcation de Hopf établie","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-continuation-resistance","scientifique","à renseigner","à faire"
+"CS5-D-N04","CS5 AN-5","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-tstar-r0","365-366","387-391","articulation numérique (provenance)","L'écart relatif reste inférieur à \(0{,}5\,\%\) pour les valeurs
+finies testées. La zone de résistance est correctement classée comme","Le compte rendu historique de ce calcul indique un écart relatif
+inférieur à \(0{,}5\,\%\) pour les valeurs finies testées ; les
+données brutes correspondantes n'ont pas été retrouvées, et les valeurs
+arrondies au dixième du tableau ne permettent ni de vérifier ni
+d'infirmer cette borne. La zone de résistance est correctement classée comme","idem pour le tableau T* de F","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-tstar-r0","scientifique","à renseigner","à faire"
+"CS5-E-N01 + CS5-E-N02 + CS5-E-N27 + CS5-E-N14","CS0-043 ; CS0-033 (PD-E-Δ) ; CS0-035 (PD-E-𝓜) ; CS0-122 (θ̄) ; CS5 AN-2 ; A-CS-31 ; CS5 AN-2 (P-AN2) ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-cycle-r2","407-428","432-491","articulation numérique (statut ; reformulation) ; articulation numérique (statut) ; articulation numérique (méthode) ; articulation numérique (provenance ; méthode)","\subsection{Période de l'interface}
+
+La période \(\Delta(g)\) est la solution positive de l'équation
+transcendante
+
+\[
+p\left(\Delta;\chi_\ast^+(\Delta),r_P\Theta\right)=\Theta.
+\]
+
+Une résolution scalaire fournit \(\Delta\), puis
+\(\chi_\ast^-\), \(\chi_\ast^+\), \(\theta_\infty^+\) et
+\(\theta_\infty^-\).
+
+\subsection{Vérification de la trace moyenne}
+
+La formule analytique est
+
+\[
+\bar\theta
+=
+\frac{\kappa_Q\chi_\ast^-}{\beta\Delta}.
+\]","Le calcul s'appuie sur un résultat démontré et en complète d'autres qui
+ne le sont pas. Pour \(g\geq0\), \(0\leq r_\chi\leq1\) et \(r_P<1\),
+l'interface au repos admet un cycle si et seulement si \(g>g_K\)
+(proposition~\ref{prop:E-existence-cycle-R2}) : l'existence est
+analytique. L'unicité du cycle n'est pas établie. Son attractivité
+n'est constatée que numériquement, depuis les états initiaux simulés.
+Le cycle utilisé ci-dessous est celui que retient le calcul, et la
+période \(\Delta(g)\) est la valeur qui lui correspond.
+
+\subsection{Période de l'interface}
+
+La période \(\Delta(g)\) est une solution positive de l'équation
+transcendante
+
+\[
+p\left(\Delta;\chi_\ast^+(\Delta),r_P\Theta\right)=\Theta.
+\]
+
+L'existence d'une telle solution pour \(g>g_K\) est démontrée ; la
+multiplicité des solutions n'est pas exclue. Deux méthodes ont été
+employées. Dans le script historique, la période n'est pas obtenue en
+résolvant cette équation : l'interface au repos est simulée par un
+schéma d'Euler explicite de pas \(0{,}002\), depuis l'état nul et
+pendant \(400\) unités de temps, et \(\Delta\) est la moyenne des sept
+intervalles séparant les huit derniers Kairos. La valeur retenue est
+donc celle qu'atteint cette simulation ; elle fournit ensuite
+\(\chi_\ast^-\), \(\chi_\ast^+\), \(\theta_\infty^+\) et
+\(\theta_\infty^-\), et le tableau de la section suivante en provient.
+Dans le protocole de référence du calcul spectral
+(section~\ref{annexe-num-floquet}), la période est au contraire obtenue
+en résolvant l'équation ci-dessus : pour chaque valeur de \(g\)
+examinée, une seule racine a été encadrée sur une grille de pas
+\(0{,}002\) en \(\Delta\), ce qui ne démontre pas l'unicité.
+
+\paragraph{Remarque méthodologique.} Aux valeurs de \(g\) comparées,
+comprises entre \(g_K\) et \(0{,}16\), la période simulée au pas
+\(0{,}002\) est inférieure à la racine de l'équation, de
+\(1{,}1\cdot10^{-3}\) à \(5{,}7\cdot10^{-3}\) selon \(g\). À
+\(g=0{,}0763\), cet écart passe de \(1{,}7\cdot10^{-3}\) à
+\(7\cdot10^{-4}\), puis à \(2\cdot10^{-4}\), lorsque le pas est divisé
+par deux, puis par quatre. Ce biais est un constat sur ces valeurs et
+sur ce mode de mesure de la période ; il n'est pas présenté comme une
+propriété générale du schéma d'Euler ni de R2. Les comparaisons
+détaillées sont archivées avec les calculs de validation.
+
+\subsection{Vérification de la trace moyenne}
+
+La formule analytique est
+
+\[
+\bar\theta
+=
+\frac{\kappa_Q\chi_\ast^-}{\beta\Delta}.
+\]
+
+Elle est démontrée sur tout cycle admissible de l'interface, sans
+hypothèse d'unicité ni d'attractivité
+(proposition~\ref{prop:E-trace-moyenne-R2}). La valeur prédite est
+évaluée avec la période et la charge du cycle calculé ; l'accord porte
+donc sur la mesure de la moyenne, non sur la formule.","existence analytique du cycle ; unicité non établie ; attractivité constatée numériquement ; « une solution positive », celle retenue par le calcul ; formule de θ̄ démontrée (prop:E-trace-moyenne-R2) ; la prédiction est évaluée sur le cycle calculé ; A-CS-31 : biais de la période simulée (1,1 à 5,7·10⁻³ au pas 0,002 ; 1,7·10⁻³ → 7·10⁻⁴ → 2·10⁻⁴ à g = 0,0763) ; non universel ; méthode historique de la période (Euler, dt = 0,002, 400 u.t., moyenne de 7 intervalles) ; protocole de référence : résolution de l'équation, une racine encadrée par g examiné","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-cycle-r2","scientifique","à renseigner","à faire"
+"CS5-E-N03 + CS5-E-N09 + CS5-E-N16 + CS5-E-N04 + CS5-E-N26 + CS5-E-N13","CS0-035 (PD-E-𝓜) ; CS0-039 (PR-E-stab) ; CS0-038 (PR-E-gF) ; CS0-054 (O-E-franch) ; CS0-046 ; CS0-038 (PR-E-gF) ; CS0-054 (O-E-franch) ; CS0-046 ; A-CS-28 ; CS0-054 (O-E-franch) ; A-CS-29 ; CS0-058 (HP-E-22) ; CS0-058 (HP-E-22) ; A-CS-30 ; § 6 ; CS5 AN-1 (P-AN1) ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-floquet","477-519","540-679","articulation numérique (statut ; contrôles analytiques) ; articulation numérique (protocole ; valeur) ; articulation numérique (statut) ; articulation numérique (précision) ; articulation numérique (valeur ; justification) ; articulation numérique (provenance)","Le multiplicateur dominant est
+
+\[
+\mu_{\max}(g)=\rho_{\mathrm{sp}}(\mathcal M_g).
+\]
+
+Le seuil \(g_F\) est repéré par
+
+\[
+\mu_{\max}(g_F)=1.
+\]
+
+Le calcul donne
+
+\[
+\boxed{g_F=0{,}0763}
+\qquad
+\texttt{[PROP-NUM]}.
+\]
+
+Le critère quasi-statique
+
+\[
+\bar\theta(g_F^{qs})=\theta_{\mathrm{ign}}
+\]
+
+donne
+
+\[
+\boxed{g_F^{qs}=0{,}0760.}
+\]
+
+L'écart relatif est d'environ \(0{,}4\,\%\). Ce nombre confirme que la
+moyenne de la trace capture presque entièrement le mécanisme local,
+parce que la période du cycle, environ \(3\) à \(4\), est plus courte
+que le temps d'oubli
+
+\[
+\frac{1}{\beta}\simeq8{,}3.
+\]
+
+Le symbole \(g_F^{qs}\) reste une approximation de \(g_F\), et non un
+seuil supplémentaire.","L'indice \(g\) désigne le cycle retenu par le calcul pour cette valeur
+de \(g\) : aucune sélection de cycle en fonction de \(g\) n'est
+démontrée, et la monodromie dépend du cycle choisi. Le multiplicateur
+dominant est
+
+\[
+\mu_{\max}(g)=\rho_{\mathrm{sp}}(\mathcal M_g).
+\]
+
+Il décrit la stabilité linéaire du repos périodique réduit porté par le
+cycle, non l'attractivité du cycle de l'interface. Deux identités
+analytiques s'appliquent à toute monodromie ainsi calculée, sous les
+hypothèses de la proposition~\ref{prop:E-determinant-monodromie}, que
+les paramètres de référence satisfont : sur un cycle,
+\(\det\mathcal M_g=r_V\exp(-\gamma_0\Delta-\sqrt2\,\gamma_1\kappa_Q\chi_\ast^-/\beta)<1\),
+et \(\mu_{\max}(g)<1\) si et seulement si
+\(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\). Elles permettent
+de contrôler la cohérence de la monodromie calculée ; elles ne
+déterminent pas \(g_F\).
+
+Le seuil \(g_F\) est repéré par
+
+\[
+\mu_{\max}(g_F)=1.
+\]
+
+Le protocole de référence du calcul est le suivant : \(r_V=0{,}5\)
+et \(w=0{,}98006\), valeurs de la table des paramètres ; cycle de
+l'interface obtenu en résolvant l'équation de la période
+(section~\ref{annexe-num-cycle-r2}) ; trace périodique exacte sur ce
+cycle ; monodromie \(\mathcal M_g=R_V\Phi_g(\Delta(g))\), prise d'un
+instant suivant immédiatement un Kairos à l'instant correspondant du
+cycle suivant, la matrice fondamentale étant intégrée par un schéma de
+Runge--Kutta d'ordre~\(4\). Le calcul donne
+
+\[
+\boxed{g_F\simeq0{,}0753}
+\qquad
+\texttt{[PROP-NUM]}.
+\]
+
+La valeur calculée est \(0{,}07526\). Elle est proche de la limite
+d'arrondi à quatre décimales : les variantes de méthode examinées
+(schéma d'Euler, période simulée) la déplacent de moins de
+\(2\cdot10^{-5}\), et certaines d'entre elles conduisent à l'arrondi
+\(0{,}0752\).
+
+Le seuil est localisé sur une grille déclarée de l'intervalle
+\([1{,}02\,g_K;0{,}16]\), de pas \(5\cdot10^{-4}\). Le signe de
+\(\mu_{\max}-1\) a été vérifié aux bornes ; un seul changement de signe
+a été détecté sur la grille, entre \(0{,}07480\) et \(0{,}07530\), puis
+localisé par dichotomie dans cet intervalle. En ce point, le
+multiplicateur critique est réel et vaut \(+1\). Ce constat porte sur
+une grille finie : il n'exclut pas d'autres franchissements entre les
+points de la grille ou hors de l'intervalle examiné, et n'établit ni
+l'unicité ni la localisation analytique d'un franchissement. Aux points
+de la grille, \(\mu_{\max}<1\) en deçà de l'intervalle d'encadrement et
+\(\mu_{\max}>1\) au-delà ; aucune stabilité ni instabilité n'en est
+déduite entre ces points, ni en général.
+
+Le rayon spectral calculé n'est pas monotone en \(g\) sur cette
+grille : il décroît localement vers \(g\simeq0{,}038\) et
+\(g\simeq0{,}045\), puis, au-delà d'un maximum voisin de \(1{,}49\)
+atteint vers \(g\simeq0{,}124\), jusqu'à \(g=0{,}16\), en restant
+supérieur à \(1\). Cette non-monotonie est une observation numérique
+sur une grille, non un contre-exemple analytique certifié.
+
+Les deux identités analytiques rappelées ci-dessus sont vérifiées par
+la monodromie calculée : le déterminant coïncide avec sa forme close à
+\(10^{-13}\) près en valeur relative, et le critère de Schur--Jury
+s'accorde avec le rayon spectral en tous les points de contrôle.
+
+\paragraph{Note de provenance.} La valeur historique du seuil est
+\(0{,}0763\). Elle a été reproduite par réexécution, à l'identique, du
+script historique. Ce script calcule la matrice fondamentale par un
+schéma d'Euler explicite de pas \(0{,}002\), sur une période du cycle
+simulé, avec \(w=\tanh(2{,}2959)\), et sans appliquer la matrice
+\(R_V\) au Kairos : son protocole effectif correspond à \(r_V=1\),
+alors que la table des paramètres déclare \(r_V=0{,}5\). Le calcul
+historique est donc reproduit, mais il ne correspond pas au reset
+déclaré ; il ne s'agit pas d'une erreur de calcul. L'écart entre
+\(0{,}0763\) et \(0{,}0753\) provient très majoritairement du reset
+(environ \(-1{,}0\cdot10^{-3}\)) ; la différence entre les deux valeurs
+de \(w\) y contribue faiblement, pour environ \(-1\cdot10^{-5}\), et
+les méthodes de calcul de la période et de la matrice fondamentale pour
+moins de \(2\cdot10^{-5}\). La dichotomie historique supposait, sans le
+vérifier, un changement de signe aux bornes ; la vérification a
+posteriori le confirme. Dans ce protocole historique, le critère
+quasi-statique ci-dessous donnait \(0{,}0760\), soit un écart relatif
+d'environ \(0{,}4\,\%\) au seuil historique ; cet accord ne vaut que
+pour \(r_V=1\).
+
+L'existence, l'unicité et la
+localisation analytique d'un franchissement en \(g\), ainsi que la
+monotonie de \(\mu_{\max}\), ne sont pas démontrées
+(\S\,\ref{annexe-interfaces-limites}). En un tel point, le
+multiplicateur critique vaut \(+1\) ou \(-1\) ; ce constat ponctuel
+n'est pas un théorème de bifurcation.
+
+Le critère quasi-statique
+
+\[
+\bar\theta(g_F^{qs})=\theta_{\mathrm{ign}}
+\]
+
+donne
+
+\[
+\boxed{g_F^{qs}\simeq0{,}0760.}
+\]
+
+Cette valeur est évaluée avec \(w=0{,}98006\), sur le cycle obtenu en
+résolvant l'équation de la période ; elle dépend de \(w\), mais pas de
+\(r_V\). L'écart relatif \((g_F^{qs}-g_F)/g_F\) vaut environ
+\(+1\,\%\) : l'approximation quasi-statique surestime le seuil.
+
+Au seuil, la période du cycle vaut \(\Delta(g_F)\simeq4{,}54\), de
+sorte que \(\beta\Delta\simeq0{,}55\) : la période n'est pas petite
+devant le temps d'oubli
+
+\[
+\frac{1}{\beta}\simeq8{,}3.
+\]
+
+Sur un cycle, la trace varie d'un facteur
+\(e^{\beta\Delta}\simeq1{,}7\), de \(\theta_\ast^-\simeq0{,}198\) à
+\(\theta_\ast^+\simeq0{,}342\), de part et d'autre de
+\(\theta_{\mathrm{ign}}\simeq0{,}267\) : le coefficient
+\(\zeta-m(\sqrt2\,\theta)\) de la matrice linéaire change de signe au
+cours de chaque cycle. La séparation des temps ne fournit donc qu'une
+justification heuristique, et partielle, de l'approximation
+quasi-statique. L'écart d'environ \(1\,\%\) est un constat numérique
+aux paramètres de référence ; aucune estimation analytique de l'erreur
+quasi-statique n'est établie.
+
+Le symbole \(g_F^{qs}\) reste une approximation de \(g_F\), et non un
+seuil supplémentaire. Dans ce critère, l'identité
+\(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) est un changement de
+variable exact ; seul le remplacement de la trace périodique par sa
+moyenne \(\bar\theta\) est une approximation.","M_g relatif au cycle retenu ; repos périodique ≠ cycle ; identités det/Jury comme contrôles de cohérence ; A-CS-28 : protocole de référence P4 (r_V = 0,5, w = 0,98006, cycle par l'équation de E, M = R_V Φ(Δ), RK4) ; g_F 0,0763 → ≃ 0,0753 (0,07526, proximité de la limite d'arrondi signalée) ; A-CS-29 : franchissement détecté sur la grille CS5b (pas 5·10⁻⁴), encadrement [0,07480 ; 0,07530], multiplicateur critique +1 réel ; ni unicité ni stabilité/instabilité générale ; non-monotonie numérique du rayon spectral, non certifiée ; contrôles det/Jury ; θ_ign = τ_ign/√2 exact ; seule la moyenne est approchée ; F : g_F^qs évalué sous P4 (indépendant de r_V) ; écart ≈ +1 % ; Δ(g_F) ≃ 4,54, βΔ ≃ 0,55, trace de 0,198 à 0,342 de part et d'autre de θ_ign ; justification heuristique et partielle ; valeur historique 0,0763 reproduite (script historique : Euler, w = tanh(2,2959), sans R_V, soit r_V = 1) ; ne correspond pas au reset déclaré, pas une erreur de calcul ; décomposition reset/w/méthode ; accord historique 0,4 % limité à r_V = 1","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-floquet","scientifique","à renseigner","à faire"
+"CS5-E-N05","CS0-039 ; CS0-048","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-hierarchie-resultats","1226-1237","1386-1403","articulation numérique (statut)","g_F=0{,}0763
+\]
+
+pour le cycle R2 réduit.
+
+\subsection{Activité de l'interface}
+
+\[
+g_K=0{,}03608
+\]
+
+marque l'apparition d'une activité événementielle soutenue.","g_F\simeq0{,}0753
+\]
+
+pour la stabilité linéaire du repos périodique réduit porté par le
+cycle R2 retenu, selon le protocole de référence de la
+section~\ref{annexe-num-floquet}.
+
+\subsection{Activité de l'interface}
+
+\[
+g_K=0{,}03608
+\]
+
+marque l'apparition d'une activité événementielle soutenue. Ce seuil
+est donné par une formule close, et ses trois caractérisations
+(pression asymptotique, premiers passages répétés, existence d'un
+cycle) sont démontrées (section~\ref{annexe-r2-cycle-fixe}) ; seule sa
+valeur décimale est numérique.","g_F : repos périodique ; g_K : formule close et trois caractérisations démontrées","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-hierarchie-resultats","scientifique","à renseigner","à faire"
+"CS5-E-N06 + CS5-E-N28","CS0-040 (PR-E-hier) ; CS0-056 (O-E-ordre) ; CS0-040 ; CS0-056 ; A-CS-28","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-hierarchie-resultats","1255-1261","1421-1436","articulation numérique (statut) ; articulation numérique (protocole)","La hiérarchie correcte est
+
+\[
+\boxed{
+g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}.
+}
+\]","La hiérarchie observée est
+
+\[
+\boxed{
+g_K<g_F<g_{\mathrm{app}}^{R2}<0{,}30<g_H^{R2}
+}
+\qquad
+\texttt{[NUM]},
+\]
+
+la dernière inégalité n'ayant de sens que si \(g_H^{R2}\) existe. Cette
+chaîne est numérique : son ordre analytique reste ouvert
+(\S\,\ref{annexe-interfaces-limites}). Elle compare en outre des valeurs
+issues de protocoles différents : \(g_{\mathrm{app}}^{R2}\) et la borne
+sur \(g_H^{R2}\) proviennent d'expériences historiques qui n'ont pas été
+recalculées sous le protocole de référence de \(g_F\).","chaîne des seuils marquée [NUM] ; ordre analytique ouvert ; F : hiérarchie, g_F ≃ 0,0753 et protocoles différents","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-hierarchie-resultats","scientifique","à renseigner","à faire"
+"CS5-E-N07","CS0-045 ; CS0-046","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-tests-recommandes","1299-1300","1474-1480","articulation numérique (protocole)","  p(\Delta)=\Theta;
+  \]","  p(\Delta)=\Theta,
+  \]
+  ainsi que, pour la monodromie, de la forme exacte de
+  \(\det\mathcal M_g\) et de l'équivalence entre
+  \(\mu_{\max}(g)<1\) et
+  \(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\), avec la
+  convention de saut \(R_V\) déclarée ;","tests recommandés : identité du déterminant, critère de Jury, convention R_V","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-tests-recommandes","scientifique","à renseigner","à faire"
+"CS5-E-N08","CS0-054 ; CS0-056 (A-CS-11)","Volume_I/Annexes/IWS_ANNEXE_F.tex","annexe-num-questions-ouvertes","insertion après 1325","1506-1515","articulation numérique (questions ouvertes)","","
+\subsection{Cycle de l'interface et repos périodique}
+
+Les questions ouvertes de R2 sont celles déclarées
+\texttt{{[}OUVERT{]}} à l'Annexe~E (\S\,\ref{annexe-interfaces-limites}).
+Ce sont l'unicité et l'attractivité du cycle de l'interface, la
+stabilité non linéaire du repos périodique, l'existence, l'unicité et
+la localisation d'un franchissement spectral en \(g\), la monotonie du
+rayon spectral et l'ordre analytique des seuils. Les calculs de la
+présente annexe les éclairent sans les trancher.","questions ouvertes de F harmonisées avec les [OUVERT] de E","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, label annexe-num-questions-ouvertes","scientifique","à renseigner","à faire"
+"CS5-B-N01","CS0-020","Volume_I/IWS_PART_I.tex","t1-limite-de-la-preuve","1196-1196","1196-1196","articulation numérique (précision de valeur)","Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation : borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à l'ordre de quelques pourcents. Ce calcul ne constitue cependant pas une preuve de bornitude globale : la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.","Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation : borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à un facteur d'environ \(1{,}027\), soit un dépassement de l'ordre de \(3\,\%\) (Annexe~\ref{annexe-energie-limites}). Ce calcul ne constitue cependant pas une preuve de bornitude globale : la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.","« quelques pourcents » remplacé par le facteur 1,027 de l'Annexe B (≈ 3 %) ; aucune valeur modifiée","Volume_I/_EN_/IWS_PART_I.tex, label t1-limite-de-la-preuve","scientifique","à renseigner","à faire"
+"CS5-D-N05","CS5 AN-5","Volume_I/IWS_PART_II.tex","fig:t2-duree-appropriation","786-786","786-786","articulation numérique (provenance)","L'écart reste inférieur à \(0{,}5\,\%\) pour les valeurs testées.","Le compte rendu historique de ce calcul indique un écart inférieur à \(0{,}5\,\%\) pour les valeurs testées ; les données brutes correspondantes n'ont pas été retrouvées, et les valeurs arrondies publiées ne permettent ni de vérifier ni d'infirmer cette borne.","idem pour le livre II","Volume_I/_EN_/IWS_PART_II.tex, label fig:t2-duree-appropriation","scientifique","à renseigner","à faire"
+"CS5-E-N12 + CS5-E-N23","CS0-038 (PR-E-gF) ; CS5 AN-6 ; A-CS-28 ; A-CS-29 ; CS0-058 ; A-CS-30 ; § 6","Volume_I/IWS_PART_II.tex","t2-stabilite-du-repos","1193-1210","1193-1208","articulation numérique (protocole ; valeur ; statut) ; articulation numérique (valeur ; justification)","g_F=0{,}0763.
+\]
+
+Pour les paramètres et le domaine de couplage explorés numériquement, un seul franchissement du cercle unité a été observé ; cette observation n'est ni une preuve d'unicité globale, ni une preuve de monotonie du rayon spectral en \(g\).
+
+Le critère quasi-statique
+\[
+\bar\theta=\theta_{\mathrm{ign}},
+\]
+où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne
+
+\[
+g_F^{qs}=0{,}0760.
+\]
+
+L'écart est de \(0{,}4\,\%\). Le cycle événementiel est suffisamment
+rapide devant l'évolution de la trace pour que le modèle continu moyenné
+reste une bonne approximation locale.","g_F\simeq0{,}0753.
+\]
+
+Cette valeur est calculée selon le protocole de référence de l'Annexe~\ref{annexe-num-objet} : relaxation \(r_V=0{,}5\) de la vitesse au Kairos et cycle donné par l'équation de la période. Sur la grille de valeurs de \(g\) examinée, un seul changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, par un multiplicateur réel égal à \(+1\). Ce constat numérique n'établit ni l'unicité du franchissement, ni la monotonie du rayon spectral en \(g\), qui n'est d'ailleurs pas observée sur cette grille, ni la stabilité ou l'instabilité du repos périodique de part et d'autre de \(g_F\). La valeur historique \(0{,}0763\), reproduite, correspond à un calcul sans relaxation de la vitesse au Kairos.
+
+Le critère quasi-statique
+\[
+\bar\theta=\theta_{\mathrm{ign}},
+\]
+où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne
+
+\[
+g_F^{qs}\simeq0{,}0760.
+\]
+
+L'écart est d'environ \(1\,\%\), l'approximation surestimant le seuil. Au seuil, la période du cycle, voisine de \(4{,}5\), n'est pas petite devant le temps d'oubli \(1/\beta\simeq8{,}3\) : la proximité des deux valeurs est un constat numérique, que la séparation des temps ne justifie qu'heuristiquement, et non le résultat d'une estimation de l'erreur.","livre II : g_F 0,0763 → ≃ 0,0753 (P4) ; franchissement sur grille, +1 ; pas de monotonie ; valeur historique reproduite (r_V = 1) ; livre II : écart quasi-statique ≈ 1 % (surestimation) ; période ≈ 4,5 non petite devant 1/β ; heuristique","Volume_I/_EN_/IWS_PART_II.tex, label t2-stabilite-du-repos","scientifique","à renseigner","à faire"
+"CS5-E-N24","CS0-040 ; A-CS-28","Volume_I/IWS_PART_II.tex","t2-les-seuils-de-r2","1233-1233","1231-1231","articulation numérique (valeur)","\(g_F\) & 0,0763 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\","\(g_F\) & 0,0753 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\","tableau des seuils R2 : 0,0753","Volume_I/_EN_/IWS_PART_II.tex, label t2-les-seuils-de-r2","scientifique","à renseigner","à faire"
+"CS5-E-N25","CS0-040 (PR-E-hier) ; A-CS-28","Volume_I/IWS_PART_II.tex","t2-les-seuils-de-r2","1253-1253","1251-1251","articulation numérique (protocole)","la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).","la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique ; elle compare en outre \(g_F\), calculé selon le protocole de référence, à des valeurs issues d'expériences historiques qui n'ont pas été recalculées sous ce protocole. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).","chaîne des seuils : protocoles différents (g_app, g_H historiques)","Volume_I/_EN_/IWS_PART_II.tex, label t2-les-seuils-de-r2","scientifique","à renseigner","à faire"

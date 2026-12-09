@@ -1,0 +1,218 @@
+{
+ "P1": {
+  "valid": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07630088654457214,
+      0.07680088654457214
+     ],
+     "signes": [
+      -0.00021638453879291308,
+      0.016495764062012253
+     ],
+     "g_racine": 0.07630728930531624,
+     "iterations": 23,
+     "mu_critique": 1.000000000161323,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9674818014882557,
+   "signe_borne_sup": 0.49980828625578755
+  },
+  "hist_proto": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07580088654457214,
+      0.07630088654457214
+     ],
+     "signes": [
+      -0.016773467194690195,
+      0.0002722410148086052
+     ],
+     "g_racine": 0.07629067462979436,
+     "iterations": 23,
+     "mu_critique": 1.0000021848837004,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.96736505043879,
+   "signe_borne_sup": 0.499301560326169
+  },
+  "dichotomie_historique_hist_proto": 0.07629036067789499,
+  "dichotomie_historique_valid": 0.0763072795014591,
+  "grille": {
+   "debut": 0.036800886544572135,
+   "fin": 0.16,
+   "pas": 0.0005,
+   "points": 248
+  }
+ },
+ "P2": {
+  "valid": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07480088654457213,
+      0.07530088654457213
+     ],
+     "signes": [
+      -0.013951273845585588,
+      0.0010125534885416787
+     ],
+     "g_racine": 0.07526669794617771,
+     "iterations": 23,
+     "mu_critique": 0.9999999992388291,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9770061613203753,
+   "signe_borne_sup": 0.43326961069702175
+  },
+  "hist_proto": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07480088654457213,
+      0.07530088654457213
+     ],
+     "signes": [
+      -0.013450159890706193,
+      0.001292019427231228
+     ],
+     "g_racine": 0.07525026434956672,
+     "iterations": 23,
+     "mu_critique": 0.9999999995930886,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9769236058615874,
+   "signe_borne_sup": 0.4327953986113029
+  },
+  "dichotomie_historique_hist_proto": 0.07525079296334342,
+  "dichotomie_historique_valid": 0.07526583191762265,
+  "grille": {
+   "debut": 0.036800886544572135,
+   "fin": 0.16,
+   "pas": 0.0005,
+   "points": 248
+  }
+ },
+ "P3": {
+  "valid": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07629616129677155,
+      0.07679616129677155
+     ],
+     "signes": [
+      -4.495274494831225e-05,
+      0.016665512353767786
+     ],
+     "g_racine": 0.07629749140422204,
+     "iterations": 23,
+     "mu_critique": 0.9999999996143846,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9674818014882557,
+   "signe_borne_sup": 0.4997520525250865
+  },
+  "hist_proto": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07579616129677155,
+      0.07629616129677155
+     ],
+     "signes": [
+      -0.016660997445041237,
+      0.00038478152429077817
+     ],
+     "g_racine": 0.07628087887446738,
+     "iterations": 23,
+     "mu_critique": 0.9998215938169657,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.96736505043879,
+   "signe_borne_sup": 0.4993058763026781
+  },
+  "dichotomie_historique_hist_proto": 0.07628151020734372,
+  "dichotomie_historique_valid": 0.0762984296798219,
+  "grille": {
+   "debut": 0.036796161296771546,
+   "fin": 0.16,
+   "pas": 0.0005,
+   "points": 248
+  }
+ },
+ "P4": {
+  "valid": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07479616129677155,
+      0.07529616129677155
+     ],
+     "signes": [
+      -0.013803612008538302,
+      0.0011588514908487113
+     ],
+     "g_racine": 0.07525703367869715,
+     "iterations": 23,
+     "mu_critique": 0.9999999993901428,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9770061613203753,
+   "signe_borne_sup": 0.4332209410857186
+  },
+  "hist_proto": {
+   "nb_encadrements_sur_grille": 1,
+   "racines": [
+    {
+     "encadrement": [
+      0.07479616129677155,
+      0.07529616129677155
+     ],
+     "signes": [
+      -0.01335418477870065,
+      0.0016567983065645109
+     ],
+     "g_racine": 0.07524060222785331,
+     "iterations": 23,
+     "mu_critique": 1.0000000003877982,
+     "nature": "réels",
+     "signe_multiplicateur_critique": 1
+    }
+   ],
+   "signe_borne_inf": -0.9769236058615874,
+   "signe_borne_sup": 0.43280411120459883
+  },
+  "dichotomie_historique_hist_proto": 0.07524002267924332,
+  "dichotomie_historique_valid": 0.07525694215172149,
+  "grille": {
+   "debut": 0.036796161296771546,
+   "fin": 0.16,
+   "pas": 0.0005,
+   "points": 248
+  }
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "paire": "P2/P1",
+  "g": 0.05,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P2/P1",
+  "g": 0.0763,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P2/P1",
+  "g": 0.08,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P2/P1",
+  "g": 0.1,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P2/P1",
+  "g": 0.16,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P4/P3",
+  "g": 0.05,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P4/P3",
+  "g": 0.0763,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P4/P3",
+  "g": 0.08,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P4/P3",
+  "g": 0.1,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ },
+ {
+  "paire": "P4/P3",
+  "g": 0.16,
+  "rapport_det": 0.5,
+  "residu": 0.0
+ }
+]

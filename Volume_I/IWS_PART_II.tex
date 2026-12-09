@@ -783,7 +783,7 @@ Ce prédicteur n'utilise pas de paramètre ajusté aux simulations.
 \label{fig:t2-duree-appropriation}
 \end{figure}
 
-L'écart reste inférieur à \(0{,}5\,\%\) pour les valeurs testées.
+Le compte rendu historique de ce calcul indique un écart inférieur à \(0{,}5\,\%\) pour les valeurs testées ; les données brutes correspondantes n'ont pas été retrouvées, et les valeurs arrondies publiées ne permettent ni de vérifier ni d'infirmer cette borne.
 
 Dans la zone de résistance, prolonger l'exposition ne conduit pas à l'appropriation selon le protocole de référence. Pendant le contact, la trajectoire est capturée par la branche résistante ; après le découplage, elle revient au repos autonome.
 
@@ -1190,10 +1190,10 @@ Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque 
 Le calcul numérique donne
 
 \[
-g_F=0{,}0763.
+g_F\simeq0{,}0753.
 \]
 
-Pour les paramètres et le domaine de couplage explorés numériquement, un seul franchissement du cercle unité a été observé ; cette observation n'est ni une preuve d'unicité globale, ni une preuve de monotonie du rayon spectral en \(g\).
+Cette valeur est calculée selon le protocole de référence de l'Annexe~\ref{annexe-num-objet} : relaxation \(r_V=0{,}5\) de la vitesse au Kairos et cycle donné par l'équation de la période. Sur la grille de valeurs de \(g\) examinée, un seul changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, par un multiplicateur réel égal à \(+1\). Ce constat numérique n'établit ni l'unicité du franchissement, ni la monotonie du rayon spectral en \(g\), qui n'est d'ailleurs pas observée sur cette grille, ni la stabilité ou l'instabilité du repos périodique de part et d'autre de \(g_F\). La valeur historique \(0{,}0763\), reproduite, correspond à un calcul sans relaxation de la vitesse au Kairos.
 
 Le critère quasi-statique
 \[
@@ -1202,12 +1202,10 @@ Le critère quasi-statique
 où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne
 
 \[
-g_F^{qs}=0{,}0760.
+g_F^{qs}\simeq0{,}0760.
 \]
 
-L'écart est de \(0{,}4\,\%\). Le cycle événementiel est suffisamment
-rapide devant l'évolution de la trace pour que le modèle continu moyenné
-reste une bonne approximation locale.
+L'écart est d'environ \(1\,\%\), l'approximation surestimant le seuil. Au seuil, la période du cycle, voisine de \(4{,}5\), n'est pas petite devant le temps d'oubli \(1/\beta\simeq8{,}3\) : la proximité des deux valeurs est un constat numérique, que la séparation des temps ne justifie qu'heuristiquement, et non le résultat d'une estimation de l'erreur.
 
 \chapter{Les seuils de R2}\label{t2-les-seuils-de-r2}
 
@@ -1230,7 +1228,7 @@ Signification
 \bottomrule\noalign{}
 \endlastfoot
 \(g_K\) & 0,03608 & apparition d'une activité événementielle soutenue \\
-\(g_F\) & 0,0763 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
+\(g_F\) & 0,0753 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
 \(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
 la perturbation initiale et le protocole de référence \\
 \(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne ; seuil éventuel non identifié \\
@@ -1250,7 +1248,7 @@ L'ordre
 \[
 g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0{,}30<g_H^{R2},
 \]
-la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique ; elle compare en outre \(g_F\), calculé selon le protocole de référence, à des valeurs issues d'expériences historiques qui n'ont pas été recalculées sous ce protocole. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
 La valeur
 
