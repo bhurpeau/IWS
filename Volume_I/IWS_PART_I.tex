@@ -1,40 +1,62 @@
 \chapter*{Statut du document}\label{statut-document}
 \addcontentsline{toc}{chapter}{Statut du document}
+\markboth{\MakeUppercase{Statut du document}}{\MakeUppercase{Statut du document}}
 
-La première partie présente le noyau mathématique retenu pour IWS. Elle reprend la \emph{Core Specification} 0.1 en intégrant les corrections de la version 0.1.1. Elle ne retrace pas la succession des corrections : elle expose directement le modèle qui en résulte.
+La première partie présente le noyau mathématique retenu pour IWS. Elle reprend la \emph{Core Specification} 0.1 en intégrant les corrections de la version 0.1.1. Elle ne retrace pas la succession des corrections~: elle expose directement le modèle qui en résulte.
 
-Le but de cette première partie est limité : définir les variables, les équations continues, les événements de Kairos et les propriétés déjà établies. La réduction homogène utilisée dans le Tome II est rappelée à la fin de la partie.
+Le but de cette première partie est limité~: définir les variables, les équations continues, les événements de Kairos et les propriétés déjà établies. La réduction homogène utilisée dans le Tome~II est rappelée à la fin de la partie.
 
-Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les synthèses numériques, elle a le sens indiqué ci-dessous. Cette taxonomie qualifie des définitions, des choix de modélisation, des résultats ou des contrôles ; elle n'est pas apposée systématiquement aux résultats formels des annexes. Dans celles-ci, le type de l'énoncé (définition, lemme, proposition, théorème ou corollaire), ses hypothèses et sa démonstration fixent directement son statut. L'absence d'étiquette dans une annexe ne signifie donc pas que le statut de l'énoncé est indéterminé.
+Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les synthèses numériques, elle a le sens indiqué ci-dessous. Cette taxonomie qualifie des définitions, des choix de modélisation, des résultats ou des contrôles~; elle n'est pas apposée systématiquement aux résultats formels des annexes. Dans celles-ci, le type de l'énoncé (définition, lemme, proposition, théorème ou corollaire), ses hypothèses et sa démonstration fixent directement son statut. L'absence d'étiquette dans une annexe ne signifie donc pas que le statut de l'énoncé est indéterminé.
 
 \begin{itemize}
 \tightlist
 \item
-  \texttt{{[}DEF{]}} : définition ;
+  \texttt{{[}DEF{]}}~: définition~;
 \item
-  \texttt{{[}CHOIX{]}} : choix de modélisation ;
+  \texttt{{[}CHOIX{]}}~: choix de modélisation~;
 \item
-  \texttt{{[}PROP{]}} : résultat démontré ;
+  \texttt{{[}PROP{]}}~: résultat démontré~;
 \item
-  \texttt{{[}PROP-COND{]}} : résultat démontré sous des conditions
-  explicites ;
+  \texttt{{[}PROP-COND{]}}~: résultat démontré sous des conditions
+  explicites~;
 \item
-  \texttt{{[}PROP-NUM{]}} : résultat analytique complété ou contrôlé
-  numériquement ;
+  \texttt{{[}PROP-NUM{]}}~: résultat analytique complété ou contrôlé
+  numériquement~;
 \item
-  \texttt{{[}NUM{]}} : fait observé dans le protocole indiqué ;
+  \texttt{{[}NUM{]}}~: fait observé dans le protocole indiqué~;
 \item
-  \texttt{{[}CTRL{]}} : expérience de contrôle construite pour écarter une interprétation concurrente d'un résultat numérique ;
+  \texttt{{[}CTRL{]}}~: expérience de contrôle construite pour écarter une interprétation concurrente d'un résultat numérique~;
 \item
-  \texttt{{[}OUVERT{]}} : question non résolue ;
+  \texttt{{[}OUVERT{]}}~: question non résolue~;
 \item
-  \texttt{{[}CONJ{]}} : conjecture ;
+  \texttt{{[}CONJ{]}}~: conjecture~;
 \item
-  \texttt{{[}INTERP{]}} : interprétation du résultat, distincte de sa
+  \texttt{{[}INTERP{]}}~: interprétation du résultat, distincte de sa
   démonstration.
 \end{itemize}
 
-La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise~: l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}}~; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+
+\paragraph{Note de certification.}
+Une partie des résultats analytiques des annexes a fait l'objet d'une formalisation vérifiée en Lean~4~\cite{demoura2021lean4}, avec la bibliothèque mathlib~\cite{mathlib2020} et la bibliothèque LeanForControl~\cite{leanforcontrol}. Cette formalisation est rassemblée dans le dépôt IWS-Lean~\cite{iwslean}, dont la référence pour le présent volume est le commit documentaire \texttt{19ce946}~: Lean et mathlib \texttt{v4.36.0}, LeanForControl épinglé au commit \texttt{21cb162}. Chaque périmètre certifié est identifié par un tag publié, sauf celui de l'Annexe~A, désigné par son commit~:
+
+\begin{itemize}
+\tightlist
+\item
+  Annexe~A, bien-posé du système hybride, sur le système concret~: certification obtenue sous Lean et mathlib \texttt{v4.33.1} au commit \texttt{e1dcb10}, que désigne un tag historique conservé localement et non publié, puis ré-auditée sous \texttt{v4.36.0} lors de la migration de la bibliothèque, avec le même résultat~;
+\item
+  Annexes~B, C et~D, bornitude conditionnelle, réductions exactes et système réduit forcé, sur les systèmes concrets~: \nolinkurl{annex-b-certified-v4.36.0}, \nolinkurl{annex-c-certified-v4.36.0}, \nolinkurl{annex-d-certified-v4.36.0}~;
+\item
+  Annexe~E, interfaces réduites R1 et R2~: \nolinkurl{annex-e-reduced-interfaces-certified-v4.36.0}~;
+\item
+  Annexe~G, cadre abstrait, puis instanciation scalaire sur le système réduit de l'Annexe~D~: \nolinkurl{annex-g-abstract-certified-v4.36.0}, \nolinkurl{annex-g-scalar-instance-certified-v4.36.0}~;
+\item
+  Annexes~H à~K et Annexe~L, couches abstraites sous hypothèses déclarées~: \nolinkurl{annex-hijk-abstract-certified-v4.36.0}, \nolinkurl{annex-l-abstract-certified-v4.36.0}.
+\end{itemize}
+
+L'Annexe~F, consacrée aux protocoles numériques, ne fait l'objet d'aucune certification. Les certifications n'admettent pas d'autres axiomes que \texttt{propext}, \texttt{Classical.choice} et \texttt{Quot.sound}.
+
+Leur portée est limitée. Une certification porte sur les énoncés formels et sur leurs hypothèses déclarées~; une certification abstraite ne vérifie pas le modèle canonique. Les énoncés formalisés ont été confrontés à des états antérieurs du manuscrit~; le volume ne renvoie pas, énoncé par énoncé, à la formalisation. Les correspondances sont documentées dans les dossiers de certification et dans les tables de correspondance de IWS-Lean, qui citent les numéros de ces états antérieurs~; la table de correspondance des numéros établie lors de la consolidation du volume (\texttt{audits/CS/CS6/CS6\_correspondance\_numeros.csv}) relie ces numéros aux numéros actuels. Les résultats numériques (\texttt{{[}PROP-NUM{]}}, \texttt{{[}NUM{]}}, \texttt{{[}CTRL{]}}), les interprétations et les obligations ouvertes signalées dans le volume ne sont pas certifiés. La table des énoncés ne porte aucune indication de certification, et l'achèvement des programmes de certification ne vaut pas démonstration de toutes les affirmations du manuscrit.
 
 \chapter{Question traitée}\label{t1-question-traitee}
 
@@ -42,7 +64,7 @@ IWS cherche à représenter un système dont le comportement présent dépend de
 
 Le noyau repose sur trois idées.
 
-Premièrement, chaque nœud possède un état rapide \(H_i\) et une vitesse \(V_i\). La dynamique n'est donc pas un simple déplacement instantané dans l'espace des états : elle comporte une inertie minimale.
+Premièrement, chaque nœud possède un état rapide \(H_i\) et une vitesse \(V_i\). La dynamique n'est donc pas un simple déplacement instantané dans l'espace des états~: elle comporte une inertie minimale.
 
 Deuxièmement, chaque nœud possède une trace \(\tau_i\). Cette trace porte une mémoire dissipative et modifie le rappel ainsi que la dissipation. Deux nœuds qui ont les mêmes valeurs de \(H_i\) et \(V_i\) peuvent donc évoluer différemment s'ils n'ont pas la même trace.
 
@@ -50,24 +72,24 @@ Troisièmement, le graphe relationnel ne varie pas continûment. Il change lors 
 
 Le modèle mêle ainsi une dynamique différentielle et des changements discrets. Il appartient à la famille des systèmes dynamiques hybrides \cite{goebel2012hybrid, lakshmikantham1989impulsive}.
 
-Cette classification n'est pas une interprétation. Elle décrit simplement la forme mathématique du système :
+Cette classification n'est pas une interprétation. Elle décrit simplement la forme mathématique du système~:
 
 \[
 (\mathcal X,C,F,D,\mathcal K).
 \]
 
-Dans cette écriture :
+Dans cette écriture~:
 
 \begin{itemize}
 \tightlist
 \item
-  \(\mathcal X\) est l'espace des états ;
+  \(\mathcal X\) est l'espace des états~;
 \item
-  \(C\) est l'ensemble dans lequel la dynamique continue est autorisée ;
+  \(C\) est l'ensemble dans lequel la dynamique continue est autorisée~;
 \item
-  \(F\) désigne le champ de vecteurs suivi entre deux événements ;
+  \(F\) désigne le champ de vecteurs suivi entre deux événements~;
 \item
-  \(D\) est l'ensemble dans lequel un saut doit être effectué ;
+  \(D\) est l'ensemble dans lequel un saut doit être effectué~;
 \item
   \(\mathcal K\) décrit l'effet de ce saut.
 \end{itemize}
@@ -98,7 +120,7 @@ Le nombre de nœuds ne varie donc pas dans ce chapitre. Les mécanismes de suppr
 
 \section{Variables nodales}\label{t1-variables-nodales}
 
-Chaque nœud \(i\) porte quatre variables :
+Chaque nœud \(i\) porte quatre variables~:
 
 \[
 H_i\in\mathbb R^d,
@@ -128,12 +150,12 @@ introduit une dynamique d'ordre deux. \(V_i\) ne représente pas nécessairement
 
 \subsection{Trace \texorpdfstring{\(\tau_i\)}{tau i}}\label{t1-trace-tau_i}
 
-La trace est la variable historique du noyau. Elle est alimentée par l'état relationnel reçu par le nœud et décroît en l'absence de nouvelle écriture. Elle intervient ensuite dans deux termes de la dynamique :
+La trace est la variable historique du noyau. Elle est alimentée par l'état relationnel reçu par le nœud et décroît en l'absence de nouvelle écriture. Elle intervient ensuite dans deux termes de la dynamique~:
 
 \begin{itemize}
 \tightlist
 \item
-  la friction \(\Gamma(\tau_i)\) ;
+  la friction \(\Gamma(\tau_i)\)~;
 \item
   le préconditionneur \(M(\tau_i)\).
 \end{itemize}
@@ -192,7 +214,7 @@ avec
 \operatorname{diag}\!\left(\sum_j B_{ij}\right).
 \]
 
-L'ajout de \(I\) donne à chaque nœud une boucle de calcul, même si le graphe est vide. La matrice \(\widetilde A\) est stochastique par lignes :
+L'ajout de \(I\) donne à chaque nœud une boucle de calcul, même si le graphe est vide. La matrice \(\widetilde A\) est stochastique par lignes~:
 
 \[
 \sum_j \widetilde A_{ij}=1,
@@ -222,7 +244,7 @@ Cette propriété sera utile pour l'existence des solutions et pour la borne sur
 
 Le couplage relationnel ne transmet ni la trace \(\tau_j\), ni la pression \(P_j\), ni les paramètres internes du voisin. Il ne transmet que les états \(H_j\) à travers leur moyenne normalisée.
 
-Cette distinction est importante : dans le noyau, l'histoire d'un nœud n'est pas copiée dans un autre nœud. Elle n'agit sur les voisins qu'indirectement, par les effets qu'elle produit sur l'état \(H_i\).
+Cette distinction est importante~: dans le noyau, l'histoire d'un nœud n'est pas copiée dans un autre nœud. Elle n'agit sur les voisins qu'indirectement, par les effets qu'elle produit sur l'état \(H_i\).
 
 \chapter{Trace et préconditionneur}\label{t1-trace-et-preconditionneur}
 
@@ -246,7 +268,7 @@ où \(\tanh\) est appliquée composante par composante.
 
 Le premier terme écrit dans la trace une version saturée de l'état relationnel. Le second terme produit un oubli exponentiel.
 
-Le choix de \(\tanh\) a une conséquence mathématique immédiate :
+Le choix de \(\tanh\) a une conséquence mathématique immédiate~:
 
 \[
 \left\|
@@ -383,13 +405,13 @@ m_\parallel(\tau)
 
 Elle décroît de \(1\) vers \(m_0=\frac{1}{1+\lambda}\) lorsque \(\|\tau\|\) augmente.
 
-Le terme \(-M(\tau_i)H_i\) rappelle donc \(H_i\) vers l'origine, mais ce rappel est plus faible dans la direction de la trace. Les directions orthogonales ne sont pas renforcées : elles restent inchangées.
+Le terme \(-M(\tau_i)H_i\) rappelle donc \(H_i\) vers l'origine, mais ce rappel est plus faible dans la direction de la trace. Les directions orthogonales ne sont pas renforcées~: elles restent inchangées.
 
-Pour cette raison, \(M\) est appelé \textbf{préconditionneur anisotrope historique}. Le mot « métrique » n'est pas employé dans les énoncés mathématiques : la dynamique ne contient pas les termes qu'exigerait une véritable formulation riemannienne.
+Pour cette raison, \(M\) est appelé \textbf{préconditionneur anisotrope historique}. Le mot « métrique » n'est pas employé dans les énoncés mathématiques~: la dynamique ne contient pas les termes qu'exigerait une véritable formulation riemannienne.
 
 \section{Friction dépendant de la trace}\label{t1-friction-dependant-de-la-trace}
 
-La friction est :
+La friction est~:
 
 \[
 \Gamma(\tau)
@@ -401,12 +423,12 @@ La friction est :
 \gamma_1\geq 0.
 \]
 
-Elle augmente avec la norme de la trace. La trace a donc deux effets distincts :
+Elle augmente avec la norme de la trace. La trace a donc deux effets distincts~:
 
 \begin{itemize}
 \tightlist
 \item
-  elle affaiblit le rappel dans sa propre direction ;
+  elle affaiblit le rappel dans sa propre direction~;
 \item
   elle augmente la dissipation du mouvement.
 \end{itemize}
@@ -457,7 +479,7 @@ u_i(t),
 \dot A=0.
 \]
 
-L'entrée \(u_i(t)\) est exogène, mesurable et bornée :
+L'entrée \(u_i(t)\) est exogène, mesurable et bornée~:
 
 \[
 \|u_i(t)\|\leq u_{\max}.
@@ -483,7 +505,7 @@ freine le mouvement. La dissipation minimale vaut \(\gamma_0\). Elle augmente av
 -M(\tau_i)H_i
 \]
 
-ramène l'état vers l'origine. Ce rappel est anisotrope : il est moins fort dans la direction de \(\tau_i\).
+ramène l'état vers l'origine. Ce rappel est anisotrope~: il est moins fort dans la direction de \(\tau_i\).
 
 \subsection{Couplage relationnel}\label{t1-couplage-relationnel}
 
@@ -504,7 +526,7 @@ permet d'étudier une sollicitation, un bruit imposé ou, plus tard, une interac
 
 \section{Pression de Kairos}\label{t1-pression-de-kairos}
 
-La pression vérifie une équation linéaire forcée :
+La pression vérifie une équation linéaire forcée~:
 
 \[
 \dot P_i
@@ -565,7 +587,7 @@ Pour chaque nœud \(i\), on définit un opérateur de Kairos
 \mathcal D_i=\{x:\ P_i\geq\Theta\}.
 \]
 
-L'application effectivement utilisée par le noyau choisit le plus petit indice parmi les nœuds au-dessus du seuil :
+L'application effectivement utilisée par le noyau choisit le plus petit indice parmi les nœuds au-dessus du seuil~:
 
 \[
 \iota(x)
@@ -606,20 +628,20 @@ m
 \bigr).
 \]
 
-Si \(m>0\), le saut :
+Si \(m>0\), le saut~:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  retire les \(m\) arêtes reliant \(i^\ast\) aux voisins de plus faible similarité ;
+  retire les \(m\) arêtes reliant \(i^\ast\) aux voisins de plus faible similarité~;
 \item
   ajoute \(m\) arêtes vers les non-voisins de plus forte similarité.
 \end{enumerate}
 
 Les égalités sont départagées par ordre d'indice. Si \(m=0\), le graphe ne change pas.
 
-Le recâblage est conservatif : il retire autant d'arêtes qu'il en ajoute. Le nombre total d'arêtes reste donc constant.
+Le recâblage est conservatif~: il retire autant d'arêtes qu'il en ajoute. Le nombre total d'arêtes reste donc constant.
 
 \section{Relaxation locale}\label{t1-relaxation-locale}
 
@@ -641,7 +663,7 @@ avec
 r_P,r_V\in[0,1).
 \]
 
-Les autres composantes ne changent pas :
+Les autres composantes ne changent pas~:
 
 \[
 H^+=H^-,
@@ -675,31 +697,31 @@ Comme la pression des autres nœuds n'est pas modifiée, chaque saut enlève au 
 
 \section{Existence et unicité entre deux événements}\label{t1-existence-et-unicite-entre-deux-evenements}
 
-L'entrée \(u(t)\) est seulement supposée mesurable et bornée. Le champ de vecteurs n'est donc pas nécessairement continu en \(t\). Le cadre adapté est celui des solutions de Carathéodory : les trajectoires sont absolument continues et satisfont les équations presque partout \cite{filippov1988differential}.
+L'entrée \(u(t)\) est seulement supposée mesurable et bornée. Le champ de vecteurs n'est donc pas nécessairement continu en \(t\). Le cadre adapté est celui des solutions de Carathéodory~: les trajectoires sont absolument continues et satisfont les équations presque partout \cite{filippov1988differential}.
 
-Pour une valeur fixée du graphe \(A\), le champ possède les propriétés suivantes :
+Pour une valeur fixée du graphe \(A\), le champ possède les propriétés suivantes~:
 
 \begin{itemize}
 \tightlist
 \item
   il est mesurable en \(t\), car sa seule dépendance temporelle
-  explicite vient de \(u(t)\) ;
+  explicite vient de \(u(t)\)~;
 \item
-  il est localement lipschitzien par rapport à l'état ;
+  il est localement lipschitzien par rapport à l'état~;
 \item
   il est borné sur tout compact par une fonction intégrable du temps.
 \end{itemize}
 
-Les points à vérifier sont simples :
+Les points à vérifier sont simples~:
 
 \begin{itemize}
 \tightlist
 \item
-  \(\tanh\) est continue et sa dérivée est bornée ;
+  \(\tanh\) est continue et sa dérivée est bornée~;
 \item
-  \(M(\tau)\) est continue et sa dérivée est bornée ;
+  \(M(\tau)\) est continue et sa dérivée est bornée~;
 \item
-  \(\Gamma(\tau)\) est globalement lipschitzienne ;
+  \(\Gamma(\tau)\) est globalement lipschitzienne~;
 \item
   les produits \(\Gamma(\tau)V\) et \(M(\tau)H\) sont localement lipschitziens.
 \end{itemize}
@@ -773,19 +795,19 @@ Aucune contrainte supplémentaire n'est imposée à
 
 \section{Invariants et bornes immédiates}\label{t1-invariants-et-bornes-immediates}
 
-Les propriétés suivantes valent le long de toute exécution :
+Les propriétés suivantes valent le long de toute exécution~:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  le graphe reste simple et non orienté ;
+  le graphe reste simple et non orienté~;
 \item
-  le nombre total d'arêtes reste constant ;
+  le nombre total d'arêtes reste constant~;
 \item
-  \(P_i(t)\geq 0\) ;
+  \(P_i(t)\geq 0\)~;
 \item
-  pendant le flot, \(P_i(t)\leq\Theta\) ;
+  pendant le flot, \(P_i(t)\leq\Theta\)~;
 \item
   la trace vérifie \[
   \|\tau_i(t)\|
@@ -826,7 +848,7 @@ où
 Elle permet enfin de borner la variation de \(M(\tau_i)\) le long du
 flot.
 
-\chapter{Quand les trajectoires restent-elles bornées ?}\label{t1-quand-les-trajectoires-restent-elles-bornees}
+\chapter{Quand les trajectoires restent-elles bornées~?}\label{t1-quand-les-trajectoires-restent-elles-bornees}
 
 La question est plus difficile que l'existence sur tout intervalle fini. Il faut savoir si \(H\) et \(V\) restent dans un ensemble borné lorsque le temps augmente, malgré la variation de \(M\) et les sauts répétés.
 
@@ -863,7 +885,7 @@ Le système en \((H,V)\) est alors un réseau d'oscillateurs amortis soumis à u
 \right],
 \]
 
-permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Le long du flot, l'état reste ainsi contrôlé par sa valeur initiale et par la taille de l'entrée. Les sauts peuvent toutefois accroître l'énergie ; la bornitude du système hybride complet relève du résultat conditionnel de l'Annexe~\ref{annexe-energie-flots-sauts}, dont les hypothèses admettent un forçage non nul, mais dont la non-vacuité n'est établie par un témoin qu'en l'absence de forçage.
+permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Le long du flot, l'état reste ainsi contrôlé par sa valeur initiale et par la taille de l'entrée. Les sauts peuvent toutefois accroître l'énergie~; la bornitude du système hybride complet relève du résultat conditionnel de l'Annexe~\ref{annexe-energie-flots-sauts}, dont les hypothèses admettent un forçage non nul, mais dont la non-vacuité n'est établie par un témoin qu'en l'absence de forçage.
 
 \section{Difficulté créée par \texorpdfstring{\(M(\tau)\)}{M(tau)}}\label{t1-difficulte-creee-par-mtau}
 
@@ -997,7 +1019,7 @@ E
 \right].
 \]
 
-Cette énergie ne peut pas augmenter lors d'un saut :
+Cette énergie ne peut pas augmenter lors d'un saut~:
 
 \[
 E^+
@@ -1023,7 +1045,7 @@ c^{-}\,E\leq\mathcal L.
 \]
 
 On en déduit une borne relative sur l'augmentation possible de
-\(\mathcal L\) :
+\(\mathcal L\)~:
 
 \[
 \mathcal L^+
@@ -1041,12 +1063,12 @@ La décroissance obtenue pendant le flot ne suffit pas, à elle seule,
 à contrôler la dynamique hybride. Un saut peut en effet augmenter
 transitoirement \(\mathcal L\).
 
-Il faut donc distinguer deux niveaux :
+Il faut donc distinguer deux niveaux~:
 
 \begin{itemize}
 \tightlist
 \item
-  \(R\), borne visée au début et à la fin des fenêtres de contrôle ;
+  \(R\), borne visée au début et à la fin des fenêtres de contrôle~;
 \item
   \(\widehat R\), enveloppe autorisée à l'intérieur de ces fenêtres.
 \end{itemize}
@@ -1111,11 +1133,11 @@ Dans toute fenêtre semi-ouverte de longueur \(\delta(\widehat R)\), chaque
 nœud saute au plus une fois. Il y a donc au plus \(N\) sauts dans
 une telle fenêtre. Lorsque le dénominateur est nul, aucun nœud ne saute
 deux fois tant que \(\mathcal L\leq\widehat R\), et toute longueur de
-fenêtre convient ; l'Annexe~\ref{annexe-energie-flots-sauts} formule
+fenêtre convient~; l'Annexe~\ref{annexe-energie-flots-sauts} formule
 l'argument pour une fenêtre \(T\) quelconque vérifiant
 \(T\nu(\widehat R)\leq(1-r_P)\Theta\), sans division.
 
-Ce décompte suppose déjà \(\mathcal L\leq\widehat R\) ; il ne peut
+Ce décompte suppose déjà \(\mathcal L\leq\widehat R\)~; il ne peut
 donc être invoqué qu'au moyen d'une récurrence sur les sauts successifs
 de la fenêtre, et non sur un premier instant de franchissement. Tant que
 \(c\leq N\) sauts ont eu lieu dans la fenêtre, la combinaison de
@@ -1193,13 +1215,13 @@ en tout point \((t,j)\) de son domaine hybride, états intermédiaires d'une cas
 
 Les conditions précédentes sont suffisantes et utilisent des constantes globales non optimisées. Pour les paramètres de référence de la réduction bidimensionnelle étudiée numériquement, la condition \((S)\) n'est pas satisfaite. Son écart important ne doit toutefois pas être interprété comme une indication d'instabilité du régime considéré.
 
-Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation : borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à un facteur d'environ \(1{,}027\), soit un dépassement de l'ordre de \(3\,\%\) (Annexe~\ref{annexe-energie-limites}). Ce calcul ne constitue cependant pas une preuve de bornitude globale : la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.
+Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation~: borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à un facteur d'environ \(1{,}027\), soit un dépassement de l'ordre de \(3\,\%\) (Annexe~\ref{annexe-energie-limites}). Ce calcul ne constitue cependant pas une preuve de bornitude globale~: la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.
 
-Il faut donc conserver la distinction suivante :
+Il faut donc conserver la distinction suivante~:
 \begin{itemize}
 \tightlist
 \item
-les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\) ;
+les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\)~;
 \item
 la bornitude globale du régime principal étudié numériquement reste à établir, même si l'échec de \((S)\) apparaît principalement lié au conservatisme de la preuve actuelle plutôt qu'à une instabilité mise en évidence.
 \end{itemize}
@@ -1378,9 +1400,9 @@ Il existe des états pour lesquels
 \mathcal K_j\bigl(\mathcal K_i(x)\bigr).
 \]
 
-La raison est directe : le premier recâblage modifie le voisinage disponible pour le second. Appliquer les mêmes événements locaux dans un autre ordre peut donc produire un autre graphe final.
+La raison est directe~: le premier recâblage modifie le voisinage disponible pour le second. Appliquer les mêmes événements locaux dans un autre ordre peut donc produire un autre graphe final.
 
-Le noyau déterministe ne choisit pas librement entre ces ordres lorsqu'ils sont simultanés : il applique la règle d'indice croissant. En revanche, de petites différences de conditions initiales ou d'entrée peuvent déplacer les instants de franchissement des seuils et changer l'ordre effectivement réalisé.
+Le noyau déterministe ne choisit pas librement entre ces ordres lorsqu'ils sont simultanés~: il applique la règle d'indice croissant. En revanche, de petites différences de conditions initiales ou d'entrée peuvent déplacer les instants de franchissement des seuils et changer l'ordre effectivement réalisé.
 
 \begin{quote}
 \resultheading{Proposition}{prop:t1-historicite-structurelle}{ \texttt{{[}PROP{]}}} La famille des opérateurs nodaux de Kairos n'est pas commutative. La structure obtenue dépend de l'ordre des événements locaux.
@@ -1404,48 +1426,48 @@ Le présent résultat établit la première. Il ne tranche pas la seconde.
 \item
   Le modèle hybride est défini sans ambiguïté à entrée donnée.
 \item
-  La dynamique continue possède une solution unique au sens de Carathéodory ; avec \(r_P<1\), les sauts ne s'accumulent pas en temps fini, et l'exécution hybride est unique pour tout temps continu positif (Proposition~\ref{prop:t1-absence-zenon}).
+  La dynamique continue possède une solution unique au sens de Carathéodory~; avec \(r_P<1\), les sauts ne s'accumulent pas en temps fini, et l'exécution hybride est unique pour tout temps continu positif (Proposition~\ref{prop:t1-absence-zenon}).
 \item
   Le graphe reste simple et conserve son nombre d'arêtes.
 \item
   La trace est bornée par construction.
 \item
-  Le fait que les trajectoires du système complet restent bornées est démontré sous des conditions suffisantes explicites. Pour la réduction bidimensionnelle de référence, ces conditions publiées ne sont pas satisfaites ; leur analyse montre toutefois qu'elles sont fortement conservatives. La bornitude globale du régime hybride correspondant reste à établir.
+  Le fait que les trajectoires du système complet restent bornées est démontré sous des conditions suffisantes explicites. Pour la réduction bidimensionnelle de référence, ces conditions publiées ne sont pas satisfaites~; leur analyse montre toutefois qu'elles sont fortement conservatives. La bornitude globale du régime hybride correspondant reste à établir.
 \end{enumerate}
 
-Deux formes de dépendance à l'histoire sont également distinguées :
+Deux formes de dépendance à l'histoire sont également distinguées~:
 
 \begin{itemize}
 \tightlist
 \item
   la trace modifie la dynamique future, même lorsque l'état rapide
-  présent est identique ;
+  présent est identique~;
 \item
   l'ordre des Kairos peut modifier la structure finale.
 \end{itemize}
 
-Ces résultats ne montrent pas encore :
+Ces résultats ne montrent pas encore~:
 
 \begin{itemize}
 \tightlist
 \item
   que le noyau produit une différenciation à partir d'une symétrie
-  exacte ;
+  exacte~;
 \item
-  qu'il est non téléologique au sens fort ;
+  qu'il est non téléologique au sens fort~;
 \item
-  qu'il apprend ;
+  qu'il apprend~;
 \item
-  qu'il possède une interface ;
+  qu'il possède une interface~;
 \item
   qu'il s'individue.
 \end{itemize}
 
 Ces questions demandent d'autres réductions ou d'autres variables.
 
-\chapter{Réduction homogène utilisée dans le Tome II}\label{t1-reduction-homogene-tome-ii}
+\chapter{Réduction homogène utilisée dans le Tome~II}\label{t1-reduction-homogene-tome-ii}
 
-Le Tome II utilise la variété homogène
+Le Tome~II utilise la variété homogène
 
 \[
 \Delta
@@ -1461,8 +1483,8 @@ P_i=p
 
 Cette variété est invariante pendant le flot lorsque l'entrée est uniforme. Lors d'une cascade simultanée de Kairos, elle n'est pas nécessairement préservée après chaque saut élémentaire, mais elle est retrouvée à la fin de la cascade complète. Si cette cascade est regroupée en un saut composé, \(\Delta\) est invariante pour la dynamique hybride ainsi regroupée.
 
-Pour les paramètres étudiés, l'analyse des équilibres fait apparaître un repos stable, plusieurs états actifs stables et des équilibres instables intermédiaires. Les bassins des attracteurs stables contiennent des ouverts disjoints ; leur géométrie globale n'est pas déterminée ici.
+Pour les paramètres étudiés, l'analyse des équilibres fait apparaître un repos stable, plusieurs états actifs stables et des équilibres instables intermédiaires. Les bassins des attracteurs stables contiennent des ouverts disjoints~; leur géométrie globale n'est pas déterminée ici.
 
-Ce paysage autonome fournit le cadre dans lequel le Tome II définira la résistance et l'appropriation. Les expériences principales du Tome II spécialisent ensuite cette réduction à \(d=2\). Cette spécialisation appartient au régime étudié numériquement et non à la définition générale du noyau, qui conserve \(d\geq1\).
+Ce paysage autonome fournit le cadre dans lequel le Tome~II définira la résistance et l'appropriation. Les expériences principales du Tome~II spécialisent ensuite cette réduction à \(d=2\). Cette spécialisation appartient au régime étudié numériquement et non à la définition générale du noyau, qui conserve \(d\geq1\).
 
 La réduction homogène, son comportement lors des cascades complètes et l'analyse du paysage autonome sont détaillés à l'Annexe~\ref{annexe-reduction-homogene-paysage}.

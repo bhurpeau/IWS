@@ -2,20 +2,20 @@
 \label{annexe-num-objet}
 
 Cette annexe rassemble les protocoles numériques utilisés dans les
-Tomes I et II. Elle ne remplace pas les démonstrations des annexes
-précédentes. Elle précise :
+Tomes~I et~II. Elle ne remplace pas les démonstrations des annexes
+précédentes. Elle précise~:
 
 \begin{itemize}
 \item
-  quelles quantités ont été calculées ;
+  quelles quantités ont été calculées~;
 \item
-  comment les seuils et les durées ont été repérés ;
+  comment les seuils et les durées ont été repérés~;
 \item
   quelles expériences distinguent amplitude, phase et mémoire
-  d'interface ;
+  d'interface~;
 \item
   quels contrôles empêchent d'attribuer un effet au mauvais
-  mécanisme ;
+  mécanisme~;
 \item
   quelles conclusions sont robustes et quelles questions restent
   ouvertes.
@@ -29,7 +29,7 @@ Dans cette annexe, trois étiquettes de la taxonomie générale sont particuliè
 \texttt{[PROP-NUM]}
 &
 Un calcul analytique définit l'objet, puis une résolution numérique
-fournit sa valeur : racine, valeur propre, multiplicateur de Floquet,
+fournit sa valeur~: racine, valeur propre, multiplicateur de Floquet,
 période ou seuil.
 \\
 \texttt{[NUM]}
@@ -54,14 +54,14 @@ délimitent les affirmations permises.
 \label{annexe-num-tracabilite}
 
 Les résultats du cycle événementiel, des bandes de phase et de la
-mémoire d'interface ont été produits par les scripts :
+mémoire d'interface ont été produits par les scripts~:
 
 \begin{verbatim}
 fii11_cycle.py
 fii12_bands_specificity.py
 \end{verbatim}
 
-Les sorties structurées correspondantes sont :
+Les sorties structurées correspondantes sont~:
 
 \begin{verbatim}
 output_theory/fii11_report.json
@@ -81,27 +81,27 @@ la branche mobile \texttt{main}, fixe le contenu exact auquel se
 rapportent les scripts et sorties mentionnés dans la présente annexe.
 
 Pour qu'un résultat numérique soit reproductible, une archive de
-référence doit conserver ensemble :
+référence doit conserver ensemble~:
 
 \begin{itemize}
-\item le code exact ;
-\item les paramètres du modèle ;
-\item les conditions initiales ;
-\item le protocole d'exposition ;
-\item le maillage des valeurs testées ;
-\item les tolérances du solveur et de la détection d'événements ;
-\item la règle de classification finale ;
+\item le code exact~;
+\item les paramètres du modèle~;
+\item les conditions initiales~;
+\item le protocole d'exposition~;
+\item le maillage des valeurs testées~;
+\item les tolérances du solveur et de la détection d'événements~;
+\item la règle de classification finale~;
 \item le rapport produit par le script.
 \end{itemize}
 
 Cette annexe fixe les éléments conceptuels et les valeurs utilisées.
 Les réglages de bas niveau du solveur doivent rester ceux déclarés dans
-la version archivée des scripts ; ils ne sont pas réinventés ici.
+la version archivée des scripts~; ils ne sont pas réinventés ici.
 
 \section{Réduction et conventions numériques}
 \label{annexe-num-conventions}
 
-Sauf mention contraire, les expériences du Tome II utilisent la
+Sauf mention contraire, les expériences du Tome~II utilisent la
 réduction diagonale
 
 \[
@@ -119,14 +119,14 @@ que la projection transmise par composante est
 w=\tanh(x_A)=0{,}98006>0.
 \]
 Cette valeur est celle mesurée sur l'attracteur source utilisé par le
-protocole ; l'écriture \(x_A\simeq2{,}30\) n'en est qu'un arrondi de
+protocole~; l'écriture \(x_A\simeq2{,}30\) n'en est qu'un arrondi de
 présentation. Cette mesure n'est pas archivée dans le dépôt de
 référence, qui signale qu'aucune racine exacte ne reproduit \(0{,}98006\)
-et en suppose l'origine dans l'arrondi \(x_A\simeq2{,}300\) ; ni l'une ni
+et en suppose l'origine dans l'arrondi \(x_A\simeq2{,}300\)~; ni l'une ni
 l'autre origine n'est établie. Les scripts du cycle R2 de ce dépôt
 utilisent une autre valeur,
 \(w=\tanh(2{,}2959)\simeq0{,}97993\). L'écart, de l'ordre de
-\(1{,}3\cdot10^{-4}\), ne modifie que la cinquième décimale de \(g_K\) :
+\(1{,}3\cdot10^{-4}\), ne modifie que la cinquième décimale de \(g_K\)~:
 \(0{,}03607\) avec \(0{,}98006\), valeur retenue pour les résultats
 consolidés, \(0{,}03608\) avec la valeur des scripts, conservée pour la
 description des expériences historiques.
@@ -186,7 +186,7 @@ Ces valeurs sont des réglages des protocoles d'interface étudiés et ne
 modifient pas le jeu canonique du noyau.
 
 Les deux états autonomes principalement distingués après découplage
-sont :
+sont~:
 
 \[
 x\simeq0
@@ -215,13 +215,13 @@ Les Kairos sont définis par le franchissement
 p(t)=\Theta.
 \]
 
-Une simulation hybride doit donc :
+Une simulation hybride doit donc~:
 
 \begin{enumerate}
-\item intégrer le flot jusqu'au premier franchissement ;
-\item localiser l'instant de l'événement ;
-\item appliquer la loi de saut ;
-\item redémarrer l'intégration depuis l'état post-événement ;
+\item intégrer le flot jusqu'au premier franchissement~;
+\item localiser l'instant de l'événement~;
+\item appliquer la loi de saut~;
+\item redémarrer l'intégration depuis l'état post-événement~;
 \item traiter sans avancement de temps toute cascade simultanée.
 \end{enumerate}
 
@@ -231,7 +231,7 @@ quantum injecté dans la trace et la phase à laquelle une exposition
 ultérieure rencontre le système.
 
 Cette précision est particulièrement importante pour les bandes de
-phase : un faible décalage des événements peut déplacer les bords des
+phase~: un faible décalage des événements peut déplacer les bords des
 bandes sans modifier leur mécanisme.
 
 \section{Continuation de la branche résistante}
@@ -246,7 +246,7 @@ F_g(x)=0.
 L'existence et l'unicité locales de cette branche au voisinage de
 \(g_c\), ainsi que sa pente, sont démontrées
 (proposition~\ref{prop:D-bifurcation-transcritique}). La continuation
-numérique complète ce résultat local : elle prolonge la branche au-delà
+numérique complète ce résultat local~: elle prolonge la branche au-delà
 du voisinage où il s'applique et en contrôle la forme, sans en tenir
 lieu. Elle suit la racine négative issue de la bifurcation
 transcritique en
@@ -255,18 +255,18 @@ transcritique en
 g_c=0{,}0327.
 \]
 
-Pour chaque valeur de \(g\) :
+Pour chaque valeur de \(g\)~:
 
 \begin{enumerate}
-\item la racine précédente sert d'initialisation à la résolution suivante ;
-\item l'équilibre complet \((x_{\mathrm{res}},0,\theta_{\mathrm{res}})\) est reconstruit ;
-\item le Jacobien tridimensionnel est évalué ;
-\item ses trois valeurs propres sont calculées ;
+\item la racine précédente sert d'initialisation à la résolution suivante~;
+\item l'équilibre complet \((x_{\mathrm{res}},0,\theta_{\mathrm{res}})\) est reconstruit~;
+\item le Jacobien tridimensionnel est évalué~;
+\item ses trois valeurs propres sont calculées~;
 \item la plus grande partie réelle est enregistrée.
 \end{enumerate}
 
 Le balayage de référence contient \(281\) valeurs de \(g\). La paire
-complexe dominante vérifie :
+complexe dominante vérifie~:
 
 \[
 \max\Re\operatorname{spec}(J)
@@ -301,12 +301,12 @@ La localisation retenue est donc
 \]
 
 C'est la valeur du balayage historique où la plus grande partie réelle
-s'annule à la précision affichée ; elle est conservée comme telle. La
+s'annule à la précision affichée~; elle est conservée comme telle. La
 racine de la condition spectrale, recalculée de façon déterministe aux
 paramètres de référence, vaut \(0{,}12856\). Seule la condition spectrale de Hopf est
 démontrée (section~\ref{annexe-resistance-hopf-condition}). La
 localisation de \(g_H\), la pulsation et la transversalité sont
-numériques ; le premier coefficient de Lyapunov n'est pas calculé, et
+numériques~; le premier coefficient de Lyapunov n'est pas calculé, et
 la nature de la bifurcation n'est pas déterminée.
 
 La pulsation au franchissement vaut environ
@@ -360,7 +360,7 @@ g & \text{développement} & \text{racine numérique}\\
 L'accord confirme que la quasi-linéarité observée sur la branche ne
 vient pas d'un simple ajustement visuel. Elle reflète la valeur modérée,
 aux paramètres de référence, du terme quadratique, dont la forme close
-est établie à la section~\ref{annexe-resistance-second-ordre} : les
+est établie à la section~\ref{annexe-resistance-second-ordre}~: les
 contributions de \(m''(r_c)\) s'y annulent exactement.
 
 \section{Durée minimale d'appropriation sous R0}
@@ -370,7 +370,7 @@ Pour une intensité \(g\), la durée critique \(T^\ast(g)\) est repérée
 en faisant varier la durée d'une exposition rectangulaire, puis en
 classant la trajectoire après découplage.
 
-Le prédicteur linéaire non autonome est comparé à la dyade complète :
+Le prédicteur linéaire non autonome est comparé à la dyade complète~:
 
 \[
 \begin{array}{c|cc}
@@ -386,7 +386,7 @@ g & T^\ast_{\text{prédit}} & T^\ast_{\text{mesuré}}\\
 \]
 
 Le compte rendu historique de ce calcul indique un écart relatif
-inférieur à \(0{,}5\,\%\) pour les valeurs finies testées ; les
+inférieur à \(0{,}5\,\%\) pour les valeurs finies testées~; les
 données brutes correspondantes n'ont pas été retrouvées, et les valeurs
 arrondies au dixième du tableau ne permettent ni de vérifier ni
 d'infirmer cette borne. La zone de résistance est correctement classée comme
@@ -400,13 +400,13 @@ position de la selle autonome.
 \label{annexe-num-rampes}
 
 La dépendance du seuil de capture au protocole est testée à cible
-identique :
+identique~:
 
 \[
 g=0{,}10.
 \]
 
-Trois montées sont comparées : contact brutal, rampe courte de durée
+Trois montées sont comparées~: contact brutal, rampe courte de durée
 \(20\), et rampe lente de durée \(400\).
 
 Le contact brutal et la rampe courte conduisent à l'appropriation. La
@@ -433,7 +433,7 @@ calculé en deux étapes.
 Le calcul s'appuie sur un résultat démontré et en complète d'autres qui
 ne le sont pas. Pour \(g\geq0\), \(0\leq r_\chi\leq1\) et \(r_P<1\),
 l'interface au repos admet un cycle si et seulement si \(g>g_K\)
-(proposition~\ref{prop:E-existence-cycle-R2}) : l'existence est
+(proposition~\ref{prop:E-existence-cycle-R2})~: l'existence est
 analytique. L'unicité du cycle n'est pas établie. Son attractivité
 n'est constatée que numériquement, depuis les états initiaux simulés.
 Le cycle utilisé ci-dessous est celui que retient le calcul, et la
@@ -448,19 +448,19 @@ transcendante
 p\left(\Delta;\chi_\ast^+(\Delta),r_P\Theta\right)=\Theta.
 \]
 
-L'existence d'une telle solution pour \(g>g_K\) est démontrée ; la
+L'existence d'une telle solution pour \(g>g_K\) est démontrée~; la
 multiplicité des solutions n'est pas exclue. Deux méthodes ont été
 employées. Dans le script historique, la période n'est pas obtenue en
-résolvant cette équation : l'interface au repos est simulée par un
+résolvant cette équation~: l'interface au repos est simulée par un
 schéma d'Euler explicite de pas \(0{,}002\), depuis l'état nul et
 pendant \(400\) unités de temps, et \(\Delta\) est la moyenne des sept
 intervalles séparant les huit derniers Kairos. La valeur retenue est
-donc celle qu'atteint cette simulation ; elle fournit ensuite
+donc celle qu'atteint cette simulation~; elle fournit ensuite
 \(\chi_\ast^-\), \(\chi_\ast^+\), \(\theta_\infty^+\) et
 \(\theta_\infty^-\), et le tableau de la section suivante en provient.
 Dans le protocole de référence du calcul spectral
 (section~\ref{annexe-num-floquet}), la période est au contraire obtenue
-en résolvant l'équation ci-dessus : pour chaque valeur de \(g\)
+en résolvant l'équation ci-dessus~: pour chaque valeur de \(g\)
 examinée, une seule racine a été encadrée sur une grille de pas
 \(0{,}002\) en \(\Delta\), ce qui ne démontre pas l'unicité.
 
@@ -471,7 +471,7 @@ comprises entre \(g_K\) et \(0{,}16\), la période simulée au pas
 \(g=0{,}0763\), cet écart passe de \(1{,}7\cdot10^{-3}\) à
 \(7\cdot10^{-4}\), puis à \(2\cdot10^{-4}\), lorsque le pas est divisé
 par deux, puis par quatre. Ce biais est un constat sur ces valeurs et
-sur ce mode de mesure de la période ; il n'est pas présenté comme une
+sur ce mode de mesure de la période~; il n'est pas présenté comme une
 propriété générale du schéma d'Euler ni de R2. Les comparaisons
 détaillées sont archivées avec les calculs de validation.
 
@@ -488,10 +488,10 @@ La formule analytique est
 Elle est démontrée sur tout cycle admissible de l'interface, sans
 hypothèse d'unicité ni d'attractivité
 (proposition~\ref{prop:E-trace-moyenne-R2}). La valeur prédite est
-évaluée avec la période et la charge du cycle calculé ; l'accord porte
+évaluée avec la période et la charge du cycle calculé~; l'accord porte
 donc sur la mesure de la moyenne, non sur la formule.
 
-Quatre contrôles donnent :
+Quatre contrôles donnent~:
 
 \[
 \begin{array}{c|cc}
@@ -514,7 +514,7 @@ de localisation des événements ou de moyenne sur une durée finie.
 La trace périodique \(\theta_\ast(t)\) produit une matrice linéaire
 périodique \(A_g(t)\) pour le bloc \((x,v)\).
 
-La matrice fondamentale est intégrée sur une période :
+La matrice fondamentale est intégrée sur une période~:
 
 \[
 \dot\Phi_g(t)=A_g(t)\Phi_g(t),
@@ -539,7 +539,7 @@ La monodromie est
 \]
 
 L'indice \(g\) désigne le cycle retenu par le calcul pour cette valeur
-de \(g\) : aucune sélection de cycle en fonction de \(g\) n'est
+de \(g\)~: aucune sélection de cycle en fonction de \(g\) n'est
 démontrée, et la monodromie dépend du cycle choisi. Le multiplicateur
 dominant est
 
@@ -551,11 +551,11 @@ Il décrit la stabilité linéaire du repos périodique réduit porté par le
 cycle, non l'attractivité du cycle de l'interface. Deux identités
 analytiques s'appliquent à toute monodromie ainsi calculée, sous les
 hypothèses de la proposition~\ref{prop:E-determinant-monodromie}, que
-les paramètres de référence satisfont : sur un cycle,
+les paramètres de référence satisfont~: sur un cycle,
 \(\det\mathcal M_g=r_V\exp(-\gamma_0\Delta-\sqrt2\,\gamma_1\kappa_Q\chi_\ast^-/\beta)<1\),
 et \(\mu_{\max}(g)<1\) si et seulement si
 \(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\). Elles permettent
-de contrôler la cohérence de la monodromie calculée ; elles ne
+de contrôler la cohérence de la monodromie calculée~; elles ne
 déterminent pas \(g_F\).
 
 Le seuil \(g_F\) est repéré par
@@ -564,11 +564,11 @@ Le seuil \(g_F\) est repéré par
 \mu_{\max}(g_F)=1.
 \]
 
-Le protocole de référence du calcul est le suivant : \(r_V=0{,}5\)
-et \(w=0{,}98006\), valeurs de la table des paramètres ; cycle de
+Le protocole de référence du calcul est le suivant~: \(r_V=0{,}5\)
+et \(w=0{,}98006\), valeurs de la table des paramètres~; cycle de
 l'interface obtenu en résolvant l'équation de la période
-(section~\ref{annexe-num-cycle-r2}) ; trace périodique exacte sur ce
-cycle ; monodromie \(\mathcal M_g=R_V\Phi_g(\Delta(g))\), prise d'un
+(section~\ref{annexe-num-cycle-r2})~; trace périodique exacte sur ce
+cycle~; monodromie \(\mathcal M_g=R_V\Phi_g(\Delta(g))\), prise d'un
 instant suivant immédiatement un Kairos à l'instant correspondant du
 cycle suivant, la matrice fondamentale étant intégrée par un schéma de
 Runge--Kutta d'ordre~\(4\). Le calcul donne
@@ -580,33 +580,33 @@ Runge--Kutta d'ordre~\(4\). Le calcul donne
 \]
 
 La valeur calculée est \(0{,}07526\). Elle est proche de la limite
-d'arrondi à quatre décimales : les variantes de méthode examinées
+d'arrondi à quatre décimales~: les variantes de méthode examinées
 (schéma d'Euler, période simulée) la déplacent de moins de
 \(2\cdot10^{-5}\), et certaines d'entre elles conduisent à l'arrondi
 \(0{,}0752\).
 
 Le seuil est localisé sur une grille déclarée de l'intervalle
 \([1{,}02\,g_K;0{,}16]\), de pas \(5\cdot10^{-4}\). Le signe de
-\(\mu_{\max}-1\) a été vérifié aux bornes ; un seul changement de signe
+\(\mu_{\max}-1\) a été vérifié aux bornes~; un seul changement de signe
 a été détecté sur la grille, entre \(0{,}07480\) et \(0{,}07530\), puis
 localisé par dichotomie dans cet intervalle. En ce point, le
 multiplicateur critique est réel et vaut \(+1\). Ce constat porte sur
-une grille finie : il n'exclut pas d'autres franchissements entre les
+une grille finie~: il n'exclut pas d'autres franchissements entre les
 points de la grille ou hors de l'intervalle examiné, et n'établit ni
 l'unicité ni la localisation analytique d'un franchissement. Aux points
 de la grille, \(\mu_{\max}<1\) en deçà de l'intervalle d'encadrement et
-\(\mu_{\max}>1\) au-delà ; aucune stabilité ni instabilité n'en est
+\(\mu_{\max}>1\) au-delà~; aucune stabilité ni instabilité n'en est
 déduite entre ces points, ni en général.
 
 Le rayon spectral calculé n'est pas monotone en \(g\) sur cette
-grille : il décroît localement vers \(g\simeq0{,}038\) et
+grille~: il décroît localement vers \(g\simeq0{,}038\) et
 \(g\simeq0{,}045\), puis, au-delà d'un maximum voisin de \(1{,}49\)
 atteint vers \(g\simeq0{,}124\), jusqu'à \(g=0{,}16\), en restant
 supérieur à \(1\). Cette non-monotonie est une observation numérique
 sur une grille, non un contre-exemple analytique certifié.
 
 Les deux identités analytiques rappelées ci-dessus sont vérifiées par
-la monodromie calculée : le déterminant coïncide avec sa forme close à
+la monodromie calculée~: le déterminant coïncide avec sa forme close à
 \(10^{-13}\) près en valeur relative, et le critère de Schur--Jury
 s'accorde avec le rayon spectral en tous les points de contrôle.
 
@@ -615,26 +615,26 @@ s'accorde avec le rayon spectral en tous les points de contrôle.
 script historique. Ce script calcule la matrice fondamentale par un
 schéma d'Euler explicite de pas \(0{,}002\), sur une période du cycle
 simulé, avec \(w=\tanh(2{,}2959)\), et sans appliquer la matrice
-\(R_V\) au Kairos : son protocole effectif correspond à \(r_V=1\),
+\(R_V\) au Kairos~: son protocole effectif correspond à \(r_V=1\),
 alors que la table des paramètres déclare \(r_V=0{,}5\). Le calcul
 historique est donc reproduit, mais il ne correspond pas au reset
-déclaré ; il ne s'agit pas d'une erreur de calcul. L'écart entre
+déclaré~; il ne s'agit pas d'une erreur de calcul. L'écart entre
 \(0{,}0763\) et \(0{,}0753\) provient très majoritairement du reset
-(environ \(-1{,}0\cdot10^{-3}\)) ; la différence entre les deux valeurs
+(environ \(-1{,}0\cdot10^{-3}\))~; la différence entre les deux valeurs
 de \(w\) y contribue faiblement, pour environ \(-1\cdot10^{-5}\), et
 les méthodes de calcul de la période et de la matrice fondamentale pour
 moins de \(2\cdot10^{-5}\). La dichotomie historique supposait, sans le
-vérifier, un changement de signe aux bornes ; la vérification a
+vérifier, un changement de signe aux bornes~; la vérification a
 posteriori le confirme. Dans ce protocole historique, le critère
 quasi-statique ci-dessous donnait \(0{,}0760\), soit un écart relatif
-d'environ \(0{,}4\,\%\) au seuil historique ; cet accord ne vaut que
+d'environ \(0{,}4\,\%\) au seuil historique~; cet accord ne vaut que
 pour \(r_V=1\).
 
 L'existence, l'unicité et la
 localisation analytique d'un franchissement en \(g\), ainsi que la
 monotonie de \(\mu_{\max}\), ne sont pas démontrées
 (\S\,\ref{annexe-interfaces-limites}). En un tel point, le
-multiplicateur critique vaut \(+1\) ou \(-1\) ; ce constat ponctuel
+multiplicateur critique vaut \(+1\) ou \(-1\)~; ce constat ponctuel
 n'est pas un théorème de bifurcation.
 
 Le critère quasi-statique
@@ -650,12 +650,12 @@ donne
 \]
 
 Cette valeur est évaluée avec \(w=0{,}98006\), sur le cycle obtenu en
-résolvant l'équation de la période ; elle dépend de \(w\), mais pas de
+résolvant l'équation de la période~; elle dépend de \(w\), mais pas de
 \(r_V\). L'écart relatif \((g_F^{qs}-g_F)/g_F\) vaut environ
-\(+1\,\%\) : l'approximation quasi-statique surestime le seuil.
+\(+1\,\%\)~: l'approximation quasi-statique surestime le seuil.
 
 Au seuil, la période du cycle vaut \(\Delta(g_F)\simeq4{,}54\), de
-sorte que \(\beta\Delta\simeq0{,}55\) : la période n'est pas petite
+sorte que \(\beta\Delta\simeq0{,}55\)~: la période n'est pas petite
 devant le temps d'oubli
 
 \[
@@ -665,18 +665,18 @@ devant le temps d'oubli
 Sur un cycle, la trace varie d'un facteur
 \(e^{\beta\Delta}\simeq1{,}7\), de \(\theta_\ast^-\simeq0{,}198\) à
 \(\theta_\ast^+\simeq0{,}342\), de part et d'autre de
-\(\theta_{\mathrm{ign}}\simeq0{,}267\) : le coefficient
+\(\theta_{\mathrm{ign}}\simeq0{,}267\)~: le coefficient
 \(\zeta-m(\sqrt2\,\theta)\) de la matrice linéaire change de signe au
 cours de chaque cycle. La séparation des temps ne fournit donc qu'une
 justification heuristique, et partielle, de l'approximation
 quasi-statique. L'écart d'environ \(1\,\%\) est un constat numérique
-aux paramètres de référence ; aucune estimation analytique de l'erreur
+aux paramètres de référence~; aucune estimation analytique de l'erreur
 quasi-statique n'est établie.
 
 Le symbole \(g_F^{qs}\) reste une approximation de \(g_F\), et non un
 seuil supplémentaire. Dans ce critère, l'identité
 \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) est un changement de
-variable exact ; seul le remplacement de la trace périodique par sa
+variable exact~; seul le remplacement de la trace périodique par sa
 moyenne \(\bar\theta\) est une approximation.
 
 \section{Rampe sur la résistance pulsée}
@@ -721,10 +721,10 @@ La première exposition ne produit pas d'appropriation. Elle laisse un
 état résiduel qui évolue librement pendant \(D\). Une seconde
 exposition est ensuite appliquée.
 
-L'issue est classée après découplage : \(S\) si la trajectoire rejoint
+L'issue est classée après découplage~: \(S\) si la trajectoire rejoint
 le puits positif, et échec sinon.
 
-Le balayage produit la signature :
+Le balayage produit la signature~:
 
 \begin{verbatim}
 D :  2 ......................................60
@@ -817,7 +817,7 @@ La seconde exposition ne déstabilise pas instantanément le repos.
 L'interface doit d'abord reconstruire une charge suffisante.
 
 Le temps de recharge est mesuré indépendamment sur l'application de
-retour :
+retour~:
 
 \[
 \boxed{t_c=4{,}74.}
@@ -825,7 +825,7 @@ retour :
 
 La phase pertinente n'est donc pas celle de l'état au début de la
 seconde exposition, mais celle qu'il aurait au moment où l'instabilité
-devient active : \(D+t_c\).
+devient active~: \(D+t_c\).
 
 Le critère testé est
 
@@ -837,7 +837,7 @@ x_{\mathrm{lib}}(D+t_c)>0.
 }
 \]
 
-Aucune constante n'est ajustée sur le balayage des délais : \(\omega\)
+Aucune constante n'est ajustée sur le balayage des délais~: \(\omega\)
 vient de la linéarisation autonome, l'état initial vient du découplage
 mesuré et \(t_c\) est mesuré séparément sur la carte.
 
@@ -883,7 +883,7 @@ e^8.
 \]
 
 Dans ce régime, l'amplitude résiduelle décide donc moins que son signe.
-Le côté positif est amplifié vers le puits positif ; le côté négatif
+Le côté positif est amplifié vers le puits positif~; le côté négatif
 est capturé par la résistance.
 
 \section{Trois régimes de mémoire temporelle}
@@ -943,8 +943,8 @@ La forme générique
 A(D)\cos(\omega D+\varphi_0)>A_{\mathrm{crit}}
 \]
 
-doit donc être lue ainsi : dans le régime de phase,
-\(A_{\mathrm{crit}}\simeq0\) ; près de l'extinction, l'amplitude et la
+doit donc être lue ainsi~: dans le régime de phase,
+\(A_{\mathrm{crit}}\simeq0\)~; près de l'extinction, l'amplitude et la
 structure fine des bassins ne peuvent plus être négligées.
 
 \section{Contrôle à charge livrée comparable}
@@ -960,7 +960,7 @@ Q_{\mathrm{net}}
 \kappa_Q\chi_n^-.
 \]
 
-Deux délais donnent des charges presque identiques :
+Deux délais donnent des charges presque identiques~:
 
 \[
 D=14
@@ -987,7 +987,7 @@ sommation. La phase de réception est nécessaire.
 \section{Amorçage scalaire de l'interface}
 \label{annexe-num-amorcage-scalaire}
 
-Une variable lente scalaire est ajoutée :
+Une variable lente scalaire est ajoutée~:
 
 \[
 \dot s=\varepsilon_s(\chi-s),
@@ -1016,7 +1016,7 @@ c_s=8.
 Une première exposition sous-critique de durée \(41{,}9\) est suivie
 d'un délai d'oubli de \(300\).
 
-Après ce délai, \(\theta\) désignant la composante de trace :
+Après ce délai, \(\theta\) désignant la composante de trace~:
 
 \[
 |x|\simeq10^{-18},
@@ -1057,7 +1057,7 @@ Les durées \(T_2\) sont balayées dans une fenêtre où la phase produit
 des bandes d'appropriation.
 
 L'expérience initiale compare deux états strictement identiques, sauf
-pour la valeur de \(s\) au début de la seconde exposition :
+pour la valeur de \(s\) au début de la seconde exposition~:
 
 \[
 \begin{array}{c|cc}
@@ -1069,13 +1069,13 @@ s_0=0{,}0095 & 24/24 & T_2\leq40
 \]
 
 La première exposition n'a changé aucun bassin autonome, mais elle a
-modifié l'accessibilité future de ces bassins :
+modifié l'accessibilité future de ces bassins~:
 
 \[
 \boxed{T_2^\ast<T_1^\ast.}
 \]
 
-Le seuil soutenu varie très peu :
+Le seuil soutenu varie très peu~:
 
 \[
 \Delta g_{\mathrm{app}}=-0{,}0014.
@@ -1085,7 +1085,7 @@ La mémoire d'interface change donc surtout ce qui est accessible dans
 la durée finie d'une rencontre, et non ce qui devient possible après
 une exposition infiniment longue.
 
-\section{Contrôle : gain constant contre boucle dynamique}
+\section{Contrôle~: gain constant contre boucle dynamique}
 \label{annexe-num-controle-gain-boucle}
 
 L'effet précédent peut venir d'une simple tête d'avance due au gain
@@ -1105,7 +1105,7 @@ Trois bras sont comparés pour \(T_2=40,\ldots,155\).
 \end{array}
 \]
 
-Le résultat impose une interprétation prudente :
+Le résultat impose une interprétation prudente~:
 
 \[
 \boxed{
@@ -1198,11 +1198,11 @@ passées et le contenu actuellement présenté.
 Le modèle est simulé en dimension deux avec le préconditionneur complet
 \(M(\tau)\).
 
-Le protocole est :
+Le protocole est~:
 
 \begin{enumerate}
-\item première exposition dans la direction \(u_1\) ;
-\item délai d'oubli de \(300\) ;
+\item première exposition dans la direction \(u_1\)~;
+\item délai d'oubli de \(300\)~;
 \item seconde exposition dans l'une des directions
   \[
   u_1,
@@ -1217,7 +1217,7 @@ Le protocole est :
 La petite perturbation initiale est appariée au début de la seconde
 exposition dans tous les bras.
 
-Cette précaution est nécessaire : sans elle, l'érosion de la
+Cette précaution est nécessaire~: sans elle, l'érosion de la
 perturbation pendant le long délai d'oubli peut masquer la mémoire
 d'interface et produire une différence qui vient seulement de
 l'amplitude initiale disponible.
@@ -1265,7 +1265,7 @@ scalaire mémorise qu'une exposition a eu lieu, mais pas son contenu.
 
 \subsection{La mémoire vectorielle est directionnelle}
 
-Pour la même direction, la facilitation est conservée :
+Pour la même direction, la facilitation est conservée~:
 
 \[
 5/12>2/12.
@@ -1277,7 +1277,7 @@ Pour la direction orthogonale,
 \left\langle\IWSMem,u_\perp\right\rangle=0.
 \]
 
-L'amorce devient exactement invisible dans la règle de compatibilité :
+L'amorce devient exactement invisible dans la règle de compatibilité~:
 
 \[
 2/12=2/12
@@ -1335,36 +1335,36 @@ Il reste à tester plusieurs partenaires de directions voisines, la transférabi
 \text{Conclusion}
 \\
 \hline
-Les bandes viennent-elles de la dose ?
+Les bandes viennent-elles de la dose~?
 &
 \(D=14\) et \(D=26\), charges \(8{,}255\) et \(8{,}322\)
 &
-Non : issues opposées malgré une dose comparable.
+Non~: issues opposées malgré une dose comparable.
 \\
-L'amorçage vient-il d'une boucle cumulative ?
+L'amorçage vient-il d'une boucle cumulative~?
 &
 Gain constant contre gain dynamique
 &
-Principalement de la tête d'avance ; boucle secondaire.
+Principalement de la tête d'avance~; boucle secondaire.
 \\
-La mémoire scalaire code-t-elle un contenu ?
+La mémoire scalaire code-t-elle un contenu~?
 &
 Même, orthogonale et opposée
 &
-Non : facilitation identique.
+Non~: facilitation identique.
 \\
-La mémoire vectorielle est-elle sélective ?
+La mémoire vectorielle est-elle sélective~?
 &
 Produit scalaire nul ou négatif
 &
-Oui : neutralité orthogonale et inhibition opposée.
+Oui~: neutralité orthogonale et inhibition opposée.
 \\
 Une valeur négative de \(c_s\) suffit-elle à produire une habituation
-scalaire ?
+scalaire~?
 &
 \(c_s=-8\) puis \(c_s=-2\)
 &
-Non concluante : anti-écriture ou effet trop faible.
+Non concluante~: anti-écriture ou effet trop faible.
 \\
 \hline
 \end{tabular}
@@ -1373,7 +1373,7 @@ Non concluante : anti-écriture ou effet trop faible.
 \section{Hiérarchie des résultats numériques}
 \label{annexe-num-hierarchie-resultats}
 
-Les résultats du Tome II s'organisent en quatre niveaux.
+Les résultats du Tome~II s'organisent en quatre niveaux.
 
 \subsection{Structure locale}
 
@@ -1400,7 +1400,7 @@ g_K=0{,}03607
 marque l'apparition d'une activité événementielle soutenue. Ce seuil
 est donné par une formule close, et ses trois caractérisations
 (pression asymptotique, premiers passages répétés, existence d'un
-cycle) sont démontrées (section~\ref{annexe-r2-cycle-fixe}) ; seule sa
+cycle) sont démontrées (section~\ref{annexe-r2-cycle-fixe})~; seule sa
 valeur décimale est numérique.
 
 \subsection{Franchissement de bassin}
@@ -1430,42 +1430,42 @@ g_K<g_F<g_{\mathrm{app}}^{R2}<0{,}30<g_H^{R2}
 \]
 
 la dernière inégalité n'ayant de sens que si \(g_H^{R2}\) existe. Cette
-chaîne est numérique : son ordre analytique reste ouvert
+chaîne est numérique~: son ordre analytique reste ouvert
 (\S\,\ref{annexe-interfaces-limites}). Elle compare en outre des valeurs
-issues de protocoles différents : \(g_{\mathrm{app}}^{R2}\) et la borne
+issues de protocoles différents~: \(g_{\mathrm{app}}^{R2}\) et la borne
 sur \(g_H^{R2}\) proviennent d'expériences historiques qui n'ont pas été
 recalculées sous le protocole de référence de \(g_F\).
 
 \section{Sources d'incertitude}
 \label{annexe-num-incertitudes}
 
-Les principales sources d'incertitude sont :
+Les principales sources d'incertitude sont~:
 
 \begin{itemize}
-\item la résolution du balayage en \(g\), \(T\) ou \(D\) ;
-\item la localisation numérique des Kairos ;
-\item la durée finie utilisée pour classer une trajectoire ;
-\item la proximité d'une séparatrice ;
-\item l'érosion d'une petite perturbation pendant un long délai ;
+\item la résolution du balayage en \(g\), \(T\) ou \(D\)~;
+\item la localisation numérique des Kairos~;
+\item la durée finie utilisée pour classer une trajectoire~;
+\item la proximité d'une séparatrice~;
+\item l'érosion d'une petite perturbation pendant un long délai~;
 \item la sensibilité des bords de bande à la non-linéarité de la capture.
 \end{itemize}
 
 Une valeur de seuil obtenue sur une grille est donc accompagnée de son
-statut : formule, racine numérique, borne ou valeur protocolaire. Cette
+statut~: formule, racine numérique, borne ou valeur protocolaire. Cette
 distinction est plus importante qu'un nombre excessif de décimales.
 
 \section{Tests de robustesse recommandés}
 \label{annexe-num-tests-recommandes}
 
 Avant de figer une version destinée à diffusion, les scripts doivent
-permettre les tests suivants :
+permettre les tests suivants~:
 
 \begin{enumerate}
-\item division par deux des tolérances du solveur ;
-\item raffinement local du maillage autour des seuils ;
-\item doublement de la durée autonome utilisée pour classifier l'issue ;
-\item déplacement contrôlé de la perturbation initiale ;
-\item répétition avec une localisation d'événements plus stricte ;
+\item division par deux des tolérances du solveur~;
+\item raffinement local du maillage autour des seuils~;
+\item doublement de la durée autonome utilisée pour classifier l'issue~;
+\item déplacement contrôlé de la perturbation initiale~;
+\item répétition avec une localisation d'événements plus stricte~;
 \item vérification des identités analytiques
   \[
   \bar\theta=\frac{\kappa_Q\chi_\ast^-}{\beta\Delta}
@@ -1478,8 +1478,8 @@ permettre les tests suivants :
   \(\det\mathcal M_g\) et de l'équivalence entre
   \(\mu_{\max}(g)<1\) et
   \(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\), avec la
-  convention de saut \(R_V\) déclarée ;
-\item conservation des mêmes perturbations dans les comparaisons appariées ;
+  convention de saut \(R_V\) déclarée~;
+\item conservation des mêmes perturbations dans les comparaisons appariées~;
 \item export du rapport complet en format structuré.
 \end{enumerate}
 
@@ -1536,20 +1536,20 @@ g_H^{R2}
 
 devront être recalculées sous cette loi.
 
-\subsection*{Raccord avec le Tome III}
+\subsection*{Raccord avec le Tome~III}
 
 La question de l'ordre des histoires n'est plus laissée ouverte ici.
-Le Tome III distingue trois mécanismes susceptibles de produire une
-différence entre deux ordres d'épisodes : la pondération de récence,
+Le Tome~III distingue trois mécanismes susceptibles de produire une
+différence entre deux ordres d'épisodes~: la pondération de récence,
 la conditionnalité de l'écriture et le chevauchement des transitoires.
 La présente annexe reste consacrée au soutien numérique des mécanismes
-des Tomes I et II ; l'analyse de la composition des histoires relève
-désormais du Tome III.
+des Tomes~I et~II~; l'analyse de la composition des histoires relève
+désormais du Tome~III.
 
 \section{Conclusion}
 \label{annexe-num-conclusion}
 
-Les expériences numériques établissent une chaîne cohérente :
+Les expériences numériques établissent une chaîne cohérente~:
 
 \[
 \boxed{
@@ -1568,7 +1568,7 @@ produit facilitation, neutralité ou inhibition.
 \]
 
 Ce résultat ne constitue pas une preuve globale de l'individuation. Il
-fournit les briques numériques nécessaires à son étude :
+fournit les briques numériques nécessaires à son étude~:
 
 \[
 \text{appropriation des bassins}

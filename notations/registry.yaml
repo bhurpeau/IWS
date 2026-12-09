@@ -10976,7 +10976,7 @@ objets:
   phase: G0.2bis
   designation: Seuil d'activité événementielle soutenue g_K
   notations:
-  - forme: g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}=0{,}03608
+  - forme: g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}
     portee: livre II, annexes E–F
   nature: constante
   type: null
@@ -11000,11 +11000,19 @@ objets:
   motif_statut: l. 778
   confiance: haute
   notation_canonique: ''
+  remarques: 'Forme canonique symbolique, indépendante des valeurs numériques (A-CS-39). Valeur retenue : g_K =
+    0,03607 (P4 : w = 0,98006 ; 0,03607467), Annexes E et F et Tome II depuis CS4 (A-CS-32). Valeur historique :
+    0,03608 (w = tanh(2,2959) = 0,97993416 ; 0,03607930), conservée pour les expériences historiques et dans les
+    archives G0.'
   granularite: element
   revisions:
   - phase: G0.2bis
     nature: ajout
     motif: objet nouveau, lecture intégrale G0.2bis
+  - phase: CS6
+    nature: correction
+    motif: 'A-CS-39 : valeur numérique 0{,}03608 retirée de la forme notationnelle ; valeurs retenue (0,03607, P4,
+      A-CS-32) et historique (0,03608) documentées dans remarques'
   provenance_definition: LOCAL
 - id: I.R2.FLOQUET_THRESHOLD
   phase: G0.2bis

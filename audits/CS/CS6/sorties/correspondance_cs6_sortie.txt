@@ -1,0 +1,141 @@
+labels : 541 ; {'inchangé': 482, 'renuméroté': 43, 'nouveau': 16}
+types (état final) : {'structure': 421, 'énoncé': 64, 'figure': 5, 'équation': 50, 'autre': 1}
+numéros partagés entre types dans l'état final : 88
+  A.1      structure annexe-existence-objet ; énoncé prop:A-existence-unicite-locale
+  A.2      structure annexe-existence-normes ; énoncé prop:A-non-explosion-flot
+  A.3      structure annexe-existence-matrice-relationnelle ; énoncé prop:A-absence-zenon
+  A.4      structure annexe-existence-tanh ; énoncé prop:A-execution-hybride-unique
+  B.1      structure annexe-energie-but ; énoncé prop:B-bornitude-conditionnelle
+  B.2      structure annexe-energie-hypotheses ; énoncé prop:B-temoin-non-vacuite
+  C.1      structure annexe-reduction-objet ; énoncé prop:C-invariance-flot-delta
+  C.2      structure annexe-reduction-deux-reductions ; énoncé prop:C-invariance-cascade-delta
+  C.3      structure annexe-reduction-invariance-flot ; énoncé prop:C-equilibres-structurels
+  C.4      structure annexe-reduction-cascade ; énoncé prop:C-extinction-structurelle
+  D.1      structure annexe-resistance-objet ; énoncé prop:D-repos-invariant
+  D.2      structure annexe-resistance-systeme ; énoncé prop:D-bifurcation-transcritique
+  D.3      structure annexe-resistance-repos-invariant ; énoncé prop:D-solutions-forcees
+  D.4      structure annexe-resistance-gc ; énoncé def:D-appropriation
+  E.1      structure annexe-interfaces-objet ; énoncé prop:E-transport-seuil-R1
+  E.3      structure annexe-r1-transport-seuil ; énoncé prop:E-gK-premiers-passages
+  E.4      structure annexe-r1-protection ; énoncé prop:E-existence-cycle-R2
+  E.5      structure annexe-r1-fenetre-initiale ; énoncé prop:E-trace-moyenne-R2
+  E.6      structure annexe-r1-absence-hysteresis ; énoncé prop:E-determinant-monodromie
+  E.7      structure annexe-r1-duree ; énoncé prop:E-decroissance-monodromie
+  G.1      structure annexe-histoires-objet ; énoncé lem:G-transport-prefixe ; équation eq:annexe-G-composition
+  G.2      structure annexe-histoires-monoide ; énoncé prop:G-congruence-nerode ; équation eq:annexe-G-quotient-gauche
+  G.3      structure annexe-histoires-admissibilite ; énoncé prop:G-ancree-maximalite ; équation eq:annexe-G-concatenation-executions
+  G.4      structure annexe-histoires-observation ; énoncé prop:G-c-independance-quotient ; équation eq:annexe-G-compatibilite-suffixe
+  G.5      structure annexe-histoires-equivalence ; énoncé prop:G-monotonie-observabilite ; équation eq:annexe-G-equivalence
+  G.6      structure annexe-histoires-transport ; équation eq:annexe-G-equivalence-ancree
+  G.7      structure annexe-histoires-nerode ; équation eq:annexe-G-identite-transport
+  G.8      structure annexe-histoires-budgets ; équation eq:annexe-G-transport
+  G.9      autre eq:annexe-G-nerode-congruence ; structure annexe-histoires-c-independance
+  G.10     structure annexe-histoires-monotonie ; équation eq:annexe-G-complexite-vectorielle
+  G.11     structure annexe-histoires-systeme-inverse ; équation eq:annexe-G-budget-vectoriel
+  G.12     structure annexe-histoires-consequences ; équation eq:annexe-G-longueur-separation
+  G.13     structure annexe-histoires-table-portee ; équation eq:annexe-G-monotonie
+  G.14     structure annexe-histoires-notations ; équation eq:annexe-G-ordre-produit
+  G.15     structure annexe-histoires-conclusion ; équation eq:annexe-G-projection-quotients
+  H.1      structure annexe-H-objet ; énoncé thm:H-contenu-survivant ; équation eq:annexe-H-regraine
+  H.2      structure annexe-H-etat-sonde ; énoncé cor:H-prediction-prefixe ; équation eq:annexe-H-extinction
+  H.3      structure annexe-H-hypotheses ; énoncé cor:H-equation-seuil ; équation eq:annexe-H-etat-reduit
+  H.4      structure annexe-H-theoreme ; énoncé cor:H-compression-sous-critique ; équation eq:annexe-H-theoreme-reduction
+  H.5      structure annexe-H-prefixes ; énoncé prop:H-compression-structurelle ; équation eq:annexe-H-definition-omega
+  H.6      structure annexe-H-seuil ; énoncé cor:H-localisation-bascules ; équation eq:annexe-H-carte-ecriture
+  H.7      structure annexe-H-compression-sous-critique ; énoncé prop:H-extinction-approchee ; équation eq:annexe-H-delta
+  H.8      structure annexe-H-motifs ; équation eq:annexe-H-composition
+  H.9      structure annexe-H-extinction-approchee ; équation eq:annexe-H-omega-seuil
+  H.10     structure annexe-H-verifications ; équation eq:annexe-H-seuil-general
+  H.11     structure annexe-H-limites ; équation eq:annexe-H-seuil-translation
+  H.12     structure annexe-H-dependances ; équation eq:annexe-H-superposition
+  H.13     structure annexe-H-notations ; équation eq:annexe-H-compression-equivalence
+  H.14     structure annexe-H-conclusion ; équation eq:annexe-H-preimage-frontiere
+  I.1      structure annexe-I-objet ; énoncé lem:I-invariance-alignee ; équation eq:annexe-I-injection
+  I.2      structure annexe-I-cadre ; énoncé prop:I-etat-lent-aligne ; équation eq:annexe-I-inertie
+  I.3      structure annexe-I-hypotheses ; énoncé cor:I-emboitement-resumes ; équation eq:annexe-I-proposition
+  I.4      structure annexe-I-lemme-invariance ; énoncé cor:I-localisation-bascules ; équation eq:annexe-I-definition-Omega
+  I.5      structure annexe-I-suffisance-etat-lent ; énoncé cor:I-factorisation-ablation ; équation eq:annexe-I-restriction-H
+  I.6      structure annexe-I-relation-H ; équation eq:annexe-I-Sigma
+  J.1      structure annexe-J-objet ; énoncé prop:J-pli-couture ; équation eq:annexe-J-K
+  J.2      structure annexe-J-domaines ; énoncé cor:J-axe-type ; équation eq:annexe-J-factorisation-cellule
+  J.3      structure annexe-J-signature ; énoncé cor:J-domaine-realisable ; équation eq:annexe-J-decomposition
+  K.1      structure annexe-K-objet ; énoncé lem:K-identite-executions
+  K.2      structure annexe-K-deux-presentations ; énoncé thm:K-equivalence-plasticite
+  K.3      structure annexe-K-hypotheses ; énoncé cor:K-horloge-ontologie
+  K.4      structure annexe-K-correspondance ; énoncé prop:K-cinquieme-coordonnee
+  K.5      structure annexe-K-theoreme ; énoncé cor:K-invariance-frontiere
+  L.1      structure annexe-L-objet ; énoncé def:L-profondeur-separabilite ; équation eq:annexe-L-separateurs
+  L.2      structure annexe-L-separateurs ; énoncé prop:L-inegalite-ultrametrique ; équation eq:annexe-L-ell
+  L.3      structure annexe-L-inegalite ; énoncé cor:L-geometrie-ultrametrique ; équation eq:annexe-L-ell-forte
+  L.4      structure annexe-L-distance ; énoncé cor:L-boules-budgets ; équation eq:annexe-L-distance
+  L.5      structure annexe-L-filtration ; énoncé prop:L-jauges-filtration ; équation eq:annexe-L-boules
+  L.6      structure annexe-L-jauges ; énoncé cor:L-invariance-rebapteme ; équation eq:annexe-L-monotonie-ell
+  7.1      structure t1-existence-et-unicite-entre-deux-evenements ; énoncé prop:t1-existence-flot
+  8.1      structure t1-cas-sans-preconditionnement-historique ; énoncé prop:t1-bornitude-conditionnelle
+  10.1     structure t1-la-trace-modifie-le-futur ; énoncé prop:t1-trace-modifie-futur
+  10.2     structure t1-lordre-des-kairos-modifie-le-graphe ; énoncé prop:t1-historicite-structurelle
+  17.1     structure t2-naissance-par-bifurcation-transcritique ; énoncé prop:t2-branche-resistante
+  17.2     structure t2-developpement-local ; énoncé prop:t2-rupture-hopf
+  18.1     figure fig:t2-trois-seuils ; structure t2-g_c-seuil-de-stabilite-locale
+  19.1     figure fig:t2-duree-appropriation ; structure t2-definition-par-les-bassins-def ; énoncé def:t2-appropriation
+  23.1     structure t2-cycle-au-repos ; énoncé prop:t2-existence-cycle
+  27.1     structure t2-memoire-scalaire ; énoncé def:t2-amorcage-interface
+  33.1     structure t3-pourquoi-la-trajectoire-ne-suffit-pas ; équation eq:t3-composition-histoires
+  33.2     structure t3-histoires-episodes-composition ; équation eq:t3-equivalence-observationnelle
+  34.1     structure t3-classe-histoires-compressibles ; énoncé prop:t3-compression-sous-critique ; équation eq:t3-difference-recence
+  35.1     structure t3-episode-realisation-heritee ; équation eq:t3-ecriture-conditionnee
+  35.2     structure t3-memoire-heritee-modifie-ecriture ; équation eq:t3-episode-change-issue
+  36.1     structure t3-accessibilite-propriete-realisation ; équation eq:t3-accessibilite
+  37.1     figure fig:t3-frontiere-reponse ; structure t3-regions-reponse
+  38.1     figure fig:t3-raccord-frontiere ; structure t3-inference-frontieres
+  38.2     figure fig:t3-separabilite-budgets ; structure t3-geometrie-n-identifie-pas-histoire
+numéros codés en dur (FR, hors \ref) :
+total des numéros codés en dur : 0
+numéros nus de la colonne des dépendances (TABLE_ENONCES.tex) :
+  l. 37  prop:A-non-explosion-flot  « A.1 » (A.1) → énoncé ['prop:A-existence-unicite-locale'] ; autres : ['annexe-existence-objet']
+  l. 38  prop:A-absence-zenon  « A.2 » (A.2) → énoncé ['prop:A-non-explosion-flot'] ; autres : ['annexe-existence-normes']
+  l. 39  prop:A-execution-hybride-unique  « A.1--A.3 » (A.1) → énoncé ['prop:A-existence-unicite-locale'] ; autres : ['annexe-existence-objet']
+  l. 39  prop:A-execution-hybride-unique  « A.1--A.3 » (A.3) → énoncé ['prop:A-absence-zenon'] ; autres : ['annexe-existence-matrice-relationnelle']
+  l. 41  prop:B-bornitude-conditionnelle  « A.3 » (A.3) → énoncé ['prop:A-absence-zenon'] ; autres : ['annexe-existence-matrice-relationnelle']
+  l. 42  prop:B-temoin-non-vacuite  « B.1 » (B.1) → énoncé ['prop:B-bornitude-conditionnelle'] ; autres : ['annexe-energie-but']
+  l. 45  prop:C-invariance-cascade-delta  « C.1 » (C.1) → énoncé ['prop:C-invariance-flot-delta'] ; autres : ['annexe-reduction-objet']
+  l. 46  prop:C-equilibres-structurels  « C.1--C.2 » (C.1) → énoncé ['prop:C-invariance-flot-delta'] ; autres : ['annexe-reduction-objet']
+  l. 46  prop:C-equilibres-structurels  « C.1--C.2 » (C.2) → énoncé ['prop:C-invariance-cascade-delta'] ; autres : ['annexe-reduction-deux-reductions']
+  l. 47  prop:C-extinction-structurelle  « C.3 » (C.3) → énoncé ['prop:C-equilibres-structurels'] ; autres : ['annexe-reduction-invariance-flot']
+  l. 50  prop:D-bifurcation-transcritique  « D.1 » (D.1) → énoncé ['prop:D-repos-invariant'] ; autres : ['annexe-resistance-objet']
+  l. 57  prop:E-existence-cycle-R2  « E.3 » (E.3) → énoncé ['prop:E-gK-premiers-passages'] ; autres : ['annexe-r1-transport-seuil']
+  l. 59  prop:E-determinant-monodromie  « E.5 » (E.5) → énoncé ['prop:E-trace-moyenne-R2'] ; autres : ['annexe-r1-fenetre-initiale']
+  l. 60  prop:E-decroissance-monodromie  « E.6 » (E.6) → énoncé ['prop:E-determinant-monodromie'] ; autres : ['annexe-r1-absence-hysteresis']
+  l. 63  prop:G-congruence-nerode  « G.1 » (G.1) → énoncé ['lem:G-transport-prefixe'] ; autres : ['annexe-histoires-objet', 'eq:annexe-G-composition']
+  l. 64  prop:G-ancree-maximalite  « G.1--G.2 » (G.1) → énoncé ['lem:G-transport-prefixe'] ; autres : ['annexe-histoires-objet', 'eq:annexe-G-composition']
+  l. 64  prop:G-ancree-maximalite  « G.1--G.2 » (G.2) → énoncé ['prop:G-congruence-nerode'] ; autres : ['annexe-histoires-monoide', 'eq:annexe-G-quotient-gauche']
+  l. 65  prop:G-c-independance-quotient  « G.2 » (G.2) → énoncé ['prop:G-congruence-nerode'] ; autres : ['annexe-histoires-monoide', 'eq:annexe-G-quotient-gauche']
+  l. 69  cor:H-prediction-prefixe  « H.1 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 70  cor:H-equation-seuil  « H.1--H.2 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 70  cor:H-equation-seuil  « H.1--H.2 » (H.2) → énoncé ['cor:H-prediction-prefixe'] ; autres : ['annexe-H-etat-sonde', 'eq:annexe-H-extinction']
+  l. 71  cor:H-compression-sous-critique  « H.1--H.2 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 71  cor:H-compression-sous-critique  « H.1--H.2 » (H.2) → énoncé ['cor:H-prediction-prefixe'] ; autres : ['annexe-H-etat-sonde', 'eq:annexe-H-extinction']
+  l. 72  prop:H-compression-structurelle  « H.1 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 73  cor:H-localisation-bascules  « H.1 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 74  prop:H-extinction-approchee  « H.1 » (H.1) → énoncé ['thm:H-contenu-survivant'] ; autres : ['annexe-H-objet', 'eq:annexe-H-regraine']
+  l. 77  prop:I-etat-lent-aligne  « I.1 » (I.1) → énoncé ['lem:I-invariance-alignee'] ; autres : ['annexe-I-objet', 'eq:annexe-I-injection']
+  l. 78  cor:I-emboitement-resumes  « I.2 » (I.2) → énoncé ['prop:I-etat-lent-aligne'] ; autres : ['annexe-I-cadre', 'eq:annexe-I-inertie']
+  l. 79  cor:I-localisation-bascules  « I.2 » (I.2) → énoncé ['prop:I-etat-lent-aligne'] ; autres : ['annexe-I-cadre', 'eq:annexe-I-inertie']
+  l. 80  cor:I-factorisation-ablation  « I.2 » (I.2) → énoncé ['prop:I-etat-lent-aligne'] ; autres : ['annexe-I-cadre', 'eq:annexe-I-inertie']
+  l. 83  cor:J-axe-type  « J.1 » (J.1) → énoncé ['prop:J-pli-couture'] ; autres : ['annexe-J-objet', 'eq:annexe-J-K']
+  l. 84  cor:J-domaine-realisable  « J.1 » (J.1) → énoncé ['prop:J-pli-couture'] ; autres : ['annexe-J-objet', 'eq:annexe-J-K']
+  l. 87  thm:K-equivalence-plasticite  « K.1 » (K.1) → énoncé ['lem:K-identite-executions'] ; autres : ['annexe-K-objet']
+  l. 88  cor:K-horloge-ontologie  « K.2 » (K.2) → énoncé ['thm:K-equivalence-plasticite'] ; autres : ['annexe-K-deux-presentations']
+  l. 90  cor:K-invariance-frontiere  « K.2 » (K.2) → énoncé ['thm:K-equivalence-plasticite'] ; autres : ['annexe-K-deux-presentations']
+  l. 93  prop:L-inegalite-ultrametrique  « L.1 » (L.1) → énoncé ['def:L-profondeur-separabilite'] ; autres : ['annexe-L-objet', 'eq:annexe-L-separateurs']
+  l. 94  cor:L-geometrie-ultrametrique  « L.2 » (L.2) → énoncé ['prop:L-inegalite-ultrametrique'] ; autres : ['annexe-L-separateurs', 'eq:annexe-L-ell']
+  l. 95  cor:L-boules-budgets  « L.1--L.2 » (L.1) → énoncé ['def:L-profondeur-separabilite'] ; autres : ['annexe-L-objet', 'eq:annexe-L-separateurs']
+  l. 95  cor:L-boules-budgets  « L.1--L.2 » (L.2) → énoncé ['prop:L-inegalite-ultrametrique'] ; autres : ['annexe-L-separateurs', 'eq:annexe-L-ell']
+  l. 96  prop:L-jauges-filtration  « L.2 » (L.2) → énoncé ['prop:L-inegalite-ultrametrique'] ; autres : ['annexe-L-separateurs', 'eq:annexe-L-ell']
+  l. 96  prop:L-jauges-filtration  « L.4 » (L.4) → énoncé ['cor:L-boules-budgets'] ; autres : ['annexe-L-distance', 'eq:annexe-L-distance']
+  l. 97  cor:L-invariance-rebapteme  « L.1--L.2 » (L.1) → énoncé ['def:L-profondeur-separabilite'] ; autres : ['annexe-L-objet', 'eq:annexe-L-separateurs']
+  l. 97  cor:L-invariance-rebapteme  « L.1--L.2 » (L.2) → énoncé ['prop:L-inegalite-ultrametrique'] ; autres : ['annexe-L-separateurs', 'eq:annexe-L-ell']
+numéros nus : 43 ; désignant exactement un énoncé : 43
+renvois \ref dont le mot introducteur ne correspond pas au type de la cible :
+  Annexes/IWS_ANNEXE_J.tex:198  « définition \eqref{eq:annexe-J-K} » → eq:annexe-J-K (équation)
+renvois \ref : 327 ; incohérents : 1 ; sans mot de type reconnu, par type de cible : {'structure': 7, 'équation': 23, 'autre': 1, 'énoncé': 71}

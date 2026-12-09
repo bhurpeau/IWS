@@ -335,7 +335,7 @@ Contrôles manuels : déclarations doubles de \mathfrak X alignées sur S1 ; lib
 | I.R2.PARAMETERS | Paramètres de l'interface R2 | $\lambda_\chi, \kappa_Q, r_\chi, \kappa_\chi$ | conservee_sans_arbitrage |  |
 | I.R2.EVENT_CYCLE | Cycle événementiel de R2 : charge χ_∞, période Δ, charges χ_*^±, trace θ_∞^±, moyenne \bar θ | $\chi_\infty(g)=gw/\lambda_\chi$ ; $\Delta, \Delta_n$ ; $\chi_\ast^\pm(\Delta), \chi_n^\pm$ ; $\theta_\infty^\pm, \theta_n^\pm$ ; $\bar\theta=\frac{\kappa_Q\chi_\ast^-}{\beta\Delta}$ | conservee_arbitree |  |
 | I.R2.RETURN_MAP | Application de retour \mathcal R_g de la charge d'interface | $\chi_{n+1}^+=\mathcal R_g(\chi_n^+)$ | conservee_arbitree |  |
-| I.R2.EVENT_THRESHOLD | Seuil d'activité événementielle soutenue g_K | $g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}=0{,}03608$ | conservee_sans_arbitrage |  |
+| I.R2.EVENT_THRESHOLD | Seuil d'activité événementielle soutenue g_K | $g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}$ | conservee_sans_arbitrage |  |
 | I.R2.FLOQUET_THRESHOLD | Seuil de Floquet g_F, approximation g_F^{qs}, multiplicateur μ_max, seuil par composante θ_ign | $g_F=0{,}0763$ ; $g_F^{qs}=0{,}0760$ ; $\mu_{\max}(g)=\rho_{\mathrm{sp}}(\mathcal M_g)$ ; $\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2$ | conservee_sans_arbitrage |  |
 | I.R2.APPROPRIATION_THRESHOLD | Seuil d'appropriation sous R2 g_app^{R2}(x_0;\mathcal P) et borne g_H^{R2} | $g_{\mathrm{app}}^{R2}(x_0;\mathcal P)=0{,}1632$ ; $g_H^{R2}>0{,}30$ ; $\Delta g_{\mathrm{app}}$ | conservee_sans_arbitrage |  |
 | I.F.STATUS_LABELS | Étiquettes de statut [PROP-NUM], [NUM], [CTRL] | $[PROP-NUM], [NUM], [CTRL]$ | conservee_sans_arbitrage |  |

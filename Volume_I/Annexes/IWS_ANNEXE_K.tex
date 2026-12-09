@@ -2,7 +2,7 @@
 \label{annexe-K-objet}
 
 Cette annexe formalise l'équivalence de présentations état--loi de la plasticité.
-Elle répond à une difficulté de principe : une modification apparente de
+Elle répond à une difficulté de principe~: une modification apparente de
 la loi d'action peut toujours, dans une classe causale et markovienne
 déclarée, être représentée comme l'évolution d'une variable d'état
 supplémentaire lue par une loi fixe. L'observation des exécutions peut
@@ -17,7 +17,7 @@ markovienne de la plasticité considérée.
 
 \begin{encadre}[title={Résultat directeur}]
 Soit une présentation plastique dans laquelle une variable interne $\gamma$ modifie la loi d'action. Si $\gamma$ possède une dynamique causale, markovienne et réalisable, alors cette présentation est équivalente, pour toute observation fondée sur les exécutions, à une
-présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions ; elles sont donc équivalentes en réponse pour \((\mathfrak B,\IWSRes)\).
+présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions~; elles sont donc équivalentes en réponse pour \((\mathfrak B,\IWSRes)\).
 \end{encadre}
 
 \section{Deux présentations état--loi d'un même mécanisme}
@@ -27,7 +27,7 @@ présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action
 
 On considère un état de base $x\in X$ et une variable interne
 $\gamma\in\Gamma$. Dans la présentation dite \emph{plastique}, la loi
-d'action dépend de $\gamma$ :
+d'action dépend de $\gamma$~:
 \[
 \dot x=F_{\gamma}(x,u),
 \qquad
@@ -63,7 +63,7 @@ et, pour chaque événement $e$,
 =
 \bigl(J_{\gamma,e}(x),K_e(\gamma,x)\bigr).
 \]
-Le symbole de la loi ne varie plus : toute la variation est portée par
+Le symbole de la loi ne varie plus~: toute la variation est portée par
 la coordonnée d'état $\gamma$.
 
 \begin{encadre}[title={Convention de présentation état--loi}]
@@ -77,7 +77,7 @@ porte précisément sur ce rebaptême.
 \label{annexe-K-hypotheses}
 
 Soit $D\subseteq X\times\Gamma$ le domaine réalisable des conditions
-initiales et paramètres de protocole. On suppose :
+initiales et paramètres de protocole. On suppose~:
 
 \begin{description}
 \item[(P1) Causalité.] Les flots, événements et mises à jour de $\gamma$
@@ -89,7 +89,7 @@ l'évolution future sous tout protocole admissible. Aucune information
 historique supplémentaire n'est requise.
 
 \item[(P3) Réalisabilité.] Les états et transitions considérés sont
-atteignables dans le domaine déclaré ; les deux présentations utilisent
+atteignables dans le domaine déclaré~; les deux présentations utilisent
 le même ensemble initial et les mêmes protocoles.
 
 \item[(P4) Déterminisme ou couplage commun.] Pour une condition initiale
@@ -99,15 +99,15 @@ exécution déterministe. Dans une extension stochastique, elles doivent
 
 \item[(P5) Observation par les exécutions.] La lecture
 $\omega_\IWSRes$ ne dépend que de l'exécution produite, non de la convention de factorisation entre état et loi, c'est-à-dire de l'étiquette ``état'' ou ``loi'' attachée à
-ses coordonnées. L'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}) est formée de ces lectures. (P5) ne suppose pas l'égalité des réponses des deux présentations : cette égalité résulte de l'identité des exécutions et de cette invariance de la lecture.
+ses coordonnées. L'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}) est formée de ces lectures. (P5) ne suppose pas l'égalité des réponses des deux présentations~: cette égalité résulte de l'identité des exécutions et de cette invariance de la lecture.
 
 \item[(P6) Finitude locale des événements.] Toute exécution admissible ne
 contient qu'un nombre fini d'événements sur chaque intervalle de temps
-compact ; les accumulations de type Zeno sont exclues du domaine du
+compact~; les accumulations de type Zeno sont exclues du domaine du
 théorème.
 \end{description}
 
-(P5) est l'axiome d'observation déjà utilisé dans les Appendices G et H.
+(P5) est l'axiome d'observation déjà utilisé dans les Annexes~G et~H.
 Les hypothèses nouvelles sont surtout (P1)--(P3). Elles isolent la limite
 exacte du résultat.
 
@@ -149,7 +149,7 @@ avec la même condition initiale et la même entrée. L'unicité locale donne
 la même portion de trajectoire jusqu'au prochain événement. Le prédicat
 d'événement étant évalué sur les mêmes variables, le prochain événement
 survient au même instant et porte le même type. Les deux mises à jour
-sont alors identiques :
+sont alors identiques~:
 \[
 (x^+,\gamma^+)
 =
@@ -163,21 +163,21 @@ l'exécution entière par exhaustion du temps.
 Cet argument n'est pas une démonstration. Il suppose une sémantique
 hybride commune aux deux présentations (flot entre événements, prédicats
 d'événement et règles de mise à jour) dont l'instanciation dans le modèle
-hybride canonique n'est pas établie ; l'hypothèse (P4) paraît en outre
+hybride canonique n'est pas établie~; l'hypothèse (P4) paraît en outre
 supposer une partie de l'identité qu'il s'agit d'établir. Il reste à
-démontrer : (a) que les deux présentations s'instancient dans une même
+démontrer~: (a) que les deux présentations s'instancient dans une même
 sémantique hybride, avec unicité locale entre événements, mêmes instants
-et mêmes types d'événements ; (b) l'identité des exécutions à partir
+et mêmes types d'événements~; (b) l'identité des exécutions à partir
 d'hypothèses qui ne la contiennent pas déjà. L'identité dynamique des
 exécutions entre les deux présentations reste donc une obligation
 ouverte (\texttt{{[}OUVERT{]}}). Le
 Théorème~\ref{thm:K-equivalence-plasticite} et le
 Corollaire~\ref{cor:K-invariance-frontiere} n'en utilisent que la
-conclusion, jointe à (P5) : ils établissent une équivalence
+conclusion, jointe à (P5)~: ils établissent une équivalence
 observationnelle conditionnelle (\texttt{{[}PROP-COND{]}}), non l'identité
 dynamique elle-même. Le choix canonique de l'identification des états des
 deux présentations, et des comparaisons d'exécutions qu'elle induit,
-n'est pas fixé non plus ; il reste une obligation ouverte, dont dépend la
+n'est pas fixé non plus~; il reste une obligation ouverte, dont dépend la
 propriété d'homéomorphisme utilisée pour les frontières ambiantes.
 
 \section{Théorème d'équivalence de présentations état--loi}
@@ -195,7 +195,7 @@ et la présentation à état augmenté et loi figée
 \]
 sont $\mathcal R$-équivalentes pour toute classe d'histoires
 $\mathfrak B$ et toute résolution $\IWSRes$ compatibles avec le domaine
-déclaré :
+déclaré~:
 \[
 (\Psi,\mathcal G_{\mathrm{pl}})
 \sim_{\mathfrak B,\IWSRes}
@@ -227,9 +227,9 @@ markovien réalisable et que l'observation porte sur les exécutions.
 La correspondance des exécutions utilisée ici n'est pas une comparaison
 fidèle. Une correspondance arbitraire entre les exécutions des deux
 présentations ne garantit, à elle seule, aucune richesse
-informationnelle : une comparaison qui identifie toutes les exécutions
+informationnelle~: une comparaison qui identifie toutes les exécutions
 la satisfait trivialement. Seule une comparaison injective relie les
-relations d'égalité entre exécutions dans les deux présentations ; elle
+relations d'égalité entre exécutions dans les deux présentations~; elle
 relie des relations, non des objets de types différents.
 
 \section{Détection de la plasticité et indécidabilité de son support}
@@ -239,7 +239,7 @@ L'équivalence de présentation n'empêche pas la détection d'une variable
 active supplémentaire. Elle interdit seulement de décider si cette
 variable ``appartient à la loi'' ou ``appartient à l'état''.
 
-Soit $z_4=(p,\chi,\theta,s)$ le résumé lent de l'Appendice I et
+Soit $z_4=(p,\chi,\theta,s)$ le résumé lent de l'Annexe~I et
 \[
 z_5=(p,\chi,\theta,s,\gamma)
 \]
@@ -268,7 +268,7 @@ paramètre plastique de la loi ou comme une variable d'état.
 
 \resultstep{cor:K-horloge-ontologie}
 \begin{encadre}[title={Corollaire \theproposition{} --- Détectable comme horloge, indécidable comme ontologie}]
-À $(\mathfrak B,\IWSRes)$ fixés :
+À $(\mathfrak B,\IWSRes)$ fixés~:
 \begin{enumerate}
 \item[\textnormal{(i)}] \emph{Volet structurel.} Une paire témoin comme
 ci-dessus établit l'insuffisance du résumé déclaré et l'activité
@@ -285,22 +285,22 @@ intrinsèquement de la loi ou de l'état. Cette indiscernabilité n'est pas
 
 \paragraph{Démonstration.}
 (i) La paire témoin réfute la suffisance de $z_4$, donc la factorisation
-de la carte de réponse par la projection oubliant $\gamma$ ; elle exhibe
+de la carte de réponse par la projection oubliant $\gamma$~; elle exhibe
 deux états de même $z_4$ et de réponses distinctes. (ii) Sous ces
 hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite} donne l'égalité
-des cartes de réponse des deux présentations sur $\mathfrak B$ : toute
+des cartes de réponse des deux présentations sur $\mathfrak B$~: toute
 propriété de la réponse prend la même valeur dans l'une et l'autre. Ce
 volet n'est pas plus établi que la conclusion du
 Lemme~\ref{lem:K-identite-executions}. \hfill$\square$
 
 L'observation peut en outre, éventuellement, renseigner sur la loi
 d'usage et l'échelle de temps de cette coordonnée. Ce point est une
-interprétation ; il n'est pas établi par le corollaire.
+interprétation~; il n'est pas établi par le corollaire.
 
 \section{Fermeture du résumé étendu}
 \label{annexe-K-fermeture}
 
-Sous les hypothèses de l'Appendice I appliquées à l'état augmenté, il
+Sous les hypothèses de l'Annexe~I appliquées à l'état augmenté, il
 existe une carte
 \[
 \widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}:
@@ -321,7 +321,7 @@ Le résumé à quatre coordonnées est la projection
 \pi_4(p,\chi,\theta,s,\gamma)=(p,\chi,\theta,s).
 \]
 Il est suffisant si et seulement si la carte de réponse se factorise par
-$\pi_4$ sur le domaine considéré :
+$\pi_4$ sur le domaine considéré~:
 \[
 \widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}
 =
@@ -352,10 +352,10 @@ La proposition établit l'insuffisance de $\pi_4$ et l'activité
 observationnelle de $\gamma$. Elle n'établit ni le statut ontologique de
 $\gamma$, qui reste sous-déterminé
 (Corollaire~\ref{cor:K-horloge-ontologie}), ni une minimalité
-dimensionnelle : aucune dimension minimale égale à cinq n'est démontrée.
+dimensionnelle~: aucune dimension minimale égale à cinq n'est démontrée.
 L'existence de la carte $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
 repose sur le raccord, conditionnel, avec les hypothèses de
-l'Appendice~I appliquées à l'état augmenté.
+l'Annexe~I appliquées à l'état augmenté.
 
 \section{Frontières de réponse sous présentation plastique}
 \label{annexe-K-frontieres}
@@ -379,7 +379,7 @@ A^{(5)}_{\mathcal P,\IWSRes}
 \]
 décrit la frontière vue par un système dont la coordonnée plastique est
 maintenue à cette valeur pendant la sonde. Si la sonde modifie elle-même
-$\gamma$, la réponse doit être calculée dans l'espace complet $Z_5$ : la
+$\gamma$, la réponse doit être calculée dans l'espace complet $Z_5$~: la
 section figée n'est alors qu'un contrôle contrefactuel.
 
 Deux histoires peuvent déposer le même $z_4$ mais des valeurs différentes
@@ -400,16 +400,16 @@ La portée topologique doit être précisée. L'égalité des frontières
 ambiantes suppose que l'identification des états des deux présentations
 soit un homéomorphisme et que la correspondance vaille sur tout l'espace.
 Pour les frontières relatives au domaine réalisable $D$, la
-correspondance sur $D$ suffit ; un homéomorphisme ambiant en est une
+correspondance sur $D$ suffit~; un homéomorphisme ambiant en est une
 condition suffisante.
 
-\section{Décision de modélisation : frontière espèce/individu}
+\section{Décision de modélisation~: frontière espèce/individu}
 \label{annexe-K-espece-individu}
 
 \begin{encadre}[title={D-08 --- Frontière déclarative}]
 La distinction entre une loi d'espèce plastique et un individu doté
 d'un état lent supplémentaire est relative à la présentation déclarée.
-Cette convention est contrainte par l'équivalence dynamique : elle est un
+Cette convention est contrainte par l'équivalence dynamique~: elle est un
 choix de factorisation, jamais une licence pour modifier les exécutions.
 Elle ne constitue pas un invariant de l'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}).
 L'invariant accessible par le protocole est la structure des coordonnées
@@ -417,7 +417,7 @@ actives nécessaires à la fermeture du comportement sur le domaine et à
 la résolution considérés.
 \end{encadre}
 
-D-08 ne supprime pas les conventions antérieures ; elle en précise la
+D-08 ne supprime pas les conventions antérieures~; elle en précise la
 portée. On peut continuer à dire qu'une histoire modifie la loi dans une
 présentation donnée, à condition de ne pas transformer cette convention
 en conclusion ontologique absolue.
@@ -426,25 +426,25 @@ en conclusion ontologique absolue.
 \label{annexe-K-spectre}
 
 Le contenu positif laissé par le théorème est le \emph{spectre des
-horloges actives}. À un niveau encore programmatique, il rassemble :
+horloges actives}. À un niveau encore programmatique, il rassemble~:
 \begin{enumerate}
 \item le nombre minimal de coordonnées nécessaires pour fermer la carte
-de réponse sur le domaine déclaré ;
-\item leurs échelles de temps caractéristiques ;
-\item leurs lois de recharge, fatigue, oubli ou récupération ;
+de réponse sur le domaine déclaré~;
+\item leurs échelles de temps caractéristiques~;
+\item leurs lois de recharge, fatigue, oubli ou récupération~;
 \item leur niveau d'activité ponctuelle, locale ou globale au sens de
-l'Appendice I.
+l'Annexe~I.
 \end{enumerate}
-Ce spectre est relatif à $(\mathfrak B,\IWSRes)$ : une coordonnée inactive
+Ce spectre est relatif à $(\mathfrak B,\IWSRes)$~: une coordonnée inactive
 pour une classe pauvre de sondes peut devenir nécessaire lorsque le
 budget ou la résolution augmentent. La preuve de l'existence et de
-l'unicité d'un spectre minimal dépasse la portée du présent appendice.
+l'unicité d'un spectre minimal dépasse la portée de la présente annexe.
 
 \section{Instance canonique à cinq horloges}
 \label{annexe-K-instance}
 
 L'extension canonique introduit un gain plastique $\gamma$ dans la loi
-d'action, avec fatigue lors des événements chargés et récupération lente :
+d'action, avec fatigue lors des événements chargés et récupération lente~:
 \[
 \gamma^+=\gamma(1-r_\gamma),
 \qquad
@@ -505,16 +505,16 @@ de suffisance restent indexées par $(\mathfrak B,\IWSRes)$.
 \section{Dépendances logiques}
 \label{annexe-K-dependances}
 
-L'annexe utilise :
+L'annexe utilise~:
 \begin{enumerate}
-\item l'axiome d'observation et les équivalences de l'Appendice G ;
-\item la réduction au contenu survivant de l'Appendice H ;
+\item l'axiome d'observation et les équivalences de l'Annexe~G~;
+\item la réduction au contenu survivant de l'Annexe~H~;
 \item la fermeture du résumé lent et les niveaux d'activité de
-l'Appendice I ;
+l'Annexe~I~;
 \item la géométrie des frontières et la distinction pli/couture de
-l'Appendice J.
+l'Annexe~J.
 \end{enumerate}
-Elle prépare l'Appendice L : l'ultramétrique devra être formulée sur les
+Elle prépare l'Annexe~L~: l'ultramétrique devra être formulée sur les
 classes d'observation et rester invariante sous les rebaptêmes de
 présentation établis ici.
 
@@ -525,14 +525,14 @@ présentation établis ici.
 \item[Théorème~\ref{thm:K-equivalence-plasticite}.] Équivalence de présentations état--loi de la plasticité sous
 réalisabilité causale et markovienne.
 \item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi (obligation de preuve ouverte).
-\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active ;
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active~;
 indécidable comme ontologie sous la conclusion du Lemme~\ref{lem:K-identite-executions} et (P5).
 \item[Proposition~\ref{prop:K-cinquieme-coordonnee}.] Critère de nécessité d'une coordonnée
 supplémentaire.
 \item[Corollaire~\ref{cor:K-invariance-frontiere}.] Invariance de l'ensemble d'appropriation et de la
 frontière dans l'état augmenté.
 \item[Décision D-08.] Frontière espèce/individu déclarative.
-\item[Validation.] Instance canonique à cinq horloges ; elle illustre la
+\item[Validation.] Instance canonique à cinq horloges~; elle illustre la
 détection mais n'est pas utilisée dans la preuve.
 \item[Question ouverte.] Caractériser les plasticités non réalisables par
 un état causal markovien et définir un spectre minimal invariant des
@@ -547,6 +547,6 @@ Elle est observable lorsqu'elle rend insuffisant un résumé d'état et
 modifie les réponses futures à état réduit égal. Mais sa localisation
 entre loi et état n'est pas observable dès lors que les deux
 présentations produisent les mêmes exécutions. Le résultat ne dissout pas
-la plasticité : il déplace son contenu empirique vers ce qui résiste au
+la plasticité~: il déplace son contenu empirique vers ce qui résiste au
 rebaptême, à savoir les coordonnées actives nécessaires, leurs échelles
 de temps et leurs effets sur les frontières de réponse.

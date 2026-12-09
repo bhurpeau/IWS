@@ -2,19 +2,19 @@
 \label{annexe-existence-objet}
 
 Cette annexe justifie les propriétés élémentaires utilisées dans le
-Tome I :
+Tome~I~:
 
 \begin{itemize}
 \item
   les bornes associées à la matrice relationnelle, à la trace et au
-  préconditionneur \(M(\tau)\) ;
+  préconditionneur \(M(\tau)\)~;
 \item
   l'existence et l'unicité de la dynamique continue pour un graphe
-  fixé ;
+  fixé~;
 \item
-  l'absence d'explosion en temps fini ;
+  l'absence d'explosion en temps fini~;
 \item
-  le caractère bien défini des sauts ;
+  le caractère bien défini des sauts~;
 \item
   l'absence d'une accumulation infinie de sauts en temps fini.
 \end{itemize}
@@ -53,7 +53,7 @@ Pour une famille \(Y=(Y_1,\ldots,Y_N)\), avec
 Toutes les normes sont équivalentes en dimension finie. Ce choix est
 simplement adapté à une matrice stochastique par lignes.
 
-L'entrée extérieure est supposée mesurable et essentiellement bornée :
+L'entrée extérieure est supposée mesurable et essentiellement bornée~:
 
 \[
 \|u_i(t)\|_2\leq u_{\max}
@@ -264,7 +264,7 @@ Le membre de droite est une combinaison convexe de
 Comme la trace ne change pas lors d'un Kairos, cette borne reste
 valable le long de toute l'exécution hybride.
 
-\section{Préconditionneur : formule et bornes spectrales}
+\section{Préconditionneur~: formule et bornes spectrales}
 \label{annexe-existence-preconditionneur}
 
 On pose
@@ -614,7 +614,7 @@ Nous vérifions les hypothèses de Carathéodory.
 \label{annexe-existence-mesurabilite}
 
 Pour tout état \(z\) fixé, les termes internes sont constants en
-\(t\) : \(M(\tau)\), \(\Gamma(\tau)\) et
+\(t\)~: \(M(\tau)\), \(\Gamma(\tau)\) et
 \(\tanh(\widetilde A H)\) sont des fonctions de l'état seul. La
 dépendance temporelle explicite est entièrement portée par l'entrée
 mesurable \(u(t)\). La fonction
@@ -629,18 +629,18 @@ est donc mesurable.
 \label{annexe-existence-lipschitz}
 
 Pour presque tout \(t\), les termes suivants sont localement
-lipschitziens en \(z\) :
+lipschitziens en \(z\)~:
 
 \begin{itemize}
 \item
-  \(V\mapsto V\) ;
+  \(V\mapsto V\)~;
 \item
   \(H\mapsto\tanh(\widetilde A H)\), qui est même globalement
-  lipschitzien ;
+  lipschitzien~;
 \item
-  \((\tau,V)\mapsto\Gamma(\tau)V\) ;
+  \((\tau,V)\mapsto\Gamma(\tau)V\)~;
 \item
-  \((\tau,H)\mapsto M(\tau)H\) ;
+  \((\tau,H)\mapsto M(\tau)H\)~;
 \item
   \((H,V,P)\mapsto
   \kappa_1\|H_i\|+\kappa_2\|V_i\|-\kappa_3P_i\).
@@ -871,7 +871,7 @@ explosion à temps fini.
 \section{Premier instant de saut}
 \label{annexe-existence-premier-saut}
 
-Supposons l'état initial admissible :
+Supposons l'état initial admissible~:
 
 \[
 0\leq P_i(t_0)\leq\Theta
@@ -946,7 +946,7 @@ Le saut retire \(m\) arêtes existantes et ajoute \(m\) arêtes
 absentes. Il ne crée ni boucle ni arête multiple. La symétrie de la
 matrice d'adjacence est maintenue.
 
-Ainsi :
+Ainsi~:
 
 \[
 \boxed{
@@ -1165,7 +1165,7 @@ Nous pouvons maintenant assembler les résultats.
 On appelle ici \emph{exécution hybride} une suite de segments de flot,
 chacun absolument continu et satisfaisant les équations presque partout
 au sens de Carathéodory, séparés par les sauts définis ci-dessus.
-L'unicité porte sur cette classe : la seule condition de satisfaire les
+L'unicité porte sur cette classe~: la seule condition de satisfaire les
 équations presque partout, sans continuité absolue, ne suffit pas, des
 fonctions de type Cantor pouvant alors s'y conformer. Une condition
 initiale est \emph{admissible} si elle vérifie \(0\leq P_i\leq\Theta\)
@@ -1178,17 +1178,17 @@ essentiellement bornée, le noyau définit une exécution hybride unique
 pour tout temps continu positif.
 \end{quote}
 
-L'unicité est entendue pour les conventions déterministes retenues :
+L'unicité est entendue pour les conventions déterministes retenues~:
 priorité au saut sur \(C\cap D\), choix du plus petit indice et
 départage des similarités par l'indice. La sémantique hors du domaine
-admissible n'est pas traitée : les conditions \(P_i=\Theta\) et
+admissible n'est pas traitée~: les conditions \(P_i=\Theta\) et
 \(P_i\geq\Theta\) de déclenchement ne coïncident que lorsque
 \(P_i\leq\Theta\).
 
 \section{Portée et limites}
 \label{annexe-existence-limites}
 
-Les résultats de cette annexe établissent :
+Les résultats de cette annexe établissent~:
 
 \[
 \boxed{

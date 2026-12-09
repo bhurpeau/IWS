@@ -1,21 +1,21 @@
 \section{Objet et statut de l'annexe}
 \label{annexe-histoires-objet}
 
-Cette annexe fixe le cadre formel utilisé dans le Tome III pour parler
+Cette annexe fixe le cadre formel utilisé dans le Tome~III pour parler
 sans ambiguïté des histoires, des observations et des classes de
 systèmes qu'elles permettent de distinguer. Elle rassemble les
 hypothèses communes aux résultats de séparation et établit les quatre
-propriétés auxquelles les chapitres renvoient ensuite :
+propriétés auxquelles les chapitres renvoient ensuite~:
 
 \begin{itemize}
 \item
-  le transport d'une équivalence par un préfixe, pour les lectures compatibles ;
+  le transport d'une équivalence par un préfixe, pour les lectures compatibles~;
 \item
   la congruence comportementale obtenue lorsque toutes les
-  continuations admissibles sont disponibles ;
+  continuations admissibles sont disponibles~;
 \item
   la monotonie conjointe par enrichissement du budget d'histoires et
-  raffinement de la résolution ;
+  raffinement de la résolution~;
 \item
   l'indépendance du quotient vis-à-vis de la mesure de complexité
   choisie pour graduer les histoires.
@@ -47,15 +47,15 @@ Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparais
 observationnelle. La comparaison des états complets d'un système fixé en est un cas particulier, sous les conditions d'exécutabilité et de comparabilité applicables.
 On note \(\mathcal E\) l'ensemble des épisodes élémentaires. Conformément
 à la décision D-06, cet alphabet comprend les épisodes actifs et les
-délais :
+délais~:
 \[
 \mathcal E=\mathcal E_{\mathrm{act}}\cup\mathcal D,
 \]
 où \(\mathcal D\) désigne les générateurs d'attente. Un délai est donc
-une opération du protocole à part entière et non une absence d'action :
+une opération du protocole à part entière et non une absence d'action~:
 il laisse évoluer les horloges internes et peut modifier la réponse
 ultérieure du système. Un épisode actif d'intensité nulle est une lettre
-distincte du délai de même durée : il induit la même transition d'état,
+distincte du délai de même durée~: il induit la même transition d'état,
 mais une exécution distincte.
 
 Une histoire finie est un mot de l'ensemble
@@ -88,7 +88,7 @@ on définit
 \Phi_{\varepsilon}=\operatorname{Id}_{\mathfrak X}.
 \]
 
-La convention de composition adoptée dans l'ensemble du Tome III est
+La convention de composition adoptée dans l'ensemble du Tome~III est
 donc
 \begin{equation}
 \label{eq:annexe-G-composition}
@@ -98,7 +98,7 @@ donc
 \Phi_{\mathcal H_2}\circ\Phi_{\mathcal H_1}.
 }
 \end{equation}
-Une histoire se lit de gauche à droite dans l'ordre chronologique : le
+Une histoire se lit de gauche à droite dans l'ordre chronologique~: le
 système vit d'abord \(\mathcal H_1\), puis \(\mathcal H_2\).
 
 Cette convention est importante pour les classes de continuations
@@ -162,9 +162,9 @@ pour tous \(\mathcal H_0,\mathcal H\in\mathfrak B\),
 \[
 \mathcal H_0\cdot\mathcal H\in\mathfrak B.
 \]
-Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est sur la classe complète \(\mathfrak M\) que la Proposition~\ref{prop:G-congruence-nerode} établit la congruence comportementale complète : pour l'équivalence en réponse si la lecture est terminale, pour l'équivalence ancrée de la section~\ref{annexe-histoires-transport} si la lecture est de chemin compatible au suffixe.
+Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est sur la classe complète \(\mathfrak M\) que la Proposition~\ref{prop:G-congruence-nerode} établit la congruence comportementale complète~: pour l'équivalence en réponse si la lecture est terminale, pour l'équivalence ancrée de la section~\ref{annexe-histoires-transport} si la lecture est de chemin compatible au suffixe.
 
-Les deux dernières propriétés sont distinctes. La fermeture par préfixes permet de remonter vers le passé d'une histoire admise ; la stabilité par continuation permet de prolonger un état atteint sans sortir de la classe déclarée.
+Les deux dernières propriétés sont distinctes. La fermeture par préfixes permet de remonter vers le passé d'une histoire admise~; la stabilité par continuation permet de prolonger un état atteint sans sortir de la classe déclarée.
 
 \subsection{Classe des continuations après un préfixe}
 \label{annexe-histoires-continuations-prefixe}
@@ -185,7 +185,7 @@ Il s'agit de la classe des continuations qui restent observables après
 le préfixe \(\mathcal H_0\). Cette classe, et non \(\mathfrak B\)
 elle-même, est en général le domaine pertinent lorsque l'on transporte
 une comparaison vers un état déjà transformé. La notation
-\(\mathcal H_0^{-1}\mathfrak B\) est conservée comme notation ensembliste ;
+\(\mathcal H_0^{-1}\mathfrak B\) est conservée comme notation ensembliste~;
 elle n'est pas employée ici pour qualifier latéralement la congruence.
 
 \section{Exécutions, résolutions et lectures}
@@ -200,12 +200,12 @@ continue, les instants d'événement, les états pré- et post-saut et
 l'état terminal. Le détail de cet objet dépend du modèle, mais il est
 supposé déterminé par \(X\) et \(\mathcal H\). L'exécution est une
 représentation segmentée, épisode par épisode, et non la seule
-trajectoire physique : deux exécutions segmentées distinctes, par exemple
+trajectoire physique~: deux exécutions segmentées distinctes, par exemple
 celle d'un épisode actif et celle de sa subdivision en deux épisodes
 consécutifs, peuvent conduire au même état terminal.
 
 La composition des transformations d'état est complétée par l'axiome de
-concaténation des exécutions :
+concaténation des exécutions~:
 \begin{equation}
 \label{eq:annexe-G-concatenation-executions}
 \boxed{
@@ -220,7 +220,7 @@ concaténation des exécutions :
 où \(\frown\) désigne la concaténation chronologique de deux segments
 d'exécution compatibles. L'exécution de \(\mathcal H_2\) depuis l'état
 atteint après \(\mathcal H_1\) est donc le suffixe terminal de
-l'exécution composée ; elle n'est pas, en général, identique à
+l'exécution composée~; elle n'est pas, en général, identique à
 l'exécution complète de \(\mathcal H_1\cdot\mathcal H_2\).
 
 Une résolution \(\IWSRes\) associe à une exécution une observation dans un
@@ -237,7 +237,7 @@ application
 =
 \tau_\IWSRes\!\left(\Phi_{\mathcal H}(X)\right).
 \]
-Elle est supposée invariante par prolongation de la relaxation : dès que
+Elle est supposée invariante par prolongation de la relaxation~: dès que
 le régime terminal déclaré est atteint, prolonger une phase de
 relaxation sans nouvel événement pertinent ne modifie pas la lecture.
 Cette condition rend notamment bien définie la lecture du bassin
@@ -278,13 +278,13 @@ suivantes.
   l'exécution \(\operatorname{Exec}_{\mathcal H}(X)\) et sa lecture
   \(\mathcal R_X^\IWSRes(\mathcal H)\) sont déterminées.
 \item[\textnormal{(O2)}]
-  La lecture est non invasive : elle compare les exécutions sans modifier
+  La lecture est non invasive~: elle compare les exécutions sans modifier
   la dynamique qu'elle lit.
 \item[\textnormal{(O2$'$)}]
   Toute lecture terminale est invariante par prolongation admissible de
   la relaxation après l'atteinte du régime terminal déclaré. Ce régime
-  est déclaré pour chaque lecture : pour la lecture du bassin, l'espace
-  d'état entier convient ; pour une lecture de l'état lui-même, les
+  est déclaré pour chaque lecture~: pour la lecture du bassin, l'espace
+  d'état entier convient~; pour une lecture de l'état lui-même, les
   équilibres autonomes forment un régime suffisant, ni nécessaire ni
   maximal.
 \item[\textnormal{(O3)}]
@@ -293,26 +293,26 @@ suivantes.
   lecture grossière s'obtienne par projection de la lecture fine.
 \item[\textnormal{(O4)}]
   Les projections de lecture associées à trois résolutions emboîtées
-  sont compatibles : si \(\IWSRes_3\) raffine \(\IWSRes_2\), qui raffine
+  sont compatibles~: si \(\IWSRes_3\) raffine \(\IWSRes_2\), qui raffine
   \(\IWSRes_1\), alors
   \[
   \pi_{31}=\pi_{21}\circ\pi_{32}.
   \]
 \end{enumerate}
 
-La résolution binaire utilisée dans plusieurs chapitres est terminale :
+La résolution binaire utilisée dans plusieurs chapitres est terminale~:
 elle lit seulement le bassin atteint, par exemple repos ou
-appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos.
-Cette lecture est une fonction de l'état terminal atteint en temps fini ;
+appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial~; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos.
+Cette lecture est une fonction de l'état terminal atteint en temps fini~;
 sa valeur est asymptotique, puisqu'elle désigne le bassin auquel cet état
 appartient, et elle est relative à l'ensemble de référence déclaré. Il
-faut distinguer quatre propriétés : l'existence d'une trajectoire
-autonome globale issue de l'état terminal ; l'exclusion d'une vérité par
-vacuité de la lecture du bassin ; la non-vacuité de l'ensemble
-\(\omega\)-limite ; la qualification de cet ensemble comme attracteur.
+faut distinguer quatre propriétés~: l'existence d'une trajectoire
+autonome globale issue de l'état terminal~; l'exclusion d'une vérité par
+vacuité de la lecture du bassin~; la non-vacuité de l'ensemble
+\(\omega\)-limite~; la qualification de cet ensemble comme attracteur.
 Seules les deux premières sont établies en général. Le verdict
 d'appropriation conserve sa condition sur le bassin initial et sa
-référence ; le présent cadre n'en fournit aucun verdict effectif. Une résolution plus fine peut joindre à cette issue une
+référence~; le présent cadre n'en fournit aucun verdict effectif. Une résolution plus fine peut joindre à cette issue une
 lecture de chemin compatible au suffixe, comme le nombre de Kairos de la
 sonde ou une signature de son calendrier.
 
@@ -329,7 +329,7 @@ X\longmapsto\bigl(\IWSResp{X}{\mathcal H}\bigr)_{\mathcal H\in\mathfrak B},
 où \((\IWSObs)^{\mathfrak B}\) désigne l'ensemble des applications de \(\mathfrak B\) dans \(\IWSObs\), sans structure supplémentaire. Elle se distingue des réponses individuelles \(\IWSResp{X}{\mathcal H}\) et des cartes de réponse des annexes suivantes. Deux systèmes \(X,Y\in\mathfrak X\) sont
 \emph{observationnellement équivalents relativement à
 \((\mathfrak B,\IWSRes)\)} si leurs réponses coïncident sur toute la
-classe :
+classe~:
 \begin{equation}
 \label{eq:annexe-G-equivalence}
 X\sim_{\mathfrak B,\IWSRes}Y
@@ -362,12 +362,12 @@ résolution et séparée à une autre.
 À budget fini, on parle de \emph{quotient d'observation}. Le terme
 \emph{quotient de Nerode} est réservé à la classe complète des
 continuations admissibles, lorsque l'équivalence considérée y est une
-congruence comportementale : l'équivalence ordinaire pour une lecture terminale, l'équivalence ancrée pour une lecture de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le quotient ordinaire sur toutes les histoires est, en général, le quotient d'observation complet. Le système effectif du Tome III est la
+congruence comportementale~: l'équivalence ordinaire pour une lecture terminale, l'équivalence ancrée pour une lecture de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le quotient ordinaire sur toutes les histoires est, en général, le quotient d'observation complet. Le système effectif du Tome~III est la
 famille ordonnée des quotients d'observation, non un quotient fini
-isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
+isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles~; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\).
 \end{encadre}
 
-\paragraph{Exemple : lecture du bassin sur la variété de repos.}
+\paragraph{Exemple~: lecture du bassin sur la variété de repos.}
 Dans le système forcé réduit de
 l'Annexe~\ref{annexe-branche-resistante-appropriation}, prenons pour
 épisodes les épisodes actifs d'intensité \(g\) et de durée \(T\geq0\) et
@@ -376,18 +376,18 @@ avec \(\lambda\geq0\). La variété de repos \(\{x=0,\ v=0\}\) est
 invariante par toute histoire finie, quel que soit \(\beta\)
 (proposition~\ref{prop:D-repos-invariant}). Supposons \(\beta>0\). Depuis
 un état de repos \((0,0,\theta_0)\), la trajectoire autonome reste au
-repos et \(\theta(t)=\theta_0e^{-\beta t}\to0\) : son ensemble
+repos et \(\theta(t)=\theta_0e^{-\beta t}\to0\)~: son ensemble
 \(\omega\)-limite est \(\{0\}\). Pour la lecture terminale qui indique si
 l'ensemble \(\omega\)-limite autonome de l'état atteint est \(\{0\}\), la
 réponse vaut donc « oui » pour toute histoire depuis tout état de repos,
 et deux états de repos quelconques sont équivalents relativement à
 \((\mathfrak B,\IWSRes)\) pour \emph{toute} classe \(\mathfrak B\).
-Cette équivalence est relative à la résolution : la lecture terminale de
+Cette équivalence est relative à la résolution~: la lecture terminale de
 la trace \(\theta\) sépare deux états de repos de traces distinctes dès
 l'histoire vide. L'exemple établit une inclusion de la variété de repos
-dans une classe, non une caractérisation de cette classe : des états
+dans une classe, non une caractérisation de cette classe~: des états
 hors de la variété peuvent relever du même bassin. L'origine n'y est pas
-qualifiée d'attracteur ; seule l'égalité des ensembles \(\omega\)-limites
+qualifiée d'attracteur~; seule l'égalité des ensembles \(\omega\)-limites
 des trajectoires issues de la variété de repos est établie.
 
 \section{Transport par préfixe}
@@ -435,7 +435,7 @@ coupes \((\mathcal H_0,\mathcal H)\) des histoires de \(\mathfrak B\).
 Comme \(\sim_{\mathfrak B,\IWSRes}\), ces deux relations sont des
 égalités de fonctions sur un même domaine, donc des relations
 d'équivalence. Elles sont distinctes de l'équivalence ordinaire
-\eqref{eq:annexe-G-equivalence} ; sous la compatibilité au suffixe,
+\eqref{eq:annexe-G-equivalence}~; sous la compatibilité au suffixe,
 l'équivalence ancrée en \(\varepsilon\) coïncide avec elle, puisque
 \eqref{eq:annexe-G-compatibilite-suffixe} et
 \(\Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}\) donnent
@@ -482,7 +482,7 @@ X\sim_{\mathfrak B,\IWSRes}Y
 \end{equation}
 Pour une lecture de chemin compatible au suffixe, l'hypothèse
 \(X\sim_{\mathfrak B,\IWSRes}Y\) est remplacée par l'équivalence ancrée
-en \(\mathcal H_0\) sur \(\mathfrak B\) :
+en \(\mathcal H_0\) sur \(\mathfrak B\)~:
 \[
 X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
 \quad\Longrightarrow\quad
@@ -518,9 +518,9 @@ La compatibilité au suffixe
 segment terminal à celle de l'exécution de \(\mathcal H\) depuis
 \(\Phi_{\mathcal H_0}(X)\), ce qui établit la même identité.
 
-Prenons \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\) ; par définition,
+Prenons \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\)~; par définition,
 \(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). Pour une lecture
-terminale, supposons \(X\sim_{\mathfrak B,\IWSRes}Y\) : l'égalité des
+terminale, supposons \(X\sim_{\mathfrak B,\IWSRes}Y\)~: l'égalité des
 réponses sur l'histoire \(\mathcal H_0\cdot\mathcal H\), soit
 \(\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(X))
 =\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(Y))\), puis l'identité
@@ -531,7 +531,7 @@ précédente appliquée à \(X\) et à \(Y\), donnent
 \mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
 \]
 Pour une lecture de chemin compatible au suffixe, supposons
-\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\) : l'égalité
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)~: l'égalité
 \(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
 =\mathcal R_Y^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
 et l'identité \eqref{eq:annexe-G-identite-transport} appliquée à \(X\)
@@ -546,7 +546,7 @@ le préfixe dans la quantité observée. Par exemple, le nombre total de
 Kairos de l'exécution \(\mathcal H_0\cdot\mathcal H\) peut différer du
 nombre de Kairos produits par la seule continuation \(\mathcal H\).
 Cette restriction ne touche ni les lectures terminales ni les lectures
-de sonde employées dans le Tome III.
+de sonde employées dans le Tome~III.
 
 Une équivalence à budget fini n'est pas, en général, conservée sur le
 même budget après l'application d'un préfixe. Elle est transportée vers
@@ -563,7 +563,7 @@ il suffit naturellement que
 c'est-à-dire que toute histoire de \(\mathfrak B\) reste admissible
 après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite,
 par exemple, par le budget des histoires d'au plus un épisode après un
-préfixe d'un épisode : seule l'histoire vide reste alors admissible.
+préfixe d'un épisode~: seule l'histoire vide reste alors admissible.
 L'implication peut néanmoins tenir pour certaines paires par coïncidence
 de leurs réponses.
 
@@ -588,7 +588,7 @@ de sa définition.
   =
   \mathcal R_Y^\IWSRes(\mathcal H)
   \]
-  est une congruence pour l'action des histoires : pour tout
+  est une congruence pour l'action des histoires~: pour tout
   \(\mathcal H_0\in\mathfrak M\),
   \begin{equation}
   \label{eq:annexe-G-nerode-congruence}
@@ -601,7 +601,7 @@ de sa définition.
 \item[\textnormal{(ii)}]
   Soit \(\IWSRes\) une lecture de chemin compatible au suffixe.
   L'équivalence ancrée \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est
-  une congruence pour l'action des histoires : pour tout
+  une congruence pour l'action des histoires~: pour tout
   \(\mathcal H_1\in\mathfrak M\),
   \[
   X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y
@@ -619,11 +619,11 @@ congruence en général. Soient quatre états \(x,y,x',y'\) et un épisode
 unique \(e\), avec \(\Phi_e(x)=x'\), \(\Phi_e(y)=y'\), \(x'\) et \(y'\)
 fixes. L'exécution enregistre, épisode par épisode, si un événement est
 produit, ce qui a lieu depuis \(x\), \(y\) et \(x'\) mais non depuis
-\(y'\) ; la lecture est « au moins un événement », ancrée sur le segment
+\(y'\)~; la lecture est « au moins un événement », ancrée sur le segment
 terminal, donc compatible au suffixe. Toute histoire non vide produit un
 événement depuis \(x\) comme depuis \(y\), et l'histoire vide n'en
-produit aucun : \(x\sim_{\mathfrak M,\IWSRes}y\). L'histoire \(e\)
-produit en revanche un événement depuis \(x'\) et non depuis \(y'\) :
+produit aucun~: \(x\sim_{\mathfrak M,\IWSRes}y\). L'histoire \(e\)
+produit en revanche un événement depuis \(x'\) et non depuis \(y'\)~:
 \(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\).
 
 \paragraph{Démonstration.}
@@ -653,7 +653,7 @@ identité appliquée à \(X\) avec le préfixe
   (\mathcal H_1\cdot\mathcal H_0\cdot\mathcal H\,;\mathcal H),
 \]
 et de même pour \(Y\). L'équivalence ancrée de \(X\) et \(Y\) au préfixe
-\(\mathcal H_1\cdot\mathcal H_0\) rend égaux les membres de droite ; donc
+\(\mathcal H_1\cdot\mathcal H_0\) rend égaux les membres de droite~; donc
 \(\Phi_{\mathcal H_1}(X)\) et \(\Phi_{\mathcal H_1}(Y)\) sont équivalents
 ancrés en tout préfixe \(\mathcal H_0\). L'inclusion résulte de la
 coïncidence de l'équivalence ancrée en \(\varepsilon\) avec
@@ -665,13 +665,13 @@ Le quotient
 \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
 \]
 est le \emph{quotient d'observation complet} à la résolution
-\(\IWSRes\) ; deux classes distinctes possèdent nécessairement une
+\(\IWSRes\)~; deux classes distinctes possèdent nécessairement une
 histoire séparatrice. Il est le \emph{quotient comportemental complet}
 lorsque son équivalence est une congruence, ce qui est toujours le cas
 pour une lecture terminale. Pour une lecture de chemin compatible au
 suffixe, le quotient
 \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\) est le
-\emph{quotient comportemental complet ancré} ; deux de ses classes
+\emph{quotient comportemental complet ancré}~; deux de ses classes
 distinctes possèdent une coupe séparatrice
 \((\mathcal H_0,\mathcal H)\). Dans ces deux derniers cas, deux
 représentants d'une même classe restent indiscernables après toute
@@ -704,7 +704,7 @@ monoïde libre complet \(\mathfrak M\).
   \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\to
   \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}\), qui associe à la classe
   ancrée de \(X\) sa classe \([X]_{\mathfrak M,\IWSRes}\), est bien définie
-  et surjective ; elle est injective si et seulement si les deux relations
+  et surjective~; elle est injective si et seulement si les deux relations
   coïncident.
 \item[\textnormal{(iv)}]
   \emph{Inclusion stricte.} L'inclusion
@@ -745,7 +745,7 @@ entraîne \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\).
 
 (iv) Dans l'exemple de la remarque précédente,
 \(x\sim_{\mathfrak M,\IWSRes}y\), mais
-\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\) ; par la
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\)~; par la
 caractérisation, \(x\) et \(y\) ne sont pas équivalents ancrés, et leurs
 classes ancrées distinctes ont la même image.
 \hfill\(\square\)
@@ -761,7 +761,7 @@ continuation (section~\ref{annexe-histoires-fermetures}), pour laquelle
 pour \(\mathcal H_0\in\mathfrak B\), à partir de l'équivalence ordinaire
 pour une lecture terminale, et de l'équivalence ancrée en
 \(\mathcal H_0\) pour une lecture de chemin compatible au suffixe. Ces
-énoncés ne définissent aucun opérateur de congruence nouveau : les trois
+énoncés ne définissent aucun opérateur de congruence nouveau~: les trois
 relations, équivalence ordinaire, équivalence ancrée en un préfixe fixé,
 équivalence ancrée en toutes les coupes, restent distinctes.
 
@@ -774,7 +774,7 @@ sur une classe minimale.
 
 Une classe \(\mathfrak B\) peut être construite à partir d'une mesure de
 complexité, mais elle ne s'y réduit pas. Parmi les graduations utilisées
-ou envisageables figurent :
+ou envisageables figurent~:
 \[
 |\mathcal H|_{\mathrm{ep}}
 =
@@ -873,11 +873,11 @@ Pour une paire non équivalente, on peut en revanche définir
 \right\}.
 \end{equation}
 Cette valeur peut changer lorsque \(c\) change, même si l'ensemble des
-histoires séparatrices reste identique ; elle ne change pas
+histoires séparatrices reste identique~; elle ne change pas
 nécessairement. La séparation répond donc à la
-question \emph{les systèmes diffèrent-ils dans ce protocole ?}, tandis
+question \emph{les systèmes diffèrent-ils dans ce protocole~?}, tandis
 que \(\ell\) répond à la question \emph{à quelle profondeur la mesure
-choisie rend-elle cette différence visible ?}.
+choisie rend-elle cette différence visible~?}.
 \hfill\(\square\)
 
 Si aucune histoire de \(\mathfrak B\) ne sépare la paire, on adopte la
@@ -921,7 +921,7 @@ alors
 \end{equation}
 Toute augmentation de ce que l'on peut faire vivre ou de ce que l'on
 peut lire peut scinder des classes d'équivalence, mais ne peut pas en
-fusionner. L'inclusion n'est pas stricte en général : une scission est
+fusionner. L'inclusion n'est pas stricte en général~: une scission est
 possible, non garantie.
 
 \paragraph{Démonstration.}
@@ -953,7 +953,7 @@ Cette égalité valant pour toute histoire de \(\mathfrak B_1\), on a
 \(X\sim_{\mathfrak B_1,\IWSRes_1}Y\).
 \hfill\(\square\)
 
-Deux cas particuliers sont utiles :
+Deux cas particuliers sont utiles~:
 \[
 \mathfrak B_1\subseteq\mathfrak B_2
 \quad\Longrightarrow\quad
@@ -969,12 +969,12 @@ et
 \subseteq
 \sim_{\mathfrak B,\IWSRes_1}.
 \]
-Le premier raffinement agit en sollicitant davantage le système ; le
+Le premier raffinement agit en sollicitant davantage le système~; le
 second en lisant plus finement une même sollicitation.
 
 Pour une complexité \(c\) fixée, la profondeur de séparation
 \eqref{eq:annexe-G-longueur-separation} est antitone sous les mêmes
-hypothèses : si \(\mathfrak B_1\subseteq\mathfrak B_2\) et
+hypothèses~: si \(\mathfrak B_1\subseteq\mathfrak B_2\) et
 \(\IWSRes_1\preceq\IWSRes_2\), alors
 \(\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)\leq\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y)\),
 car toute histoire de \(\mathfrak B_1\) qui sépare la paire à la
@@ -1017,7 +1017,7 @@ définition même de \(q_{ji}([X])=[X]\) donne automatiquement
 q_{31}=q_{21}\circ q_{32}.
 \]
 Les quotients forment donc un système inverse. Cette cohérence découle
-de la seule inclusion des relations d'équivalence ; elle ne dépend pas
+de la seule inclusion des relations d'équivalence~; elle ne dépend pas
 de (O4), qui concerne seulement la cohérence des projections de lecture
 \(\pi_{ji}\) utilisées pour comparer les résolutions.
 
@@ -1030,27 +1030,27 @@ de classes telle que chaque projection d'une classe fine redonne la
 classe plus grossière correspondante. Cette limite ne suppose pas que
 la filtration se stabilise à un budget fini.
 
-Quatre objets doivent être distingués : (1) le quotient de \(\mathfrak X\)
-par l'intersection des équivalences des niveaux déclarés ; (2) l'image
+Quatre objets doivent être distingués~: (1) le quotient de \(\mathfrak X\)
+par l'intersection des équivalences des niveaux déclarés~; (2) l'image
 de l'application canonique qui envoie \(X\) sur la famille de ses
-classes, en bijection avec (1) ; (3) la limite projective entière des
-familles cohérentes, qui contient (2) sans que l'égalité soit établie ;
+classes, en bijection avec (1)~; (3) la limite projective entière des
+familles cohérentes, qui contient (2) sans que l'égalité soit établie~;
 (4) le quotient comportemental complet, dont l'équivalence coïncide avec
 celle de (1), à résolution fixée, lorsque la réunion des budgets déclarés
 est \(\mathfrak M\).
 
 \begin{encadre}[title={Lecture effective}]
-L'objet de travail du Tome III est le système inverse des quotients
+L'objet de travail du Tome~III est le système inverse des quotients
 d'observation. Un quotient à budget fixé en est une coupe. Le quotient
 comportemental complet est une limite idéale lorsque toutes les
-continuations et la résolution déclarée sont prises en compte ; cette
+continuations et la résolution déclarée sont prises en compte~; cette
 dernière expression est interprétative.
 \end{encadre}
 
 Cette formulation évite deux confusions. D'une part, l'absence de
 nouvelle séparation sur quelques budgets successifs ne prouve pas la
 stationnarité définitive. D'autre part, une classe observée à un niveau
-ne doit pas être essentialisée : elle peut se scinder dès que le
+ne doit pas être essentialisée~: elle peut se scinder dès que le
 protocole ou la lecture sont enrichis.
 
 \section{Conséquences pour les résumés et les seuils}
@@ -1070,12 +1070,12 @@ Z_{\mathfrak B,\IWSRes}(Y)
 \quad\Longrightarrow\quad
 X\sim_{\mathfrak B,\IWSRes}Y.
 \end{equation}
-La suffisance qualifie le résumé relativement au niveau : on dit que
+La suffisance qualifie le résumé relativement au niveau~: on dit que
 \(Z\) est suffisant pour \((\mathfrak B,\IWSRes)\), l'indice de
 \(Z_{\mathfrak B,\IWSRes}\) rappelant ce niveau, ce qui permet de
 comparer un même résumé à plusieurs niveaux. La suffisance ne vaut pas
 automatiquement après enrichissement du budget ou de la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
-dans le sens grossier : un résumé suffisant à un niveau fin reste
+dans le sens grossier~: un résumé suffisant à un niveau fin reste
 suffisant après projection vers un niveau moins exigeant.
 
 De même, un ensemble de commutation \(\Theta\), une surface de frontière
@@ -1087,7 +1087,7 @@ valeurs différentes de la profondeur de séparabilité
 \(\ell_{c,\mathfrak B,\IWSRes}\), toutes deux correctes dans leur domaine.
 
 Cette dépendance n'est pas une faiblesse du formalisme. Elle constitue
-son contenu : l'individualité comportementale est ce qui résiste à une
+son contenu~: l'individualité comportementale est ce qui résiste à une
 famille déclarée d'interventions et de lectures.
 
 \section{Niveaux de classe requis par les résultats fondamentaux}
@@ -1120,13 +1120,13 @@ Lemme~\ref{lem:G-transport-prefixe}
   \(\mathfrak B\). \\
 \addlinespace
 Proposition~\ref{prop:G-congruence-nerode}
-& Classe complète \(\mathfrak M\) ; équivalence ancrée pour une lecture de chemin
+& Classe complète \(\mathfrak M\)~; équivalence ancrée pour une lecture de chemin
 & Elle utilise \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) pour tout
   \(\mathcal H_0\). \\
 \addlinespace
 Proposition~\ref{prop:G-ancree-maximalite}
-& Classe complète \(\mathfrak M\) ; lecture de chemin compatible au suffixe
-& Elle utilise la même égalité ; sur une classe stable par
+& Classe complète \(\mathfrak M\)~; lecture de chemin compatible au suffixe
+& Elle utilise la même égalité~; sur une classe stable par
   continuation, seul le transport au préfixe de la classe subsiste. \\
 \addlinespace
 Proposition~\ref{prop:G-monotonie-observabilite}
@@ -1181,7 +1181,7 @@ Notation & Signification \\
 & Histoire vide. \\
 \addlinespace
 \(\mathcal H_1\cdot\mathcal H_2\)
-& Concaténation chronologique : \(\mathcal H_1\) puis
+& Concaténation chronologique~: \(\mathcal H_1\) puis
   \(\mathcal H_2\). \\
 \addlinespace
 \(\Phi_{\mathcal H}\)
@@ -1212,7 +1212,7 @@ Notation & Signification \\
   l'exécution de \(\mathcal H_0\cdot\mathcal H\) (lecture de chemin). \\
 \addlinespace
 \(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)
-& Équivalence ancrée en \(\mathcal H_0\) : égalité des lectures ancrées
+& Équivalence ancrée en \(\mathcal H_0\)~: égalité des lectures ancrées
   pour toute \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). \\
 \addlinespace
 \(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\)
@@ -1225,7 +1225,7 @@ Notation & Signification \\
 & Complexité scalaire ou vectorielle d'une histoire. \\
 \addlinespace
 \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)\)
-& Profondeur de séparabilité de \(X\) et \(Y\) : infimum des complexités
+& Profondeur de séparabilité de \(X\) et \(Y\)~: infimum des complexités
   des histoires séparatrices, ou \(+\infty\) si aucune histoire de
   \(\mathfrak B\) ne les sépare. \\
 \addlinespace
@@ -1239,7 +1239,7 @@ Notation & Signification \\
 \section{Conclusion de l'annexe}
 \label{annexe-histoires-conclusion}
 
-Le cadre peut être résumé par les implications suivantes :
+Le cadre peut être résumé par les implications suivantes~:
 \[
 \text{composition des histoires et compatibilité de la lecture}
 \Longrightarrow
@@ -1264,7 +1264,7 @@ Le cadre peut être résumé par les implications suivantes :
 \text{géométrie de la séparation, non définition du quotient}.
 \]
 
-La suite du Tome III peut dès lors s'appuyer sur un langage unique. Une
+La suite du Tome~III peut dès lors s'appuyer sur un langage unique. Une
 histoire n'est jamais séparatrice en soi, mais relativement à une
 résolution. Une classe n'est jamais définitive, mais située dans une
 filtration. Un résumé n'est jamais suffisant absolument, mais pour un
@@ -1275,6 +1275,6 @@ d'état lent, de frontière d'appropriation et de plasticité.
 Ce cadre est abstrait. Les conditions (O1)--(O4), l'objet
 \(\operatorname{Exec}\), l'attracteur de référence des lectures
 binaires et la convention de lecture pré- ou post-saut sont des
-hypothèses ; leur vérification pour un modèle donné est une obligation
+hypothèses~; leur vérification pour un modèle donné est une obligation
 de chaque instanciation. L'instanciation hybride complète de ce cadre
 sur le réseau du Tome~I n'est pas entreprise dans le présent volume.

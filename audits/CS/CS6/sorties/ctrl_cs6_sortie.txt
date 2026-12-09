@@ -1,0 +1,59 @@
+C0 intégrité
+  fichiers modifiés depuis ae032a1 : 18 dans Volume_I, 20 hors volume ; exclus inchangés : OK
+  /Users/lamquiem/Documents/Recherches/iws-lean           19ce946 ['M lakefile.toml'] OK
+  /Users/lamquiem/Documents/Recherches/IWS_1              4240233 [] OK
+  /Users/lamquiem/Documents/Recherches/IWS_2              a39c2d2 [] OK
+  /Users/lamquiem/Documents/Recherches/IWS_minimality_package b1a9738 [] OK
+  branche : consolidation/cs OK
+C1 différentiel classé
+  blocs : 667 typographiques, 33 terminologiques, 12 de fond ['CS6-TYPO-ENTETE-I', 'CS6-CERT-01 + CS6-CERT-02 + CS6-CERT-03', 'CS6-BIB-01', 'CS6-TAB-01 + CS6-TAB-02 + CS6-TAB-03 + CS6-TAB-04 + CS6-TAB-05 + CS6-TAB-06', 'CS6-TYPO-ENTETE-M1', 'CS6-TYPO-ENTETE-M2', 'CS6-TYPO-ENTETE-M3', 'CS6-BIB-02', 'CS6-BIB-03', 'CS6-REG-02', 'CS6-REG-03', 'CS6-REG-01']
+  journal CS6 : 33 lignes ; à jour : True
+  traçabilité depuis e6d9c77 : lignes par chantier {'CS1': 55, 'CS2': 94, 'CS3': 34, 'CS5': 25, 'CS4': 18, 'CS6': 33} ; fichiers modifiés sans ligne : aucun ; commits incohérents : aucun ; commit CS6 : ['à renseigner']
+C2 terminologie et typographie
+  occurrences de « appendice » : 0 []
+  espaces sécables avant « : ; ! ? » (mode texte) : 0
+  table des énoncés : seuls les 7 renvois A-CS-38 modifiés : True
+  en-tête « Avant-propos » : OK
+  en-tête « Positionnement bibliographique » : OK
+  en-tête « Conclusion générale » : OK
+  en-tête « Statut du document » : OK
+C3 labels et renvois
+  labels : 541 ; nouveaux : aucun ; disparus : aucun ; renvois non résolus : aucun
+C4 valeurs numériques
+  multisets inchangés dans les 17 fichiers : True
+C5 formulations des chantiers antérieurs
+  journal_cs1 CS1-L2-E11 : 1 → 2 attendu (A-CS-38)
+  journal_cs3 CS3-T-E01 : 1 → 0 attendu (A-CS-38)
+  clés examinées : 260 ; nombre d'occurrences conservé : True
+C6 notations
+  notations/scripts/check_notations.py          code 0 ; résultat : conforme
+  notations/scripts/render_registry.py          code 0 ; contrôles : OK
+  notations/scripts/check_macros_latex.py       code 0 ; résultat : conforme
+  registre : objets modifiés ['I.R2.EVENT_THRESHOLD'] ; champs ['notations', 'remarques', 'revisions'] ; forme ['g_K=\\frac{\\Theta\\kappa_3\\lambda_\\chi}{\\kappa_\\chi\\sqrt2w}'] ; _meta et ordre inchangés : True OK
+  notations/canonical.yaml     lignes modifiées : 2 (forme de g_K seule) OK
+  notations/NOTATIONS.md       lignes modifiées : 2 (forme de g_K seule) OK
+  suite G0 : 12 échecs, dont propres à CS6 : ['test_construction_conforme_et_decomptes', 'test_historique_conserve'] (motif I.R2.EVENT_THRESHOLD : True)
+C7 non-régression (ctrl_cs4.py, inchangé)
+  ctrl_cs4 : code 1 ; écarts classés (induits par CS6) : 19 ; autres écarts : 0
+    classé : fichiers Volume_I modifiés depuis f362582 : ['Volume_I/Annexes/IWS_ANNEXE_A.tex', 'Volume_I/Annexes/IWS_ANNEXE_B.tex', 'Volume_I/Annexes/IWS_ANNEXE_C.tex', 'Vol
+    classé : Volume_I/Annexes/IWS_ANNEXE_A.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_B.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_C.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_D.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_G.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_H.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_I.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_J.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_K.tex    MODIFIÉ
+    classé : Volume_I/Annexes/IWS_ANNEXE_L.tex    MODIFIÉ
+    classé : Volume_I/main.tex                    MODIFIÉ
+    classé : notations                            MODIFIÉ
+    classé : branche : consolidation/cs ; HEAD : ae032a1 ; Volume_I identique au commit CS4 90c20bf : False
+    classé : clés du journal : 18 ; absentes ou multiples : ['CS4-III-03']
+    classé : corrections : 18 ; non appliquées exactement une fois : ['CS4-02', 'CS4-03', 'CS4-05', 'CS4-06', 'CS4-08', 'CS4-09', 'CS4-11', 'CS4-17', 'CS4-18']
+    classé : TABLE_ENONCES.tex inchangée : False
+    classé : lignes CS4 : 18 ; lignes antérieures : 241, identiques à f362582 : False ÉCART
+    classé : ctrl_cs5 : code 1 ; écarts C5 classés (= différentiel CS4 déclaré) : ['IWS_ANNEXE_E.tex', 'IWS_ANNEXE_F.tex', 'IWS_PART_II.tex'] ; autres écarts : ["  clés CS2 
+C8 liens DOI du PDF compilé
+  DOI de la bibliographie : 13 ; liens doi.org dans le PDF : 13 ; identiques : True
+résultat : conforme

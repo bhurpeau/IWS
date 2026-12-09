@@ -1,0 +1,7 @@
+# Environnement Python des contrôles CS (CS1 à CS6). Les scripts audits/CS/*/scripts/*.py n'utilisent que la
+# bibliothèque standard ; PyYAML n'est requis que par les outils de notations (notations/scripts) et par la suite
+# G0, que les contrôles CS appellent par .venv-g0/bin/python. python-yq n'est pas une dépendance.
+# Environnement vérifié en CS6 (reconstruction dans un environnement propre) : CPython 3.15.2 (Homebrew, macOS),
+# pip 26.2.2, PyYAML 6.0.2 (implémentation Python pure). Autre interpréteur : compatibilité non vérifiée.
+#   /opt/homebrew/opt/python@3.15/bin/python3.15 -m venv .venv-g0 && .venv-g0/bin/pip install -r audits/CS/requirements-cs.txt
+-r ../../notations/requirements-g0.txt

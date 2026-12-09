@@ -2,17 +2,17 @@
 \label{annexe-J-objet}
 
 Cette annexe formalise la distinction pli/couture introduite dans les analyses préparatoires entre deux
-mécanismes de transition observée : la recomposition de l'exécution
+mécanismes de transition observée~: la recomposition de l'exécution
 hybride et la déformation continue de l'état parcouru à exécution
-combinatoirement inchangée. Elle donne un sens précis à la formule :
+combinatoirement inchangée. Elle donne un sens précis à la formule~:
 \begin{quote}
-\emph{Ce qui recompose l'exécution recoud la frontière ; ce qui la
+\emph{Ce qui recompose l'exécution recoud la frontière~; ce qui la
 déforme la plie.}
 \end{quote}
 
 L'énoncé ne repose ni sur l'opposition protocole/état, ni sur une
 hypothèse de lissité globale de la frontière. Il s'appuie sur trois
-domaines explicitement distingués : le domaine causal des paramètres
+domaines explicitement distingués~: le domaine causal des paramètres
 admissibles, le domaine markovien sur lequel l'état résumé suffit, et le
 domaine réalisable effectivement atteint par les histoires et protocoles
 considérés.
@@ -21,9 +21,9 @@ considérés.
 Sur chaque cellule où la signature événementielle est constante, la
 frontière d'appropriation est la frontière d'une carte de réponse définie
 sur une exécution de type combinatoire fixe. Une transition qui reste
-dans une telle cellule est une transition de type C : elle plie la
+dans une telle cellule est une transition de type C~: elle plie la
 frontière sans recoudre le calendrier. Une transition qui rencontre le
-lieu où la signature événementielle change est de type K : elle peut
+lieu où la signature événementielle change est de type K~: elle peut
 recoudre des morceaux de frontière issus de cellules différentes. Les
 cas d'intersection sont mixtes et ne doivent pas être forcés dans une
 dichotomie exclusive.
@@ -46,7 +46,7 @@ soit fixée avant l'exécution correspondante.
 
 Le \emph{domaine markovien} $D_{\mathrm m}\subseteq D_{\mathrm c}$ est le
 sous-ensemble sur lequel le résumé déclaré détermine la réponse future à
-la sonde. Dans le cadre de l'Appendice~I, il s'agit du domaine où
+la sonde. Dans le cadre de l'Annexe~I, il s'agit du domaine où
 $z=(p,\chi,\theta,s)$ est comportementalement suffisant. Si une variable
 cachée, par exemple $ssc$, devient active sous la loi considérée, le
 domaine markovien associé à ce résumé se réduit ou le résumé doit être
@@ -79,13 +79,13 @@ cette exécution une \emph{signature combinatoire}
 \[
 \kappa(q)\in\mathcal K,
 \]
-qui enregistre uniquement les données discrètes choisies : nombre et
+qui enregistre uniquement les données discrètes choisies~: nombre et
 type d'événements, ordre des transitions, identité des règles déclenchées
 et, si nécessaire, segmentation des épisodes. Les dates exactes et les
 états continus aux événements ne font pas partie de $\kappa$.
 
 Le choix de $\kappa$ est relatif à la question étudiée. Une signature
-trop grossière peut masquer une recomposition pertinente ; une signature
+trop grossière peut masquer une recomposition pertinente~; une signature
 trop fine peut transformer une simple dérive temporelle en changement
 artificiel de calendrier. La déclaration doit donc précéder la
 classification.
@@ -154,7 +154,7 @@ observable pré-binaire continue
 g_C:C\longrightarrow\mathbb R,
 \]
 telle que l'issue soit donnée par le signe de $g_C$, hors éventuel
-plateau déclaré :
+plateau déclaré~:
 \[
 \widehat\IWSRespMap_\IWSRes(q)=1
 \quad\Longleftrightarrow\quad
@@ -185,33 +185,33 @@ on obtient exactement la décomposition disjointe
 \IWSFront_K\sqcup\bigsqcup_C\IWSFront_C.
 }
 \end{equation}
-Cette identité est ensembliste et topologique ; elle n'affirme aucune
+Cette identité est ensembliste et topologique~; elle n'affirme aucune
 régularité différentielle. Les adhérences n'interviennent que pour
 décrire le raccord éventuel entre des morceaux cellulaires distincts.
 
 \resultstep{prop:J-pli-couture}
 \begin{encadre}[title={Proposition \theproposition{} --- Pli et couture de la frontière}]
-Supposons :
+Supposons~:
 \begin{enumerate}
-\item l'exécution déterministe sur $D_{\mathrm r}$ ;
+\item l'exécution déterministe sur $D_{\mathrm r}$~;
 \item une signature $\kappa$ localement constante hors de $K_\kappa$,
-ce que la définition \eqref{eq:annexe-J-K} assure ;
+ce que la définition \eqref{eq:annexe-J-K} assure~;
 \item sur chaque cellule hybride $C$, une factorisation
-$\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ ;
+$\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$~;
 \item pour la description locale par niveau, une observable pré-binaire
 $g_C$ donnant l'issue par son signe sur $C$ et continue sur l'intérieur
 relatif $C^\circ=\operatorname{int}_{D_{\mathrm r}}C$.
 \end{enumerate}
-Alors :
+Alors~:
 \begin{enumerate}
 \item dans l'intérieur relatif $C^\circ$ d'une cellule, la frontière est
 entièrement déterminée par la déformation continue de l'exécution de type
-fixe ;
+fixe~;
 \[
 \IWSFront\cap C^\circ=\partial_{C^\circ}\{g_C>0\}
 =\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ},
 \]
-où l'adhérence est prise dans $C^\circ$ ; on a
+où l'adhérence est prise dans $C^\circ$~; on a
 \[
 \IWSFront\cap C^\circ=\{q\in C^\circ\mid g_C(q)=0\}
 \]
@@ -219,18 +219,18 @@ si et seulement si tout zéro de $g_C$ dans $C^\circ$ est adhérent, dans
 $C^\circ$, à $\{g_C>0\}$. Cette condition est satisfaite notamment si,
 en chaque zéro $q$ de $g_C$ dans $C^\circ$, $D_{\mathrm r}$ contient un
 voisinage de $q$ dans l'espace ambiant et $g_C$ est différentiable en
-$q$, de différentielle non nulle ; la régularité seule, sans cette
-condition de voisinage, ne suffit pas sur un domaine relatif ;
+$q$, de différentielle non nulle~; la régularité seule, sans cette
+condition de voisinage, ne suffit pas sur un domaine relatif~;
 \item toute transition d'issue le long d'un chemin continu qui reste dans
-une même cellule est de type C ;
+une même cellule est de type C~;
 \item si $\kappa\circ\gamma$ n'est pas localement constante au point de
-bascule $t_*$, la transition est de type K ; l'appartenance
+bascule $t_*$, la transition est de type K~; l'appartenance
 $\gamma(t_*)\in K_\kappa$ est nécessaire, mais non suffisante. Si la
 transition est simultanément portée par l'adhérence d'un pli cellulaire,
-elle est mixte ;
+elle est mixte~;
 \item si $C$ et $C'$ sont deux cellules de signatures différentes,
 $\overline C\cap\overline{C'}\subseteq K_\kappa$, les adhérences étant
-prises dans $D_{\mathrm r}$ ; les morceaux de frontière provenant de ces
+prises dans $D_{\mathrm r}$~; les morceaux de frontière provenant de ces
 deux cellules ne peuvent donc être raccordés qu'en des points de
 $K_\kappa$.
 \end{enumerate}
@@ -243,7 +243,7 @@ $L_C$, non d'un changement d'ordre ou de type des événements. Comme
 $C^\circ$ est ouvert dans $D_{\mathrm r}$, la trace sur $C^\circ$ de la
 frontière relative de $A$ est la frontière, relative à $C^\circ$, de
 $A\cap C^\circ=\{g_C>0\}$. Cet ensemble est ouvert dans $C^\circ$ par
-continuité de $g_C$ ; sa frontière est donc son adhérence privée de
+continuité de $g_C$~; sa frontière est donc son adhérence privée de
 lui-même, et cette adhérence est contenue dans $\{g_C\geq0\}$. On obtient
 $\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ}$, qui coïncide avec le
 niveau zéro exactement lorsque chaque zéro est adhérent à l'ensemble
@@ -251,43 +251,43 @@ positif. Si, en un zéro $q$, $D_{\mathrm r}$ contient un voisinage ambiant
 de $q$ et $\mathrm dg_C(q)\neq0$, choisissons $v$ tel que
 $\mathrm dg_C(q)v>0$. Comme $C^\circ$ est ouvert dans $D_{\mathrm r}$
 et que $D_{\mathrm r}$ contient un voisinage ambiant de $q$, $C^\circ$
-contient lui-même un voisinage ambiant de $q$ ; pour $t>0$ petit,
+contient lui-même un voisinage ambiant de $q$~; pour $t>0$ petit,
 $q+tv\in C^\circ$ et
 $g_C(q+tv)=t\,\mathrm dg_C(q)v+o(t)>0$, donc $q$ est adhérent à
 $\{g_C>0\}$. Sans la condition de voisinage, la cellule peut ne contenir
-que le côté négatif : pour $D_{\mathrm r}=\{y\leq0\}$, $\kappa$ constante
+que le côté négatif~: pour $D_{\mathrm r}=\{y\leq0\}$, $\kappa$ constante
 et $g_C=y$, on a $\mathrm dg_C\neq0$ mais $\IWSFront\cap C^\circ=\varnothing$,
 alors que le niveau zéro rencontre $C^\circ$ selon la droite $y=0$. Si
 zéro est une valeur régulière d'une observable de classe $C^1$ sur un
 ouvert ambiant, le théorème des fonctions implicites donne en outre une
-hypersurface locale ; cette régularité n'est pas utilisée par les
+hypersurface locale~; cette régularité n'est pas utilisée par les
 égalités d'ensembles précédentes.
 
 Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point
 de bascule $t_*$ possède un voisinage envoyé dans une seule cellule, la
-signature reste constante autour de $t_*$ : la transition est de type C.
+signature reste constante autour de $t_*$~: la transition est de type C.
 Si $\kappa\circ\gamma$ n'est pas localement constante en $t_*$,
 alors nécessairement $\gamma(t_*)\in K_\kappa$ et la transition est de
-type K. La réciproque est fausse : un chemin peut toucher ou longer
+type K. La réciproque est fausse~: un chemin peut toucher ou longer
 $K_\kappa$ tout en conservant une signature constante. Si le point est
 aussi porté par l'adhérence d'un niveau cellulaire de bascule, les deux
 mécanismes coexistent et la transition est mixte.
 Enfin, soient $C$ et $C'$ deux cellules de signatures différentes $k$ et
 $k'$, et $q$ un point commun à leurs adhérences. Si $q\notin K_\kappa$,
 il appartient à l'un des ouverts $C_j$ de $D_{\mathrm r}$ définis plus
-haut, sur lequel la signature vaut constamment $j$ ; ce voisinage de $q$
+haut, sur lequel la signature vaut constamment $j$~; ce voisinage de $q$
 rencontre $C$ et $C'$, puisque $q$ est adhérent à l'une et à l'autre, d'où $j=k$ et
 $j=k'$, ce qui est impossible. Donc $\overline C\cap\overline{C'}\subseteq K_\kappa$,
 et tout raccord entre les morceaux de frontière issus de ces deux
 cellules a lieu en des points de $K_\kappa$. L'adhérence d'une cellule n'est pas pour autant contenue dans
-le complément des intérieurs : elle contient la cellule elle-même. \hfill$\square$
+le complément des intérieurs~: elle contient la cellule elle-même. \hfill$\square$
 
 \section{Transitions le long d'une famille unidimensionnelle}
 \label{annexe-J-chemins}
 
 Soit $\gamma:I\to D_{\mathrm r}$ une famille continue. Un point $t_*$ est une
 bascule effective si la lecture binaire prend des valeurs différentes
-de part et d'autre de $t_*$. On distingue :
+de part et d'autre de $t_*$. On distingue~:
 
 \begin{description}
 \item[Type C.] Il existe un voisinage de $t_*$ sur lequel
@@ -300,16 +300,16 @@ signe de l'observable.
 \end{description}
 
 Une bascule effective est en particulier un point de bascule au sens de
-l'Appendice~H : la réponse n'y est constante sur aucun voisinage. La
+l'Annexe~H~: la réponse n'y est constante sur aucun voisinage. La
 réciproque est fausse, et les énoncés établis pour les points de bascule
 valent a fortiori pour les bascules effectives. Les types C et K forment
-une partition des bascules ; le caractère mixte leur est transverse.
+une partition des bascules~; le caractère mixte leur est transverse.
 L'appartenance d'un point à la fois à $K_\kappa$, à la frontière et à
 l'adhérence d'un pli n'entraîne à elle seule aucune transition. De même, une couture
-n'est pas une transition : pour la signature $\kappa=\mathbf 1[y\geq0]$ du plan, le
+n'est pas une transition~: pour la signature $\kappa=\mathbf 1[y\geq0]$ du plan, le
 lieu $K_\kappa$ est la droite $\{y=0\}$, et le chemin $t\mapsto(t,0)$ y
 reste sans que $\kappa$ change de valeur le long de ce chemin. Couture, frontière de réponse et transition
-effective sont trois propriétés distinctes ; les quatre combinaisons de
+effective sont trois propriétés distinctes~; les quatre combinaisons de
 couture et de frontière sont réalisées par des exemples élémentaires.
 
 Cette classification est locale au chemin et à la signature déclarée.
@@ -321,7 +321,7 @@ peut produire des transitions C sur une plage et K sur une autre.
 Aucune implication générale ne relie « paramètre de protocole » à type K,
 ni « variable d'état » à type C. Une durée de protocole peut agir comme
 un paramètre continu de l'état de coupure tant que la signature reste
-fixe ; une variable d'état peut au contraire déclencher ou supprimer un
+fixe~; une variable d'état peut au contraire déclencher ou supprimer un
 événement et produire une transition K.
 \end{encadre}
 
@@ -330,7 +330,7 @@ fixe ; une variable d'état peut au contraire déclencher ou supprimer un
 
 Considérons une durée $T$ variant dans un intervalle où la signature
 reste constante. L'exécution avant la coupure est de même type
-combinatoire, mais l'état atteint au temps $T$ varie :
+combinatoire, mais l'état atteint au temps $T$ varie~:
 \[
 X_{\mathrm{cut}}(T)=\Phi_T(X_0).
 \]
@@ -353,17 +353,17 @@ coordonnée.
 \label{annexe-J-independance}
 
 Les ensembles $K_\kappa$ et $\IWSFront$ sont logiquement indépendants.
-Quatre situations sont possibles :
+Quatre situations sont possibles~:
 \begin{enumerate}
-\item $q\notin K_\kappa$ et $q\notin\IWSFront$ : exécution et issue sont
-localement stables ;
-\item $q\notin K_\kappa$ et $q\in\IWSFront$ : pli C ;
-\item $q\in K_\kappa$ et $q\notin\IWSFront$ : recomposition
-observationnellement neutre ;
-\item $q\in K_\kappa$ et $q\in\IWSFront$ : couture K ou transition mixte.
+\item $q\notin K_\kappa$ et $q\notin\IWSFront$~: exécution et issue sont
+localement stables~;
+\item $q\notin K_\kappa$ et $q\in\IWSFront$~: pli C~;
+\item $q\in K_\kappa$ et $q\notin\IWSFront$~: recomposition
+observationnellement neutre~;
+\item $q\in K_\kappa$ et $q\in\IWSFront$~: couture K ou transition mixte.
 \end{enumerate}
 
-Cette table interdit deux confusions fréquentes : compter les événements
+Cette table interdit deux confusions fréquentes~: compter les événements
 ne suffit pas à prédire l'issue, et détecter une bascule d'issue ne suffit
 pas à conclure à une recomposition de l'exécution.
 
@@ -397,7 +397,7 @@ La frontière observable d'une famille est la frontière relative de la
 restriction de la carte de réponse au domaine réalisable. Elle n'est
 égale à l'intersection avec la frontière ambiante que sous les conditions
 de transversalité et de non-coïncidence déjà précisées dans
-l'Appendice~I.
+l'Annexe~I.
 \end{encadre}
 
 \section{Structure géométrique et activité décisionnelle}
@@ -412,7 +412,7 @@ décisionnelle.
 La carte des propensions K/C doit donc être lue comme une propriété des
 transitions observées sur un domaine, non comme une ontologie des
 variables. Les taux empiriques mesurent la fréquence avec laquelle une
-direction rencontre $K_\kappa$ au voisinage d'une bascule ; ils ne
+direction rencontre $K_\kappa$ au voisinage d'une bascule~; ils ne
 constituent pas des probabilités universelles.
 
 \section{Vérification dans le modèle canonique}
@@ -424,7 +424,7 @@ proposition sans intervenir dans sa preuve.
 \paragraph{Axe de pression $p$.}
 Sur la plage déclarée, le compte et l'ordre des événements restent
 constants alors que les dates dérivent. Les transitions d'issue
-observées se produisent donc à l'intérieur de cellules hybrides : elles
+observées se produisent donc à l'intérieur de cellules hybrides~: elles
 sont de type C. Les micro-bandes d'appropriation correspondent à plusieurs
 composantes du niveau de réponse dans une même géométrie cellulaire.
 
@@ -448,16 +448,16 @@ dichotomie état/protocole.
 \section{Ce que la proposition ne suppose pas}
 \label{annexe-J-non-hypotheses}
 
-La Proposition~\ref{prop:J-pli-couture} ne suppose pas :
+La Proposition~\ref{prop:J-pli-couture} ne suppose pas~:
 \begin{itemize}
-\item que $K_\kappa$ soit une variété ;
-\item que $\IWSFront$ soit globalement lisse ou connexe ;
-\item que chaque recomposition change l'issue ;
-\item que chaque bascule change le nombre d'événements ;
-\item que les dates des événements soient constantes dans une cellule ;
+\item que $K_\kappa$ soit une variété~;
+\item que $\IWSFront$ soit globalement lisse ou connexe~;
+\item que chaque recomposition change l'issue~;
+\item que chaque bascule change le nombre d'événements~;
+\item que les dates des événements soient constantes dans une cellule~;
 \item que les catégories C et K soient exclusives aux points
-singuliers ;
-\item qu'un axe soit uniformément C ou K sur toute sa plage ;
+singuliers~;
+\item qu'un axe soit uniformément C ou K sur toute sa plage~;
 \item qu'une classification obtenue à une résolution reste valide à une
 autre résolution.
 \end{itemize}
@@ -498,7 +498,7 @@ formulation stable.
 Si la réponse lit l'histoire entière, la factorisation cellulaire doit
 porter sur l'exécution segmentée complète. Le transport par préfixe,
 c'est-à-dire l'identité de transport \eqref{eq:annexe-G-identite-transport},
-requiert la compatibilité au suffixe de l'Appendice~G.
+requiert la compatibilité au suffixe de l'Annexe~G.
 
 \paragraph{Changement de loi.}
 Une loi plastique peut modifier à la fois les cartes $E_C$, les niveaux
@@ -509,7 +509,7 @@ partition elle-même.
 \paragraph{Instanciation.}
 La signature $\kappa$, les cellules, le domaine $D_{\mathrm r}$, les
 observables $g_C$, la factorisation cellulaire, la continuité des
-chemins et l'accessibilité ambiante sont ici des données déclarées ;
+chemins et l'accessibilité ambiante sont ici des données déclarées~;
 leur construction dans le modèle canonique est une obligation
 d'instanciation ouverte.
 
@@ -519,8 +519,8 @@ d'instanciation ouverte.
 La chaîne logique est
 \[
 \begin{aligned}
-&\text{Appendice G : segmentation et transport}\\
-&\qquad\Longrightarrow \text{Appendices H--I : état suffisant}\\
+&\text{Annexe~G : segmentation et transport}\\
+&\qquad\Longrightarrow \text{Annexes~H--I : état suffisant}\\
 &\qquad\Longrightarrow \text{partition par signatures}\\
 &\qquad\Longrightarrow \text{Proposition~\ref{prop:J-pli-couture}}.
 \end{aligned}
@@ -570,7 +570,7 @@ morceaux de frontière peuvent être recousus sur le lieu de changement.
 
 Cette formulation est volontairement relative à une signature, une
 résolution et un domaine réalisable. Elle conserve néanmoins un contenu
-non tautologique : elle sépare les variations continues d'une exécution
+non tautologique~: elle sépare les variations continues d'une exécution
 de type fixe des changements de structure événementielle, et indique
 exactement quelles hypothèses sont nécessaires pour passer d'une
 observation numérique à une classification mathématique.

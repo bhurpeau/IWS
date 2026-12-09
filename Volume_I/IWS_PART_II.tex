@@ -1,14 +1,14 @@
-Le Tome I définit un système autonome : ses états, sa trace, son graphe et ses événements internes. Il rappelle également le paysage autonome utilisé ici : plusieurs attracteurs peuvent coexister et le bassin atteint dépend de la condition initiale.
+Le Tome~I définit un système autonome~: ses états, sa trace, son graphe et ses événements internes. Il rappelle également le paysage autonome utilisé ici~: plusieurs attracteurs peuvent coexister et le bassin atteint dépend de la condition initiale.
 
-Le Tome II ajoute un autre système ou un monde extérieur. La difficulté n'est pas seulement d'ajouter une entrée. Il faut préciser par quel canal cette entrée agit et distinguer trois situations :
+Le Tome~II ajoute un autre système ou un monde extérieur. La difficulté n'est pas seulement d'ajouter une entrée. Il faut préciser par quel canal cette entrée agit et distinguer trois situations~:
 
 \begin{enumerate}
 \def\labelenumi{\arabic{enumi}.}
 \tightlist
 \item
-  l'influence modifie temporairement la dynamique, mais le système revient au même attracteur autonome ;
+  l'influence modifie temporairement la dynamique, mais le système revient au même attracteur autonome~;
 \item
-  le système produit une réponse qui compense partiellement l'influence sans changer de bassin ;
+  le système produit une réponse qui compense partiellement l'influence sans changer de bassin~;
 \item
   après la fin de l'interaction, le système atteint un attracteur autonome différent.
 \end{enumerate}
@@ -18,7 +18,7 @@ Ces trois situations seront appelées \textbf{inertie},
 
 Une deuxième difficulté apparaît lorsque l'interface possède sa propre dynamique. L'intensité reçue peut alors être filtrée, accumulée ou écrite seulement lors d'événements discrets. Deux expositions de même durée et de même intensité ne produisent plus nécessairement la même réponse. Leur cadence, la phase du système au moment de la réception et les modifications persistantes de l'interface deviennent des variables du problème.
 
-Le Tome II procède en trois étapes :
+Le Tome~II procède en trois étapes~:
 
 \[
 \text{influence continue}
@@ -58,12 +58,12 @@ de relaxation ou une amplitude persistante.
 L'interface peut porter un état propre. Cet état est modifié par ce qui
 la traverse et agit ensuite sur les interactions suivantes.
 
-Deux réalisations seront étudiées :
+Deux réalisations seront étudiées~:
 
 \begin{itemize}
 \tightlist
 \item
-  une perméabilité \(q\), qui module l'amplitude de l'écriture ;
+  une perméabilité \(q\), qui module l'amplitude de l'écriture~;
 \item
   une variable lente \(s\), qui modifie la taille des quanta écrits lors
   des événements.
@@ -80,7 +80,7 @@ atteint l'interface.
 
 Dans le modèle R2 minimal, elle est d'abord accumulée dans une variable
 \(\chi\), puis écrite dans la trace lors d'un Kairos. Cette première
-version rend l'écriture événementielle, mais pas encore conditionnelle :
+version rend l'écriture événementielle, mais pas encore conditionnelle~:
 tout quantum présent au moment de l'événement est écrit.
 
 La version directionnelle introduite plus loin ajoute un critère de
@@ -93,7 +93,7 @@ L'autre système n'apparaît pas comme une force ajoutée directement à
 l'équation de l'état rapide. Il écrit dans la trace du système receveur.
 Cette trace modifie ensuite le rappel et la dissipation.
 
-La chaîne causale est donc :
+La chaîne causale est donc~:
 
 \[
 \text{état extérieur}
@@ -114,7 +114,7 @@ directement le système.
 \section{Deux systèmes réduits}\label{t2-deux-systemes-reduits}
 
 On considère deux systèmes \(A\) et \(B\) sur la variété homogène du
-Tome I. Chaque système possède un état \(h_X\), une vitesse \(v_X\) et
+Tome~I. Chaque système possède un état \(h_X\), une vitesse \(v_X\) et
 une trace \(\tau_X\), avec \(X\in\{A,B\}\).
 
 La dynamique interne est
@@ -194,7 +194,7 @@ gw
 \]
 
 Ici, \(m(r)\) est la valeur propre du préconditionneur dans la direction
-de la trace :
+de la trace~:
 
 \[
 m(r)
@@ -315,7 +315,7 @@ g_c
 }.
 \]
 
-Ce seuil est local : il indique un changement de stabilité du repos. Il
+Ce seuil est local~: il indique un changement de stabilité du repos. Il
 ne détermine pas à lui seul l'attracteur atteint par une condition
 initiale donnée.
 
@@ -337,7 +337,7 @@ l'attracteur autonome atteint après découplage.
 
 Pour \(g\) légèrement supérieur à \(g_c\), le système ne se dirige pas
 nécessairement vers le puits positif. Une branche d'équilibres apparaît
-du côté négatif :
+du côté négatif~:
 
 \[
 x_{\mathrm{res}}(g)<0.
@@ -378,7 +378,7 @@ m(\sqrt2|\theta^\ast|)
 \]
 
 La branche ne maintient donc pas exactement \(m=\zeta\). Elle s'en
-approche au voisinage de l'origine :
+approche au voisinage de l'origine~:
 
 \[
 m(\sqrt2|\theta^\ast|)
@@ -463,7 +463,7 @@ linéarisée, sans variété centrale ni forme normale
 unique branche régulière d'équilibres résistants \(x=x_{\mathrm{res}}(g)\),
 qui traverse l'origine en \(g=g_c\) avec la pente \(-w/\alpha\). Elle se
 situe du côté \(x<0\) pour \(g>g_c\) voisin de \(g_c\). Ce contenu est
-local ; les valeurs numériques des coefficients des développements
+local~; les valeurs numériques des coefficients des développements
 suivants, calculées pour les paramètres de référence, relèvent de
 \texttt{{[}PROP-NUM{]}}.
 \end{quote}
@@ -498,7 +498,7 @@ O((g-g_c)^3)
 \]
 
 Les contributions de la dérivée seconde \(m''(r_c)\) au coefficient
-quadratique s'annulent exactement, en vertu de la relation d'ordre un ;
+quadratique s'annulent exactement, en vertu de la relation d'ordre un~;
 le coefficient admet une forme close, établie à la
 section~\ref{annexe-resistance-second-ordre}, dont la valeur aux
 paramètres de référence est celle indiquée ci-dessus.
@@ -522,7 +522,7 @@ imaginaire. La pulsation mesurée est
 
 soit une période d'environ \(18{,}8\).
 
-Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. Seule cette signature est démontrée analytiquement : lorsque \(a_2a_1=a_0\) avec \(a_1>0\), le spectre contient la paire \(\pm i\sqrt{a_1}\) (Annexe~\ref{annexe-branche-resistante-appropriation}). La localisation \(g_H\), la pulsation \(\omega_H\) et la transversalité sont établies numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
+Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. Seule cette signature est démontrée analytiquement~: lorsque \(a_2a_1=a_0\) avec \(a_1>0\), le spectre contient la paire \(\pm i\sqrt{a_1}\) (Annexe~\ref{annexe-branche-resistante-appropriation}). La localisation \(g_H\), la pulsation \(\omega_H\) et la transversalité sont établies numériquement~; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
 
 La racine résistante ne disparaît pas à \(g_H\). Elle persiste au-delà, mais devient instable. Par exemple, à \(g=0{,}145\),
 
@@ -543,7 +543,7 @@ La nature sous-critique ou surcritique de la bifurcation n'est pas encore déter
 
 Les calculs précédents font apparaître trois valeurs distinctes.
 
-\section{\texorpdfstring{\(g_c\)}{gc} : seuil de stabilité locale}\label{t2-g_c-seuil-de-stabilite-locale}
+\section{\texorpdfstring{\(g_c\)}{gc}~: seuil de stabilité locale}\label{t2-g_c-seuil-de-stabilite-locale}
 
 \[
 g_c=0{,}0327
@@ -552,7 +552,7 @@ g_c=0{,}0327
 est le seuil transcritique. Le repos perd sa stabilité locale et la
 branche résistante apparaît.
 
-\section{\texorpdfstring{\(g_{\mathrm{ign}}\)}{g ign} : seuil de capture pour un protocole}\label{t2-g_mathrmign-seuil-de-capture-pour-un-protocole}
+\section{\texorpdfstring{\(g_{\mathrm{ign}}\)}{g ign}~: seuil de capture pour un protocole}\label{t2-g_mathrmign-seuil-de-capture-pour-un-protocole}
 
 Pour la condition initiale standard
 
@@ -582,14 +582,14 @@ g_{\mathrm{ign}}(x_0,\theta_0,v_0;\mathcal P),
 
 où \(\mathcal P\) désigne le protocole de mise sous contact.
 
-Cette dépendance est visible à \(g=0{,}10\) :
+Cette dépendance est visible à \(g=0{,}10\)~:
 
 \begin{itemize}
 \tightlist
 \item
-  une exposition brutale conduit à l'appropriation ;
+  une exposition brutale conduit à l'appropriation~;
 \item
-  une rampe courte conduit également à l'appropriation ;
+  une rampe courte conduit également à l'appropriation~;
 \item
   une rampe lente de durée \(400\) permet à la trajectoire de suivre la
   branche résistante.
@@ -597,14 +597,14 @@ Cette dépendance est visible à \(g=0{,}10\) :
 
 La montée progressive protège ici le système parce qu'elle laisse le temps au transitoire de se rapprocher de la branche stable.
 
-\section{\texorpdfstring{\(g_H\)}{gH} : seuil de stabilité de la branche}\label{t2-g_h-seuil-de-stabilite-de-la-branche}
+\section{\texorpdfstring{\(g_H\)}{gH}~: seuil de stabilité de la branche}\label{t2-g_h-seuil-de-stabilite-de-la-branche}
 
 \[
 g_H=0{,}1285
 \]
 
 est le seuil auquel la branche résistante perd sa stabilité. Cette
-valeur est celle du balayage historique ; la racine de la condition
+valeur est celle du balayage historique~; la racine de la condition
 spectrale, recalculée aux paramètres de référence, vaut \(0{,}12856\)
 (Annexe~\ref{annexe-methodes-validations-numeriques},
 section~\ref{annexe-num-continuation-resistance}). Il ne
@@ -668,20 +668,20 @@ où \(\mathcal A_0\) et \(\mathcal A_1\) sont des attracteurs autonomes de
 \(B\).
 \end{quote}
 
-La notion d'attracteur autonome reste ici une hypothèse : la non-vacuité
+La notion d'attracteur autonome reste ici une hypothèse~: la non-vacuité
 des ensembles \(\omega\)-limites et leur qualification comme attracteurs
 ne sont pas établies en général, et la définition ne fournit pas, à elle
 seule, de verdict effectif (sections~\ref{annexe-resistance-definition-appropriation}
 et~\ref{annexe-histoires-observation}).
 
-Cette définition exclut trois situations :
+Cette définition exclut trois situations~:
 
 \begin{itemize}
 \tightlist
 \item
-  une réponse temporaire qui disparaît après découplage ;
+  une réponse temporaire qui disparaît après découplage~;
 \item
-  une copie maintenue uniquement par la présence de \(A\) ;
+  une copie maintenue uniquement par la présence de \(A\)~;
 \item
   une transmission directe de la mémoire interne de \(A\).
 \end{itemize}
@@ -720,7 +720,7 @@ suppose donc que la condition initiale et le protocole sont fixés.
 \section{Linéarisation le long de la trace}\label{t2-linearisation-le-long-de-la-trace}
 
 Près du repos, on linéarise la dynamique de \((x,v)\) le long de la
-trajectoire temporelle de la trace :
+trajectoire temporelle de la trace~:
 
 \[
 \dot z=A(t)z,
@@ -788,24 +788,24 @@ Ce prédicteur n'utilise pas de paramètre ajusté aux simulations.
 \label{fig:t2-duree-appropriation}
 \end{figure}
 
-Le compte rendu historique de ce calcul indique un écart inférieur à \(0{,}5\,\%\) pour les valeurs testées ; les données brutes correspondantes n'ont pas été retrouvées, et les valeurs arrondies publiées ne permettent ni de vérifier ni d'infirmer cette borne.
+Le compte rendu historique de ce calcul indique un écart inférieur à \(0{,}5\,\%\) pour les valeurs testées~; les données brutes correspondantes n'ont pas été retrouvées, et les valeurs arrondies publiées ne permettent ni de vérifier ni d'infirmer cette borne.
 
-Dans la zone de résistance, prolonger l'exposition ne conduit pas à l'appropriation selon le protocole de référence. Pendant le contact, la trajectoire est capturée par la branche résistante ; après le découplage, elle revient au repos autonome.
+Dans la zone de résistance, prolonger l'exposition ne conduit pas à l'appropriation selon le protocole de référence. Pendant le contact, la trajectoire est capturée par la branche résistante~; après le découplage, elle revient au repos autonome.
 
 L'analyse des trois seuils, la définition de l'appropriation par les bassins et la construction du prédicteur \(T^\ast\) sont détaillées à l'Annexe~\ref{annexe-branche-resistante-appropriation}.
 
-\chapter{Couplage mutuel : alliance et compétition}\label{t2-couplage-mutuel-alliance-et-competition}
+\chapter{Couplage mutuel~: alliance et compétition}\label{t2-couplage-mutuel-alliance-et-competition}
 
 L'influence unidirectionnelle suffit pour définir la résistance et l'appropriation. Un couplage bidirectionnel fait apparaître deux réductions supplémentaires.
 
-Ces réductions sont exactes sous trois conditions :
+Ces réductions sont exactes sous trois conditions~:
 
 \begin{itemize}
 \tightlist
 \item
-  les deux systèmes ont les mêmes paramètres ;
+  les deux systèmes ont les mêmes paramètres~;
 \item
-  les couplages sont symétriques ;
+  les couplages sont symétriques~;
 \item
   la trajectoire reste dans le sous-espace aligné ou antipodal considéré.
 \end{itemize}
@@ -818,7 +818,7 @@ Si
 h_B=h_A,
 \]
 
-alors les écritures interne et extérieure s'ajoutent :
+alors les écritures interne et extérieure s'ajoutent~:
 
 \[
 \dot\tau
@@ -847,7 +847,7 @@ Pour \(g=0{,}2\), la frontière d'existence des puits actifs passe de
 Le puits commun prédit vaut \(3{,}3116\), contre \(3{,}312\) mesuré.
 
 Le couplage aligné élargit donc, dans ce sous-espace, le domaine
-d'existence des états actifs communs ; leur stabilité n'est pas
+d'existence des états actifs communs~; leur stabilité n'est pas
 examinée par ce calcul.
 
 \section{États antipodaux}\label{t2-etats-antipodaux}
@@ -896,7 +896,7 @@ Ces résultats ne couvrent pas les couplages asymétriques ni les systèmes ayan
 
 
 \part{Quand l’interface devient dynamique}
-\chapter{R1 : perméabilité dynamique}\label{t2-r1-permeabilite-dynamique}
+\chapter{R1~: perméabilité dynamique}\label{t2-r1-permeabilite-dynamique}
 
 Le modèle continu R0 écrit immédiatement l'influence dans la trace. R1
 ajoute une variable \(q\in[0,1]\) qui représente la part effectivement
@@ -977,7 +977,7 @@ si
 \rho>\eta w g_\star^0.
 \]
 
-Dans le cas contraire, le seuil est inaccessible : la saturation de
+Dans le cas contraire, le seuil est inaccessible~: la saturation de
 \(g_{\mathrm{eff}}\) reste strictement sous \(g_\star^0\) pour tout
 \(g\geq0\), y compris dans le cas d'égalité \(\rho=\eta wg_\star^0\), où
 \(g_\star^0\) n'est atteint qu'à la limite \(g\to\infty\).
@@ -997,10 +997,10 @@ g_c^{R1}=0{,}0913.
 \]
 
 Le seuil observé dynamiquement est \(0{,}0863\). La différence vient de
-la condition initiale \(q(0)=1\) : le système bénéficie d'une fenêtre de
+la condition initiale \(q(0)=1\)~: le système bénéficie d'une fenêtre de
 forte ouverture avant que l'interface ne se ferme.
 
-Ce transport est quasi-statique. Pour le receveur couplé \((q,x,v,\theta)\), sous les hypothèses du seuil \(g_c\) de l'Annexe~\ref{annexe-branche-resistante-appropriation}, le repos couplé est en outre localement exponentiellement stable lorsque \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), soit, puisque \(\rho/(\eta w)>g_c^0\) ici, \(g<g_c^{R1}\), et instable lorsque \(g_{\mathrm{eff}}^\infty(g)>g_c^0\) ; la condition spectrale de Hopf se transporte de même. Rien n'est affirmé au seuil lui-même, ni sur les bassins, ni sur l'appropriation (Annexe~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
+Ce transport est quasi-statique. Pour le receveur couplé \((q,x,v,\theta)\), sous les hypothèses du seuil \(g_c\) de l'Annexe~\ref{annexe-branche-resistante-appropriation}, le repos couplé est en outre localement exponentiellement stable lorsque \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), soit, puisque \(\rho/(\eta w)>g_c^0\) ici, \(g<g_c^{R1}\), et instable lorsque \(g_{\mathrm{eff}}^\infty(g)>g_c^0\)~; la condition spectrale de Hopf se transporte de même. Rien n'est affirmé au seuil lui-même, ni sur les bassins, ni sur l'appropriation (Annexe~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
 
 \section{Protection de la résistance}\label{t2-protection-de-la-resistance}
 
@@ -1020,7 +1020,7 @@ résistante.
 
 \section{Effet sur la durée d'exposition}\label{t2-effet-sur-la-duree-dexposition}
 
-R1 allonge la durée nécessaire à l'appropriation :
+R1 allonge la durée nécessaire à l'appropriation~:
 
 \begin{longtable}[]{@{}rrr@{}}
 \toprule\noalign{}
@@ -1034,18 +1034,18 @@ R1 allonge la durée nécessaire à l'appropriation :
 0,30 & 12,3 & 26,2 \\
 \end{longtable}
 
-La loi R1 minimale ne produit pas d'hystérésis propre de l'interface en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel toute solution converge exponentiellement. Cette unicité porte sur le sous-système \(q\) ; le receveur forcé peut posséder des équilibres coexistants, qui relèvent de sa propre dynamique.
+La loi R1 minimale ne produit pas d'hystérésis propre de l'interface en régime stationnaire~: pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel toute solution converge exponentiellement. Cette unicité porte sur le sous-système \(q\)~; le receveur forcé peut posséder des équilibres coexistants, qui relèvent de sa propre dynamique.
 
 Une hystérésis demanderait une loi supplémentaire, par exemple des seuils distincts ou plusieurs branches d'équilibre.
 
-\chapter{R2 : écriture aux Kairos}\label{t2-r2-ecriture-aux-kairos}
+\chapter{R2~: écriture aux Kairos}\label{t2-r2-ecriture-aux-kairos}
 
 R2 ne réduit pas directement l'amplitude. Il modifie le moment où
 l'influence est écrite dans la trace.
 
 \section{Accumulation à l'interface}\label{t2-accumulation-a-linterface}
 
-L'influence s'accumule dans une variable \(\chi\) :
+L'influence s'accumule dans une variable \(\chi\)~:
 
 \[
 \dot\chi
@@ -1055,7 +1055,7 @@ g\sigma(h_A)
 \lambda_\chi\chi.
 \]
 
-Elle contribue à la pression événementielle :
+Elle contribue à la pression événementielle~:
 
 \[
 \dot p
@@ -1132,11 +1132,11 @@ la dynamique de \((\chi,p)\) est autonome.
 \resultheading{Proposition}{prop:t2-existence-cycle}{ \texttt{{[}PROP{]}}} Supposons \(0\leq r_\chi\leq1\), \(r_P<1\) et \(g\geq0\). L'interface au repos admet un cycle, c'est-à-dire une période finie \(\Delta>0\), temps de premier passage de la pression au seuil \(\Theta\) depuis l'état post-événement, qui reproduit la charge après un saut, si et seulement si \(g>g_K\).
 \end{quote}
 
-La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2}) ; elle repose sur le théorème des valeurs intermédiaires appliqué à l'équation de la période. Pour \(g>g_K\), les événements se répètent aussi indéfiniment, à instants divergents, depuis toute charge de \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages}) : l'activité soutenue est ainsi établie comme suite de premiers passages dans ce modèle réduit, et non comme conséquence d'une théorie générale des exécutions hybrides. L'existence n'entraîne ni l'unicité, ni l'attractivité du cycle, ni la convergence des suites d'événements vers lui, et aucune sélection canonique ou continue en \(g\) d'un cycle n'est établie. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2})~; elle repose sur le théorème des valeurs intermédiaires appliqué à l'équation de la période. Pour \(g>g_K\), les événements se répètent aussi indéfiniment, à instants divergents, depuis toute charge de \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages})~: l'activité soutenue est ainsi établie comme suite de premiers passages dans ce modèle réduit, et non comme conséquence d'une théorie générale des exécutions hybrides. L'existence n'entraîne ni l'unicité, ni l'attractivité du cycle, ni la convergence des suites d'événements vers lui, et aucune sélection canonique ou continue en \(g\) d'un cycle n'est établie. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
 Entre deux Kairos, \(\chi\) suit une loi exponentielle. Le prochain
 événement a lieu au premier passage de \(p\) au seuil \(\Theta\), à un
-temps \(\Delta\in(0,\infty]\) ; lorsque ce temps est fini, la condition
+temps \(\Delta\in(0,\infty]\)~; lorsque ce temps est fini, la condition
 \(p=\Theta\) conduit à une équation transcendante pour \(\Delta\).
 
 La carte est donc explicite une fois \(\Delta\) connu, mais \(\Delta\)
@@ -1176,7 +1176,7 @@ La moyenne temporelle de la trace sur un cycle vaut
 }.
 \]
 
-Cette relation donne une charge continue équivalente :
+Cette relation donne une charge continue équivalente~:
 
 \[
 \text{charge moyenne}
@@ -1192,7 +1192,7 @@ section~\ref{annexe-r2-verification-moyenne}).
 
 \section{Stabilité du repos}\label{t2-stabilite-du-repos}
 
-Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète ; cette matrice dépend du cycle choisi. Sous \(\gamma_0>0\), \(\gamma_1\geq0\) et \(0\leq r_V\leq1\), son déterminant vérifie \(0\leq\det\mathcal M<1\), ce qui ne suffit pas à établir la stabilité ; celle-ci équivaut, dans cette réduction, à \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), et entraîne alors une décroissance exponentielle en temps physique (Annexe~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} et~\ref{prop:E-decroissance-monodromie}).
+Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète~; cette matrice dépend du cycle choisi. Sous \(\gamma_0>0\), \(\gamma_1\geq0\) et \(0\leq r_V\leq1\), son déterminant vérifie \(0\leq\det\mathcal M<1\), ce qui ne suffit pas à établir la stabilité~; celle-ci équivaut, dans cette réduction, à \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), et entraîne alors une décroissance exponentielle en temps physique (Annexe~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} et~\ref{prop:E-decroissance-monodromie}).
 
 Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque le multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
 Le calcul numérique donne
@@ -1201,7 +1201,7 @@ Le calcul numérique donne
 g_F\simeq0{,}0753.
 \]
 
-Cette valeur est calculée selon le protocole de référence de l'Annexe~\ref{annexe-num-objet} : relaxation \(r_V=0{,}5\) de la vitesse au Kairos et cycle donné par l'équation de la période. Sur la grille de valeurs de \(g\) examinée, un seul changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, par un multiplicateur réel égal à \(+1\). Ce constat numérique n'établit ni l'unicité du franchissement, ni la monotonie du rayon spectral en \(g\), qui n'est d'ailleurs pas observée sur cette grille, ni la stabilité ou l'instabilité du repos périodique de part et d'autre de \(g_F\). La valeur historique \(0{,}0763\), reproduite, correspond à un calcul sans relaxation de la vitesse au Kairos.
+Cette valeur est calculée selon le protocole de référence de l'Annexe~\ref{annexe-num-objet}~: relaxation \(r_V=0{,}5\) de la vitesse au Kairos et cycle donné par l'équation de la période. Sur la grille de valeurs de \(g\) examinée, un seul changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, par un multiplicateur réel égal à \(+1\). Ce constat numérique n'établit ni l'unicité du franchissement, ni la monotonie du rayon spectral en \(g\), qui n'est d'ailleurs pas observée sur cette grille, ni la stabilité ou l'instabilité du repos périodique de part et d'autre de \(g_F\). La valeur historique \(0{,}0763\), reproduite, correspond à un calcul sans relaxation de la vitesse au Kairos.
 
 Le critère quasi-statique
 \[
@@ -1213,7 +1213,7 @@ où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changemen
 g_F^{qs}\simeq0{,}0760.
 \]
 
-L'écart est d'environ \(1\,\%\), l'approximation surestimant le seuil. Au seuil, la période du cycle, voisine de \(4{,}5\), n'est pas petite devant le temps d'oubli \(1/\beta\simeq8{,}3\) : la proximité des deux valeurs est un constat numérique, que la séparation des temps ne justifie qu'heuristiquement, et non le résultat d'une estimation de l'erreur.
+L'écart est d'environ \(1\,\%\), l'approximation surestimant le seuil. Au seuil, la période du cycle, voisine de \(4{,}5\), n'est pas petite devant le temps d'oubli \(1/\beta\simeq8{,}3\)~: la proximité des deux valeurs est un constat numérique, que la séparation des temps ne justifie qu'heuristiquement, et non le résultat d'une estimation de l'erreur.
 
 \chapter{Les seuils de R2}\label{t2-les-seuils-de-r2}
 
@@ -1239,7 +1239,7 @@ Signification
 \(g_F\) & 0,0753 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
 \(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
 la perturbation initiale et le protocole de référence \\
-\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne ; seuil éventuel non identifié \\
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne~; seuil éventuel non identifié \\
 \end{longtable}
 
 Le seuil \(g_K\) possède la formule
@@ -1250,13 +1250,13 @@ g_K
 \frac{\Theta\kappa_3\lambda_\chi}
 {\kappa_\chi\sqrt2\,w}.
 \]
-Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\) : pour \(g\leq g_K\), aucun premier passage n'a lieu ; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent. Le seuil \(g_K\) admet ainsi trois caractérisations démontrées, chacune sous ses hypothèses : seuil de la pression asymptotique, seuil d'existence d'un premier passage, répété à instants divergents depuis le domaine invariant, et seuil exact d'existence d'un cycle de l'interface (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).
+Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\)~: pour \(g\leq g_K\), aucun premier passage n'a lieu~; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent. Le seuil \(g_K\) admet ainsi trois caractérisations démontrées, chacune sous ses hypothèses~: seuil de la pression asymptotique, seuil d'existence d'un premier passage, répété à instants divergents depuis le domaine invariant, et seuil exact d'existence d'un cycle de l'interface (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).
 
 L'ordre
 \[
 g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0{,}30<g_H^{R2},
 \]
-la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique ; elle compare en outre \(g_F\), calculé selon le protocole de référence, à des valeurs issues d'expériences historiques qui n'ont pas été recalculées sous ce protocole. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique~; elle compare en outre \(g_F\), calculé selon le protocole de référence, à des valeurs issues d'expériences historiques qui n'ont pas été recalculées sous ce protocole. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
 
 La valeur
 
@@ -1278,7 +1278,7 @@ au sens d'une borne numérique. Cette écriture ne suppose ni qu'un seuil existe
 
 Les calculs de R1 et R2, l'application de retour et le statut distinct des seuils \(g_K\), \(g_F\), \(g_{\mathrm{app}}^{R2}\) et \(g_H^{R2}\) sont détaillés à l'Annexe~\ref{annexe-interfaces-r1-r2}.
 
-\chapter{Deux expositions : la phase de réception}\label{t2-deux-expositions-la-phase-de-reception}
+\chapter{Deux expositions~: la phase de réception}\label{t2-deux-expositions-la-phase-de-reception}
 
 \section{Protocole}\label{t2-protocole}
 
@@ -1384,13 +1384,13 @@ répétition tous les \(\pi/\omega\).
 
 Ce n'est pas ce qui se produit ici.
 
-Dans le protocole étudié :
+Dans le protocole étudié~:
 
 \begin{itemize}
 \tightlist
 \item
   les trajectoires qui s'approprient atteignent le puits positif, autour
-  de \(+2{,}30\) ;
+  de \(+2{,}30\)~;
 \item
   les trajectoires arrivant du côté négatif sont capturées par la
   résistance pulsée et reviennent vers le repos.
@@ -1404,7 +1404,7 @@ complète
 2\pi/\omega.
 \]
 
-Près de l'extinction, une forme plus générale redevient nécessaire :
+Près de l'extinction, une forme plus générale redevient nécessaire~:
 
 \[
 A(D)\cos(\omega D+\varphi_0)
@@ -1425,7 +1425,7 @@ Q_{\mathrm{net}}
 \kappa_Q\chi_n^-.
 \]
 
-Deux délais donnent :
+Deux délais donnent~:
 
 \[
 Q_{\mathrm{net}}(D=14)=8{,}255,
@@ -1495,7 +1495,7 @@ Pour les durées
 T_2=40,\ldots,155,
 \]
 
-on observe :
+on observe~:
 
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\columnwidth - 4\tabcolsep) * \real{0.2727}}
@@ -1530,7 +1530,7 @@ ultérieure.
 Un contrôle remplace la boucle dynamique par un gain constant égal au
 gain initial produit par \(s\).
 
-Les résultats sont :
+Les résultats sont~:
 
 \begin{longtable}[]{@{}lrr@{}}
 \toprule\noalign{}
@@ -1548,7 +1548,7 @@ L'essentiel de l'amorçage vient donc de la tête d'avance présente au
 début de la seconde exposition. La rétroaction, dans laquelle des quanta
 plus grands alimentent ensuite \(s\), ajoute un effet secondaire.
 
-La formulation correcte est :
+La formulation correcte est~:
 
 \[
 \text{amorçage}
@@ -1581,21 +1581,21 @@ ce qui a été reçu.
 
 Le contrôle directionnel confirme cette limite.
 
-Après une amorce et un oubli, on applique une seconde exposition :
+Après une amorce et un oubli, on applique une seconde exposition~:
 
 \begin{itemize}
 \tightlist
 \item
-  dans la même direction ;
+  dans la même direction~;
 \item
-  dans une direction orthogonale ;
+  dans une direction orthogonale~;
 \item
   dans la direction opposée.
 \end{itemize}
 
 La perturbation initiale de l'état est rétablie au début de la seconde exposition afin que sa décroissance pendant le délai ne masque pas l'effet de l'interface. Cette remise à la graine fait partie du protocole de contrôle.
 
-Pour la mémoire scalaire :
+Pour la mémoire scalaire~:
 
 \begin{longtable}[]{@{}lr@{}}
 \toprule\noalign{}
@@ -1617,7 +1617,7 @@ directions.
 
 \section{Variable vectorielle}\label{t2-variable-vectorielle}
 
-On remplace \(s\) par une variable vectorielle :
+On remplace \(s\) par une variable vectorielle~:
 
 \[
 \dot{\mathbf s}
@@ -1714,14 +1714,14 @@ scalaire & 5/12 & 5/12 & 5/12 & 2/12 \\
 vectorielle & 5/12 & 2/12 & 1/12 & 2/12 \\
 \end{longtable}
 
-La mémoire vectorielle produit donc :
+La mémoire vectorielle produit donc~:
 
 \begin{itemize}
 \tightlist
 \item
-  une facilitation pour une exposition de même direction ;
+  une facilitation pour une exposition de même direction~;
 \item
-  une neutralité mesurée pour une exposition orthogonale ;
+  une neutralité mesurée pour une exposition orthogonale~;
 \item
   une inhibition pour une exposition opposée.
 \end{itemize}
@@ -1730,7 +1730,7 @@ Ces trois effets proviennent d'une seule règle. Ils ne sont pas
 implémentés par trois mécanismes séparés.
 
 L'inhibition repose sur l'écart \(1/12<2/12\), soit une seule durée
-appropriante sur douze valeurs testées ; elle décrit le résultat de ce
+appropriante sur douze valeurs testées~; elle décrit le résultat de ce
 protocole et n'est assortie d'aucune estimation de robustesse.
 
 Nous parlerons ici d'\textbf{inhibition directionnelle} plutôt que
@@ -1766,7 +1766,7 @@ Trois transformations doivent maintenant être distinguées.
 \section{Appropriation}\label{t2-appropriation-1}
 
 Une appropriation change le bassin autonome atteint après la fin de
-l'interaction :
+l'interaction~:
 
 \[
 \mathcal A_0
@@ -1776,7 +1776,7 @@ l'interaction :
 
 \section{Amorçage}\label{t2-amorcage}
 
-Un amorçage laisse le système dans le même bassin immédiat, mais modifie l'accessibilité d'une transition future, par exemple sa durée minimale d'exposition :
+Un amorçage laisse le système dans le même bassin immédiat, mais modifie l'accessibilité d'une transition future, par exemple sa durée minimale d'exposition~:
 
 \[
 T_2^\ast
@@ -1786,7 +1786,7 @@ T_1^\ast.
 
 \section{Mémoire spécifique}\label{t2-memoire-specifique}
 
-Une mémoire spécifique modifie sélectivement la réponse future selon la relation entre l'histoire de l'interface et le signal présent :
+Une mémoire spécifique modifie sélectivement la réponse future selon la relation entre l'histoire de l'interface et le signal présent~:
 
 \[
 T^\ast(\varphi)
@@ -1796,7 +1796,7 @@ dépend de l'angle relatif \(\varphi\).
 
 L'appropriation porte sur les attracteurs. L'amorçage porte sur leur accessibilité. La mémoire directionnelle rend cette accessibilité dépendante de la relation entre le contenu reçu et l'exposition présente.
 
-\chapter{Ce que le Tome II établit}\label{t2-ce-que-le-tome-ii-etablit}
+\chapter{Ce que le Tome~II établit}\label{t2-ce-que-le-tome-ii-etablit}
 
 La dyade minimale fournit les résultats suivants.
 
@@ -1810,9 +1810,9 @@ La dyade minimale fournit les résultats suivants.
 \item
   Entre l'inertie et l'appropriation existe une branche résistante antiparallèle.
 \item
-    Cette branche naît localement par une bifurcation transcritique : son existence locale, son unicité et sa pente sont démontrées sous les hypothèses de la Proposition~\ref{prop:t2-branche-resistante}, l'échange local de stabilité sous ces mêmes hypothèses et les conditions de friction du modèle, \(\gamma_0>0\) et \(\gamma_1\geq0\) ; elle connaît une rupture de stabilité de type Hopf dans le modèle continu, établie numériquement (Proposition~\ref{prop:t2-rupture-hopf}).
+    Cette branche naît localement par une bifurcation transcritique~: son existence locale, son unicité et sa pente sont démontrées sous les hypothèses de la Proposition~\ref{prop:t2-branche-resistante}, l'échange local de stabilité sous ces mêmes hypothèses et les conditions de friction du modèle, \(\gamma_0>0\) et \(\gamma_1\geq0\)~; elle connaît une rupture de stabilité de type Hopf dans le modèle continu, établie numériquement (Proposition~\ref{prop:t2-rupture-hopf}).
 \item
-  Le seuil de capture d'une condition initiale n'est pas une bifurcation ; il dépend du protocole.
+  Le seuil de capture d'une condition initiale n'est pas une bifurcation~; il dépend du protocole.
 \item
   L'appropriation se définit par un changement de bassin autonome après découplage.
 \item
@@ -1830,44 +1830,44 @@ La dyade minimale fournit les résultats suivants.
 \end{enumerate}
 
 Ces douze points n'ont pas le même statut. Selon la table des énoncés,
-les points~1, 2 et~6 sont démontrés ou relèvent d'une définition ; les
+les points~1, 2 et~6 sont démontrés ou relèvent d'une définition~; les
 points~3, 4, 7 et~8 associent un résultat analytique à des localisations
-ou à des valeurs numériques ; les points~5 et~9 à~12 reposent sur des
+ou à des valeurs numériques~; les points~5 et~9 à~12 reposent sur des
 protocoles numériques déclarés. Pour le point~8, l'existence d'une
 activité événementielle soutenue et celle d'un cycle de l'interface si
 et seulement si \(g>g_K\), ainsi que le critère de stabilité linéaire du
-repos périodique dans la réduction, sont démontrées ; la localisation
+repos périodique dans la réduction, sont démontrées~; la localisation
 numérique des seuils \(g_F\) et \(g_{\mathrm{app}}^{R2}\), l'attractivité
 observée du cycle et les résultats d'appropriation sont numériques.
 
 Les protocoles numériques soutenant les valeurs \textnormal{[PROP-NUM]}, les bandes de phase ainsi que les contrôles d'amorçage et de mémoire directionnelle sont rassemblés à l'Annexe~\ref{annexe-methodes-validations-numeriques}.
 
-Ces résultats ne montrent pas encore :
+Ces résultats ne montrent pas encore~:
 
 \begin{itemize}
 \tightlist
 \item
   que les mêmes mécanismes persistent dans une dyade de réseaux hors de
-  la variété homogène ;
+  la variété homogène~;
 \item
   qu'un seuil de perte de stabilité de la résistance pulsée existe
-  au-delà de \(g=0{,}30\) ;
+  au-delà de \(g=0{,}30\)~;
 \item
-  que le prédicteur de bandes est exact aux bords des fenêtres ;
+  que le prédicteur de bandes est exact aux bords des fenêtres~;
 \item
   que la mémoire directionnelle distingue les partenaires et pas
-  seulement les projections ;
+  seulement les projections~;
 \item
   que plusieurs amorçages se composent d'une manière irréductible à une
-  somme pondérée ;
+  somme pondérée~;
 \item
   que l'ordre des expositions produit une trajectoire individuelle qui
   ne se réduit pas à la récence.
 \end{itemize}
 
-\chapter{Passage vers le Tome III}\label{t2-passage-vers-le-tome-iii}
+\chapter{Passage vers le Tome~III}\label{t2-passage-vers-le-tome-iii}
 
-Le Tome III devra étudier la composition des transformations
+Le Tome~III devra étudier la composition des transformations
 précédentes.
 
 Soient deux histoires \(\mathcal H_1\) et \(\mathcal H_2\). On associe à
@@ -1883,9 +1883,9 @@ g_{\mathrm{app},\mathcal H}(\IWSProbe),
 \right).
 \]
 
-Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final ; son rapport avec la réponse observationnelle, qui lit une exécution, est situé au Tome~III (section~\ref{t3-sondes-lectures-separabilite}). Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\ref{t3-terrain-frontieres-reponse}). Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes.
+Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final~; son rapport avec la réponse observationnelle, qui lit une exécution, est situé au Tome~III (section~\ref{t3-sondes-lectures-separabilite}). Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\ref{t3-terrain-frontieres-reponse}). Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes.
 
-La première question est celle de l'ordre :
+La première question est celle de l'ordre~:
 
 \[
 \mathcal R_{\mathcal H_1\cdot\mathcal H_2}
@@ -1895,19 +1895,19 @@ La première question est celle de l'ordre :
 
 Avec la dynamique linéaire actuelle de \(\mathbf s\), une différence
 peut provenir simplement de la récence. Le problème sera donc de
-distinguer :
+distinguer~:
 
 \begin{itemize}
 \tightlist
 \item
-  une pondération temporelle ordinaire ;
+  une pondération temporelle ordinaire~;
 \item
-  une composition non commutative des expériences ;
+  une composition non commutative des expériences~;
 \item
   une restructuration persistante de la fonction de réponse.
 \end{itemize}
 
-Le point de départ est maintenant défini : une trajectoire individuelle
+Le point de départ est maintenant défini~: une trajectoire individuelle
 devra être décrite non seulement par les attracteurs déjà atteints, mais
 par la manière dont les interactions passées ont modifié l'accessibilité
 des attracteurs futurs.

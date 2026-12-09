@@ -3100,7 +3100,7 @@ objets:
   volume: I
   designation: Seuil d'activité événementielle soutenue g_K
   notations_canoniques:
-  - g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}=0{,}03608
+  - g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}
   statut: conservee_sans_arbitrage
   portee: livre II, annexes E–F
   categorie:

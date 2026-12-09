@@ -3706,3 +3706,1201 @@ observée du cycle et les résultats d'appropriation sont numériques.
 "CS4-III-02","A-CS-33 (CS4 III-01)","Volume_I/IWS_PART_III.tex","eq:t3-difference-recence","insertion après 804","805-806","cohérence transversale (notation ; distinction d'objets)","","
 Dans ce tome, comme dans les Annexes~\ref{annexe-reduction-contenu-survivant} à~\ref{annexe-equivalence-presentation-plasticite}, $\theta$ désigne la phase intermédiaire du modèle canonique, que ces annexes appellent aussi horloge intermédiaire : une variable dotée de sa propre échelle de temps, éteinte au repos, et non une paramétrisation monotone du temps ou de l'histoire. Elle partage sa notation avec la composante de trace $\theta$ du Tome~II et des Annexes~\ref{annexe-reduction-homogene-paysage} à~\ref{annexe-methodes-validations-numeriques}. L'identité des deux objets n'est pas établie dans ce volume ; la proximité de leurs échelles de temps ne suffit pas à l'établir, et tout rapprochement entre elles reste illustratif.","θ (Tome III, H–K) : phase intermédiaire, dite horloge intermédiaire, à échelle de temps propre, éteinte au repos, non paramétrisation monotone du temps ; homonyme de la composante de trace θ (Tome II, C–F) ; identité non établie, rapprochement illustratif ; décision G0 S2/D-A2 conservée, aucun renommage","Volume_I/_EN_/IWS_PART_III.tex, label eq:t3-difference-recence","scientifique","90c20bf","à faire"
 "CS4-III-03","A-CS-33 (CS4 III-01)","Volume_I/IWS_PART_III.tex","t3-transitoires-se-rencontrent","1183-1183","1185-1185","cohérence transversale (notation)","  de l'horloge interne $\theta$ ;","  de la phase intermédiaire $\theta$ ;","« horloge interne θ » → « phase intermédiaire θ »","Volume_I/_EN_/IWS_PART_III.tex, label t3-transitoires-se-rencontrent","scientifique","90c20bf","à faire"
+"CS6-TYPO-ENTETE-I","CS6.4","Volume_I/IWS_PART_I.tex","statut-document","3-8","3-9","typographie (en-tête courant)","
+La première partie présente le noyau mathématique retenu pour IWS. Elle reprend la \emph{Core Specification} 0.1 en intégrant les corrections de la version 0.1.1. Elle ne retrace pas la succession des corrections : elle expose directement le modèle qui en résulte.
+
+Le but de cette première partie est limité : définir les variables, les équations continues, les événements de Kairos et les propriétés déjà établies. La réduction homogène utilisée dans le Tome II est rappelée à la fin de la partie.
+
+Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les synthèses numériques, elle a le sens indiqué ci-dessous. Cette taxonomie qualifie des définitions, des choix de modélisation, des résultats ou des contrôles ; elle n'est pas apposée systématiquement aux résultats formels des annexes. Dans celles-ci, le type de l'énoncé (définition, lemme, proposition, théorème ou corollaire), ses hypothèses et sa démonstration fixent directement son statut. L'absence d'étiquette dans une annexe ne signifie donc pas que le statut de l'énoncé est indéterminé.","\markboth{\MakeUppercase{Statut du document}}{\MakeUppercase{Statut du document}}
+
+La première partie présente le noyau mathématique retenu pour IWS. Elle reprend la \emph{Core Specification} 0.1 en intégrant les corrections de la version 0.1.1. Elle ne retrace pas la succession des corrections~: elle expose directement le modèle qui en résulte.
+
+Le but de cette première partie est limité~: définir les variables, les équations continues, les événements de Kairos et les propriétés déjà établies. La réduction homogène utilisée dans le Tome~II est rappelée à la fin de la partie.
+
+Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les synthèses numériques, elle a le sens indiqué ci-dessous. Cette taxonomie qualifie des définitions, des choix de modélisation, des résultats ou des contrôles~; elle n'est pas apposée systématiquement aux résultats formels des annexes. Dans celles-ci, le type de l'énoncé (définition, lemme, proposition, théorème ou corollaire), ses hypothèses et sa démonstration fixent directement son statut. L'absence d'étiquette dans une annexe ne signifie donc pas que le statut de l'énoncé est indéterminé.","en-tête courant du chapitre non numéroté (affichait « TABLE DES MATIÈRES »)","Volume_I/_EN_/IWS_PART_I.tex, label statut-document","aucune (mise en page)","à renseigner","à faire"
+"CS6-CERT-01 + CS6-CERT-02 + CS6-CERT-03","A-CS-08 ; CS6.2 ; A-CS-36 ; A-CS-37","Volume_I/IWS_PART_I.tex","statut-document","13-37","14-59","note de certification","  \texttt{{[}DEF{]}} : définition ;
+\item
+  \texttt{{[}CHOIX{]}} : choix de modélisation ;
+\item
+  \texttt{{[}PROP{]}} : résultat démontré ;
+\item
+  \texttt{{[}PROP-COND{]}} : résultat démontré sous des conditions
+  explicites ;
+\item
+  \texttt{{[}PROP-NUM{]}} : résultat analytique complété ou contrôlé
+  numériquement ;
+\item
+  \texttt{{[}NUM{]}} : fait observé dans le protocole indiqué ;
+\item
+  \texttt{{[}CTRL{]}} : expérience de contrôle construite pour écarter une interprétation concurrente d'un résultat numérique ;
+\item
+  \texttt{{[}OUVERT{]}} : question non résolue ;
+\item
+  \texttt{{[}CONJ{]}} : conjecture ;
+\item
+  \texttt{{[}INTERP{]}} : interprétation du résultat, distincte de sa
+  démonstration.
+\end{itemize}
+
+La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.","  \texttt{{[}DEF{]}}~: définition~;
+\item
+  \texttt{{[}CHOIX{]}}~: choix de modélisation~;
+\item
+  \texttt{{[}PROP{]}}~: résultat démontré~;
+\item
+  \texttt{{[}PROP-COND{]}}~: résultat démontré sous des conditions
+  explicites~;
+\item
+  \texttt{{[}PROP-NUM{]}}~: résultat analytique complété ou contrôlé
+  numériquement~;
+\item
+  \texttt{{[}NUM{]}}~: fait observé dans le protocole indiqué~;
+\item
+  \texttt{{[}CTRL{]}}~: expérience de contrôle construite pour écarter une interprétation concurrente d'un résultat numérique~;
+\item
+  \texttt{{[}OUVERT{]}}~: question non résolue~;
+\item
+  \texttt{{[}CONJ{]}}~: conjecture~;
+\item
+  \texttt{{[}INTERP{]}}~: interprétation du résultat, distincte de sa
+  démonstration.
+\end{itemize}
+
+La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise~: l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}}~; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+
+\paragraph{Note de certification.}
+Une partie des résultats analytiques des annexes a fait l'objet d'une formalisation vérifiée en Lean~4~\cite{demoura2021lean4}, avec la bibliothèque mathlib~\cite{mathlib2020} et la bibliothèque LeanForControl~\cite{leanforcontrol}. Cette formalisation est rassemblée dans le dépôt IWS-Lean~\cite{iwslean}, dont la référence pour le présent volume est le commit documentaire \texttt{19ce946}~: Lean et mathlib \texttt{v4.36.0}, LeanForControl épinglé au commit \texttt{21cb162}. Chaque périmètre certifié est identifié par un tag publié, sauf celui de l'Annexe~A, désigné par son commit~:
+
+\begin{itemize}
+\tightlist
+\item
+  Annexe~A, bien-posé du système hybride, sur le système concret~: certification obtenue sous Lean et mathlib \texttt{v4.33.1} au commit \texttt{e1dcb10}, que désigne un tag historique conservé localement et non publié, puis ré-auditée sous \texttt{v4.36.0} lors de la migration de la bibliothèque, avec le même résultat~;
+\item
+  Annexes~B, C et~D, bornitude conditionnelle, réductions exactes et système réduit forcé, sur les systèmes concrets~: \nolinkurl{annex-b-certified-v4.36.0}, \nolinkurl{annex-c-certified-v4.36.0}, \nolinkurl{annex-d-certified-v4.36.0}~;
+\item
+  Annexe~E, interfaces réduites R1 et R2~: \nolinkurl{annex-e-reduced-interfaces-certified-v4.36.0}~;
+\item
+  Annexe~G, cadre abstrait, puis instanciation scalaire sur le système réduit de l'Annexe~D~: \nolinkurl{annex-g-abstract-certified-v4.36.0}, \nolinkurl{annex-g-scalar-instance-certified-v4.36.0}~;
+\item
+  Annexes~H à~K et Annexe~L, couches abstraites sous hypothèses déclarées~: \nolinkurl{annex-hijk-abstract-certified-v4.36.0}, \nolinkurl{annex-l-abstract-certified-v4.36.0}.
+\end{itemize}
+
+L'Annexe~F, consacrée aux protocoles numériques, ne fait l'objet d'aucune certification. Les certifications n'admettent pas d'autres axiomes que \texttt{propext}, \texttt{Classical.choice} et \texttt{Quot.sound}.
+
+Leur portée est limitée. Une certification porte sur les énoncés formels et sur leurs hypothèses déclarées~; une certification abstraite ne vérifie pas le modèle canonique. Les énoncés formalisés ont été confrontés à des états antérieurs du manuscrit~; le volume ne renvoie pas, énoncé par énoncé, à la formalisation. Les correspondances sont documentées dans les dossiers de certification et dans les tables de correspondance de IWS-Lean, qui citent les numéros de ces états antérieurs~; la table de correspondance des numéros établie lors de la consolidation du volume (\texttt{audits/CS/CS6/CS6\_correspondance\_numeros.csv}) relie ces numéros aux numéros actuels. Les résultats numériques (\texttt{{[}PROP-NUM{]}}, \texttt{{[}NUM{]}}, \texttt{{[}CTRL{]}}), les interprétations et les obligations ouvertes signalées dans le volume ne sont pas certifiés. La table des énoncés ne porte aucune indication de certification, et l'achèvement des programmes de certification ne vaut pas démonstration de toutes les affirmations du manuscrit.","note générale de certification dans « Statut du document » : IWS-Lean 19ce946, Lean et mathlib v4.36.0, LeanForControl 21cb162, tags de certification, limites (numérique, interprétations, obligations ouvertes non certifiés ; pas de colonne Lean dans la table) ; Annexe A : certification v4.33.1 au commit e1dcb10 (publié), tag historique local non publié, ré-audit v4.36.0 ; pas de renvoi par énoncé ; orientation vers les dossiers de certification, les tables de correspondance de IWS-Lean et CS6_correspondance_numeros.csv","Volume_I/_EN_/IWS_PART_I.tex, label statut-document","scientifique","à renseigner","à faire"
+"CS6-BIB-01","A-CS-08 ; CS6.2","Volume_I/IWS_TOME_I_II_REFERENCES.bib","sans label (chapitre non étiqueté)","insertion après 134","135-170","bibliographie","","@inproceedings{demoura2021lean4,
+  author    = {de Moura, Leonardo and Ullrich, Sebastian},
+  title     = {The {Lean}~4 Theorem Prover and Programming Language},
+  booktitle = {Automated Deduction -- {CADE} 28},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12699},
+  pages     = {625--635},
+  year      = {2021},
+  publisher = {Springer},
+  address   = {Cham},
+  doi       = {10.1007/978-3-030-79876-5_37}
+}
+
+@inproceedings{mathlib2020,
+  author    = {{The mathlib Community}},
+  title     = {The {Lean} Mathematical Library},
+  booktitle = {Proceedings of the 9th {ACM} {SIGPLAN} International Conference on Certified Programs and Proofs ({CPP} 2020)},
+  pages     = {367--381},
+  year      = {2020},
+  publisher = {ACM},
+  address   = {New York},
+  doi       = {10.1145/3372885.3373824}
+}
+
+@misc{leanforcontrol,
+  title        = {{LeanForControl}},
+  howpublished = {\url{https://github.com/AnandGokhale/LeanForControl}, commit \texttt{21cb162}},
+  note         = {Bibliothèque Lean~4 pour l'automatique, dépendance épinglée d'{IWS-Lean}}
+}
+
+@misc{iwslean,
+  title        = {{IWS-Lean} : formalisation {Lean}~4 des annexes mathématiques du volume~{I} d'{IWS}},
+  howpublished = {\url{https://github.com/bhurpeau/iws-lean}, commit documentaire \texttt{19ce946}},
+  note         = {Lean et mathlib \texttt{v4.36.0} ; périmètres identifiés par les tags de certification \texttt{annex-*-certified-*}},
+  year         = {2026}
+}","entrées demoura2021lean4, mathlib2020 (DOI vérifiés), leanforcontrol, iwslean (dépôts, commits)","Volume_I/_EN_/IWS_TOME_I_II_REFERENCES.bib, label sans label (chapitre non étiqueté)","scientifique","à renseigner","à faire"
+"CS6-TAB-01 + CS6-TAB-02 + CS6-TAB-03 + CS6-TAB-04 + CS6-TAB-05 + CS6-TAB-06","A-CS-38","Volume_I/TABLE_ENONCES.tex","sans label (chapitre non étiqueté)","23-34","23-34","renvoi (table des énoncés)","\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Existence globale du flot entre événements & Ann. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et une condition de fenêtre (en particulier $(Z_R^\sharp)$ si $\nu>0$) & Ann. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence d'accumulation de sauts en temps fini & Ann. A.3--A.4 \\
+\ref{prop:t1-trace-modifie-futur} & \texttt{{[}PROP{]}} & La trace modifie le futur & équations du noyau \\
+\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Non-commutativité des Kairos & règles de Kairos \\
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance du repos exact & Ann. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP{]}} & Branche résistante issue de $g_c$ (existence et unicité locales, pente ; valeurs numériques : \texttt{{[}PROP-NUM{]}}) & Ann. D.2 \\
+\ref{prop:t2-rupture-hopf} & \texttt{{[}PROP-NUM{]}} & Perte de stabilité de la branche à $g_H$ & Ann. D + spectres numériques \\
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Ann. D.4 \\
+\ref{prop:t2-existence-cycle} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface R2 si et seulement si $g>g_K$ (ni unicité ni attractivité) & Ann. E (cycle de l'interface) \\
+\ref{def:t2-amorcage-interface} & \texttt{{[}DEF{]}} & Amorçage d'interface & R2 et contrôles associés \\
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression des histoires sous-critiques & Ann. H.4 \\","\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Existence globale du flot entre événements & Prop.~\ref{prop:A-existence-unicite-locale}--\ref{prop:A-non-explosion-flot} \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et une condition de fenêtre (en particulier $(Z_R^\sharp)$ si $\nu>0$) & Prop.~\ref{prop:B-bornitude-conditionnelle} \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence d'accumulation de sauts en temps fini & Prop.~\ref{prop:A-absence-zenon}--\ref{prop:A-execution-hybride-unique} \\
+\ref{prop:t1-trace-modifie-futur} & \texttt{{[}PROP{]}} & La trace modifie le futur & équations du noyau \\
+\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Non-commutativité des Kairos & règles de Kairos \\
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance du repos exact & Prop.~\ref{prop:D-repos-invariant} \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP{]}} & Branche résistante issue de $g_c$ (existence et unicité locales, pente ; valeurs numériques : \texttt{{[}PROP-NUM{]}}) & Prop.~\ref{prop:D-bifurcation-transcritique} \\
+\ref{prop:t2-rupture-hopf} & \texttt{{[}PROP-NUM{]}} & Perte de stabilité de la branche à $g_H$ & Ann. D + spectres numériques \\
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Déf.~\ref{def:D-appropriation} \\
+\ref{prop:t2-existence-cycle} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface R2 si et seulement si $g>g_K$ (ni unicité ni attractivité) & Ann. E (cycle de l'interface) \\
+\ref{def:t2-amorcage-interface} & \texttt{{[}DEF{]}} & Amorçage d'interface & R2 et contrôles associés \\
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression des histoires sous-critiques & Cor.~\ref{cor:H-compression-sous-critique} \\","« Ann. A.1--A.2 » → Prop.~\ref : mêmes numéros imprimés (A.1–A.2), type explicité ; « Ann. B.1 » → Prop.~\ref (B.1) ; « Ann. A.3--A.4 » → Prop.~\ref (A.3–A.4) ; « Ann. D.1 » → Prop.~\ref (D.1) ; « Ann. D.2 » → Prop.~\ref (D.2) ; « Ann. D.4 » → Déf.~\ref (D.4) ; « Ann. H.4 » → Cor.~\ref (H.4)","Volume_I/_EN_/TABLE_ENONCES.tex, label sans label (chapitre non étiqueté)","aucune (renvoi)","à renseigner","à faire"
+"CS6-TYPO-ENTETE-M1","CS6.4","Volume_I/main.tex","sans label (chapitre non étiqueté)","insertion après 141","142-142","typographie (en-tête courant)","","\markboth{\MakeUppercase{Avant-propos}}{\MakeUppercase{Avant-propos}}","en-tête courant de l'avant-propos","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","aucune (mise en page)","à renseigner","à faire"
+"CS6-TYPO-ENTETE-M2","CS6.4","Volume_I/main.tex","sans label (chapitre non étiqueté)","159-181","160-183","typographie (en-tête courant)","Cette discipline est particulièrement importante ici parce que le vocabulaire utilisé est volontairement évocateur. Le modèle peut montrer qu'une trace modifie un futur sans montrer qu'un système \emph{se souvient} au sens usuel ; qu'une interaction laisse une transformation persistante sans établir un apprentissage ; ou que deux réalisations sont séparables par leurs réponses sans permettre de reconstruire ce qui les distingue intérieurement.
+
+Le cadre proposé doit donc être lu à deux niveaux simultanément : comme un système dynamique concret, dont les équations et les expériences peuvent être examinées, et comme un dispositif de distinction entre ce qui est démontré, ce qui est observé et ce qui est seulement suggéré par ces résultats.
+
+C'est dans cette limite que le terme \emph{Inner World System} prend son sens dans ce volume : non comme la désignation d'un intérieur que l'on prétendrait connaître, mais comme celle d'un système dont les traversées passées peuvent modifier les conditions de ses réponses futures.
+
+\chapter*{Positionnement bibliographique}
+\addcontentsline{toc}{chapter}{Positionnement bibliographique}
+IWS n’introduit pas dans un vide théorique les objets mathématiques qu’il mobilise. Son noyau relève explicitement de la famille des systèmes dynamiques hybrides et emprunte à des outils classiques de dynamique différentielle, de systèmes impulsifs et de théorie des bifurcations déjà référencés dans le présent volume.  Le positionnement qui demande davantage de précision concerne surtout le Tome III : la dépendance à l’histoire, les équivalences définies par les réponses futures, les quotients d’observation et la structure hiérarchique obtenue à partir de la séparabilité. Il ne s’agit pas ici de revendiquer comme nouveaux ces outils pris séparément, mais de préciser les traditions avec lesquelles leur usage dans IWS dialogue.
+
+La dépendance du comportement présent à l’histoire possède notamment une longue tradition dans la théorie mathématique de l’hystérésis. Les travaux de Krasnosel’skiĭ et Pokrovskiĭ étudient systématiquement des systèmes dont la réponse porte des effets de mémoire et d’irréversibilité, tandis que Mayergoyz développe des modèles où la mémoire du passé est sélective : toute l’histoire de l’entrée n’a pas à demeurer active pour influencer les états futurs \cite{krasnoselskii1989systems,mayergoyz1991mathematical}. Ce voisinage est important pour IWS, mais il ne constitue pas une identification. La dépendance à l’histoire n’y est pas ramenée à un opérateur d’hystérésis entrée–sortie. Elle peut être portée par la trace, par un état lent de l’interface ou par l’ordre de transformations discrètes ; elle peut modifier la dynamique ultérieure, l’accessibilité de certaines réponses ou la structure elle-même. De plus, ce qui survit d’une histoire n’est pas supposé en constituer une archive : une différence passée importe seulement tant qu’elle reste capable d’affecter des réponses futures. 
+
+Un second voisinage est celui des \textbf{équivalences comportementales}. La bisimulation et la coinduction fournissent une tradition générale pour comparer des systèmes par leurs comportements plutôt que par l’identité de leur représentation interne ; la formulation coalgébrique de Rutten étend notamment ce point de vue à diverses classes de systèmes de transition et de systèmes dynamiques \cite{rutten2000universal,sangiorgi2011bisimulation}. IWS ne prétend cependant pas que son équivalence en réponse soit une bisimulation au sens usuel. Pour une classe d’histoires admissibles \(\mathfrak B\) et une résolution de lecture \(\IWSRes\), deux systèmes y sont déclarés équivalents lorsque leurs cartes de réponse coïncident sur \(\mathfrak B\). Cette équivalence est donc explicitement relative aux expériences autorisées et à ce que l’observateur choisit de lire : elle affirme une indiscernabilité dans un protocole déclaré, non une identité des systèmes comparés. 
+
+Lorsque toutes les continuations admissibles sont disponibles, cette construction rejoint plus précisément la tradition de Nerode. L’idée de regrouper des états qu’aucun futur ne permet de distinguer est classique dans la théorie des automates \cite{nerode1958linear}. Dans IWS, le même principe apparaît au niveau des histoires : sur le monoïde complet des continuations, l’équivalence en réponse est stable par préfixage et définit une congruence comportementale lorsque la lecture est terminale ; pour une lecture de chemin compatible au suffixe, ce rôle revient à une équivalence plus fine, ancrée à toutes les coupures des histoires, l’équivalence en réponse n’étant pas en général une congruence. Le manuscrit réserve le terme de \textit{quotient de Nerode} à ce cas complet, lorsque l’équivalence considérée y est une congruence ; le quotient en réponse d’une lecture de chemin reste, sur le monoïde complet, un quotient d’observation complet. Les classes limitées par un budget expérimental restent, elles, de simples quotients d’observation : elles peuvent être raffinées lorsque l’on enrichit les histoires admissibles ou la résolution de lecture.  Cette distinction évite en particulier de transposer sans précaution au cadre d’IWS les résultats de minimalité propres aux automates finis.
+
+Le passage d’une équivalence binaire à une comparaison quantitative possède lui aussi des antécédents. Des pseudométriques comportementales ont été construites afin de mesurer à quel degré deux systèmes diffèrent, notamment pour des systèmes de transition probabilistes \cite{vanbreugel2005behavioural}. La quantité introduite dans IWS répond cependant à une question différente. Elle ne mesure ni une distance physique entre états ni l’écart probabiliste entre leurs transitions : elle mesure l’\textbf{infimum des complexités des histoires capables de séparer leurs réponses}, qui n’est pas nécessairement atteint. La profondeur ainsi obtenue satisfait une inégalité forte ; après une transformation décroissante, elle définit une pseudo-ultramétrique sur les systèmes et une ultramétrique sur leur quotient d’observation. La construction ne requiert à ce niveau ni représentation vectorielle commune, ni concaténation des histoires, ni caractère binaire des réponses. 
+
+La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. 
+
+La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire ; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes ; leurs réponses définissent des équivalences relatives ; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant ; les réponses organisent des frontières observables ; enfin, l’infimum des complexités des histoires capables de rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. 
+
+Cette articulation fixe également la portée des revendications. IWS ne propose ni une nouvelle théorie générale de l’hystérésis, ni une nouvelle théorie de la bisimulation, ni une généralisation de la théorie des automates, ni une méthode de classification hiérarchique. Il ne suppose pas davantage que les comportements observables permettent de reconstruire un mécanisme interne unique. La dépendance à l’histoire n’établit à elle seule ni apprentissage ni finalité, et l’équivalence demeure relative aux histoires et aux lectures effectivement déclarées. Ces limitations sont cohérentes avec la discipline suivie dans le reste du volume : les objets introduits servent à formuler des propriétés testables du cadre étudié, non à leur attribuer une interprétation plus large que ce que les résultats permettent. ","Cette discipline est particulièrement importante ici parce que le vocabulaire utilisé est volontairement évocateur. Le modèle peut montrer qu'une trace modifie un futur sans montrer qu'un système \emph{se souvient} au sens usuel~; qu'une interaction laisse une transformation persistante sans établir un apprentissage~; ou que deux réalisations sont séparables par leurs réponses sans permettre de reconstruire ce qui les distingue intérieurement.
+
+Le cadre proposé doit donc être lu à deux niveaux simultanément~: comme un système dynamique concret, dont les équations et les expériences peuvent être examinées, et comme un dispositif de distinction entre ce qui est démontré, ce qui est observé et ce qui est seulement suggéré par ces résultats.
+
+C'est dans cette limite que le terme \emph{Inner World System} prend son sens dans ce volume~: non comme la désignation d'un intérieur que l'on prétendrait connaître, mais comme celle d'un système dont les traversées passées peuvent modifier les conditions de ses réponses futures.
+
+\chapter*{Positionnement bibliographique}
+\addcontentsline{toc}{chapter}{Positionnement bibliographique}
+\markboth{\MakeUppercase{Positionnement bibliographique}}{\MakeUppercase{Positionnement bibliographique}}
+IWS n’introduit pas dans un vide théorique les objets mathématiques qu’il mobilise. Son noyau relève explicitement de la famille des systèmes dynamiques hybrides et emprunte à des outils classiques de dynamique différentielle, de systèmes impulsifs et de théorie des bifurcations déjà référencés dans le présent volume.  Le positionnement qui demande davantage de précision concerne surtout le Tome~III~: la dépendance à l’histoire, les équivalences définies par les réponses futures, les quotients d’observation et la structure hiérarchique obtenue à partir de la séparabilité. Il ne s’agit pas ici de revendiquer comme nouveaux ces outils pris séparément, mais de préciser les traditions avec lesquelles leur usage dans IWS dialogue.
+
+La dépendance du comportement présent à l’histoire possède notamment une longue tradition dans la théorie mathématique de l’hystérésis. Les travaux de Krasnosel’skiĭ et Pokrovskiĭ étudient systématiquement des systèmes dont la réponse porte des effets de mémoire et d’irréversibilité, tandis que Mayergoyz développe des modèles où la mémoire du passé est sélective~: toute l’histoire de l’entrée n’a pas à demeurer active pour influencer les états futurs \cite{krasnoselskii1989systems,mayergoyz1991mathematical}. Ce voisinage est important pour IWS, mais il ne constitue pas une identification. La dépendance à l’histoire n’y est pas ramenée à un opérateur d’hystérésis entrée–sortie. Elle peut être portée par la trace, par un état lent de l’interface ou par l’ordre de transformations discrètes~; elle peut modifier la dynamique ultérieure, l’accessibilité de certaines réponses ou la structure elle-même. De plus, ce qui survit d’une histoire n’est pas supposé en constituer une archive~: une différence passée importe seulement tant qu’elle reste capable d’affecter des réponses futures. 
+
+Un second voisinage est celui des \textbf{équivalences comportementales}. La bisimulation et la coinduction fournissent une tradition générale pour comparer des systèmes par leurs comportements plutôt que par l’identité de leur représentation interne~; la formulation coalgébrique de Rutten étend notamment ce point de vue à diverses classes de systèmes de transition et de systèmes dynamiques \cite{rutten2000universal,sangiorgi2011bisimulation}. IWS ne prétend cependant pas que son équivalence en réponse soit une bisimulation au sens usuel. Pour une classe d’histoires admissibles \(\mathfrak B\) et une résolution de lecture \(\IWSRes\), deux systèmes y sont déclarés équivalents lorsque leurs cartes de réponse coïncident sur \(\mathfrak B\). Cette équivalence est donc explicitement relative aux expériences autorisées et à ce que l’observateur choisit de lire~: elle affirme une indiscernabilité dans un protocole déclaré, non une identité des systèmes comparés. 
+
+Lorsque toutes les continuations admissibles sont disponibles, cette construction rejoint plus précisément la tradition de Nerode. L’idée de regrouper des états qu’aucun futur ne permet de distinguer est classique dans la théorie des automates \cite{nerode1958linear}. Dans IWS, le même principe apparaît au niveau des histoires~: sur le monoïde complet des continuations, l’équivalence en réponse est stable par préfixage et définit une congruence comportementale lorsque la lecture est terminale~; pour une lecture de chemin compatible au suffixe, ce rôle revient à une équivalence plus fine, ancrée à toutes les coupures des histoires, l’équivalence en réponse n’étant pas en général une congruence. Le manuscrit réserve le terme de \textit{quotient de Nerode} à ce cas complet, lorsque l’équivalence considérée y est une congruence~; le quotient en réponse d’une lecture de chemin reste, sur le monoïde complet, un quotient d’observation complet. Les classes limitées par un budget expérimental restent, elles, de simples quotients d’observation~: elles peuvent être raffinées lorsque l’on enrichit les histoires admissibles ou la résolution de lecture.  Cette distinction évite en particulier de transposer sans précaution au cadre d’IWS les résultats de minimalité propres aux automates finis.
+
+Le passage d’une équivalence binaire à une comparaison quantitative possède lui aussi des antécédents. Des pseudométriques comportementales ont été construites afin de mesurer à quel degré deux systèmes diffèrent, notamment pour des systèmes de transition probabilistes \cite{vanbreugel2005behavioural}. La quantité introduite dans IWS répond cependant à une question différente. Elle ne mesure ni une distance physique entre états ni l’écart probabiliste entre leurs transitions~: elle mesure l’\textbf{infimum des complexités des histoires capables de séparer leurs réponses}, qui n’est pas nécessairement atteint. La profondeur ainsi obtenue satisfait une inégalité forte~; après une transformation décroissante, elle définit une pseudo-ultramétrique sur les systèmes et une ultramétrique sur leur quotient d’observation. La construction ne requiert à ce niveau ni représentation vectorielle commune, ni concaténation des histoires, ni caractère binaire des réponses. 
+
+La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique~; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme~: elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe~L. 
+
+La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire~; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes~; leurs réponses définissent des équivalences relatives~; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant~; les réponses organisent des frontières observables~; enfin, l’infimum des complexités des histoires capables de rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome~III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. 
+
+Cette articulation fixe également la portée des revendications. IWS ne propose ni une nouvelle théorie générale de l’hystérésis, ni une nouvelle théorie de la bisimulation, ni une généralisation de la théorie des automates, ni une méthode de classification hiérarchique. Il ne suppose pas davantage que les comportements observables permettent de reconstruire un mécanisme interne unique. La dépendance à l’histoire n’établit à elle seule ni apprentissage ni finalité, et l’équivalence demeure relative aux histoires et aux lectures effectivement déclarées. Ces limitations sont cohérentes avec la discipline suivie dans le reste du volume~: les objets introduits servent à formuler des propriétés testables du cadre étudié, non à leur attribuer une interprétation plus large que ce que les résultats permettent. ","en-tête courant du positionnement bibliographique","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","aucune (mise en page)","à renseigner","à faire"
+"CS6-TYPO-ENTETE-M3","CS6.4","Volume_I/main.tex","sans label (chapitre non étiqueté)","229-236","231-239","typographie (en-tête courant)","
+Au terme de ce parcours, un IWS ne se caractérise pas simplement par le fait qu'il possède une mémoire.
+
+Une mémoire pourrait n'être qu'un registre supplémentaire de l'état, une quantité conservée ou progressivement oubliée. Ce qui importe ici est plus précis : ce qui a été vécu peut modifier les conditions dans lesquelles ce qui vient ensuite sera reçu.
+
+Un IWS est, en ce sens, un système qui traverse le monde en modifiant peu à peu les conditions de ses propres traversées futures.
+
+Cette phrase rassemble le mouvement du livre :","\markboth{\MakeUppercase{Conclusion générale}}{\MakeUppercase{Conclusion générale}}
+
+Au terme de ce parcours, un IWS ne se caractérise pas simplement par le fait qu'il possède une mémoire.
+
+Une mémoire pourrait n'être qu'un registre supplémentaire de l'état, une quantité conservée ou progressivement oubliée. Ce qui importe ici est plus précis~: ce qui a été vécu peut modifier les conditions dans lesquelles ce qui vient ensuite sera reçu.
+
+Un IWS est, en ce sens, un système qui traverse le monde en modifiant peu à peu les conditions de ses propres traversées futures.
+
+Cette phrase rassemble le mouvement du livre~:","en-tête courant de la conclusion générale (affichait « CHAPITRE 38 »)","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","aucune (mise en page)","à renseigner","à faire"
+"CS6-BIB-02","A-CS-41","Volume_I/main.tex","sans label (chapitre non étiqueté)","282-282","285-285","bibliographie (style)","\bibliographystyle{unsrt}","\bibliographystyle{iws-unsrt-doi}","style iws-unsrt-doi (unsrt adapté localement) : DOI imprimés et cliquables pour les 13 références","Volume_I/_EN_/main.tex, label sans label (chapitre non étiqueté)","aucune (style)","à renseigner","à faire"
+"CS6-BIB-03","A-CS-41","Volume_I/iws-unsrt-doi.bst","sans label (chapitre non étiqueté)","insertion après 0","1-963","bibliographie (style)","","% iws-unsrt-doi.bst -- local adaptation of unsrt.bst (standard BibTeX, TeX Live 2026) for IWS, volume I.
+% Only difference from unsrt.bst: the doi field is declared, and a DOI, when present, is printed at the end of
+% the entry as a link to https://doi.org/ (command \doilink, provided in the bibliography preamble below unless
+% already defined). Order, labels and presentation of all other fields are unchanged. Decision A-CS-41 (CS6).
+% Renamed as required by the notice of unsrt.bst reproduced below.
+%
+% BibTeX standard bibliography style `unsrt'
+   % Version 0.99b (8-Dec-10 release) for BibTeX versions 0.99a or later.
+   % Copyright (C) 1984, 1985, 1988, 2010 Howard Trickey and Oren Patashnik.
+   % Unlimited copying and redistribution of this file are permitted as long as
+   % it is unmodified.  Modifications (and redistribution of modified versions)
+   % are also permitted, but only if the resulting file is renamed to something
+   % besides btxbst.doc, plain.bst, unsrt.bst, alpha.bst, and abbrv.bst.
+   % This restriction helps ensure that all standard styles are identical.
+   % The file btxbst.doc has the documentation for this style.
+
+ENTRY
+  { address
+    doi
+    author
+    booktitle
+    chapter
+    edition
+    editor
+    howpublished
+    institution
+    journal
+    key
+    month
+    note
+    number
+    organization
+    pages
+    publisher
+    school
+    series
+    title
+    type
+    volume
+    year
+  }
+  {}
+  { label }
+
+INTEGERS { output.state before.all mid.sentence after.sentence after.block }
+
+FUNCTION {init.state.consts}
+{ #0 'before.all :=
+  #1 'mid.sentence :=
+  #2 'after.sentence :=
+  #3 'after.block :=
+}
+
+STRINGS { s t }
+
+FUNCTION {output.nonnull}
+{ 's :=
+  output.state mid.sentence =
+    { "", "" * write$ }
+    { output.state after.block =
+        { add.period$ write$
+          newline$
+          ""\newblock "" write$
+        }
+        { output.state before.all =
+            'write$
+            { add.period$ "" "" * write$ }
+          if$
+        }
+      if$
+      mid.sentence 'output.state :=
+    }
+  if$
+  s
+}
+
+FUNCTION {output}
+{ duplicate$ empty$
+    'pop$
+    'output.nonnull
+  if$
+}
+
+FUNCTION {output.check}
+{ 't :=
+  duplicate$ empty$
+    { pop$ ""empty "" t * "" in "" * cite$ * warning$ }
+    'output.nonnull
+  if$
+}
+
+FUNCTION {output.bibitem}
+{ newline$
+  ""\bibitem{"" write$
+  cite$ write$
+  ""}"" write$
+  newline$
+  """"
+  before.all 'output.state :=
+}
+
+FUNCTION {fin.entry}
+{ add.period$
+  write$
+  doi empty$
+    'skip$
+    { newline$ ""\newblock \doilink{"" doi * ""}"" * write$ }
+  if$
+  newline$
+}
+
+FUNCTION {new.block}
+{ output.state before.all =
+    'skip$
+    { after.block 'output.state := }
+  if$
+}
+
+FUNCTION {new.sentence}
+{ output.state after.block =
+    'skip$
+    { output.state before.all =
+        'skip$
+        { after.sentence 'output.state := }
+      if$
+    }
+  if$
+}
+
+FUNCTION {not}
+{   { #0 }
+    { #1 }
+  if$
+}
+
+FUNCTION {and}
+{   'skip$
+    { pop$ #0 }
+  if$
+}
+
+FUNCTION {or}
+{   { pop$ #1 }
+    'skip$
+  if$
+}
+
+FUNCTION {new.block.checka}
+{ empty$
+    'skip$
+    'new.block
+  if$
+}
+
+FUNCTION {new.block.checkb}
+{ empty$
+  swap$ empty$
+  and
+    'skip$
+    'new.block
+  if$
+}
+
+FUNCTION {new.sentence.checka}
+{ empty$
+    'skip$
+    'new.sentence
+  if$
+}
+
+FUNCTION {new.sentence.checkb}
+{ empty$
+  swap$ empty$
+  and
+    'skip$
+    'new.sentence
+  if$
+}
+
+FUNCTION {field.or.null}
+{ duplicate$ empty$
+    { pop$ """" }
+    'skip$
+  if$
+}
+
+FUNCTION {emphasize}
+{ duplicate$ empty$
+    { pop$ """" }
+    { ""{\em "" swap$ * ""}"" * }
+  if$
+}
+
+INTEGERS { nameptr namesleft numnames }
+
+FUNCTION {format.names}
+{ 's :=
+  #1 'nameptr :=
+  s num.names$ 'numnames :=
+  numnames 'namesleft :=
+    { namesleft #0 > }
+    { s nameptr ""{ff~}{vv~}{ll}{, jj}"" format.name$ 't :=
+      nameptr #1 >
+        { namesleft #1 >
+            { "", "" * t * }
+            { numnames #2 >
+                { "","" * }
+                'skip$
+              if$
+              t ""others"" =
+                { "" et~al."" * }
+                { "" and "" * t * }
+              if$
+            }
+          if$
+        }
+        't
+      if$
+      nameptr #1 + 'nameptr :=
+      namesleft #1 - 'namesleft :=
+    }
+  while$
+}
+
+FUNCTION {format.authors}
+{ author empty$
+    { """" }
+    { author format.names }
+  if$
+}
+
+FUNCTION {format.editors}
+{ editor empty$
+    { """" }
+    { editor format.names
+      editor num.names$ #1 >
+        { "", editors"" * }
+        { "", editor"" * }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.title}
+{ title empty$
+    { """" }
+    { title ""t"" change.case$ }
+  if$
+}
+
+FUNCTION {n.dashify}
+{ 't :=
+  """"
+    { t empty$ not }
+    { t #1 #1 substring$ ""-"" =
+        { t #1 #2 substring$ ""--"" = not
+            { ""--"" *
+              t #2 global.max$ substring$ 't :=
+            }
+            {   { t #1 #1 substring$ ""-"" = }
+                { ""-"" *
+                  t #2 global.max$ substring$ 't :=
+                }
+              while$
+            }
+          if$
+        }
+        { t #1 #1 substring$ *
+          t #2 global.max$ substring$ 't :=
+        }
+      if$
+    }
+  while$
+}
+
+FUNCTION {format.date}
+{ year empty$
+    { month empty$
+        { """" }
+        { ""there's a month but no year in "" cite$ * warning$
+          month
+        }
+      if$
+    }
+    { month empty$
+        'year
+        { month "" "" * year * }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.btitle}
+{ title emphasize
+}
+
+FUNCTION {tie.or.space.connect}
+{ duplicate$ text.length$ #3 <
+    { ""~"" }
+    { "" "" }
+  if$
+  swap$ * *
+}
+
+FUNCTION {either.or.check}
+{ empty$
+    'pop$
+    { ""can't use both "" swap$ * "" fields in "" * cite$ * warning$ }
+  if$
+}
+
+FUNCTION {format.bvolume}
+{ volume empty$
+    { """" }
+    { ""volume"" volume tie.or.space.connect
+      series empty$
+        'skip$
+        { "" of "" * series emphasize * }
+      if$
+      ""volume and number"" number either.or.check
+    }
+  if$
+}
+
+FUNCTION {format.number.series}
+{ volume empty$
+    { number empty$
+        { series field.or.null }
+        { output.state mid.sentence =
+            { ""number"" }
+            { ""Number"" }
+          if$
+          number tie.or.space.connect
+          series empty$
+            { ""there's a number but no series in "" cite$ * warning$ }
+            { "" in "" * series * }
+          if$
+        }
+      if$
+    }
+    { """" }
+  if$
+}
+
+FUNCTION {format.edition}
+{ edition empty$
+    { """" }
+    { output.state mid.sentence =
+        { edition ""l"" change.case$ "" edition"" * }
+        { edition ""t"" change.case$ "" edition"" * }
+      if$
+    }
+  if$
+}
+
+INTEGERS { multiresult }
+
+FUNCTION {multi.page.check}
+{ 't :=
+  #0 'multiresult :=
+    { multiresult not
+      t empty$ not
+      and
+    }
+    { t #1 #1 substring$
+      duplicate$ ""-"" =
+      swap$ duplicate$ "","" =
+      swap$ ""+"" =
+      or or
+        { #1 'multiresult := }
+        { t #2 global.max$ substring$ 't := }
+      if$
+    }
+  while$
+  multiresult
+}
+
+FUNCTION {format.pages}
+{ pages empty$
+    { """" }
+    { pages multi.page.check
+        { ""pages"" pages n.dashify tie.or.space.connect }
+        { ""page"" pages tie.or.space.connect }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.vol.num.pages}
+{ volume field.or.null
+  number empty$
+    'skip$
+    { ""("" number * "")"" * *
+      volume empty$
+        { ""there's a number but no volume in "" cite$ * warning$ }
+        'skip$
+      if$
+    }
+  if$
+  pages empty$
+    'skip$
+    { duplicate$ empty$
+        { pop$ format.pages }
+        { "":"" * pages n.dashify * }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.chapter.pages}
+{ chapter empty$
+    'format.pages
+    { type empty$
+        { ""chapter"" }
+        { type ""l"" change.case$ }
+      if$
+      chapter tie.or.space.connect
+      pages empty$
+        'skip$
+        { "", "" * format.pages * }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.in.ed.booktitle}
+{ booktitle empty$
+    { """" }
+    { editor empty$
+        { ""In "" booktitle emphasize * }
+        { ""In "" format.editors * "", "" * booktitle emphasize * }
+      if$
+    }
+  if$
+}
+
+FUNCTION {empty.misc.check}
+{ author empty$ title empty$ howpublished empty$
+  month empty$ year empty$ note empty$
+  and and and and and
+    { ""all relevant fields are empty in "" cite$ * warning$ }
+    'skip$
+  if$
+}
+
+FUNCTION {format.thesis.type}
+{ type empty$
+    'skip$
+    { pop$
+      type ""t"" change.case$
+    }
+  if$
+}
+
+FUNCTION {format.tr.number}
+{ type empty$
+    { ""Technical Report"" }
+    'type
+  if$
+  number empty$
+    { ""t"" change.case$ }
+    { number tie.or.space.connect }
+  if$
+}
+
+FUNCTION {format.article.crossref}
+{ key empty$
+    { journal empty$
+        { ""need key or journal for "" cite$ * "" to crossref "" * crossref *
+          warning$
+          """"
+        }
+        { ""In {\em "" journal * ""\/}"" * }
+      if$
+    }
+    { ""In "" key * }
+  if$
+  "" \cite{"" * crossref * ""}"" *
+}
+
+FUNCTION {format.crossref.editor}
+{ editor #1 ""{vv~}{ll}"" format.name$
+  editor num.names$ duplicate$
+  #2 >
+    { pop$ "" et~al."" * }
+    { #2 <
+        'skip$
+        { editor #2 ""{ff }{vv }{ll}{ jj}"" format.name$ ""others"" =
+            { "" et~al."" * }
+            { "" and "" * editor #2 ""{vv~}{ll}"" format.name$ * }
+          if$
+        }
+      if$
+    }
+  if$
+}
+
+FUNCTION {format.book.crossref}
+{ volume empty$
+    { ""empty volume in "" cite$ * ""'s crossref of "" * crossref * warning$
+      ""In ""
+    }
+    { ""Volume"" volume tie.or.space.connect
+      "" of "" *
+    }
+  if$
+  editor empty$
+  editor field.or.null author field.or.null =
+  or
+    { key empty$
+        { series empty$
+            { ""need editor, key, or series for "" cite$ * "" to crossref "" *
+              crossref * warning$
+              """" *
+            }
+            { ""{\em "" * series * ""\/}"" * }
+          if$
+        }
+        { key * }
+      if$
+    }
+    { format.crossref.editor * }
+  if$
+  "" \cite{"" * crossref * ""}"" *
+}
+
+FUNCTION {format.incoll.inproc.crossref}
+{ editor empty$
+  editor field.or.null author field.or.null =
+  or
+    { key empty$
+        { booktitle empty$
+            { ""need editor, key, or booktitle for "" cite$ * "" to crossref "" *
+              crossref * warning$
+              """"
+            }
+            { ""In {\em "" booktitle * ""\/}"" * }
+          if$
+        }
+        { ""In "" key * }
+      if$
+    }
+    { ""In "" format.crossref.editor * }
+  if$
+  "" \cite{"" * crossref * ""}"" *
+}
+
+FUNCTION {article}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  crossref missing$
+    { journal emphasize ""journal"" output.check
+      format.vol.num.pages output
+      format.date ""year"" output.check
+    }
+    { format.article.crossref output.nonnull
+      format.pages output
+    }
+  if$
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {book}
+{ output.bibitem
+  author empty$
+    { format.editors ""author and editor"" output.check }
+    { format.authors output.nonnull
+      crossref missing$
+        { ""author and editor"" editor either.or.check }
+        'skip$
+      if$
+    }
+  if$
+  new.block
+  format.btitle ""title"" output.check
+  crossref missing$
+    { format.bvolume output
+      new.block
+      format.number.series output
+      new.sentence
+      publisher ""publisher"" output.check
+      address output
+    }
+    { new.block
+      format.book.crossref output.nonnull
+    }
+  if$
+  format.edition output
+  format.date ""year"" output.check
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {booklet}
+{ output.bibitem
+  format.authors output
+  new.block
+  format.title ""title"" output.check
+  howpublished address new.block.checkb
+  howpublished output
+  address output
+  format.date output
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {inbook}
+{ output.bibitem
+  author empty$
+    { format.editors ""author and editor"" output.check }
+    { format.authors output.nonnull
+      crossref missing$
+        { ""author and editor"" editor either.or.check }
+        'skip$
+      if$
+    }
+  if$
+  new.block
+  format.btitle ""title"" output.check
+  crossref missing$
+    { format.bvolume output
+      format.chapter.pages ""chapter and pages"" output.check
+      new.block
+      format.number.series output
+      new.sentence
+      publisher ""publisher"" output.check
+      address output
+    }
+    { format.chapter.pages ""chapter and pages"" output.check
+      new.block
+      format.book.crossref output.nonnull
+    }
+  if$
+  format.edition output
+  format.date ""year"" output.check
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {incollection}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  crossref missing$
+    { format.in.ed.booktitle ""booktitle"" output.check
+      format.bvolume output
+      format.number.series output
+      format.chapter.pages output
+      new.sentence
+      publisher ""publisher"" output.check
+      address output
+      format.edition output
+      format.date ""year"" output.check
+    }
+    { format.incoll.inproc.crossref output.nonnull
+      format.chapter.pages output
+    }
+  if$
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {inproceedings}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  crossref missing$
+    { format.in.ed.booktitle ""booktitle"" output.check
+      format.bvolume output
+      format.number.series output
+      format.pages output
+      address empty$
+        { organization publisher new.sentence.checkb
+          organization output
+          publisher output
+          format.date ""year"" output.check
+        }
+        { address output.nonnull
+          format.date ""year"" output.check
+          new.sentence
+          organization output
+          publisher output
+        }
+      if$
+    }
+    { format.incoll.inproc.crossref output.nonnull
+      format.pages output
+    }
+  if$
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {conference} { inproceedings }
+
+FUNCTION {manual}
+{ output.bibitem
+  author empty$
+    { organization empty$
+        'skip$
+        { organization output.nonnull
+          address output
+        }
+      if$
+    }
+    { format.authors output.nonnull }
+  if$
+  new.block
+  format.btitle ""title"" output.check
+  author empty$
+    { organization empty$
+        { address new.block.checka
+          address output
+        }
+        'skip$
+      if$
+    }
+    { organization address new.block.checkb
+      organization output
+      address output
+    }
+  if$
+  format.edition output
+  format.date output
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {mastersthesis}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  ""Master's thesis"" format.thesis.type output.nonnull
+  school ""school"" output.check
+  address output
+  format.date ""year"" output.check
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {misc}
+{ output.bibitem
+  format.authors output
+  title howpublished new.block.checkb
+  format.title output
+  howpublished new.block.checka
+  howpublished output
+  format.date output
+  new.block
+  note output
+  fin.entry
+  empty.misc.check
+}
+
+FUNCTION {phdthesis}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.btitle ""title"" output.check
+  new.block
+  ""PhD thesis"" format.thesis.type output.nonnull
+  school ""school"" output.check
+  address output
+  format.date ""year"" output.check
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {proceedings}
+{ output.bibitem
+  editor empty$
+    { organization output }
+    { format.editors output.nonnull }
+  if$
+  new.block
+  format.btitle ""title"" output.check
+  format.bvolume output
+  format.number.series output
+  address empty$
+    { editor empty$
+        { publisher new.sentence.checka }
+        { organization publisher new.sentence.checkb
+          organization output
+        }
+      if$
+      publisher output
+      format.date ""year"" output.check
+    }
+    { address output.nonnull
+      format.date ""year"" output.check
+      new.sentence
+      editor empty$
+        'skip$
+        { organization output }
+      if$
+      publisher output
+    }
+  if$
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {techreport}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  format.tr.number output.nonnull
+  institution ""institution"" output.check
+  address output
+  format.date ""year"" output.check
+  new.block
+  note output
+  fin.entry
+}
+
+FUNCTION {unpublished}
+{ output.bibitem
+  format.authors ""author"" output.check
+  new.block
+  format.title ""title"" output.check
+  new.block
+  note ""note"" output.check
+  format.date output
+  fin.entry
+}
+
+FUNCTION {default.type} { misc }
+
+MACRO {jan} {""January""}
+
+MACRO {feb} {""February""}
+
+MACRO {mar} {""March""}
+
+MACRO {apr} {""April""}
+
+MACRO {may} {""May""}
+
+MACRO {jun} {""June""}
+
+MACRO {jul} {""July""}
+
+MACRO {aug} {""August""}
+
+MACRO {sep} {""September""}
+
+MACRO {oct} {""October""}
+
+MACRO {nov} {""November""}
+
+MACRO {dec} {""December""}
+
+MACRO {acmcs} {""ACM Computing Surveys""}
+
+MACRO {acta} {""Acta Informatica""}
+
+MACRO {cacm} {""Communications of the ACM""}
+
+MACRO {ibmjrd} {""IBM Journal of Research and Development""}
+
+MACRO {ibmsj} {""IBM Systems Journal""}
+
+MACRO {ieeese} {""IEEE Transactions on Software Engineering""}
+
+MACRO {ieeetc} {""IEEE Transactions on Computers""}
+
+MACRO {ieeetcad}
+ {""IEEE Transactions on Computer-Aided Design of Integrated Circuits""}
+
+MACRO {ipl} {""Information Processing Letters""}
+
+MACRO {jacm} {""Journal of the ACM""}
+
+MACRO {jcss} {""Journal of Computer and System Sciences""}
+
+MACRO {scp} {""Science of Computer Programming""}
+
+MACRO {sicomp} {""SIAM Journal on Computing""}
+
+MACRO {tocs} {""ACM Transactions on Computer Systems""}
+
+MACRO {tods} {""ACM Transactions on Database Systems""}
+
+MACRO {tog} {""ACM Transactions on Graphics""}
+
+MACRO {toms} {""ACM Transactions on Mathematical Software""}
+
+MACRO {toois} {""ACM Transactions on Office Information Systems""}
+
+MACRO {toplas} {""ACM Transactions on Programming Languages and Systems""}
+
+MACRO {tcs} {""Theoretical Computer Science""}
+
+READ
+
+STRINGS { longest.label }
+
+INTEGERS { number.label longest.label.width }
+
+FUNCTION {initialize.longest.label}
+{ """" 'longest.label :=
+  #1 'number.label :=
+  #0 'longest.label.width :=
+}
+
+FUNCTION {longest.label.pass}
+{ number.label int.to.str$ 'label :=
+  number.label #1 + 'number.label :=
+  label width$ longest.label.width >
+    { label 'longest.label :=
+      label width$ 'longest.label.width :=
+    }
+    'skip$
+  if$
+}
+
+EXECUTE {initialize.longest.label}
+
+ITERATE {longest.label.pass}
+
+FUNCTION {begin.bib}
+{ preamble$ empty$
+    'skip$
+    { preamble$ write$ newline$ }
+  if$
+  ""\providecommand{\doilink}[1]{\href{https://doi.org/#1}{\nolinkurl{doi:#1}}}"" write$ newline$
+  ""\begin{thebibliography}{""  longest.label  * ""}"" * write$ newline$
+}
+
+EXECUTE {begin.bib}
+
+EXECUTE {init.state.consts}
+
+ITERATE {call.type$}
+
+FUNCTION {end.bib}
+{ newline$
+  ""\end{thebibliography}"" write$ newline$
+}
+
+EXECUTE {end.bib}","nouveau fichier : unsrt.bst (TeX Live 2026) + champ doi + \doilink ; renommé selon la notice de unsrt.bst","Volume_I/_EN_/iws-unsrt-doi.bst, label sans label (chapitre non étiqueté)","aucune (style)","à renseigner","à faire"
+"CS6-REG-02","A-CS-39","notations/registry.yaml","I.R2.EVENT_THRESHOLD","10979-10979","10979-10979","notation (registre courant)","  - forme: g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}=0{,}03608","  - forme: g_K=\frac{\Theta\kappa_3\lambda_\chi}{\kappa_\chi\sqrt2w}","I.R2.EVENT_THRESHOLD : champ notations, forme sans la valeur 0{,}03608","registre notationnel, sans site anglais propre (objet I.R2.EVENT_THRESHOLD)","notation","à renseigner","à faire"
+"CS6-REG-03","A-CS-39","notations/registry.yaml","I.R2.EVENT_THRESHOLD","insertion après 11002","11003-11006","notation (registre courant)","","  remarques: 'Forme canonique symbolique, indépendante des valeurs numériques (A-CS-39). Valeur retenue : g_K =
+    0,03607 (P4 : w = 0,98006 ; 0,03607467), Annexes E et F et Tome II depuis CS4 (A-CS-32). Valeur historique :
+    0,03608 (w = tanh(2,2959) = 0,97993416 ; 0,03607930), conservée pour les expériences historiques et dans les
+    archives G0.'","I.R2.EVENT_THRESHOLD : champ remarques (valeurs 0,03607 retenue, P4, et 0,03608 historique)","registre notationnel, sans site anglais propre (objet I.R2.EVENT_THRESHOLD)","notation","à renseigner","à faire"
+"CS6-REG-01","A-CS-39","notations/registry.yaml","I.R2.EVENT_THRESHOLD","insertion après 11007","11012-11015","notation (registre courant)","","  - phase: CS6
+    nature: correction
+    motif: 'A-CS-39 : valeur numérique 0{,}03608 retirée de la forme notationnelle ; valeurs retenue (0,03607, P4,
+      A-CS-32) et historique (0,03608) documentées dans remarques'","I.R2.EVENT_THRESHOLD : forme canonique symbolique g_K = Θκ₃λ_χ/(κ_χ√2 w), sans valeur ; valeurs 0,03607 (P4) et 0,03608 (historique) documentées dans remarques ; canonical.yaml et NOTATIONS.md régénérés","registre notationnel, sans site anglais propre (objet I.R2.EVENT_THRESHOLD)","notation","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_A","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_A.tex","multiple","11 blocs","5-5; 10-17; 56-56; 267-267; 617-617; 632-643; 874-874; 949-949; 1168-1168; 1181-1184; 1191-1191","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_A.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_B","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_B.tex","multiple","26 blocs","6-6; 11-11; 25-25; 92-92; 120-120; 427-427; 444-447; 453-453; 580-580; 821-821; 837-837; 864-871; 901-903; 936-936; 996-996; 1010-1010; 1066-1069; 1077-1077; 1085-1085; 1111-1113; 1119-1119; 1138-1142; 1148-1148; 1157-1171; 1179-1179; 1185-1185","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_C","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_C.tex","multiple","27 blocs","5-16; 79-79; 98-98; 111-111; 126-126; 262-262; 448-448; 740-740; 838-840; 1206-1206; 1217-1217; 1222-1226; 1332-1332; 1371-1375; 1489-1489; 1505-1505; 1595-1599; 1621-1621; 1737-1737; 1750-1750; 1807-1807; 1823-1831; 1900-1900; 1906-1906; 1916-1937; 1943-1952; 1957-1957","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_C.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_D","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_D.tex","multiple","42 blocs","16-30; 584-584; 589-589; 594-594; 803-803; 810-810; 834-834; 845-845; 867-867; 1178-1178; 1277-1285; 1324-1324; 1334-1334; 1343-1343; 1361-1361; 1434-1440; 1475-1475; 1485-1485; 1494-1494; 1499-1501; 1516-1516; 1522-1522; 1528-1531; 1537-1537; 1599-1599; 1606-1612; 1716-1716; 1798-1798; 1803-1805; 1813-1817; 1829-1829; 1879-1879; 1892-1892; 1944-1944; 2097-2097; 2134-2134; 2146-2152; 2160-2170; 2216-2218; 2226-2226; 2232-2242; 2247-2247","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_E","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_E.tex","multiple","79 blocs","5-5; 12-12; 17-17; 22-30; 37-37; 45-45; 138-138; 189-189; 200-200; 313-313; 319-319; 325-325; 343-343; 348-348; 354-354; 360-362; 371-371; 381-381; 387-387; 394-397; 406-406; 420-420; 430-430; 436-436; 582-582; 595-607; 619-619; 640-640; 729-729; 844-844; 864-867; 906-906; 941-941; 946-946; 965-965; 974-976; 1015-1015; 1023-1033; 1038-1038; 1117-1117; 1218-1218; 1248-1251; 1277-1277; 1282-1282; 1294-1309; 1476-1476; 1564-1564; 1600-1600; 1613-1613; 1622-1629; 1641-1641; 1646-1648; 1658-1658; 1673-1673; 1680-1680; 1685-1685; 1735-1743; 1751-1756; 1763-1763; 1780-1780; 1808-1824; 1842-1842; 1858-1860; 1874-1874; 1922-1922; 1952-1952; 1972-1980; 2035-2043; 2066-2068; 2114-2114; 2157-2157; 2178-2188; 2193-2216; 2236-2236; 2251-2251; 2256-2270; 2277-2277; 2285-2285; 2305-2315","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_F","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_F.tex","multiple","68 blocs","5-18; 32-32; 57-57; 64-64; 84-93; 99-99; 104-104; 122-129; 189-189; 218-224; 234-234; 249-249; 258-264; 269-269; 304-304; 309-309; 363-363; 373-373; 389-389; 403-403; 409-409; 436-436; 451-458; 463-463; 474-474; 491-494; 517-517; 542-542; 554-558; 567-571; 583-583; 590-602; 609-609; 618-630; 637-637; 653-658; 668-668; 673-673; 679-679; 724-727; 820-820; 828-828; 840-840; 886-886; 946-947; 963-963; 990-990; 1019-1019; 1060-1060; 1072-1072; 1078-1078; 1088-1088; 1108-1108; 1201-1205; 1220-1220; 1268-1268; 1280-1280; 1338-1367; 1376-1376; 1403-1403; 1433-1435; 1442-1449; 1454-1454; 1461-1468; 1481-1482; 1539-1547; 1552-1552; 1571-1571","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-ANNEXE_G","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_G.tex","multiple","55 blocs","4-18; 50-50; 55-58; 91-91; 101-101; 165-167; 188-188; 203-203; 208-208; 223-223; 240-240; 281-281; 286-287; 296-296; 303-315; 332-332; 365-370; 379-379; 385-390; 438-438; 485-485; 521-523; 534-534; 549-549; 566-566; 591-591; 604-604; 622-626; 656-656; 668-668; 674-674; 707-707; 748-748; 764-764; 777-777; 876-880; 924-924; 956-956; 972-972; 977-977; 1020-1020; 1033-1037; 1043-1046; 1053-1053; 1073-1073; 1078-1078; 1090-1090; 1123-1123; 1128-1129; 1184-1184; 1215-1215; 1228-1228; 1242-1242; 1267-1267; 1278-1278","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TERM-ANNEXE_H","A-CS-34 ; CS6.1 T1 (et T2 dans les mêmes blocs)","Volume_I/Annexes/IWS_ANNEXE_H.tex","multiple","5 blocs","18-21; 138-138; 299-301; 367-367; 882-882","terminologie (Appendice → Annexe, accords)","","","« Appendice » → « Annexe » avec accords (annexe est féminin) ; labels et renvois inchangés","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, sites multiples","terminologie : vérifier « Appendix » / « Annex » lors de l'harmonisation anglaise","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_H","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_H.tex","multiple","38 blocs","6-6; 50-56; 61-61; 87-87; 164-164; 169-169; 174-174; 180-185; 251-251; 268-268; 316-316; 352-352; 398-398; 421-424; 463-463; 468-469; 474-477; 483-483; 508-510; 578-578; 585-585; 598-606; 632-632; 640-640; 646-648; 669-672; 720-720; 728-734; 767-767; 797-797; 831-831; 891-891; 897-897; 932-932; 942-945; 983-983; 1006-1006; 1020-1020","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TERM-ANNEXE_I","A-CS-34 ; CS6.1 T1 (et T2 dans les mêmes blocs)","Volume_I/Annexes/IWS_ANNEXE_I.tex","multiple","10 blocs","5-5; 39-39; 115-115; 261-261; 288-288; 309-311; 367-370; 539-541; 570-570; 613-613","terminologie (Appendice → Annexe, accords)","","","« Appendice » → « Annexe » avec accords (annexe est féminin) ; labels et renvois inchangés","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, sites multiples","terminologie : vérifier « Appendix » / « Annex » lors de l'harmonisation anglaise","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_I","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_I.tex","multiple","25 blocs","16-16; 60-60; 155-159; 167-167; 191-195; 231-231; 249-249; 277-277; 316-316; 333-333; 353-358; 381-381; 396-396; 413-413; 432-432; 437-437; 447-447; 454-454; 490-490; 496-502; 557-557; 576-576; 586-595; 624-624; 638-638","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TERM-ANNEXE_J","A-CS-34 ; CS6.1 T1 (et T2 dans les mêmes blocs)","Volume_I/Annexes/IWS_ANNEXE_J.tex","multiple","5 blocs","49-49; 303-312; 400-400; 501-501; 522-523","terminologie (Appendice → Annexe, accords)","","","« Appendice » → « Annexe » avec accords (annexe est féminin) ; labels et renvois inchangés","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, sites multiples","terminologie : vérifier « Appendix » / « Annex » lors de l'harmonisation anglaise","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_J","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_J.tex","multiple","26 blocs","5-9; 15-15; 24-26; 82-82; 88-88; 157-157; 188-188; 194-200; 205-209; 214-214; 222-233; 246-246; 254-258; 263-263; 268-271; 278-278; 283-283; 290-290; 324-324; 333-333; 356-366; 415-415; 427-427; 451-460; 512-512; 573-573","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TERM-ANNEXE_K","A-CS-34 ; CS6.1 T1 (et T2 dans les mêmes blocs)","Volume_I/Annexes/IWS_ANNEXE_K.tex","multiple","6 blocs","102-110; 242-242; 303-303; 355-358; 429-441; 508-517","terminologie (Appendice → Annexe, accords)","","","« Appendice » → « Annexe » avec accords (annexe est féminin) ; labels et renvois inchangés","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, sites multiples","terminologie : vérifier « Appendix » / « Annex » lors de l'harmonisation anglaise","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_K","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_K.tex","multiple","23 blocs","5-5; 20-20; 30-30; 66-66; 80-80; 92-92; 152-152; 166-170; 176-180; 198-198; 230-232; 271-271; 288-291; 298-298; 324-324; 382-382; 403-406; 412-412; 420-420; 447-447; 528-528; 535-535; 550-550","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TERM-ANNEXE_L","A-CS-34 ; CS6.1 T1 (et T2 dans les mêmes blocs)","Volume_I/Annexes/IWS_ANNEXE_L.tex","multiple","7 blocs","4-9; 15-15; 20-24; 411-411; 526-533; 627-627; 637-637","terminologie (Appendice → Annexe, accords)","","","« Appendice » → « Annexe » avec accords (annexe est féminin) ; labels et renvois inchangés","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, sites multiples","terminologie : vérifier « Appendix » / « Annex » lors de l'harmonisation anglaise","à renseigner","à faire"
+"CS6-TYPO-ANNEXE_L","CS6.1 T2 ; CS6.4","Volume_I/Annexes/IWS_ANNEXE_L.tex","multiple","22 blocs","94-94; 173-173; 188-188; 263-263; 285-285; 304-307; 323-327; 341-345; 350-358; 367-377; 382-382; 398-398; 428-428; 442-442; 448-448; 473-473; 495-499; 563-563; 580-580; 599-602; 613-613; 653-655","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-PART_I","CS6.1 T2 ; CS6.4","Volume_I/IWS_PART_I.tex","multiple","43 blocs","67-67; 75-75; 81-81; 86-92; 123-123; 153-153; 158-158; 217-217; 247-247; 271-271; 408-414; 426-426; 431-431; 482-482; 508-508; 529-529; 590-590; 631-631; 637-637; 644-644; 666-666; 700-702; 708-710; 715-715; 720-724; 798-798; 804-810; 851-851; 888-888; 1022-1022; 1048-1048; 1066-1066; 1071-1071; 1136-1140; 1218-1224; 1403-1405; 1429-1429; 1435-1438; 1444-1444; 1449-1449; 1455-1461; 1468-1470; 1486-1488","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/IWS_PART_I.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-PART_II","CS6.1 T2 ; CS6.4","Volume_I/IWS_PART_II.tex","multiple","72 blocs","1-3; 9-11; 21-21; 61-61; 66-66; 83-83; 96-96; 117-117; 197-197; 318-318; 340-340; 381-381; 466-466; 501-501; 525-525; 546-546; 555-555; 585-585; 590-592; 600-600; 607-607; 671-671; 677-677; 682-684; 723-723; 791-801; 806-808; 821-821; 850-850; 899-899; 980-980; 1000-1003; 1023-1023; 1037-1041; 1048-1048; 1058-1058; 1135-1139; 1179-1179; 1195-1195; 1204-1204; 1216-1216; 1242-1242; 1253-1253; 1259-1259; 1281-1281; 1387-1387; 1393-1393; 1407-1407; 1428-1428; 1498-1498; 1533-1533; 1551-1551; 1584-1584; 1589-1591; 1598-1598; 1620-1620; 1717-1717; 1722-1724; 1733-1733; 1769-1769; 1779-1779; 1789-1789; 1799-1799; 1813-1815; 1833-1839; 1845-1845; 1851-1862; 1868-1870; 1886-1888; 1898-1898; 1903-1905; 1910-1910","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/IWS_PART_II.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-PART_III","CS6.1 T2 ; CS6.4","Volume_I/IWS_PART_III.tex","multiple","103 blocs","4-4; 29-37; 42-50; 55-55; 71-71; 109-109; 114-116; 138-138; 153-153; 171-171; 181-181; 194-194; 199-201; 209-209; 233-237; 282-286; 291-295; 300-300; 318-318; 324-324; 333-333; 339-339; 356-356; 385-385; 403-403; 485-485; 490-492; 507-507; 518-521; 528-528; 543-548; 553-555; 574-574; 587-589; 625-625; 669-669; 696-696; 701-704; 726-726; 761-761; 766-766; 788-788; 794-794; 799-801; 806-806; 812-812; 827-832; 860-860; 869-869; 887-887; 907-907; 968-974; 979-981; 1006-1006; 1043-1043; 1048-1050; 1061-1061; 1082-1082; 1118-1118; 1139-1139; 1174-1174; 1179-1185; 1252-1252; 1263-1263; 1271-1271; 1276-1278; 1295-1295; 1304-1304; 1322-1322; 1329-1329; 1366-1368; 1391-1391; 1407-1407; 1412-1414; 1427-1427; 1492-1492; 1497-1499; 1522-1522; 1542-1542; 1577-1577; 1593-1593; 1606-1606; 1687-1689; 1706-1706; 1870-1870; 1887-1887; 1892-1896; 1910-1910; 1965-1965; 1979-1979; 1984-1984; 2017-2017; 2022-2024; 2033-2033; 2063-2063; 2079-2079; 2181-2181; 2277-2277; 2337-2344; 2356-2356; 2382-2384; 2390-2390; 2405-2409","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/IWS_PART_III.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"
+"CS6-TYPO-main","CS6.1 T2 ; CS6.4","Volume_I/main.tex","multiple","7 blocs","148-152; 190-190; 204-204; 219-219; 261-261; 273-273; 301-301","typographie (espaces insécables)","","","espaces insécables avant « : ; ! ? » et dans « Tome~X », « Annexe~X » ; texte identique après normalisation des espaces","Volume_I/_EN_/main.tex, sites multiples","aucune (typographie française)","à renseigner","sans objet"

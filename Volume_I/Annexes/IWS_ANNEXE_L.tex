@@ -1,28 +1,27 @@
 \section{Objet et portée de l'annexe}
 \label{annexe-L-objet}
 
-Cette annexe ferme la grammaire formelle du Tome III. Les Appendices G à
-K ont successivement défini les histoires admissibles, la réduction au
+Cette annexe ferme la grammaire formelle du Tome~III. Les Annexes~G à~K ont successivement défini les histoires admissibles, la réduction au
 contenu survivant, les résumés lents suffisants, la géométrie des
 frontières et l'équivalence de présentations état--loi. Il reste à identifier la
 géométrie, canonique relativement aux données déclarées, portée par la
-question qui les traverse toutes :
-\emph{quelle profondeur de séparabilité associer à deux systèmes ?}
+question qui les traverse toutes~:
+\emph{quelle profondeur de séparabilité associer à deux systèmes~?}
 
 La réponse est la profondeur de séparabilité
 \(
 \ell_{c,\mathfrak B,\IWSRes}
 \)
-déjà introduite dans l'Appendice G. Sa transformation décroissante
+déjà introduite dans l'Annexe~G. Sa transformation décroissante
 engendre une pseudo-ultramétrique sur les systèmes et une ultramétrique
 sur leur quotient d'observation. Cette géométrie n'est pas une distance
 physique entre états. Elle mesure une profondeur commune de décision.
 
-Tous les résultats sont relatifs à :
+Tous les résultats sont relatifs à~:
 \begin{itemize}
-\item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initiales ;
-\item une classe déclarée d'histoires \(\mathfrak B\) ;
-\item une résolution d'observation \(\IWSRes\) ;
+\item un domaine déclaré de réalisations \(\mathfrak X\) (Annexe~G), par exemple des systèmes ou des conditions initiales~;
+\item une classe déclarée d'histoires \(\mathfrak B\)~;
+\item une résolution d'observation \(\IWSRes\)~;
 \item une complexité \(c:\mathfrak B\to\mathbb R_+\) à valeurs finies.
 \end{itemize}
 
@@ -92,7 +91,7 @@ X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
-La complexité ne définit pas l'équivalence : elle gradue seulement les
+La complexité ne définit pas l'équivalence~: elle gradue seulement les
 histoires qui la rompent. À \((\mathfrak B,\IWSRes)\) fixés, changer \(c\)
 ne modifie donc pas le quotient, mais peut modifier sa géométrie.
 
@@ -171,7 +170,7 @@ Le choix de jauge utilisé ici est
 \varphi(+\infty)=0.
 \]
 Une autre jauge strictement décroissante préserve les comparaisons de
-profondeur et la filtration, mais non nécessairement la topologie : la
+profondeur et la filtration, mais non nécessairement la topologie~: la
 structure ultramétrique dépend aussi de ce choix.
 On définit
 \begin{equation}
@@ -186,7 +185,7 @@ d_{c,\mathfrak B,\IWSRes}(X,Y)
 \resultstep{cor:L-geometrie-ultrametrique}
 \begin{encadre}[title={Corollaire \theproposition{} --- Géométrie ultramétrique}]
 La fonction \(d_{c,\mathfrak B,\IWSRes}\) est une pseudo-ultramétrique sur
-\(\mathfrak X\) :
+\(\mathfrak X\)~:
 \[
 d(X,Z)
 \leq
@@ -261,7 +260,7 @@ classes que toutes les histoires de complexité strictement inférieure à
 
 Cette formulation stricte évite de supposer que l'infimum est atteint.
 Lorsque les niveaux de complexité sont discrets, elle retrouve la lecture
-habituelle par étages : les classes se scindent exactement aux niveaux
+habituelle par étages~: les classes se scindent exactement aux niveaux
 où apparaissent de nouvelles histoires séparatrices.
 
 Si \(b_1\leq b_2\), alors
@@ -283,7 +282,7 @@ l'ultramétrique est l'écriture numérique.
 
 On appelle \emph{jauge admissible} toute fonction
 \(\varphi:[0,+\infty]\to\mathbb R\) strictement décroissante telle que
-\(\varphi(+\infty)=0\) ; elle est alors à valeurs positives, et
+\(\varphi(+\infty)=0\)~; elle est alors à valeurs positives, et
 \(\varphi(r)=0\) si et seulement si \(r=+\infty\). Aucune continuité
 n'est requise. La jauge \(r\mapsto e^{-r}\) de la
 section~\ref{annexe-L-distance} en est un cas particulier.
@@ -302,10 +301,10 @@ Soit \(\varphi\) une jauge admissible.
   avec \(\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}\) par
   \([X]\mapsto[X]_{\mathfrak B,\IWSRes}\).
 \item[\textnormal{(ii)}] \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement
-  si \(X\equiv_bY\) pour tout \(b\) réel positif : l'intersection de la
+  si \(X\equiv_bY\) pour tout \(b\) réel positif~: l'intersection de la
   filtration \((\equiv_b)_{b\geq0}\) est l'équivalence d'observation.
 \item[\textnormal{(iii)}] \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty\)
-  si et seulement si \(X\equiv_bY\) pour tout \(b\) réel positif ;
+  si et seulement si \(X\equiv_bY\) pour tout \(b\) réel positif~;
   \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=0\) si et seulement si
   \(X\not\equiv_bY\) pour tout \(b>0\).
 \end{enumerate}
@@ -321,11 +320,11 @@ séparateurs, et \(\varphi(\ell(X,X))=\varphi(+\infty)=0\). La même
 \(\varphi(\ell(X,Y))\leq\varphi(b)\) si et seulement si
 \(\ell(X,Y)\geq b\), c'est-à-dire \(X\equiv_bY\). Deux points sont à
 distance nulle si et seulement si \(\ell(X,Y)=+\infty\), c'est-à-dire
-\(X\sim_{\mathfrak B,\IWSRes}Y\) : les deux quotients sont formés des
+\(X\sim_{\mathfrak B,\IWSRes}Y\)~: les deux quotients sont formés des
 mêmes classes.
 
 (ii) Les complexités étant finies, \(\mathfrak B\) est la réunion des
-budgets stricts \(\mathfrak B_{<b}^{c}\), \(b\) réel ; deux systèmes ont
+budgets stricts \(\mathfrak B_{<b}^{c}\), \(b\) réel~; deux systèmes ont
 les mêmes réponses sur \(\mathfrak B\) si et seulement s'ils les ont sur
 chacun de ces budgets.
 
@@ -339,24 +338,24 @@ c'est-à-dire si et seulement si \(X\not\equiv_bY\) pour tout \(b>0\).
 \paragraph{Portée.}
 Sur l'espace des états \(\mathfrak X\) lui-même,
 \(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) n'est qu'une
-pseudo-ultramétrique : elle s'annule entre deux états distincts mais
+pseudo-ultramétrique~: elle s'annule entre deux états distincts mais
 observationnellement équivalents. Seule sa descente au quotient
 d'observation est une ultramétrique.
 Les hypothèses sur la jauge, stricte décroissance et
-\(\varphi(+\infty)=0\), sont les seules utilisées ; elles se distinguent
+\(\varphi(+\infty)=0\), sont les seules utilisées~; elles se distinguent
 des conditions d'atteinte de l'infimum, que la formulation par budgets
 stricts évite, et ne comprennent aucune continuité. Deux jauges
 admissibles induisent les mêmes comparaisons de profondeur, les mêmes
 boules fermées, le rayon \(\varphi(b)\) étant repéré par le niveau \(b\),
-et la même filtration ; elles
+et la même filtration~; elles
 n'induisent pas nécessairement la même topologie. Ainsi, pour la jauge
 qui vaut \(1+e^{-r}\) en \(r\) fini et \(0\) en \(+\infty\), deux classes
 distinctes sont à distance au moins \(1\), et le quotient métrique est
-discret ; ce constat ne porte que sur cette jauge. La bijection de (i)
-identifie des ensembles de classes ; elle n'ajoute au quotient
+discret~; ce constat ne porte que sur cette jauge. La bijection de (i)
+identifie des ensembles de classes~; elle n'ajoute au quotient
 d'observation aucune structure qui ne soit transportée par une jauge
 déclarée. Une profondeur nulle n'exige pas l'existence d'une histoire
-séparatrice de complexité nulle : il suffit que des séparatrices de
+séparatrice de complexité nulle~: il suffit que des séparatrices de
 complexité arbitrairement petite existent. Ces énoncés n'introduisent ni
 géométrie intrinsèque indépendante de \((\mathfrak B,\IWSRes,c,\varphi)\),
 ni structure stratifiée, ni objet arborescent nouveau.
@@ -365,22 +364,22 @@ ni structure stratifiée, ni objet arborescent nouveau.
 \label{annexe-L-arbre}
 
 Dans tout espace ultramétrique, deux boules de même rayon sont soit
-disjointes, soit identiques ; plus généralement, deux boules qui se
-rencontrent sont emboîtées. Ici, cette propriété a une lecture directe :
+disjointes, soit identiques~; plus généralement, deux boules qui se
+rencontrent sont emboîtées. Ici, cette propriété a une lecture directe~:
 à une profondeur donnée, deux classes d'indiscernabilité ne peuvent se
 recouvrir partiellement. Elles coïncident ou se séparent.
 
-On peut donc représenter un ensemble fini de classes par un dendrogramme :
+On peut donc représenter un ensemble fini de classes par un dendrogramme~:
 \begin{itemize}
-\item les feuilles sont les classes finales du quotient ;
-\item un nœud de hauteur \(b\) représente une classe de \(\equiv_b\) ;
+\item les feuilles sont les classes finales du quotient~;
+\item un nœud de hauteur \(b\) représente une classe de \(\equiv_b\)~;
 \item une bifurcation à la hauteur \(a\) marque le \emph{seuil de
-séparation} des classes qu'elle distingue : leurs éléments sont
+séparation} des classes qu'elle distingue~: leurs éléments sont
 équivalents pour tout budget strict \(\mathfrak B_{<b}^{c}\) avec
 \(b\leq a\), et séparés pour \(b>a\) (Corollaire~\ref{cor:L-boules-budgets}).
 \end{itemize}
 Le seuil de séparation ne doit pas être confondu avec une histoire
-séparatrice minimale : une histoire séparatrice de complexité exactement
+séparatrice minimale~: une histoire séparatrice de complexité exactement
 \(a\) n'existe que si l'infimum définissant la profondeur est atteint.
 C'est le cas, par exemple, lorsque l'ensemble des histoires séparatrices
 de ces classes est non vide et que l'ensemble de leurs complexités est
@@ -396,7 +395,7 @@ déclaré. L'arbre porte ainsi une taxonomie comportementale relative à
 \((\mathfrak B,\IWSRes,c)\).
 \end{encadre}
 
-L'arbre n'ajoute aucun résultat au quotient : il en donne une
+L'arbre n'ajoute aucun résultat au quotient~: il en donne une
 représentation. Il ne doit pas être réifié comme une phylogénie, une
 causalité généalogique ou une distance intrinsèque entre mécanismes.
 
@@ -409,7 +408,7 @@ Considérons deux cadres d'observation tels que
 \qquad
 \IWSRes_1\preceq\IWSRes_2.
 \]
-Par la Proposition~\ref{prop:G-monotonie-observabilite} de l'Appendice G,
+Par la Proposition~\ref{prop:G-monotonie-observabilite} de l'Annexe~G,
 \[
 \sim_{\mathfrak B_2,\IWSRes_2}
 \subseteq
@@ -426,7 +425,7 @@ pour toute paire
 \ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y),
 \end{equation}
 la relation \(\IWSRes_1\preceq\IWSRes_2\) étant l'hypothèse (O3) de
-projection de la lecture fine vers la lecture grossière ; elle porte sur
+projection de la lecture fine vers la lecture grossière~; elle porte sur
 les lectures, non sur les valeurs des profondeurs, qui se comparent
 directement dans \([0,+\infty]\). Par conséquent,
 \[
@@ -440,13 +439,13 @@ apparaître tôt.
 Cette monotonie ne compare pas directement deux complexités différentes.
 Un changement de \(c\) regradue les séparateurs et peut réordonner les
 profondeurs sans modifier le quotient à budget fixé. Seule une comparaison
-ponctuelle des complexités ordonne les profondeurs : si
+ponctuelle des complexités ordonne les profondeurs~: si
 \(c(\mathcal H)\leq c'(\mathcal H)\) pour toute
 \(\mathcal H\in\mathfrak B\), alors
 \(\ell_{c,\mathfrak B,\IWSRes}\leq\ell_{c',\mathfrak B,\IWSRes}\) et,
 pour toute jauge admissible, les distances sont dans l'ordre inverse.
 Deux budgets non emboîtés se comparent par l'intermédiaire de leur
-réunion, qui les contient tous deux ; l'inégalité forte vaut aussi pour
+réunion, qui les contient tous deux~; l'inégalité forte vaut aussi pour
 la profondeur définie à partir de toute relation d'équivalence déclarée
 entre observations, à la place de l'égalité des réponses.
 
@@ -471,7 +470,7 @@ conditions initiales.
 présentation qui conserve les cartes de réponse conserve
 \(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\). Sur
 les quotients d'observation, l'application induite est une injection
-isométrique ; sa surjectivité n'est pas établie.
+isométrique~; sa surjectivité n'est pas établie.
 \item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
 conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
 obligation ouverte, et sous (P5), les deux présentations état--loi du
@@ -493,11 +492,11 @@ leurs infima par \(c\), puis leurs images par \(r\mapsto e^{-r}\)
 coïncident.
 
 (ii) Sous ces hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite}
-fournit l'égalité des cartes de réponse des deux présentations ; (i)
+fournit l'égalité des cartes de réponse des deux présentations~; (i)
 s'applique. Ce volet n'est pas plus établi que la conclusion du
 Lemme~\ref{lem:K-identite-executions}. \hfill\(\square\)
 
-L'invariance est donc immédiate, mais conceptuellement décisive : la
+L'invariance est donc immédiate, mais conceptuellement décisive~: la
 géométrie de séparabilité appartient au comportement observable, non au
 découpage choisi entre état et loi.
 
@@ -524,14 +523,14 @@ z(X)=z(Y)
 Le résumé contracte donc seulement des paires à distance nulle.
 
 Réciproquement, le quotient d'observation fournit le résumé
-comportemental minimal au sens ensembliste ; lorsque le budget est
+comportemental minimal au sens ensembliste~; lorsque le budget est
 complet, c'est le quotient d'observation complet, qui coïncide avec le
 quotient de Nerode lorsque son équivalence est une congruence, en
-particulier pour une lecture terminale : la classe \([X]\) contient exactement
+particulier pour une lecture terminale~: la classe \([X]\) contient exactement
 l'information nécessaire pour reproduire la carte de réponse sur
 \(\mathfrak B\). Cette minimalité ne fournit pas automatiquement une
 coordonnée finie, régulière ou physiquement interprétable. Les
-Appendices H, I et K donnent des conditions supplémentaires sous
+Annexes~H, I et~K donnent des conditions supplémentaires sous
 lesquelles un résumé concret \(s\), \(z_4\) ou \(z_5\) réalise cette
 factorisation sur un domaine déclaré.
 
@@ -561,7 +560,7 @@ ultramétrique. Au niveau \(b=1\), les trois systèmes appartiennent encore
 restent groupés jusqu'à l'apparition de leur unique histoire séparatrice
 de complexité deux dans la grille déclarée.
 
-Cet exemple est un témoin d'existence autonome ; il ne formalise aucun
+Cet exemple est un témoin d'existence autonome~; il ne formalise aucun
 triplet de systèmes du modèle et n'intervient pas dans la preuve de la
 Proposition~\ref{prop:L-inegalite-ultrametrique}.
 
@@ -578,7 +577,7 @@ nécessairement la topologie. Une regraduation \(c'=g\circ c\), avec
 \(g\) croissante, donne \(\ell_{c'}=g\circ\ell_c\) lorsque \(g\) est
 continue au point de profondeur et vérifie \(g(+\infty)=+\infty\), ou
 lorsque l'infimum est atteint, ou encore, en l'absence de séparateur,
-lorsque \(g(+\infty)=+\infty\) ; la seule monotonie de \(g\) ne suffit
+lorsque \(g(+\infty)=+\infty\)~; la seule monotonie de \(g\) ne suffit
 pas. Un changement quelconque de complexité ne permet de comparer les
 profondeurs que si les complexités se comparent histoire par histoire
 sur \(\mathfrak B\). Enfin, un changement de budget ou de lecture relève
@@ -597,10 +596,10 @@ La comparaison de deux lectures exige une projection de la résolution fine vers
 Deux systèmes distincts comme objets de modélisation peuvent être à distance nulle s'ils sont indiscernables dans la classe déclarée. La distance devient séparante seulement sur le quotient d'observation.
 
 \paragraph{Infimum non atteint.}
-Une paire peut posséder des séparateurs de complexité arbitrairement proche de \(b\) sans séparateur minimal. Les formulations par budgets stricts et boules fermées restent exactes ; l'expression « première histoire » ne doit alors pas être utilisée.
+Une paire peut posséder des séparateurs de complexité arbitrairement proche de \(b\) sans séparateur minimal. Les formulations par budgets stricts et boules fermées restent exactes~; l'expression « première histoire » ne doit alors pas être utilisée.
 
 \paragraph{Sorties stochastiques.}
-Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que le critère de non-séparation déclaré est une relation d'équivalence : on se ramène alors à l'égalité dans le quotient des réponses. Un critère de tolérance non transitif peut violer l'inégalité forte. Aucune théorie probabiliste n'est introduite ici.
+Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que le critère de non-séparation déclaré est une relation d'équivalence~: on se ramène alors à l'égalité dans le quotient des réponses. Un critère de tolérance non transitif peut violer l'inégalité forte. Aucune théorie probabiliste n'est introduite ici.
 
 \paragraph{Arbre non causal.}
 Le dendrogramme encode une hiérarchie d'observabilité. Il ne démontre ni ascendance, ni mécanisme commun, ni succession historique entre les systèmes comparés.
@@ -611,7 +610,7 @@ Un arbre reconstruit numériquement sur une grille finie porte seulement sur les
 \section{Dépendances logiques}
 \label{annexe-L-dependances}
 
-La chaîne formelle est désormais fermée :
+La chaîne formelle est désormais fermée~:
 \[
 \boxed{
 \begin{aligned}
@@ -625,7 +624,7 @@ La chaîne formelle est désormais fermée :
 }
 \]
 
-La flèche vers L n'est toutefois pas une dépendance de preuve à toutes les étapes : la Proposition~\ref{prop:L-inegalite-ultrametrique} ne requiert que les cartes de réponse définies en G. Les Appendices H à K expliquent quels objets concrets peuvent porter ces cartes et pourquoi leur géométrie est stable sous les réductions et rebaptêmes admissibles.
+La flèche vers L n'est toutefois pas une dépendance de preuve à toutes les étapes~: la Proposition~\ref{prop:L-inegalite-ultrametrique} ne requiert que les cartes de réponse définies en G. Les Annexes~H à~K expliquent quels objets concrets peuvent porter ces cartes et pourquoi leur géométrie est stable sous les réductions et rebaptêmes admissibles.
 
 \section{Table des notations}
 \label{annexe-L-notations}
@@ -635,7 +634,7 @@ La flèche vers L n'est toutefois pas une dépendance de preuve à toutes les é
 \hline
 Symbole & Signification \\
 \hline
-\(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\
+\(\mathfrak X\) & réalisations comparées (domaine déclaré, Annexe~G) \\
 \(\mathfrak B\) & classe déclarée d'histoires \\
 \(\IWSRes\) & résolution d'observation \\
 \(c\) & complexité des histoires \\
@@ -651,6 +650,6 @@ Symbole & Signification \\
 \section{Conclusion}
 \label{annexe-L-conclusion}
 
-La profondeur de séparabilité fournit au quotient d'observation sa géométrie naturelle. Une histoire ne sert plus seulement à produire une issue : elle possède une complexité qui situe le niveau auquel deux intérieurs cessent d'être interchangeables. L'inégalité forte transforme ces niveaux en arbre, les budgets en boules emboîtées et les résumés suffisants en factorisations du quotient.
+La profondeur de séparabilité fournit au quotient d'observation sa géométrie naturelle. Une histoire ne sert plus seulement à produire une issue~: elle possède une complexité qui situe le niveau auquel deux intérieurs cessent d'être interchangeables. L'inégalité forte transforme ces niveaux en arbre, les budgets en boules emboîtées et les résumés suffisants en factorisations du quotient.
 
-La construction détermine canoniquement une géométrie ultramétrique du quotient observationnel, relativement à la classe d'histoires admissibles, à la résolution de lecture, à la complexité et à la jauge déclarées. Elle ne postule pas l'existence d'une géométrie intrinsèque indépendante de ces choix. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
+La construction détermine canoniquement une géométrie ultramétrique du quotient observationnel, relativement à la classe d'histoires admissibles, à la résolution de lecture, à la complexité et à la jauge déclarées. Elle ne postule pas l'existence d'une géométrie intrinsèque indépendante de ces choix. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome~III peut ainsi se refermer sur une phrase unique~: un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
