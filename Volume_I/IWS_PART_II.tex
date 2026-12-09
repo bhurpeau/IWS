@@ -205,7 +205,8 @@ m(r)
 Elle décroît de \(1\) vers \((1+\lambda)^{-1}\).
 
 Cette réduction est exacte tant que la trajectoire reste sur la
-diagonale. Elle ne décrit pas les perturbations transverses ni les
+diagonale (Annexe~\ref{annexe-reduction-homogene-paysage},
+section~\ref{annexe-reduction-scalaire-tome-ii}). Elle ne décrit pas les perturbations transverses ni les
 dyades asymétriques.
 
 \chapter{L'influence ne déplace pas directement le repos}\label{t2-linfluence-ne-deplace-pas-directement-le-repos}
@@ -602,7 +603,11 @@ La montée progressive protège ici le système parce qu'elle laisse le temps au
 g_H=0{,}1285
 \]
 
-est le seuil auquel la branche résistante perd sa stabilité. Il ne
+est le seuil auquel la branche résistante perd sa stabilité. Cette
+valeur est celle du balayage historique ; la racine de la condition
+spectrale, recalculée aux paramètres de référence, vaut \(0{,}12856\)
+(Annexe~\ref{annexe-methodes-validations-numeriques},
+section~\ref{annexe-num-continuation-resistance}). Il ne
 dépend pas de la condition initiale de la même manière que
 \(g_{\mathrm{ign}}\).
 
@@ -841,8 +846,9 @@ Pour \(g=0{,}2\), la frontière d'existence des puits actifs passe de
 
 Le puits commun prédit vaut \(3{,}3116\), contre \(3{,}312\) mesuré.
 
-Le couplage aligné stabilise donc les états actifs communs dans ce
-sous-espace.
+Le couplage aligné élargit donc, dans ce sous-espace, le domaine
+d'existence des états actifs communs ; leur stabilité n'est pas
+examinée par ce calcul.
 
 \section{États antipodaux}\label{t2-etats-antipodaux}
 
@@ -1179,8 +1185,10 @@ Cette relation donne une charge continue équivalente :
 {\text{période des événements}\times\text{taux d'oubli}}.
 \]
 
-Les valeurs prédites et mesurées concordent à environ \(10^{-4}\) sur
-les quatre intensités testées.
+Les valeurs prédites et mesurées concordent à \(10^{-4}\) près sur
+trois des quatre intensités testées, et à \(5\cdot10^{-4}\) près sur la
+plus faible (Annexe~\ref{annexe-interfaces-r1-r2},
+section~\ref{annexe-r2-verification-moyenne}).
 
 \section{Stabilité du repos}\label{t2-stabilite-du-repos}
 
@@ -1227,7 +1235,7 @@ Signification
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\(g_K\) & 0,03608 & apparition d'une activité événementielle soutenue \\
+\(g_K\) & 0,03607 & apparition d'une activité événementielle soutenue \\
 \(g_F\) & 0,0753 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
 \(g_{\mathrm{app}}^{R2}(x_0;\mathcal P)\) & 0,1632 & appropriation pour
 la perturbation initiale et le protocole de référence \\
@@ -1721,6 +1729,10 @@ La mémoire vectorielle produit donc :
 Ces trois effets proviennent d'une seule règle. Ils ne sont pas
 implémentés par trois mécanismes séparés.
 
+L'inhibition repose sur l'écart \(1/12<2/12\), soit une seule durée
+appropriante sur douze valeurs testées ; elle décrit le résultat de ce
+protocole et n'est assortie d'aucune estimation de robustesse.
+
 Nous parlerons ici d'\textbf{inhibition directionnelle} plutôt que
 d'habituation au sens strict. Une habituation demanderait de montrer
 qu'une répétition du même signal réduit progressivement la réponse, ce
@@ -1816,6 +1828,17 @@ La dyade minimale fournit les résultats suivants.
 \item
   Une mémoire vectorielle produit une réponse sélective à la direction du contenu reçu.
 \end{enumerate}
+
+Ces douze points n'ont pas le même statut. Selon la table des énoncés,
+les points~1, 2 et~6 sont démontrés ou relèvent d'une définition ; les
+points~3, 4, 7 et~8 associent un résultat analytique à des localisations
+ou à des valeurs numériques ; les points~5 et~9 à~12 reposent sur des
+protocoles numériques déclarés. Pour le point~8, l'existence d'une
+activité événementielle soutenue et celle d'un cycle de l'interface si
+et seulement si \(g>g_K\), ainsi que le critère de stabilité linéaire du
+repos périodique dans la réduction, sont démontrées ; la localisation
+numérique des seuils \(g_F\) et \(g_{\mathrm{app}}^{R2}\), l'attractivité
+observée du cycle et les résultats d'appropriation sont numériques.
 
 Les protocoles numériques soutenant les valeurs \textnormal{[PROP-NUM]}, les bandes de phase ainsi que les contrôles d'amorçage et de mémoire directionnelle sont rassemblés à l'Annexe~\ref{annexe-methodes-validations-numeriques}.
 

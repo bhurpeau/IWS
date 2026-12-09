@@ -34,7 +34,7 @@ Lorsqu'une étiquette de statut est utilisée dans le corps du texte ou dans les
   démonstration.
 \end{itemize}
 
-La table des énoncés applique cette taxonomie aux énoncés numérotés des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise : l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}} ; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
 
 \chapter{Question traitée}\label{t1-question-traitee}
 
@@ -863,7 +863,7 @@ Le système en \((H,V)\) est alors un réseau d'oscillateurs amortis soumis à u
 \right],
 \]
 
-permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Les états restent bornés.
+permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Le long du flot, l'état reste ainsi contrôlé par sa valeur initiale et par la taille de l'entrée. Les sauts peuvent toutefois accroître l'énergie ; la bornitude du système hybride complet relève du résultat conditionnel de l'Annexe~\ref{annexe-energie-flots-sauts}, dont les hypothèses admettent un forçage non nul, mais dont la non-vacuité n'est établie par un témoin qu'en l'absence de forçage.
 
 \section{Difficulté créée par \texorpdfstring{\(M(\tau)\)}{M(tau)}}\label{t1-difficulte-creee-par-mtau}
 
@@ -1404,7 +1404,7 @@ Le présent résultat établit la première. Il ne tranche pas la seconde.
 \item
   Le modèle hybride est défini sans ambiguïté à entrée donnée.
 \item
-  La dynamique continue possède une solution unique au sens de Carathéodory.
+  La dynamique continue possède une solution unique au sens de Carathéodory ; avec \(r_P<1\), les sauts ne s'accumulent pas en temps fini, et l'exécution hybride est unique pour tout temps continu positif (Proposition~\ref{prop:t1-absence-zenon}).
 \item
   Le graphe reste simple et conserve son nombre d'arêtes.
 \item

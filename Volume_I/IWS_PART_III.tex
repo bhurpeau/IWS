@@ -723,7 +723,7 @@ Deux réalisations possédant le même état de repos et la même valeur de $\ve
 Enfin, puisque les contributions élémentaires sont indépendantes et que seuls leurs poids temporels changent avec l'ordre, toute différence entre deux permutations est portée par la récence.
 \end{proof}
 
-Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine. La linéarité sert au calcul de la mémoire finale par superposition (point~1) et à l'attribution des effets d'ordre à la récence (point~3) ; elle n'est pas nécessaire à la compression elle-même. Deux histoires qui conduisent à l'extinction exacte avec le même contenu, suivies d'une regraine commune, ont la même réponse à toute sonde de la classe déclarée dès que la réponse depuis l'état regrainé éteint ne dépend pas des variables omises (Annexe~\ref{annexe-reduction-contenu-survivant}, Proposition~\ref{prop:H-compression-structurelle}). Cette compression est exacte ; elle ne s'étend pas d'elle-même à une extinction approchée.
+Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine. La linéarité sert au calcul de la mémoire finale par superposition (point~1) et à l'attribution des effets d'ordre à la récence (point~3) ; elle n'est pas nécessaire à la compression elle-même. Deux histoires qui conduisent à l'extinction exacte avec le même contenu, suivies d'une regraine commune, ont la même réponse à toute sonde de la classe déclarée, pour une lecture terminale ou pour la lecture ancrée d'une lecture de chemin compatible au suffixe, dès que la réponse depuis l'état regrainé éteint ne dépend pas des variables omises (Annexe~\ref{annexe-reduction-contenu-survivant}, Proposition~\ref{prop:H-compression-structurelle}). Cette compression est exacte ; elle ne s'étend pas d'elle-même à une extinction approchée.
 
 \section{Ce que la compression permet d'exclure}
 \label{t3-ce-que-la-compression-exclut}
@@ -802,6 +802,8 @@ Pour qu'un effet de composition apparaisse, au moins une des hypothèses du rég
 \item
   un épisode modifie le bassin ou l'organisation depuis lesquels les épisodes suivants seront reçus (le bassin autonome atteint et l'accessibilité des réponses futures).
 \end{itemize}
+
+Dans ce tome, comme dans les Annexes~\ref{annexe-reduction-contenu-survivant} à~\ref{annexe-equivalence-presentation-plasticite}, $\theta$ désigne la phase intermédiaire du modèle canonique, que ces annexes appellent aussi horloge intermédiaire : une variable dotée de sa propre échelle de temps, éteinte au repos, et non une paramétrisation monotone du temps ou de l'histoire. Elle partage sa notation avec la composante de trace $\theta$ du Tome~II et des Annexes~\ref{annexe-reduction-homogene-paysage} à~\ref{annexe-methodes-validations-numeriques}. L'identité des deux objets n'est pas établie dans ce volume ; la proximité de leurs échelles de temps ne suffit pas à l'établir, et tout rapprochement entre elles reste illustratif.
 
 Dans chacun de ces cas, l'histoire ne se réduit plus à une somme de contributions indépendantes affectées de poids temporels.
 
@@ -1180,7 +1182,7 @@ Lorsque $\Delta$ est court, certaines composantes produites par $P$ peuvent enco
 \item
   de l'écriture transitoire $\vec\chi$ ;
 \item
-  de l'horloge interne $\theta$ ;
+  de la phase intermédiaire $\theta$ ;
 \item
   ou d'événements dont les conséquences ne se sont pas encore stabilisées.
 \end{itemize}
