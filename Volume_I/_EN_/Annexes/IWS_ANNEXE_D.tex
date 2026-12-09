@@ -658,9 +658,9 @@ We have
 \[
 G(x,g)
 =
-a_1\delta
+a_{g}\delta
 +
-a_2x
+a_{x}x
 +
 a_{xx}x^2
 +
@@ -676,11 +676,11 @@ O\left(
 with
 
 \[
-a_1=m_1B,
+a_{g}=m_1B,
 \]
 
 \[
-a_2=m_1A,
+a_{x}=m_1A,
 \]
 
 \[
@@ -718,7 +718,7 @@ O(\delta^3).
 At first order,
 
 \[
-a_1+a_2c_1=0,
+a_{g}+a_{x}c_1=0,
 \]
 
 whence
@@ -730,7 +730,7 @@ c_1=-\frac{B}{A}=-\frac{w}{\alpha}.
 At second order,
 
 \[
-a_2c_2
+a_{x}c_2
 +
 a_{xx}c_1^2
 +
@@ -755,7 +755,7 @@ a_{xg}c_1
 +
 a_{gg}
 }{
-a_2
+a_{x}
 }.
 }
 \]
@@ -780,25 +780,62 @@ a_{gg}
 26.14742\ldots
 \]
 
-The three contributions to the numerator are approximately
+The three contributions to the numerator are
 
 \[
-27.40,
+a_{xx}c_1^2\simeq27.41,
 \qquad
--52.31,
+a_{xg}c_1\simeq-52.29,
 \qquad
-26.15.
+a_{gg}\simeq26.15.
 \]
 
-They almost cancel. We obtain
+Their sum results from an exact identity, and not from an approximate numerical
+compensation. At first order, \(a_{g}+a_{x}c_1=0\) reads \(m_1(Ac_1+B)=0\);
+since \(a_{x}=m_1A\neq0\), the condition under which \(c_2\) is defined, it follows that
+
+\[
+Ac_1+B=0.
+\]
+
+The terms in \(m_2\) of the numerator then form a vanishing square:
+
+\[
+\frac12m_2A^2c_1^2+m_2ABc_1+\frac12m_2B^2
+=
+\frac12m_2\,(Ac_1+B)^2
+=
+0,
+\]
+
+so that
+
+\[
+a_{xx}c_1^2+a_{xg}c_1+a_{gg}
+=
+\frac{\zeta}{3}c_1^2
+\qquad\text{and}\qquad
+\boxed{
+c_2=-\frac{\zeta c_1^2}{3m_1A}.
+}
+\]
+
+These two equalities are exact. In the values above, the parts in
+\(m_2\) are approximately \(26.15\), \(-52.29\) and \(26.15\) and
+compensate exactly; there remains \(\zeta c_1^2/3\simeq1.2649\). For
+the reference parameters, \(m_1A\simeq-3.9287\), whence the numerical
+evaluation
 
 \[
 c_2
 \simeq
-0.3220
+0.3220.
 \]
 
-to the precision retained in the numerical computations.
+This cancellation concerns only the second-order coefficient of the
+branch at \(g_c\): the function \(G\) and its coefficients depend on
+\(m_2\), and nothing is asserted here about the higher orders or about the
+Jacobian.
 
 Finally,
 
@@ -806,7 +843,7 @@ Finally,
 \boxed{
 x_{\mathrm{res}}(g)
 =
--2.1774(g-g_c)
+-2.1779(g-g_c)
 +
 0.3220(g-g_c)^2
 +
@@ -817,8 +854,9 @@ O\left(
 \]
 
 The near-linearity of the branch therefore does not come from omitting the
-quadratic term. It comes from a compensation between three distinct
-contributions.
+quadratic term. At the reference parameters, the coefficient \(c_2\) is moderate
+because the quotient \(\zeta c_1^2/(3|m_1A|)\) is; its value depends
+on the parameters.
 
 \section{The trace is not exactly pinned at the threshold}
 \label{annexe-resistance-marginalite}
@@ -1916,9 +1954,9 @@ Define
 
 \[
 \boxed{
-\zeta_{\min}(k)
+\zeta_{\inf}(k)
 =
-\min_{x>0}
+\inf_{x>0}
 \frac{x}
 {
 \Lambda_q(x;k)\tanh x
@@ -1926,11 +1964,13 @@ Define
 }
 \]
 
-An active state exists if
+For \(\lambda\geq0\), \(q\in\mathbb N\) and real \(k\), an active state exists if \(\zeta>\zeta_{\inf}(k)\) and does not exist if \(\zeta<\zeta_{\inf}(k)\). When \(\zeta_{\inf}(k)<1\), the infimum is attained at some \(x>0\). For \(\zeta<1\), an active state exists if and only if
 
 \[
-\zeta\geq\zeta_{\min}(k).
+\zeta\geq\zeta_{\inf}(k).
 \]
+
+The infimum is not always a minimum: for \(k=0\), the minimized function is strictly greater than \(1\) on \(]0,+\infty[\) and tends to \(1\) at \(0\).
 
 In the antipodal subspace,
 
@@ -1944,7 +1984,7 @@ The competition threshold therefore satisfies
 
 \[
 \boxed{
-\zeta_{\min}
+\zeta_{\inf}
 \left(
 \frac{\alpha-g_{\mathrm{comp}}}{\beta}
 \right)
@@ -1992,7 +2032,8 @@ The results are distributed as follows.
   -w/\alpha;
   \]
 \item
-  formula for the quadratic term;
+  formula for the quadratic term, exact cancellation of its contributions
+  in \(m_2\) and closed form \(c_2=-\zeta c_1^2/(3m_1A)\);
 \item
   correction to exact marginality;
 \item
@@ -2012,9 +2053,9 @@ The results are distributed as follows.
 
 \begin{itemize}
 \item
-  quadratic coefficient
+  numerical evaluation of the quadratic coefficient (closed form above)
   \[
-  0.3220;
+  c_2\simeq0.3220;
   \]
 \item
   localization

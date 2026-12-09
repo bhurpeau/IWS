@@ -28,13 +28,13 @@ z=(p,\chi,\theta,s).
 \]
 There exists a map
 \[
-\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
 \]
 such that
 \[
-\mathcal R_z^\rho(\mathcal P)
+\mathcal R_z^\IWSRes(\mathcal P)
 =
-\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s).
 \]
 The reduction of Appendix~H is the restriction of this map to the
 section $p=\chi=\theta=0$.
@@ -108,15 +108,15 @@ of the states with behavioral sufficiency of the summary $z$.
 \subsection{Readout and segmentation}
 \label{annexe-I-lecture}
 
-The observation pair $(\mathfrak B,\rho)$ and the probe $\mathcal P$
+The observation pair $(\mathfrak B,\IWSRes)$ and the probe $\mathcal P$
 are declared. For a terminal readout, no additional
 condition is necessary. For a path readout, we assume
 the compatibility with the segmentation and the suffix defined in
 Appendix~G. The response is
 \[
-\mathcal R_X^\rho(\mathcal P)
+\mathcal R_X^\IWSRes(\mathcal P)
 =
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}(X)
 \right).
 \]
@@ -140,9 +140,9 @@ component omitted from the summary is behaviorally inert under the declared prob
 law. Formally, for all admissible $ssc_1,ssc_2$,
 \begin{equation}
 \label{eq:annexe-I-inertie}
-\mathcal R_{\iota(z;ssc_1)}^\rho(\mathcal P)
+\mathcal R_{\iota(z;ssc_1)}^\IWSRes(\mathcal P)
 =
-\mathcal R_{\iota(z;ssc_2)}^\rho(\mathcal P).
+\mathcal R_{\iota(z;ssc_2)}^\IWSRes(\mathcal P).
 \end{equation}
 
 \paragraph{(A4) --- Common reseeding.}
@@ -197,23 +197,23 @@ neighborhood of $\mathcal M_{\mathrm{al}}$ is a distinct question.
 \resultstep{prop:I-etat-lent-aligne}
 \begin{encadre}[title={Proposition \theproposition{} --- Exact parameterization by the aligned slow state}]
 Under (A1)--(A4), for every admissible probe $\mathcal P$ and every
-resolution $\rho$, there exists a unique map on the reachable
+resolution $\IWSRes$, there exists a unique map on the reachable
 domain
 \[
-\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
 \]
 such that, for every reseeded aligned state with summary
 $z=(p,\chi,\theta,s)$,
 \begin{equation}
 \label{eq:annexe-I-proposition}
 \boxed{
-\mathcal R_z^\rho(\mathcal P)
+\mathcal R_z^\IWSRes(\mathcal P)
 =
-\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s).
 }
 \end{equation}
 Two histories that deposit the same $z$ before the probe are therefore
-indistinguishable by this probe at the resolution $\rho$.
+indistinguishable by this probe at the resolution $\IWSRes$.
 \end{encadre}
 
 \paragraph{Proof.}
@@ -225,16 +225,16 @@ $p$ is added. For $z\in Z$, choose any admissible value
 $ssc_0$ and set
 \begin{equation}
 \label{eq:annexe-I-definition-Omega}
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 :=
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
 \bigl(\iota(z;ssc_0)\bigr)
 \right).
 \end{equation}
 By (A3), this definition does not depend on the choice of $ssc_0$. By (A1),
 the execution and its readout are unambiguous. Thus
-$\widehat\Omega_{\mathcal P,\rho}$ is well defined and every history
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ is well defined and every history
 that deposits the same $z$ receives the same response. Uniqueness on the reachable
 domain is immediate, since the value of the map is imposed there
 by the response of the system. \hfill$\square$
@@ -252,9 +252,9 @@ The bare map of Appendix~H is the restriction of the slow map:
 \begin{equation}
 \label{eq:annexe-I-restriction-H}
 \boxed{
-\Omega_{\mathcal P,\rho}(s)
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
 =
-\widehat\Omega_{\mathcal P,\rho}(0,0,0,s).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(0,0,0,s).
 }
 \end{equation}
 Theorem~\ref{thm:H-contenu-survivant} is therefore not a separate mechanism. It describes the trace
@@ -287,20 +287,20 @@ protocol and to the resolution.
 
 For a binary readout, define
 \[
-A_{\mathcal P,\rho}
+A_{\mathcal P,\IWSRes}
 =
 \left\{
 z\in Z
 \ \middle|\
-\widehat\Omega_{\mathcal P,\rho}(z)=1
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)=1
 \right\}.
 \]
 Its relative boundary in $Z$ is
 \begin{equation}
 \label{eq:annexe-I-Sigma}
-\Sigma_{\mathcal P,\rho}
+\IWSFront_{\mathcal P,\IWSRes}
 =
-\partial_Z A_{\mathcal P,\rho}.
+\partial_Z A_{\mathcal P,\IWSRes}.
 \end{equation}
 It gathers the slow states for which an arbitrarily small
 variation, at the declared resolution, can modify the outcome.
@@ -312,15 +312,15 @@ state deposited by a complete history before the probe. Under the
 assumptions of Proposition~\ref{prop:I-etat-lent-aligne}, the switch points of the family
 are contained in
 \[
-H^{-1}(\Sigma_{\mathcal P,\rho}).
+H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
 \]
 If $H$ is continuous and the readout is locally constant on each
-component of $Z\setminus\Sigma_{\mathcal P,\rho}$, then every effective change of outcome occurs at such a preimage.
+component of $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, then every effective change of outcome occurs at such a preimage.
 \end{encadre}
 
 \paragraph{Proof.}
 The response of the family is
-$\widehat\Omega_{\mathcal P,\rho}\circ H$. As long as $H(a)$ remains in
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. As long as $H(a)$ remains in
 a component where the map is locally constant, the outcome does not
 change. A switch therefore requires the history trajectory to meet the
 boundary. Under the additional assumptions, every effective passage
@@ -329,9 +329,9 @@ from one response component to another crosses this boundary.
 
 The section studied in Appendix~H satisfies
 \[
-\partial A^{\mathrm{ext}}_{\mathcal P,\rho}
+\partial A^{\mathrm{ext}}_{\mathcal P,\IWSRes}
 =
-\Sigma_{\mathcal P,\rho}
+\IWSFront_{\mathcal P,\IWSRes}
 \cap Z_{\mathrm{ext}}
 \]
 when the intersection is transverse and no portion of the boundary
@@ -357,9 +357,9 @@ which may be established by any pair differing only in $z_i$.
 \paragraph{Pointwise activity.}
 The coordinate $z_i$ is active at the point $z$ when
 \[
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 \ne
-\widehat\Omega_{\mathcal P,\rho}(\operatorname{abl}_i(z)).
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(\operatorname{abl}_i(z)).
 \]
 This notion depends on the point and on the ablation intervention chosen.
 
@@ -375,9 +375,9 @@ For a declared class $D\subseteq Z$, the coordinate $z_i$ is globally
 active on $D$ if there exist $z,z'\in D$ differing only in
 $z_i$ such that
 \[
-\widehat\Omega_{\mathcal P,\rho}(z)
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)
 \ne
-\widehat\Omega_{\mathcal P,\rho}(z').
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z').
 \]
 It is globally inactive on $D$ if no such pair exists.
 
@@ -445,9 +445,9 @@ follows the submodel that has been proved.
 
 Proposition~\ref{prop:I-etat-lent-aligne} does not require:
 \begin{itemize}
-\item that $\widehat\Omega_{\mathcal P,\rho}$ be continuous;
-\item that $A_{\mathcal P,\rho}$ be connected;
-\item that $\Sigma_{\mathcal P,\rho}$ be a smooth manifold;
+\item that $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ be continuous;
+\item that $A_{\mathcal P,\IWSRes}$ be connected;
+\item that $\IWSFront_{\mathcal P,\IWSRes}$ be a smooth manifold;
 \item that the response be monotone in $s$, $\theta$, $\chi$ or $p$;
 \item that all the coordinates of $z$ be active;
 \item that the summary remain sufficient for another probe, another
@@ -491,25 +491,25 @@ requires the suffix compatibility of Appendix~G.
 
 \paragraph{Approximate extinction.}
 When certain coordinates are small but non-zero, they cannot be
-suppressed without a quantitative stability assumption. For a pre-binary observable, a bound of the
+suppressed without a quantitative stability assumption. For a pre-binary observable, if the readout space \(\mathcal Y_{\IWSRes}\) is endowed with a declared distance \(d_{\IWSRes}\), a bound of the
 form
 \[
-d_\rho\!\left(
-\widehat\Omega(p,\chi,\theta,s),
-\Omega(s)
+d_\IWSRes\!\left(
+\widehat\IWSRespMap(p,\chi,\theta,s),
+\IWSRespMap(s)
 \right)
 \le
 L_p|p|+L_\chi|\chi|+L_\theta|\theta|
 \]
 requires a local regularity that is not contained in Proposition~\ref{prop:I-etat-lent-aligne}. For a binary readout endowed with the discrete distance, such a
 bound cannot be uniform in the neighborhood of
-$\Sigma_{\mathcal P,\rho}$; a boundary strip must be excluded,
+$\IWSFront_{\mathcal P,\IWSRes}$; a boundary strip must be excluded,
 as in Proposition~\ref{prop:H-extinction-approchee}.
 
 \paragraph{Change of resolution.}
 A coordinate inactive at a coarse resolution may become active
 at a finer resolution. Sufficiency and activity are always
-relative to $(\mathfrak B,\rho)$.
+relative to $(\mathfrak B,\IWSRes)$.
 
 \section{Logical dependencies and uses}
 \label{annexe-I-dependances}
@@ -519,8 +519,8 @@ The dependency chain is:
 \begin{aligned}
 &\text{A-H1 + O1 + aligned invariance + inertness of the omitted variables}\\
 &\qquad\Longrightarrow \text{Proposition~\ref{prop:I-etat-lent-aligne}}\\
-&\qquad\Longrightarrow \text{map }\widehat\Omega_{\mathcal P,\rho}\\
-&\qquad\Longrightarrow \text{boundary }\Sigma_{\mathcal P,\rho}.
+&\qquad\Longrightarrow \text{map }\widehat\IWSRespMap_{\mathcal P,\IWSRes}\\
+&\qquad\Longrightarrow \text{boundary }\IWSFront_{\mathcal P,\IWSRes}.
 \end{aligned}
 \]
 
@@ -532,7 +532,7 @@ The proposition is used in four ways:
   geometry;
 \item it makes it possible to interpret facilitation and anti-facilitation as
   displacements of the deposited state relative to
-  $\Sigma_{\mathcal P,\rho}$;
+  $\IWSFront_{\mathcal P,\IWSRes}$;
 \item it prepares the limit of Proposition~\ref{prop:J-pli-couture}: a modification of the execution
   mechanism can deform the boundary even when the history deposit
   is held fixed.
@@ -550,10 +550,10 @@ $z=(p,\chi,\theta,s)$ & aligned slow state \\
 $Z$ & declared domain of reachable slow states \\
 $\mathcal M_{\mathrm{al}}$ & invariant subspace of aligned states \\
 $\iota(z;ssc)$ & injection of the slow state into the reseeded complete state \\
-$\widehat\Omega_{\mathcal P,\rho}$ & response map on the aligned slow state \\
-$\Omega_{\mathcal P,\rho}$ & restriction to the extinguished section, bare map of Appendix~H \\
-$A_{\mathcal P,\rho}$ & appropriation set in $Z$ \\
-$\Sigma_{\mathcal P,\rho}$ & relative boundary of the appropriation set \\
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ & response map on the aligned slow state \\
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction to the extinguished section, bare map of Appendix~H \\
+$A_{\mathcal P,\IWSRes}$ & appropriation set in $Z$ \\
+$\IWSFront_{\mathcal P,\IWSRes}$ & relative boundary of the appropriation set \\
 $H$ & deposit map of a history family into $Z$ \\
 \bottomrule
 \end{tabular}

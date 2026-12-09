@@ -1,0 +1,538 @@
+"fichier","lignes_FR","lignes_EN","categorie","ecart_squelette","FR","EN"
+"main.tex","155-155","155-155","marqueur","nécessaire FR 1 / EN 0","Le document distingue pour cette raison plusieurs niveaux d'affirmation. Définitions, choix de modélisation, résultats démontrés, résultats conditionnels, observations numériques, conjectures et interprétations ne possèdent pas le même statut. Les marques utilisées dans le texte rendent ces différences explicites. Les annexes rassemblent les démonstrations, développements analytiques et protocoles numériques nécessaires lorsque leur détail interromprait la lecture du corps principal.","For this reason the document distinguishes several levels of assertion. Definitions, modeling choices, proved results, conditional results, numerical observations, conjectures and interpretations do not have the same status. The labels used in the text make these differences explicit. The appendices gather the proofs, analytical developments and numerical protocols required whenever their detail would interrupt the reading of the main body."
+"main.tex","179-179","179-179","marqueur","nécessaire FR 1 / EN 0","La spécificité d’IWS se situe donc moins dans chacune de ces constructions que dans \textbf{leur mise en continuité dans un même cadre}. Une dynamique hybride porte des modifications héritées de l’histoire ; des histoires supplémentaires peuvent ensuite être utilisées comme expériences et comme sondes ; leurs réponses définissent des équivalences relatives ; certaines histoires peuvent être comprimées dans un contenu survivant ou dans un résumé lent suffisant ; les réponses organisent des frontières observables ; enfin, la complexité minimale nécessaire pour rompre une équivalence munit le quotient correspondant d’une géométrie hiérarchique. Le Tome III organise précisément cette chaîne, des histoires et des réponses jusqu’à la séparabilité ultramétrique. ","The specificity of IWS therefore lies less in each of these constructions than in \textbf{their being set in continuity within a single framework}. A hybrid dynamics carries modifications inherited from history; further histories may then be used as experiments and as probes; their responses define relative equivalences; certain histories may be compressed into a surviving content or into a sufficient slow summary; responses organize observable boundaries; finally, the minimal complexity required to break an equivalence endows the corresponding quotient with a hierarchical geometry. Book III organizes precisely this chain, from histories and responses through to ultrametric separability."
+"main.tex","196-199","(après 190)","texte_suppression","FR seul : ['T'] | EN seul : []","
+\tome{II}{Système ouvert, résistance et interface}
+
+\hspace{0pt}",""
+"main.tex","207-209","198-198","texte_insertion","FR seul : [] | EN seul : ['T']","\vfill
+\hspace{0pt}
+\newpage","what touched it.}"
+"main.tex","211-214","(après 199)","texte_suppression","FR seul : ['T'] | EN seul : []","
+\tome{III}{La persistance des histoires}
+
+\hspace{0pt}",""
+"main.tex","222-224","207-207","texte_insertion","FR seul : [] | EN seul : ['T']","\vfill
+\hspace{0pt}
+\newpage","--- over less than one degree of questioning.}"
+"main.tex","285-287","268-270","marqueur","unicité FR 2 / EN 1","\appendix
+\chapter{Bornes algébriques, existence et unicité}\label{annexe-bornes-existence-unicite}
+\input{Annexes/IWS_ANNEXE_A}","\appendix
+\chapter{Algebraic bounds, existence and uniqueness}\label{annexe-bornes-existence-unicite}
+\input{Annexes/IWS_ANNEXE_A}"
+"IWS_PART_I.tex","543-543","(après 542)","texte_suppression","FR seul : ['T'] | EN seul : []","Un saut doit être effectué dès qu'au moins une pression atteint le seuil",""
+"IWS_PART_I.tex","544-544","543-543","marqueur","au moins FR 0 / EN 1",":","A jump must be performed as soon as at least one pressure reaches the threshold:"
+"IWS_PART_I.tex","674-674","673-673","marqueur","unicité FR 2 / EN 1","\section{Existence et unicité entre deux événements}\label{t1-existence-et-unicite-entre-deux-evenements}","\section{Existence and uniqueness between two events}\label{t1-existence-et-unicite-entre-deux-evenements}"
+"IWS_PART_I.tex","940-940","939-939","marqueur","suffisant FR 0 / EN 1","Pour un choix suffisamment petit de \(\varepsilon>0\), \(\mathcal L\) est équivalente à \(\|H\|^2+\|V\|^2\).","For a sufficiently small choice of \(\varepsilon>0\), \(\mathcal L\) is equivalent to \(\|H\|^2+\|V\|^2\)."
+"IWS_PART_I.tex","1090-1092","1089-1091","marqueur","nécessaire FR 1 / EN 0","Entre deux sauts d'un même nœud, sa pression doit remonter de
+\(r_P\Theta\) à \(\Theta\). Le temps continu nécessaire est donc
+au moins","Between two jumps of the same node, its pressure must rise back from
+\(r_P\Theta\) to \(\Theta\). The continuous time required is therefore
+at least"
+"IWS_PART_I.tex","1129-1129","1128-1128","math","FR seul : ['M:\\mathcalL_{\\mathrm{suivante}}'] | EN seul : ['M:\\mathcalL_{\\mathrm{next}}']","\mathcal L_{\mathrm{suivante}}","\mathcal L_{\mathrm{next}}"
+"IWS_PART_I.tex","1163-1163","1162-1162","math","FR seul : ['M:\\mathcalL_{\\mathrm{suivante}}'] | EN seul : ['M:\\mathcalL_{\\mathrm{next}}']","\mathcal L_{\mathrm{suivante}}","\mathcal L_{\mathrm{next}}"
+"IWS_PART_I.tex","1325-1325","1324-1324","marqueur","unicité FR 1 / EN 0","La démonstration détaillée, incluant la borne sur horizon fini et l'assemblage de l'exécution hybride, est donnée à l'Annexe~\ref{annexe-bornes-existence-unicite}.","The detailed proof, including the finite-horizon bound and the assembly of the hybrid execution, is given in Appendix~\ref{annexe-bornes-existence-unicite}."
+"IWS_PART_II.tex","998-998","998-998","marqueur","nécessaire FR 1 / EN 0","R1 allonge la durée nécessaire à l'appropriation :","R1 lengthens the duration required for appropriation:"
+"IWS_PART_II.tex","1183-1185","1183-1185","marqueur","suffisant FR 0 / EN 1","L'écart est de \(0{,}4\,\%\). Le cycle événementiel est suffisamment
+rapide devant l'évolution de la trace pour que le modèle continu moyenné
+reste une bonne approximation locale.","The discrepancy is \(0.4\,\%\). The event cycle is fast enough
+relative to the evolution of the trace for the averaged continuous model
+to remain a good local approximation."
+"IWS_PART_II.tex","1482-1484","1482-1484","marqueur","nécessaire FR 1 / EN 0","La première exposition ne modifie pas immédiatement le bassin autonome,
+mais elle réduit durablement la durée nécessaire à une appropriation
+ultérieure.","The first exposure does not immediately modify the autonomous basin,
+but it durably reduces the duration required for a later
+appropriation."
+"IWS_PART_II.tex","1527-1527","(après 1526)","texte_suppression","FR seul : ['T'] | EN seul : []",":",""
+"IWS_PART_II.tex","1533-1536","1532-1535","marqueur","suffisant FR 0 / EN 1","Sur un temps suffisamment long, \(s\) se recharge dans les deux
+conditions. La mémoire de l'interface change donc surtout ce qui est
+accessible pendant la durée d'une interaction, non l'ensemble des
+comportements possibles sous contact permanent.","Over a sufficiently long time, \(s\) recharges in both
+conditions. The memory of the interface therefore changes above all what is
+accessible during the duration of an interaction, not the set of
+possible behaviors under permanent contact."
+"IWS_PART_III.tex","23-23","23-23","marqueur","suffisant FR 0 / EN 1","Cette écriture indiquait déjà le problème, mais elle ne suffisait pas encore à le poser complètement.","This notation already indicated the problem, but it was not yet enough to pose it completely."
+"IWS_PART_III.tex","60-61","60-61","marqueur","suffisant FR 2 / EN 1","\section{Pourquoi la trajectoire ne suffit pas}
+\label{t3-pourquoi-la-trajectoire-ne-suffit-pas}","\section{Why the trajectory does not suffice}
+\label{t3-pourquoi-la-trajectoire-ne-suffit-pas}"
+"IWS_PART_III.tex","171-179","171-179","marqueur","au moins FR 0 / EN 1","Deux histoires différentes peuvent produire la même transformation :
+\[
+\mathcal H_1\neq\mathcal H_2,
+\qquad
+\Phi_{\mathcal H_1}
+=
+\Phi_{\mathcal H_2}.
+\]
+Dans ce cas, leur différence chronologique ne laisse aucune différence dans la réalisation finale, du moins à l'échelle décrite par $\mathfrak X$.","Two different histories may produce the same transformation:
+\[
+\mathcal H_1\neq\mathcal H_2,
+\qquad
+\Phi_{\mathcal H_1}
+=
+\Phi_{\mathcal H_2}.
+\]
+In that case, their chronological difference leaves no difference in the final realization, at least at the scale described by $\mathfrak X$."
+"IWS_PART_III.tex","414-414","414-414","marqueur","existence FR 1 / EN 0","Il n'existe donc pas, dans ce cadre, de critère absolu de séparation donné une fois pour toutes. Une différence peut être inaccessible à un protocole et détectable par un autre.","There is therefore no absolute criterion of separation, given once and for all, within this framework. A difference may be inaccessible to one protocol and detectable by another."
+"IWS_PART_III.tex","441-441","441-441","math","FR seul : ['M:X_0\\in\\mathfrakX,'] | EN seul : ['M:X_0\\in\\mathfrakX']","X_0\in\mathfrak X,","X_0\in\mathfrak X"
+"IWS_PART_III.tex","539-539","539-539","marqueur","suffisant FR 0 / EN 1","Considérons une succession d'épisodes qui modifient la réalisation sans la faire changer de bassin autonome. Chaque épisode peut produire une écriture lente, mais les délais qui séparent les épisodes sont assez longs pour que les autres composantes reviennent à leur régime de base.","Consider a succession of episodes that modify the realization without making it change autonomous basin. Each episode may produce a slow writing, but the delays separating the episodes are long enough for the other components to return to their base regime."
+"IWS_PART_III.tex","582-582","582-582","marqueur","suffisant FR 0 / EN 1","Les épisodes sont en outre séparés par des délais assez longs pour que, avant l'épisode suivant ou avant la sonde finale,","The episodes are moreover separated by delays long enough that, before the next episode or before the final probe,"
+"IWS_PART_III.tex","658-658","658-658","marqueur","suffisant FR 0 / EN 1","Lorsque les épisodes demeurent sous-critiques et que leurs transitoires sont suffisamment séparés, la contribution laissée par chacun d'eux peut être calculée indépendamment des autres.","When the episodes remain subcritical and their transients are sufficiently separated, the contribution left by each of them can be computed independently of the others."
+"IWS_PART_III.tex","786-786","786-786","marqueur","existence FR 1 / EN 0","Il n'existe notamment aucun terme supplémentaire qui dépendrait de la combinaison particulière de $e_A$ et de $e_B$. Chaque épisode écrit sa propre contribution, indépendamment de l'histoire qui le précède, puis ces contributions s'additionnent.","There is in particular no additional term that would depend on the particular combination of $e_A$ and $e_B$. Each episode writes its own contribution, independently of the history preceding it, and these contributions then add up."
+"IWS_PART_III.tex","810-810","810-810","marqueur","local FR 1 / EN 0","Les histoires sous-critiques ont ainsi permis de localiser un premier régime négatif : tant que les épisodes écrivent indépendamment les uns des autres, l'ordre ne produit aucune structure nouvelle.","Subcritical histories have thus made it possible to locate a first negative regime: as long as the episodes write independently of one another, order produces no new structure."
+"IWS_PART_III.tex","1263-1264","1263-1264","math","FR seul : [""M:\\text{l'épisodeprécédentmodifietemporairementlaréceptiondu"", 'M:suivant.}'] | EN seul : ['M:\\text{theprecedingepisodetemporarilymodifiesthereceptionofthe', 'M:next.}']","\text{l'épisode précédent modifie temporairement la réception du
+suivant.}","\text{the preceding episode temporarily modifies the reception of the
+next.}"
+"IWS_PART_III.tex","2164-2164","2164-2164","marqueur","unicité FR 1 / EN 0","Nous appellerons couture une configuration locale dans laquelle le raccordement entre régions de réponse ne peut plus être décrit par une unique séparation régulière entre deux régions.","We shall call a seam a local configuration in which the joining between response regions can no longer be described by a single regular separation between two regions."
+"TABLE_ENONCES.tex","7-88","7-88","marqueur","unicité FR 4 / EN 3","\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}p{0.075\textwidth}p{0.135\textwidth}p{0.46\textwidth}p{0.245\textwidth}@{}}
+\toprule
+Énoncé & Statut & Objet & Dépendances principales \\
+\midrule
+\endfirsthead
+\toprule
+Énoncé & Statut & Objet & Dépendances principales \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\textbf{Corps du texte}}\\[1pt]
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Existence globale du flot entre événements & Ann. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $(S)$ et $(Z_R^\sharp)$ & Ann. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence d'accumulation de sauts en temps fini & Ann. A.3--A.4 \\
+\ref{prop:t1-trace-modifie-futur} & \texttt{{[}PROP{]}} & La trace modifie le futur & équations du noyau \\
+\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Non-commutativité des Kairos & règles de Kairos \\
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance du repos exact & Ann. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Branche résistante issue de $g_c$ & Ann. D.2 + calculs numériques \\
+\ref{prop:t2-rupture-hopf} & \texttt{{[}PROP-NUM{]}} & Perte de stabilité de la branche à $g_H$ & Ann. D + spectres numériques \\
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Ann. D.3 \\
+\ref{def:t2-amorcag","\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}p{0.075\textwidth}p{0.135\textwidth}p{0.46\textwidth}p{0.245\textwidth}@{}}
+\toprule
+Statement & Status & Object & Main dependencies \\
+\midrule
+\endfirsthead
+\toprule
+Statement & Status & Object & Main dependencies \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{4}{@{}l}{\textbf{Body of the text}}\\[1pt]
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Global existence of the flow between events & App. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Global boundedness under $(S)$ and $(Z_R^\sharp)$ & App. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence of finite-time jump accumulation & App. A.3--A.4 \\
+\ref{prop:t1-trace-modifie-futur} & \texttt{{[}PROP{]}} & The trace modifies the future & core equations \\
+\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Non-commutativity of the Kairos events & Kairos rules \\
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance of exact rest & App. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Resistant branch issuing from $g_c$ & App. D.2 + numerical computations \\
+\ref{prop:t2-rupture-hopf} & \texttt{{[}PROP-NUM{]}} & Loss of stability of the branch at $g_H$ & App. D + numerical spectra \\
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation defined by change of autonomous basin & App. D.3 \\
+\ref{def:t2-amorc"
+"Annexes/IWS_ANNEXE_A.tex","715-721","715-721","marqueur","unicité FR 2 / EN 1","\begin{quote}
+\resultheading{Proposition}{prop:A-existence-unicite-locale}{}
+Pour tout graphe fixé \(A\), toute condition initiale continue
+\(z(t_0)=z_0\) et toute entrée mesurable essentiellement bornée, il
+existe une solution locale absolument continue. Cette solution est
+unique et satisfait les équations presque partout.
+\end{quote}","\begin{quote}
+\resultheading{Proposition}{prop:A-existence-unicite-locale}{}
+For every fixed graph \(A\), every continuous initial condition
+\(z(t_0)=z_0\) and every measurable essentially bounded input, there
+exists a local absolutely continuous solution. This solution is
+unique and satisfies the equations almost everywhere.
+\end{quote}"
+"Annexes/IWS_ANNEXE_A.tex","952-953","952-953","math","FR seul : ['M:\\text{legrapherestesimple,nonorientéetconservesonnombre', ""M:d'arêtes.}""] | EN seul : ['M:\\text{thegraphremainssimple,undirectedandpreservesitsnumber', 'M:ofedges.}']","\text{le graphe reste simple, non orienté et conserve son nombre
+d'arêtes.}","\text{the graph remains simple, undirected and preserves its number
+of edges.}"
+"Annexes/IWS_ANNEXE_B.tex","14-14","(après 13)","texte_suppression","FR seul : ['T'] | EN seul : []","  saut.",""
+"Annexes/IWS_ANNEXE_B.tex","137-139","136-137","ordre","FR seul : ['T'] | EN seul : []","Le terme croisé permet de faire apparaître, dans la dérivée de
+\(\mathcal L\), un terme négatif en \(\|H\|^2\). Il complique en
+revanche l'analyse des sauts.","The cross term produces a negative term in \(\|H\|^2\) in the derivative of
+\(\mathcal L\). It complicates, on the other hand, the analysis of the jumps."
+"Annexes/IWS_ANNEXE_B.tex","614-614","(après 611)","texte_suppression","FR seul : ['T'] | EN seul : []","donc",""
+"Annexes/IWS_ANNEXE_B.tex","761-761","758-758","marqueur","nécessaire FR 1 / EN 0","Le temps continu nécessaire est au moins","The continuous time required is at least"
+"Annexes/IWS_ANNEXE_B.tex","950-952","947-949","marqueur","nécessaire FR 1 / EN 0","Le résultat nécessaire au manuscrit reste le même : les trajectoires
+restent dans un ensemble borné sous des conditions suffisantes
+explicites. La borne globale est \(\widehat R\), et non \(R\).","The result required by the manuscript remains the same: the trajectories
+remain in a bounded set under explicit sufficient
+conditions. The global bound is \(\widehat R\), and not \(R\)."
+"Annexes/IWS_ANNEXE_B.tex","986-986","983-983","marqueur","unicité FR 1 / EN 0","À \(d=2\), la condition \((S)\) telle qu'elle résulte des constantes uniformes utilisées ci-dessus est dépassée d'un facteur d'environ \(5{,}5\times10^3\). Le remplacement de la borne globale \(L_M(\lambda)\) par le supremum exact de \(\|DM\|\) ramène ce facteur à environ \(2{,}2\times10^3\). Une réévaluation ponctuelle des mêmes termes en fonction de \(s=\|\tau\|\), utilisant notamment la coercivité locale de \(M\) et la friction locale, ramène encore ce déficit à environ \(1{,}027\). Cette optimisation choisit toutefois \(\varepsilon\) indépendamment pour chaque valeur de \(s\) : elle fournit une minoration du déficit accessible à cette famille de majorations, mais ne définit pas une fonction de Lyapunov unique admissible.","At \(d=2\), condition \((S)\) as it results from the uniform constants used above is exceeded by a factor of about \(5.5\times10^3\). Replacing the global bound \(L_M(\lambda)\) by the exact supremum of \(\|DM\|\) brings this factor down to about \(2.2\times10^3\). A pointwise re-evaluation of the same terms as functions of \(s=\|\tau\|\), using in particular the local coercivity of \(M\) and the local friction, brings this deficit further down to about \(1.027\). This optimization, however, chooses \(\varepsilon\) independently for each value of \(s\): it provides a lower bound for the deficit accessible to this family of bounds, but does not define a single admissible Lyapunov function."
+"Annexes/IWS_ANNEXE_C.tex","1205-1208","1205-1208","marqueur","numérique FR 1 / EN 2","Le statut exact de ce tableau est numérique : les racines sont
+obtenues par isolation puis résolution de l'équation scalaire. Leur
+forme possible, en revanche, est donnée analytiquement par la
+Proposition~\ref{prop:C-equilibres-structurels}.","The exact status of this table is numerical: the roots are
+obtained by root isolation followed by numerical solution of the scalar equation. Their
+possible form, by contrast, is given analytically by
+Proposition~\ref{prop:C-equilibres-structurels}."
+"Annexes/IWS_ANNEXE_C.tex","(après 1888)","1889-1889","insertion","FR seul : [] | EN seul : ['M:J_-']","","They must not be confused with the internal disagreement block \(J_-\), which"
+"Annexes/IWS_ANNEXE_C.tex","1890-1890","(après 1890)","suppression","FR seul : ['M:J_-'] | EN seul : []","\(J_-\), qui compare les deux composantes internes d'un même état réduit.",""
+"Annexes/IWS_ANNEXE_C.tex","1945-1945","1945-1945","marqueur","nécessaire FR 1 / EN 0","Le résultat nécessaire à la suite est néanmoins acquis :","The result required in what follows is nevertheless acquired:"
+"Annexes/IWS_ANNEXE_C.tex","1950-1950","1950-1950","math","FR seul : [""M:Lesystèmeautonomeréduitpossèdesimultanémentunreposstableetquatrerégimesactifsstables.Lesbassinsdecesattracteurscontiennentdesouvertsdisjoints;lagéométrieglobaledeleursséparationsn'estpasétablieici.Uneinfluenceextérieurepeutmodifierl'accessibilitédecesrégimessanslescréerartificiellement:aprèsdécouplage,lerégimeatteintappartientencoreaupaysageautonomedusystèmereceveur.""] | EN seul : ['M:Thereducedautonomoussystempossessessimultaneouslyastablereststateandfourstableactiveregimes.Thebasinsoftheseattractorscontaindisjointopensets;theglobalgeometryoftheirseparationsisnotestablishedhere.Anexternalinfluencecanmodifytheaccessibilityoftheseregimeswithoutcreatingthemartificially:afterdecoupling,theregimereachedstillbelongstotheautonomouslandscapeofthereceivingsystem.']","Le système autonome réduit possède simultanément un repos stable et quatre régimes actifs stables. Les bassins de ces attracteurs contiennent des ouverts disjoints ; la géométrie globale de leurs séparations n'est pas établie ici. Une influence extérieure peut modifier l'accessibilité de ces régimes sans les créer artificiellement : après découplage, le régime atteint appartient encore au paysage autonome du système receveur.","The reduced autonomous system possesses simultaneously a stable rest state and four stable active regimes. The basins of these attractors contain disjoint open sets; the global geometry of their separations is not established here. An external influence can modify the accessibility of these regimes without creating them artificially: after decoupling, the regime reached still belongs to the autonomous landscape of the receiving system."
+"Annexes/IWS_ANNEXE_D.tex","564-564","564-564","marqueur","suffisant FR 0 / EN 1","pour \(g>g_c\) suffisamment proche de \(g_c\).","for \(g>g_c\) sufficiently close to \(g_c\)."
+"Annexes/IWS_ANNEXE_D.tex","2119-2119","2119-2119","marqueur","nécessaire FR 1 / EN 0","Le résultat nécessaire à la suite est néanmoins établi :","The result required in what follows is nevertheless established:"
+"Annexes/IWS_ANNEXE_D.tex","2124-2130","2124-2130","math","FR seul : [""M:L'influencecontinuenecréepasdirectementunmouvement.Elle"", 'M:antiparallèlestableapparaîtetproduitunerésistance.Unecondition', ""M:branche:c'estleseuildecapture\\(g_{\\mathrm{ign}}\\).Lorsquela"", 'M:brancheperdfinalementsastabilitéparHopf,ellepersistecomme', 'M:configurationmaisnepeutplusretenirlatrajectoire.', 'M:déplacelastabilitédurepos.Aupremierseuil,unebranche', 'M:initialepeutquittersonbassinavantlarupturestructurelledecette'] | EN seul : ['M:Acontinuousinfluencedoesnotdirectlycreateamotion.It', 'M:antiparallelbranchappearsandproducesaresistance.Aninitial', 'M:branch:thisisthecapturethreshold\\(g_{\\mathrm{ign}}\\).Whenthe', 'M:branchfinallylosesitsstabilitythroughHopf,itpersistsasa', 'M:conditionmayleaveitsbasinbeforethestructurallossofstabilityofthis', 'M:configurationbutcannolongerretainthetrajectory.', 'M:displacesthestabilityofthereststate.Atthefirstthreshold,astable']","L'influence continue ne crée pas directement un mouvement. Elle
+déplace la stabilité du repos. Au premier seuil, une branche
+antiparallèle stable apparaît et produit une résistance. Une condition
+initiale peut quitter son bassin avant la rupture structurelle de cette
+branche : c'est le seuil de capture \(g_{\mathrm{ign}}\). Lorsque la
+branche perd finalement sa stabilité par Hopf, elle persiste comme
+configuration mais ne peut plus retenir la trajectoire.","A continuous influence does not directly create a motion. It
+displaces the stability of the rest state. At the first threshold, a stable
+antiparallel branch appears and produces a resistance. An initial
+condition may leave its basin before the structural loss of stability of this
+branch: this is the capture threshold \(g_{\mathrm{ign}}\). When the
+branch finally loses its stability through Hopf, it persists as a
+configuration but can no longer retain the trajectory."
+"Annexes/IWS_ANNEXE_E.tex","722-723","722-723","marqueur","au plus FR 1 / EN 0","Le prochain Kairos se produit au plus petit temps positif
+\(\Delta\) tel que","The next Kairos event occurs at the smallest positive time
+\(\Delta\) such that"
+"Annexes/IWS_ANNEXE_E.tex","(après 1267)","1268-1268","texte_insertion","FR seul : [] | EN seul : ['T']","","  schedule;"
+"Annexes/IWS_ANNEXE_E.tex","1466-1467","1467-1468","marqueur","local FR 1 / EN 0","Cette écriture ne signifie pas qu'un seuil de Hopf a été localisé
+au-delà de \(0{,}30\). Plusieurs possibilités restent ouvertes :","This notation does not mean that a Hopf threshold has been located
+beyond \(0.30\). Several possibilities remain open:"
+"Annexes/IWS_ANNEXE_F.tex","211-217","211-217","marqueur","local FR 1 / EN 0","\begin{enumerate}
+\item intégrer le flot jusqu'au premier franchissement ;
+\item localiser l'instant de l'événement ;
+\item appliquer la loi de saut ;
+\item redémarrer l'intégration depuis l'état post-événement ;
+\item traiter sans avancement de temps toute cascade simultanée.
+\end{enumerate}","\begin{enumerate}
+\item integrate the flow up to the first crossing;
+\item locate the instant of the event;
+\item apply the jump law;
+\item restart the integration from the post-event state;
+\item treat any simultaneous cascade without advancing time.
+\end{enumerate}"
+"Annexes/IWS_ANNEXE_F.tex","759-759","759-759","marqueur","suffisant FR 0 / EN 1","la charge résiduelle a suffisamment décru pour que le signe de","the residual load has decayed enough for the sign of"
+"Annexes/IWS_ANNEXE_F.tex","1308-1309","1308-1309","marqueur","ouvert (statut) FR 0 / EN 1","\section{Questions ouvertes}
+\label{annexe-num-questions-ouvertes}","\section{Open questions}
+\label{annexe-num-questions-ouvertes}"
+"Annexes/IWS_ANNEXE_F.tex","1366-1374","1366-1374","math","FR seul : [""M:L'interfacetransformel'amplitude,lacadenceetlaphasedes"", 'M:Lepaysageautonomefournitlesattracteursetlesséparatrices.', ""M:comparablepeuventproduiredesissuesdifférentesparcequ'elles"", 'M:expositionnonappropriéepeutensuitemodifierdurablement', 'M:influencesquidonnentaccèsàcesbassins.Deuxexpositionsdedose', ""M:l'accessibilitéfuturedesbassins.Danslaversionvectorielle,cette"", 'M:modificationdevientsélective:lamêmecompatibilitégéométrique', 'M:produitfacilitation,neutralitéouinhibition.'] | EN seul : ['M:Theautonomouslandscapeprovidestheattractorsandtheseparatrices.', 'M:Theinterfacetransformstheamplitude,thecadenceandthephaseofthe', 'M:dosecanproducedifferentoutcomesbecausethey', 'M:influencesthatgiveaccesstothesebasins.Twoexposuresofcomparable', 'M:meetthesystematdifferentphases.Afirst', 'M:modificationbecomesselective:thesamegeometriccompatibility', 'M:non-appropriatedexposurecanthendurablymodify', 'M:producesfacilitation,neutralityorinhibition.']","Le paysage autonome fournit les attracteurs et les séparatrices.
+L'interface transforme l'amplitude, la cadence et la phase des
+influences qui donnent accès à ces bassins. Deux expositions de dose
+comparable peuvent produire des issues différentes parce qu'elles
+rencontrent le système à des phases différentes. Une première
+exposition non appropriée peut ensuite modifier durablement
+l'accessibilité future des bassins. Dans la version vectorielle, cette
+modification devient sélective : la même compatibilité géométrique
+produit facilitation, neutralité ou inhibition.","The autonomous landscape provides the attractors and the separatrices.
+The interface transforms the amplitude, the cadence and the phase of the
+influences that give access to these basins. Two exposures of comparable
+dose can produce different outcomes because they
+meet the system at different phases. A first
+non-appropriated exposure can then durably modify
+the future accessibility of the basins. In the vector version, this
+modification becomes selective: the same geometric compatibility
+produces facilitation, neutrality or inhibition."
+"Annexes/IWS_ANNEXE_F.tex","1379-1380","1379-1380","marqueur","nécessaire FR 1 / EN 0","Ce résultat ne constitue pas une preuve globale de l'individuation. Il
+fournit les briques numériques nécessaires à son étude :","This result does not constitute a global proof of individuation. It
+provides the numerical building blocks needed for its study:"
+"Annexes/IWS_ANNEXE_G.tex","777-794","777-794","marqueur","suffisant FR 5 / EN 4","Soit
+\[
+Z_{\mathfrak B,\IWSRes}:\mathfrak X\longrightarrow\mathcal Z
+\]
+un résumé déclaré suffisant à un niveau d'observation. Cette
+suffisance signifie
+\begin{equation}
+\label{eq:annexe-G-resume-suffisant}
+Z_{\mathfrak B,\IWSRes}(X)
+=
+Z_{\mathfrak B,\IWSRes}(Y)
+\quad\Longrightarrow\quad
+X\sim_{\mathfrak B,\IWSRes}Y.
+\end{equation}
+Elle ne vaut pas automatiquement après enrichissement du budget ou de
+la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
+dans le sens grossier : un résumé suffisant à un niveau fin reste
+suffisant après projection vers un niveau moins exigeant.","Let
+\[
+Z_{\mathfrak B,\IWSRes}:\mathfrak X\longrightarrow\mathcal Z
+\]
+be a summary declared sufficient at a level of observation. This
+sufficiency means
+\begin{equation}
+\label{eq:annexe-G-resume-suffisant}
+Z_{\mathfrak B,\IWSRes}(X)
+=
+Z_{\mathfrak B,\IWSRes}(Y)
+\quad\Longrightarrow\quad
+X\sim_{\mathfrak B,\IWSRes}Y.
+\end{equation}
+It does not hold automatically after enrichment of the budget or of
+the resolution. Proposition~\ref{prop:G-monotonie-observabilite} authorizes only the implication
+in the coarse direction: a summary sufficient at a fine level remains
+sufficient after projection to a less demanding level."
+"Annexes/IWS_ANNEXE_G.tex","927-928","927-928","ordre","FR seul : [] | EN seul : ['T']","  des histoires séparatrices, ou \(+\infty\) si aucune histoire de
+  \(\mathfrak B\) ne les sépare. \\","  separating histories, or \(+\infty\) if no history of \(\mathfrak B\)
+  separates them. \\"
+"Annexes/IWS_ANNEXE_G.tex","962-968","962-968","marqueur","unicité FR 1 / EN 0","La suite du Tome III peut dès lors s'appuyer sur un langage unique. Une
+histoire n'est jamais séparatrice en soi, mais relativement à une
+résolution. Une classe n'est jamais définitive, mais située dans une
+filtration. Un résumé n'est jamais suffisant absolument, mais pour un
+couple \((\mathfrak B,\IWSRes)\) déclaré. Ces précautions formelles sont
+ce qui permet ensuite de parler rigoureusement de contenu survivant,
+d'état lent, de frontière d'appropriation et de plasticité.","The remainder of Book III can therefore rely on a single language. A
+history is never separating in itself, but relative to a
+resolution. A class is never definitive, but situated within a
+filtration. A summary is never sufficient absolutely, but for a
+declared pair \((\mathfrak B,\IWSRes)\). These formal precautions are
+what subsequently make it possible to speak rigorously of surviving content,
+of the slow state, of the appropriation boundary and of plasticity."
+"Annexes/IWS_ANNEXE_H.tex","11-16","11-16","marqueur","unicité FR 1 / EN 0","Le résultat ne postule ni l'existence d'un seuil unique, ni la monotonie
+de la réponse, ni celle de l'écriture produite par le préfixe. Il affirme
+seulement une factorisation de la réponse par l'état survivant. Les
+équations de seuil usuelles, les translations de cartes et la
+classification des motifs non monotones apparaissent ensuite comme des
+conséquences supplémentaires, valables sous des hypothèses explicites.","The result postulates neither the existence of a single threshold, nor the monotonicity
+of the response, nor that of the writing produced by the prefix. It asserts
+only a factorization of the response through the surviving state. The
+usual threshold equations, the translations of maps and the
+classification of the non-monotone patterns then appear as
+additional consequences, valid under explicit assumptions."
+"Annexes/IWS_ANNEXE_H.tex","60-64","60-64","marqueur","unicité FR 1 / EN 0","Cette écriture est fonctionnelle. Elle ne prétend pas que ces variables
+constituent l'unique paramétrisation possible de l'état ; elle isole les
+composantes dont le statut diffère dans la réduction. Les trois
+variables $(p,\chi,\theta)$, $\theta$ désignant ici l'horloge intermédiaire, doivent être éteintes, tandis que
+$\mathbf s$ est précisément la composante autorisée à survivre.","This writing is functional. It does not claim that these variables
+constitute the only possible parameterization of the state; it isolates the
+components whose status differs in the reduction. The three
+variables $(p,\chi,\theta)$, $\theta$ denoting here the intermediate clock, must be extinguished, whereas
+$\mathbf s$ is precisely the component allowed to survive."
+"Annexes/IWS_ANNEXE_H.tex","398-399","398-399","marqueur","unicité FR 1 / EN 0","\section{Cas à commutation unique et équation de seuil}
+\label{annexe-H-seuil}","\section{Single-switching case and threshold equation}
+\label{annexe-H-seuil}"
+"Annexes/IWS_ANNEXE_H.tex","401-402","401-402","marqueur","unicité FR 2 / EN 1","\subsection{Hypothèse locale de commutation unique}
+\label{annexe-H-commutation-unique}","\subsection{Local assumption of single switching}
+\label{annexe-H-commutation-unique}"
+"Annexes/IWS_ANNEXE_H.tex","404-417","404-417","marqueur","unicité FR 1 / EN 0","Supposons la lecture binaire et considérons un intervalle $J$ de
+contenus parcouru par $S_{\mathcal A}$. On dit que la sonde possède une
+commutation unique sur $J$ s'il existe $s^{\star}\in J$ tel que, à une
+orientation près,
+\begin{equation}
+\label{eq:annexe-H-omega-seuil}
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
+=
+\mathbf 1_{[s^{\star},+\infty)}(s)
+\qquad
+\text{pour }s\in J.
+\end{equation}
+Cette hypothèse est locale : la même sonde peut avoir d'autres
+commutations hors de $J$.","Suppose the readout binary and consider an interval $J$ of
+contents traversed by $S_{\mathcal A}$. We say that the probe possesses a
+single switching on $J$ if there exists $s^{\star}\in J$ such that, up to
+orientation,
+\begin{equation}
+\label{eq:annexe-H-omega-seuil}
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
+=
+\mathbf 1_{[s^{\star},+\infty)}(s)
+\qquad
+\text{for }s\in J.
+\end{equation}
+This assumption is local: the same probe may have other
+switchings outside $J$."
+"Annexes/IWS_ANNEXE_H.tex","419-441","419-441","marqueur","unicité FR 1 / EN 0","\resultstep{cor:H-equation-seuil}
+\begin{encadre}[title={Corollaire \theproposition{} --- Équation de seuil}]
+Sous l'hypothèse de commutation unique
+\eqref{eq:annexe-H-omega-seuil}, les points de bascule $b$ de la famille
+préfixée sont les solutions de
+\begin{equation}
+\label{eq:annexe-H-seuil-general}
+\boxed{
+S_{\mathcal A}(b)=s^{\star},
+\qquad
+b+\delta_{\mathcal A}(b)=s^{\star}.
+}
+\end{equation}
+Si, de plus, l'écriture est constante sur la famille,
+$\delta_{\mathcal A}(s_0)=\delta$, alors $\delta$ est un invariant du
+préfixe complet et l'équation prend sa forme historique
+\begin{equation}
+\label{eq:annexe-H-seuil-translation}
+\boxed{
+b+\delta=s^{\star}.
+}
+\end{equation}
+\end{encadre}","\resultstep{cor:H-equation-seuil}
+\begin{encadre}[title={Corollary \theproposition{} --- Threshold equation}]
+Under the single-switching assumption
+\eqref{eq:annexe-H-omega-seuil}, the switch points $b$ of the prefixed
+family are the solutions of
+\begin{equation}
+\label{eq:annexe-H-seuil-general}
+\boxed{
+S_{\mathcal A}(b)=s^{\star},
+\qquad
+b+\delta_{\mathcal A}(b)=s^{\star}.
+}
+\end{equation}
+If, moreover, the writing is constant over the family,
+$\delta_{\mathcal A}(s_0)=\delta$, then $\delta$ is an invariant of the
+complete prefix and the equation takes its historical form
+\begin{equation}
+\label{eq:annexe-H-seuil-translation}
+\boxed{
+b+\delta=s^{\star}.
+}
+\end{equation}
+\end{encadre}"
+"Annexes/IWS_ANNEXE_H.tex","463-468","463-468","marqueur","unicité FR 1 / EN 0","Même si $\IWSRespMap$ possède une unique commutation, l'équation
+$S_{\mathcal A}(s_0)=s^{\star}$ peut avoir plusieurs solutions lorsque
+$S_{\mathcal A}$ n'est pas injective. Réciproquement, même si
+$S_{\mathcal A}$ est strictement monotone, plusieurs composantes de la
+frontière de $A_{\mathcal P,\IWSRes}$ peuvent engendrer plusieurs
+commutations de la famille préfixée.","Even if $\IWSRespMap$ possesses a single switching, the equation
+$S_{\mathcal A}(s_0)=s^{\star}$ may have several solutions when
+$S_{\mathcal A}$ is not injective. Conversely, even if
+$S_{\mathcal A}$ is strictly monotone, several components of the
+boundary of $A_{\mathcal P,\IWSRes}$ may generate several
+switchings of the prefixed family."
+"Annexes/IWS_ANNEXE_H.tex","479-482","479-482","marqueur","suffisant FR 0 / EN 1","La Proposition~\ref{prop:t3-compression-sous-critique} concerne des histoires sous-critiques séparées par
+des délais assez longs pour ramener les variables non mnésiques à leur
+base. Dans cette classe, la dynamique du contenu est linéaire et les
+résidus des épisodes se superposent avec leurs poids de récence.","Proposition~\ref{prop:t3-compression-sous-critique} concerns subcritical histories separated by
+delays long enough to bring the non-mnesic variables back to their
+base value. In this class, the dynamics of the content is linear and the
+residuals of the episodes superpose with their recency weights."
+"Annexes/IWS_ANNEXE_H.tex","732-743","732-743","marqueur","unicité FR 1 / EN 0","La variation de la durée de sonde montre que la carte nue peut elle-même
+posséder plusieurs composantes. Dans les calculs de référence, une sonde
+présente une île d'appropriation et une autre une île de repos interne.
+La réponse non monotone observée après un préfixe s'explique alors par la
+traversée de cette île par une carte totale d'écriture croissante. Le
+prédicat pointwise
+\[
+\IWSRespMap_{\mathcal P,\IWSRes}
+\bigl(S_{\mathcal A}(s_0)\bigr)
+\]
+reproduit toutes les cellules du témoin, tandis qu'un prédicat à seuil
+unique échoue sur une partie d'entre elles.","Varying the probe duration shows that the bare map may itself
+possess several components. In the reference computations, one probe
+presents an appropriation island and another an internal rest island.
+The non-monotone response observed after a prefix is then explained by the
+crossing of that island by an increasing total writing map. The
+pointwise predicate
+\[
+\IWSRespMap_{\mathcal P,\IWSRes}
+\bigl(S_{\mathcal A}(s_0)\bigr)
+\]
+reproduces all the cells of the control, whereas a single-threshold
+predicate fails on some of them."
+"Annexes/IWS_ANNEXE_H.tex","801-801","801-801","math","FR seul : ['M:\\text{(Théorème\\ref{thm:H-contenu-survivant})}'] | EN seul : ['M:\\text{(Theorem\\ref{thm:H-contenu-survivant})}']","\qquad\text{(Théorème~\ref{thm:H-contenu-survivant})}","\qquad\text{(Theorem~\ref{thm:H-contenu-survivant})}"
+"Annexes/IWS_ANNEXE_H.tex","802-820","802-820","marqueur","unicité FR 1 / EN 0","\\[2mm]
+\Downarrow
+\\[2mm]
+\mathcal R(\mathcal A\cdot\mathcal P)
+=
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}
+\\[2mm]
+\Downarrow
+\\[2mm]
+\begin{cases}
+S_{\mathcal A}(b)=s^{\star},
+&\text{si la sonde a une commutation unique},\\
+\text{compression par }\mathbf s,
+&\text{pour les histoires sous-critiques séparées},\\
+S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{qui contient les bascules d'une famille alignée}.
+\end{cases}
+\end{array}
+\]","\\[2mm]
+\Downarrow
+\\[2mm]
+\mathcal R(\mathcal A\cdot\mathcal P)
+=
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}
+\\[2mm]
+\Downarrow
+\\[2mm]
+\begin{cases}
+S_{\mathcal A}(b)=s^{\star},
+&\text{if the probe has a single switching},\\
+\text{compression by }\mathbf s,
+&\text{for separated subcritical histories},\\
+S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{which contains the switches of an aligned family}.
+\end{cases}
+\end{array}
+\]"
+"Annexes/IWS_ANNEXE_H.tex","898-913","898-913","marqueur","unicité FR 1 / EN 0","La mécanique générale se résume à la composition
+\[
+\boxed{
+\text{réponse préfixée}
+=
+\text{carte de la sonde nue}
+\circ
+\text{carte totale d'écriture du préfixe}.
+}
+\]
+Les seuils uniques, les translations, les îles et les motifs
+anti-monotones sont différentes géométries de cette même composition.
+Le résultat prépare ainsi l'étape suivante : remplacer la section
+éteinte, paramétrée par $\mathbf s$, par l'état lent complet
+$(p,\chi,\theta,\mathbf s)$ et étudier la frontière d'appropriation qui
+s'y déploie.","The general mechanics reduces to the composition
+\[
+\boxed{
+\text{prefixed response}
+=
+\text{bare-probe map}
+\circ
+\text{total writing map of the prefix}.
+}
+\]
+Single thresholds, translations, islands and anti-monotone
+patterns are different geometries of this same composition.
+The result thus prepares the next step: replacing the extinguished
+section, parameterized by $\mathbf s$, by the complete slow state
+$(p,\chi,\theta,\mathbf s)$ and studying the appropriation boundary that
+unfolds there."
+"Annexes/IWS_ANNEXE_I.tex","194-195","194-195","marqueur","suffisant FR 2 / EN 1","\section{Suffisance de l'état lent aligné}
+\label{annexe-I-suffisance-etat-lent}","\section{Sufficiency of the aligned slow state}
+\label{annexe-I-suffisance-etat-lent}"
+"Annexes/IWS_ANNEXE_I.tex","366-371","366-371","marqueur","suffisant FR 0 / EN 1","\paragraph{Activité locale.}
+La coordonnée $z_i$ est active localement au voisinage de $z$ s'il existe
+un voisinage $U\ni z$ sur lequel la carte de réponse ne se factorise pas
+par la projection oubliant $z_i$. Équivalemment, il existe dans tout
+voisinage suffisamment petit une paire de points ne différant que selon
+$z_i$ et donnant des réponses distinctes.","\paragraph{Local activity.}
+The coordinate $z_i$ is locally active in a neighborhood of $z$ if there exists
+a neighborhood $U\ni z$ on which the response map does not factor
+through the projection forgetting $z_i$. Equivalently, in every
+sufficiently small neighborhood there exists a pair of points differing only in
+$z_i$ and giving distinct responses."
+"Annexes/IWS_ANNEXE_K.tex","(après 236)","237-237","texte_insertion","FR seul : [] | EN seul : ['T']","","law or as a state variable."
+"Annexes/IWS_ANNEXE_K.tex","(après 245)","247-247","texte_insertion","FR seul : [] | EN seul : ['T']","","It cannot determine, from the executions alone, whether this"
+"Annexes/IWS_ANNEXE_K.tex","319-319","321-321","math","FR seul : ['M:\\cap\\{\\gamma=\\mathrm{constante}\\}'] | EN seul : ['M:\\cap\\{\\gamma=\\mathrm{constant}\\}']","\cap\{\gamma=\mathrm{constante}\}","\cap\{\gamma=\mathrm{constant}\}"
+"Annexes/IWS_ANNEXE_K.tex","326-330","328-332","marqueur","local FR 1 / EN 0","Deux histoires peuvent déposer le même $z_4$ mais des valeurs différentes
+de $\gamma$. Elles interrogent alors des sections différentes de
+$\IWSFront^{(5)}$. Le déplacement résiduel de la frontière à $z_4$ égal est
+une preuve d'activité de $\gamma$, non une preuve de sa localisation du
+côté de la loi.","Two histories may deposit the same $z_4$ but different values
+of $\gamma$. They then interrogate different sections of
+$\IWSFront^{(5)}$. The residual displacement of the boundary at equal $z_4$ is
+a proof of activity of $\gamma$, not a proof of its location on the
+side of the law."
+"Annexes/IWS_ANNEXE_K.tex","361-361","(après 362)","texte_suppression","FR seul : ['T'] | EN seul : []","Le contenu positif laissé par le théorème est le \emph{spectre des",""
+"Annexes/IWS_ANNEXE_K.tex","472-472","(après 472)","texte_suppression","FR seul : ['T'] | EN seul : []","horloges actives.",""
+"Annexes/IWS_ANNEXE_K.tex","478-485","478-485","marqueur","local FR 1 / EN 0","La plasticité possède deux statuts qu'il faut maintenir simultanément.
+Elle est observable lorsqu'elle rend insuffisant un résumé d'état et
+modifie les réponses futures à état réduit égal. Mais sa localisation
+entre loi et état n'est pas observable dès lors que les deux
+présentations produisent les mêmes exécutions. Le résultat ne dissout pas
+la plasticité : il déplace son contenu empirique vers ce qui résiste au
+rebaptême, à savoir les coordonnées actives nécessaires, leurs échelles
+de temps et leurs effets sur les frontières de réponse.","Plasticity possesses two statuses that must be maintained simultaneously.
+It is observable when it renders a state summary insufficient and
+modifies the future responses at equal reduced state. But its location
+between law and state is underdetermined by observation as soon as the two
+presentations produce the same executions. The result does not dissolve
+plasticity: it displaces its empirical content toward what resists
+renaming, namely the necessary active coordinates, their time
+scales and their effects on the response boundaries."
+"Annexes/IWS_ANNEXE_L.tex","518-518","519-519","marqueur","unicité FR 1 / EN 0","Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.","This geometry is relative to the observer, but not arbitrary. It is invariant under every change of presentation that preserves the executions, in particular under the plastic equivalence of Theorem~\ref{thm:K-equivalence-plasticite}. Book III can thus close on a single sentence: one interior is distinguished from another by a separation depth, the infimum of the complexities of histories capable of making their responses diverge."

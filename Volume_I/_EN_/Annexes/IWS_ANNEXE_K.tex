@@ -1,7 +1,7 @@
 \section{Purpose and scope of the appendix}
 \label{annexe-K-objet}
 
-This appendix formalizes the presentation equivalence for plasticity.
+This appendix formalizes the state--law presentation equivalence for plasticity.
 It answers a difficulty of principle: an apparent modification of
 the law of action can always, within a declared causal and Markov
 class, be represented as the evolution of an additional state
@@ -10,17 +10,17 @@ then detect that a state summary is incomplete, but it cannot
 settle the ontological location of the missing variable.
 
 The result is relative to a class of histories $\mathfrak B$, to a
-resolution $\rho$ and to a realizable domain. It does not say that every
+resolution $\IWSRes$ and to a realizable domain. It does not say that every
 memory is finite-dimensional, nor that every history dependence is
 Markovianizable. Its exact boundary is the causal and Markov
 realizability of the plasticity considered.
 
 \begin{encadre}[title={Guiding result}]
 Consider a plastic-law presentation in which an internal variable $\gamma$ modifies the law of action. If $\gamma$ possesses a causal, Markov and realizable dynamics, then this presentation is equivalent, for every observation founded on the executions, to a
-presentation where $\gamma$ is promoted to a state coordinate and the law of action is frozen. The two presentations generate the same executions; they are therefore response-equivalent for \((\mathfrak B,\rho)\).
+presentation where $\gamma$ is promoted to a state coordinate and the law of action is frozen. The two presentations generate the same executions; they are therefore response-equivalent for \((\mathfrak B,\IWSRes)\).
 \end{encadre}
 
-\section{Two presentations of one and the same mechanism}
+\section{Two state--law presentations of one and the same mechanism}
 \label{annexe-K-deux-presentations}
 
 \subsection{Plastic-law presentation}
@@ -66,7 +66,7 @@ and, for each event $e$,
 The symbol of the law no longer varies: all the variation is carried by
 the state coordinate $\gamma$.
 
-\begin{encadre}[title={Presentation convention}]
+\begin{encadre}[title={State--law presentation convention}]
 The terms \emph{plastic law} and \emph{frozen law with augmented state} do not
 designate two different dynamics. They designate two partitions
 of the same mechanism between ``state'' and ``law''. The equivalence below
@@ -98,9 +98,8 @@ deterministic execution. In a stochastic extension, they must
 be coupled by the same realization of the noise.
 
 \item[(P5) Observation through the executions.] The readout
-$\omega_\rho$ and the response $\mathcal R^{\mathfrak B,\rho}$ depend on
-the execution produced, not on the label ``state'' or ``law'' attached to
-its coordinates.
+$\omega_\IWSRes$ depends only on the execution produced, not on the convention of factorization between state and law, that is, on the label ``state'' or ``law'' attached to
+its coordinates. The global response map $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}) is formed from these readouts. (P5) does not assume the equality of the responses of the two presentations: this equality results from the identity of the executions and from this invariance of the readout.
 
 \item[(P6) Local finiteness of the events.] Every admissible execution
 contains only a finite number of events on each compact time
@@ -160,11 +159,11 @@ By (P6), an induction on the events encountered on any compact
 interval gives the identity of the execution on that interval, and then on
 the entire execution by exhaustion of time. \hfill$\square$
 
-\section{Presentation equivalence theorem}
+\section{State--law presentation equivalence theorem}
 \label{annexe-K-theoreme}
 
 \resultstep{thm:K-equivalence-plasticite}
-\begin{encadre}[title={Theorem \theproposition{} --- Presentation equivalence for plasticity}]
+\begin{encadre}[title={Theorem \theproposition{} --- State--law presentation equivalence for plasticity}]
 Under (P1)--(P6), the plastic presentation
 \[
 (\Psi,\mathcal G_{\mathrm{pl}})
@@ -174,24 +173,24 @@ and the augmented-state, frozen-law presentation
 (\Psi\oplus\gamma,\mathcal G_{\mathrm{fig}})
 \]
 are $\mathcal R$-equivalent for every class of histories
-$\mathfrak B$ and every resolution $\rho$ compatible with the declared
+$\mathfrak B$ and every resolution $\IWSRes$ compatible with the declared
 domain:
 \[
 (\Psi,\mathcal G_{\mathrm{pl}})
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 (\Psi\oplus\gamma,\mathcal G_{\mathrm{fig}}).
 \]
 More precisely, for every $\mathcal H\in\mathfrak B$,
 \[
-\mathcal R_{\mathrm{pl}}^{\rho}(\mathcal H)
+\mathcal R_{\mathrm{pl}}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{\mathrm{fig}}^{\rho}(\mathcal H).
+\mathcal R_{\mathrm{fig}}^{\IWSRes}(\mathcal H).
 \]
 \end{encadre}
 
 \paragraph{Proof.}
 Lemma~\ref{lem:K-identite-executions} gives the identity of the executions for every
-admissible history. By (P5), the readout at resolution $\rho$ therefore takes the same
+admissible history. By (P5), the readout at resolution $\IWSRes$ therefore takes the same
 value in the two presentations. The equality holds point by point on
 $\mathfrak B$, so the response maps and the observation quotients
 coincide. \hfill$\square$
@@ -224,10 +223,10 @@ z_4(\mathcal H_1)=z_4(\mathcal H_2),
 \]
 and a probe $\mathcal P$ for which
 \[
-\widehat\Omega_{\mathcal P,\rho}
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(z_4,\gamma(\mathcal H_1)\bigr)
 \neq
-\widehat\Omega_{\mathcal P,\rho}
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(z_4,\gamma(\mathcal H_2)\bigr).
 \]
 Then $z_4$ is not a sufficient summary for this family and this
@@ -239,7 +238,7 @@ law or as a state variable.
 
 \resultstep{cor:K-horloge-ontologie}
 \begin{encadre}[title={Corollary \theproposition{} --- Detectable as an active clock, ontologically underdetermined}]
-At fixed $(\mathfrak B,\rho)$, observation can establish:
+At fixed $(\mathfrak B,\IWSRes)$, observation can establish:
 \begin{enumerate}
 \item the insufficiency of a declared summary;
 \item the decisional activity of an additional coordinate;
@@ -256,16 +255,16 @@ status is underdetermined.
 Under the assumptions of Appendix I applied to the augmented state, there
 exists a map
 \[
-\widehat\Omega^{(5)}_{\mathcal P,\rho}:
-Z_5\longrightarrow\mathcal Y_\rho,
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}:
+Z_5\longrightarrow\mathcal Y_\IWSRes,
 \qquad
 Z_5\subseteq\mathbb R^5,
 \]
 such that
 \[
-\mathcal R^{\rho}_{z_5}(\mathcal P)
+\mathcal R^{\IWSRes}_{z_5}(\mathcal P)
 =
-\widehat\Omega^{(5)}_{\mathcal P,\rho}(p,\chi,\theta,s,\gamma).
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(p,\chi,\theta,s,\gamma).
 \]
 The four-coordinate summary is the projection
 \[
@@ -276,9 +275,9 @@ The four-coordinate summary is the projection
 It is sufficient if and only if the response map factors through
 $\pi_4$ on the domain considered:
 \[
-\widehat\Omega^{(5)}_{\mathcal P,\rho}
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}
 =
-\widehat\Omega^{(4)}_{\mathcal P,\rho}\circ\pi_4.
+\widehat\IWSRespMap^{(4)}_{\mathcal P,\IWSRes}\circ\pi_4.
 \]
 A control pair with the same $z_4$ and different outcomes refutes exactly
 this factorization.
@@ -289,8 +288,8 @@ If two realizable states $z_5,z_5'$ satisfy
 \[
 \pi_4(z_5)=\pi_4(z_5')
 \quad\text{and}\quad
-\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)\neq
-\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5'),
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5)\neq
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5'),
 \]
 then no map defined only on $Z_4$ can reproduce the
 response on the domain containing these two states.
@@ -306,19 +305,19 @@ observed outcomes. \hfill$\square$
 
 For a binary output, set
 \[
-A^{(5)}_{\mathcal P,\rho}
+A^{(5)}_{\mathcal P,\IWSRes}
 =
-\{z_5\in Z_5:\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)=1\},
+\{z_5\in Z_5:\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5)=1\},
 \qquad
-\Sigma^{(5)}_{\mathcal P,\rho}
+\IWSFront^{(5)}_{\mathcal P,\IWSRes}
 =
-\partial_{Z_5}A^{(5)}_{\mathcal P,\rho}.
+\partial_{Z_5}A^{(5)}_{\mathcal P,\IWSRes}.
 \]
 At fixed $\gamma$, the section
 \[
-\Sigma_{\mathcal P,\rho}^{\gamma}
+\IWSFront_{\mathcal P,\IWSRes}^{\gamma}
 =
-\Sigma^{(5)}_{\mathcal P,\rho}
+\IWSFront^{(5)}_{\mathcal P,\IWSRes}
 \cap\{\gamma=\mathrm{constant}\}
 \]
 describes the boundary seen by a system whose plastic coordinate is
@@ -328,7 +327,7 @@ frozen section is then only a counterfactual control.
 
 Two histories may deposit the same $z_4$ but different values
 of $\gamma$. They then interrogate different sections of
-$\Sigma^{(5)}$. The residual displacement of the boundary at equal $z_4$ is
+$\IWSFront^{(5)}$. The residual displacement of the boundary at equal $z_4$ is
 a proof of activity of $\gamma$, not a proof of its location on the
 side of the law.
 
@@ -347,7 +346,7 @@ The distinction between a plastic species law and an individual endowed
 with an additional slow state is relative to the declared presentation.
 This convention is constrained by dynamical equivalence: it is a
 choice of factorization, never a licence to modify the executions.
-It does not constitute an invariant of $\mathcal R^{\mathfrak B,\rho}$.
+It does not constitute an invariant of the global response map $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}).
 The invariant accessible through the protocol is the structure of the active
 coordinates necessary for the closure of the behavior on the domain and at
 the resolution considered.
@@ -370,7 +369,7 @@ map on the declared domain;
 \item their level of pointwise, local or global activity in the sense of
 Appendix I.
 \end{enumerate}
-This spectrum is relative to $(\mathfrak B,\rho)$: a coordinate inactive
+This spectrum is relative to $(\mathfrak B,\IWSRes)$: a coordinate inactive
 for a poor class of probes may become necessary when the
 budget or the resolution increase. Proving the existence and
 uniqueness of a minimal spectrum exceeds the scope of the present appendix.
@@ -435,7 +434,7 @@ The theorem constructs a realization, not a minimal realization. Several augment
 \paragraph{Change of resolution.}
 The activity of $\gamma$ may disappear at coarse resolution and
 reappear at fine resolution. All the assertions of necessity and
-of sufficiency remain indexed by $(\mathfrak B,\rho)$.
+of sufficiency remain indexed by $(\mathfrak B,\IWSRes)$.
 
 \section{Logical dependencies}
 \label{annexe-K-dependances}
@@ -457,9 +456,9 @@ renamings established here.
 \label{annexe-K-registre}
 
 \begin{description}
-\item[Theorem~\ref{thm:K-equivalence-plasticite}.] Presentation equivalence for plasticity under
+\item[Theorem~\ref{thm:K-equivalence-plasticite}.] State--law presentation equivalence for plasticity under
 causal and Markov realizability.
-\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two presentations.
+\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two state--law presentations.
 \item[Corollary~\ref{cor:K-horloge-ontologie}.] Plasticity detectable as an active clock and
 ontologically underdetermined.
 \item[Proposition~\ref{prop:K-cinquieme-coordonnee}.] Criterion of necessity of an additional

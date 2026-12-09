@@ -34,17 +34,17 @@ No class, no separation depth and no sufficient summary
 is attached to a system in isolation. These objects are always relative
 to the pair
 \[
-(\mathfrak B,\rho),
+(\mathfrak B,\IWSRes),
 \]
 where \(\mathfrak B\) declares what the system may be made to undergo and
-\(\rho\) what one chooses to observe.
+\(\IWSRes\) what one chooses to observe.
 \end{encadre}
 
 \section{Systems, episodes and histories}
 \label{annexe-histoires-monoide}
 
-Let \(\mathfrak X\) be the set of complete states or, more
-generally, of the system presentations admitted in Book III.
+Let \(\mathfrak X\) be the declared domain of realizations subjected to observational
+comparison. The comparison of the complete states of a fixed system is a particular case of it, under the applicable conditions of executability and comparability.
 We write \(\mathcal E\) for the set of elementary episodes. In accordance
 with decision D-06, this alphabet comprises the active episodes and the
 delays:
@@ -217,19 +217,19 @@ reached after \(\mathcal H_1\) is therefore the terminal suffix of
 the composite execution; it is not, in general, identical to
 the complete execution of \(\mathcal H_1\cdot\mathcal H_2\).
 
-A resolution \(\rho\) associates with an execution an observation in a
-space \(\mathcal Y_\rho\). Two types of readout must be
+A resolution \(\IWSRes\) associates with an execution an observation in a
+space \(\mathcal Y_\IWSRes\). Two types of readout must be
 distinguished.
 
 \paragraph{Terminal readout.}
 A terminal readout depends only on the terminal state, through a
 map
 \[
-\tau_\rho:\mathfrak X\longrightarrow\mathcal Y_\rho,
+\tau_\IWSRes:\mathfrak X\longrightarrow\mathcal Y_\IWSRes,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\tau_\rho\!\left(\Phi_{\mathcal H}(X)\right).
+\tau_\IWSRes\!\left(\Phi_{\mathcal H}(X)\right).
 \]
 It is assumed invariant under prolongation of the relaxation: as soon as
 the declared terminal regime is reached, prolonging a relaxation
@@ -240,11 +240,11 @@ defined.
 \paragraph{Path readout.}
 A path readout is a map
 \[
-\omega_\rho:\operatorname{Exec}\longrightarrow\mathcal Y_\rho,
+\omega_\IWSRes:\operatorname{Exec}\longrightarrow\mathcal Y_\IWSRes,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\omega_\rho\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).
+\omega_\IWSRes\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).
 \]
 For prefix transport, such a readout must be
 \emph{suffix-compatible}. This means that the readout used
@@ -254,9 +254,9 @@ for every initial segment \(E_0\) and every admitted terminal segment \(E\),
 the readout anchored on that segment satisfies
 \begin{equation}
 \label{eq:annexe-G-compatibilite-suffixe}
-\omega_\rho^{\mathrm{fin}}(E_0\frown E)
+\omega_\IWSRes^{\mathrm{fin}}(E_0\frown E)
 =
-\omega_\rho(E).
+\omega_\IWSRes(E).
 \end{equation}
 This condition is satisfied by the readouts actually used
 in what follows, such as the number of Kairos events produced by the terminal
@@ -270,7 +270,7 @@ conditions.
 \item[\textnormal{(O1)}]
   For every \(X\) and every admissible history \(\mathcal H\),
   the execution \(\operatorname{Exec}_{\mathcal H}(X)\) and its readout
-  \(\mathcal R_X^\rho(\mathcal H)\) are determined.
+  \(\mathcal R_X^\IWSRes(\mathcal H)\) are determined.
 \item[\textnormal{(O2)}]
   The readout is non-invasive: it compares the executions without modifying
   the dynamics it reads.
@@ -278,13 +278,13 @@ conditions.
   Every terminal readout is invariant under admissible prolongation of
   the relaxation after the declared terminal regime has been reached.
 \item[\textnormal{(O3)}]
-  If \(\rho_2\) refines \(\rho_1\), there exists a map
-  \(\pi_{21}:\mathcal Y_{\rho_2}\to\mathcal Y_{\rho_1}\) such that the
+  If \(\IWSRes_2\) refines \(\IWSRes_1\), there exists a map
+  \(\pi_{21}:\mathcal Y_{\IWSRes_2}\to\mathcal Y_{\IWSRes_1}\) such that the
   coarse readout is obtained by projection of the fine readout.
 \item[\textnormal{(O4)}]
   The readout projections associated with three nested resolutions
-  are compatible: if \(\rho_3\) refines \(\rho_2\), which refines
-  \(\rho_1\), then
+  are compatible: if \(\IWSRes_3\) refines \(\IWSRes_2\), which refines
+  \(\IWSRes_1\), then
   \[
   \pi_{31}=\pi_{21}\circ\pi_{32}.
   \]
@@ -292,7 +292,7 @@ conditions.
 
 The binary resolution used in several chapters is terminal:
 it reads only the basin reached, for example rest or
-appropriation. A finer resolution may add to this outcome a
+appropriation, the reference attractor being fixed. The appropriation verdict of Book~II compares the attractor reached with the initial attractor; it is a terminal readout only if the latter is fixed, for example rest. A finer resolution may add to this outcome a
 suffix-compatible path readout, such as the number of Kairos events of the
 probe or a signature of its schedule.
 
@@ -300,35 +300,41 @@ probe or a signature of its schedule.
 \label{annexe-histoires-equivalence}
 
 Let there be an admissible class \(\mathfrak B\) and a resolution
-\(\rho\). Two systems \(X,Y\in\mathfrak X\) are
+\(\IWSRes\). Under the assumption of section~\ref{annexe-histoires-admissibilite}, according to which every history of \(\mathfrak B\) possesses a well-defined execution and readout, we call \emph{global response map} on \(\mathfrak B\) the map
+\[
+\IWSGlobResp:\mathfrak X\longrightarrow(\IWSObs)^{\mathfrak B},
+\qquad
+X\longmapsto\bigl(\IWSResp{X}{\mathcal H}\bigr)_{\mathcal H\in\mathfrak B},
+\]
+where \((\IWSObs)^{\mathfrak B}\) denotes the set of maps from \(\mathfrak B\) to \(\IWSObs\), without additional structure. It is distinct from the individual responses \(\IWSResp{X}{\mathcal H}\) and from the response maps of the following appendices. Two systems \(X,Y\in\mathfrak X\) are
 \emph{observationally equivalent relative to
-\((\mathfrak B,\rho)\)} if their responses coincide over the whole
+\((\mathfrak B,\IWSRes)\)} if their responses coincide over the whole
 class:
 \begin{equation}
 \label{eq:annexe-G-equivalence}
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \end{equation}
 
-This relation is reflexive, symmetric and transitive, since it is
+In other words, \(X\sim_{\mathfrak B,\IWSRes}Y\) if and only if \(\IWSGlobResp(X)=\IWSGlobResp(Y)\). This relation is reflexive, symmetric and transitive, since it is
 the equality of two functions on the same domain. It therefore defines the
 observation quotient
 \[
-\mathfrak X/{\sim_{\mathfrak B,\rho}}.
+\mathfrak X/{\sim_{\mathfrak B,\IWSRes}}.
 \]
 The class of \(X\) is written
 \[
-[X]_{\mathfrak B,\rho}.
+[X]_{\mathfrak B,\IWSRes}.
 \]
 
 The qualifier \emph{observational} is essential. Two physically
 distinct states may belong to the same class if no
-history of \(\mathfrak B\), read at the resolution \(\rho\),
+history of \(\mathfrak B\), read at the resolution \(\IWSRes\),
 separates them. Conversely, one and the same pair may be merged at one
 resolution and separated at another.
 
@@ -336,9 +342,9 @@ resolution and separated at another.
 Under a finite budget, we speak of an \emph{observation quotient}. The term
 \emph{Nerode quotient} is reserved for the complete class of
 admissible continuations, for which the equivalence becomes a
-behavioral congruence. The effective system of Book III is the
+behavioral congruence, when the readout is terminal or a suffix-compatible path readout (Proposition~\ref{prop:G-congruence-nerode}). The effective system of Book III is the
 ordered family of observation quotients, not an isolated finite
-quotient assumed definitive.
+quotient assumed definitive. Volume~II uses the term for an equivalence restricted to an opacity fiber, under the explicit condition of equality of the domains of admissible histories; this clause is not identified here with the executability of the histories of \(\mathfrak B\).
 \end{encadre}
 
 \section{Prefix transport}
@@ -350,7 +356,7 @@ executions together with suffix compatibility.
 
 \resultstep{lem:G-transport-prefixe}
 \paragraph{Lemma \theproposition{} --- prefix transport.}
-Let \(\rho\) be a terminal readout or a suffix-compatible path
+Let \(\IWSRes\) be a terminal readout or a suffix-compatible path
 readout. For all \(X\in\mathfrak X\) and
 \(\mathcal H_0,\mathcal H\in\mathfrak M\), the response to the
 continuation \(\mathcal H\) from the state reached after
@@ -358,20 +364,20 @@ continuation \(\mathcal H\) from the state reached after
 segment in the composite execution. We write this identity
 \begin{equation}
 \label{eq:annexe-G-identite-transport}
-\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
-\mathcal R_X^{\rho,\mathrm{fin}}
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
   (\mathcal H_0\cdot\mathcal H\,;\mathcal H),
 \end{equation}
 where the right-hand side denotes the readout anchored on the suffix produced
 by \(\mathcal H\). In the terminal case, this annotation is unnecessary
 and the identity reduces to
 \[
-\tau_\rho\!\left(
+\tau_\IWSRes\!\left(
 \Phi_{\mathcal H}(\Phi_{\mathcal H_0}(X))
 \right)
 =
-\tau_\rho\!\left(
+\tau_\IWSRes\!\left(
 \Phi_{\mathcal H_0\cdot\mathcal H}(X)
 \right).
 \]
@@ -379,10 +385,10 @@ and the identity reduces to
 Consequently,
 \begin{equation}
 \label{eq:annexe-G-transport}
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathcal H_0^{-1}\mathfrak B,\rho}
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_0}(Y),
 \end{equation}
 provided that, in the case of a path readout,
@@ -396,7 +402,7 @@ For a terminal readout, the composition convention gives
 =
 \Phi_{\mathcal H_0\cdot\mathcal H}(X),
 \]
-and applying \(\tau_\rho\) immediately establishes
+and applying \(\tau_\IWSRes\) immediately establishes
 \eqref{eq:annexe-G-identite-transport}.
 
 For a path readout, the axiom
@@ -414,15 +420,15 @@ Suffix compatibility
 terminal segment with that of the execution of \(\mathcal H\) from
 \(\Phi_{\mathcal H_0}(X)\), which establishes the same identity.
 
-Now suppose \(X\sim_{\mathfrak B,\rho}Y\), and take
+Now suppose \(X\sim_{\mathfrak B,\IWSRes}Y\), and take
 \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). By definition,
 \(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). The equality of the responses
 on this history, with the declared terminal convention, and then
 the preceding identity applied to \(X\) and to \(Y\), give
 \[
-\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)
+\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
-\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\rho(\mathcal H).
+\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
 \]
 Since this equality holds for every continuation of
 \(\mathcal H_0^{-1}\mathfrak B\),
@@ -442,7 +448,7 @@ same budget after the application of a prefix. It is transported to
 the exact class of the continuations still testable. To obtain
 \[
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_0}(Y),
 \]
 it naturally suffices that
@@ -463,25 +469,25 @@ from its definition.
 
 \resultstep{prop:G-congruence-nerode}
 \paragraph{Proposition \theproposition{} --- Nerode congruence.}
-Let \(\rho\) be a terminal readout or a suffix-compatible path
+Let \(\IWSRes\) be a terminal readout or a suffix-compatible path
 readout. The relation
 \[
-X\sim_{\mathfrak M,\rho}Y
+X\sim_{\mathfrak M,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak M,
 \quad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \]
 is a congruence for the action of the histories: for every
 \(\mathcal H_0\in\mathfrak M\),
 \begin{equation}
 \label{eq:annexe-G-nerode-congruence}
-X\sim_{\mathfrak M,\rho}Y
+X\sim_{\mathfrak M,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak M,\rho}
+\sim_{\mathfrak M,\IWSRes}
 \Phi_{\mathcal H_0}(Y).
 \end{equation}
 
@@ -497,9 +503,9 @@ The prefix transport lemma
 
 The quotient
 \[
-\mathfrak X/{\sim_{\mathfrak M,\rho}}
+\mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
 \]
-is the complete behavioral quotient at the resolution \(\rho\). Two
+is the complete behavioral quotient at the resolution \(\IWSRes\). Two
 distinct classes necessarily possess a separating history;
 two representatives of the same class remain indistinguishable after
 any prior history and under any admissible continuation.
@@ -574,8 +580,8 @@ the equivalence on an already declared class.
 
 \resultstep{prop:G-c-independance-quotient}
 \paragraph{Proposition \theproposition{} --- \(c\)-independence of the quotient.}
-For a fixed class \(\mathfrak B\) and a fixed resolution \(\rho\), the
-relation \(\sim_{\mathfrak B,\rho}\) depends on no complexity
+For a fixed class \(\mathfrak B\) and a fixed resolution \(\IWSRes\), the
+relation \(\sim_{\mathfrak B,\IWSRes}\) depends on no complexity
 function \(c\). By contrast, the depth at which a pair is
 separated does depend on \(c\).
 
@@ -590,7 +596,7 @@ the definition of the equivalence on a given class.
 \paragraph{Proof.}
 By definition,
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \]
 if and only if the responses of \(X\) and \(Y\) coincide for
 all the histories of \(\mathfrak B\). The function \(c\) does not appear
@@ -600,15 +606,15 @@ nor the associated quotient.
 For a non-equivalent pair, one may on the other hand define
 \begin{equation}
 \label{eq:annexe-G-longueur-separation}
-\ell_{c,\mathfrak B,\rho}(X,Y)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)
 =
 \inf\left\{
  c(\mathcal H)
  \;\middle|\;
  \mathcal H\in\mathfrak B,
- \ \mathcal R_X^\rho(\mathcal H)
+ \ \mathcal R_X^\IWSRes(\mathcal H)
  \neq
- \mathcal R_Y^\rho(\mathcal H)
+ \mathcal R_Y^\IWSRes(\mathcal H)
 \right\}.
 \end{equation}
 This value changes when \(c\) changes, even if the set of
@@ -621,19 +627,19 @@ measure make this difference visible?}.
 If no history of \(\mathfrak B\) separates the pair, we adopt the
 convention
 \[
-\ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
 The quantity \(\ell\) is thus always relative to the quadruple
-\((X,Y,\mathfrak B,\rho)\), and then to the grading \(c\). It is not
+\((X,Y,\mathfrak B,\IWSRes)\), and then to the grading \(c\). It is not
 an absolute invariant of the pair of systems.
 
 \section{Two-dimensional monotonicity of observability}
 \label{annexe-histoires-monotonie}
 
-We order the budgets by inclusion. We say that \(\rho_2\) refines
-\(\rho_1\), and write
+We order the budgets by inclusion. We say that \(\IWSRes_2\) refines
+\(\IWSRes_1\), and write
 \[
-\rho_1\preceq\rho_2,
+\IWSRes_1\preceq\IWSRes_2,
 \]
 when condition (O3) is satisfied.
 
@@ -643,15 +649,15 @@ If
 \[
 \mathfrak B_1\subseteq\mathfrak B_2
 \qquad\text{and}\qquad
-\rho_1\preceq\rho_2,
+\IWSRes_1\preceq\IWSRes_2,
 \]
 then
 \begin{equation}
 \label{eq:annexe-G-monotonie}
 \boxed{
-\sim_{\mathfrak B_2,\rho_2}
+\sim_{\mathfrak B_2,\IWSRes_2}
 \ \subseteq\ 
-\sim_{\mathfrak B_1,\rho_1}.
+\sim_{\mathfrak B_1,\IWSRes_1}.
 }
 \end{equation}
 Any increase in what one can make the system undergo or in what one
@@ -660,48 +666,48 @@ merge them.
 
 \paragraph{Proof.}
 Let \(X,Y\in\mathfrak X\) be such that
-\(X\sim_{\mathfrak B_2,\rho_2}Y\). For every
+\(X\sim_{\mathfrak B_2,\IWSRes_2}Y\). For every
 \(\mathcal H\in\mathfrak B_1\), the inclusion of the budgets gives
 \(\mathcal H\in\mathfrak B_2\), hence
 \[
-\mathcal R_X^{\rho_2}(\mathcal H)
+\mathcal R_X^{\IWSRes_2}(\mathcal H)
 =
-\mathcal R_Y^{\rho_2}(\mathcal H).
+\mathcal R_Y^{\IWSRes_2}(\mathcal H).
 \]
-Since \(\rho_2\) refines \(\rho_1\), there exists \(\pi_{21}\) such that
+Since \(\IWSRes_2\) refines \(\IWSRes_1\), there exists \(\pi_{21}\) such that
 \[
-\mathcal R_Z^{\rho_1}(\mathcal H)
+\mathcal R_Z^{\IWSRes_1}(\mathcal H)
 =
 \pi_{21}\!\left(
-\mathcal R_Z^{\rho_2}(\mathcal H)
+\mathcal R_Z^{\IWSRes_2}(\mathcal H)
 \right)
 \]
 for every system \(Z\). Applying \(\pi_{21}\) to the preceding
 equality, we obtain
 \[
-\mathcal R_X^{\rho_1}(\mathcal H)
+\mathcal R_X^{\IWSRes_1}(\mathcal H)
 =
-\mathcal R_Y^{\rho_1}(\mathcal H).
+\mathcal R_Y^{\IWSRes_1}(\mathcal H).
 \]
 Since this equality holds for every history of \(\mathfrak B_1\), we have
-\(X\sim_{\mathfrak B_1,\rho_1}Y\).
+\(X\sim_{\mathfrak B_1,\IWSRes_1}Y\).
 \hfill\(\square\)
 
 Two particular cases are useful:
 \[
 \mathfrak B_1\subseteq\mathfrak B_2
 \quad\Longrightarrow\quad
-\sim_{\mathfrak B_2,\rho}
+\sim_{\mathfrak B_2,\IWSRes}
 \subseteq
-\sim_{\mathfrak B_1,\rho},
+\sim_{\mathfrak B_1,\IWSRes},
 \]
 and
 \[
-\rho_1\preceq\rho_2
+\IWSRes_1\preceq\IWSRes_2
 \quad\Longrightarrow\quad
-\sim_{\mathfrak B,\rho_2}
+\sim_{\mathfrak B,\IWSRes_2}
 \subseteq
-\sim_{\mathfrak B,\rho_1}.
+\sim_{\mathfrak B,\IWSRes_1}.
 \]
 The first refinement acts by soliciting the system more; the
 second by reading one and the same solicitation more finely.
@@ -709,29 +715,29 @@ second by reading one and the same solicitation more finely.
 \section{Inverse system of the observation quotients}
 \label{annexe-histoires-systeme-inverse}
 
-Consider the ordered set of pairs \((\mathfrak B,\rho)\), with
+Consider the ordered set of pairs \((\mathfrak B,\IWSRes)\), with
 \begin{equation}
 \label{eq:annexe-G-ordre-produit}
-(\mathfrak B_1,\rho_1)
+(\mathfrak B_1,\IWSRes_1)
 \preceq
-(\mathfrak B_2,\rho_2)
+(\mathfrak B_2,\IWSRes_2)
 \quad\Longleftrightarrow\quad
 \mathfrak B_1\subseteq\mathfrak B_2
 \ \text{and}\ 
-\rho_1\preceq\rho_2.
+\IWSRes_1\preceq\IWSRes_2.
 \end{equation}
 Proposition~\ref{prop:G-monotonie-observabilite} provides, for each ordered pair, a
 natural map
 \begin{equation}
 \label{eq:annexe-G-projection-quotients}
 q_{21}:
-\mathfrak X/{\sim_{\mathfrak B_2,\rho_2}}
+\mathfrak X/{\sim_{\mathfrak B_2,\IWSRes_2}}
 \longrightarrow
-\mathfrak X/{\sim_{\mathfrak B_1,\rho_1}},
+\mathfrak X/{\sim_{\mathfrak B_1,\IWSRes_1}},
 \qquad
-q_{21}\!\left([X]_{\mathfrak B_2,\rho_2}\right)
+q_{21}\!\left([X]_{\mathfrak B_2,\IWSRes_2}\right)
 =
-[X]_{\mathfrak B_1,\rho_1}.
+[X]_{\mathfrak B_1,\IWSRes_1}.
 \end{equation}
 This map is well defined thanks to
 \eqref{eq:annexe-G-monotonie}. For three nested levels, the very
@@ -746,7 +752,7 @@ coherent. The quotients therefore form an inverse system.
 An element of the inverse limit, when all the levels are formally
 considered, is a coherent family
 \[
-\left(C_{\mathfrak B,\rho}\right)_{(\mathfrak B,\rho)}
+\left(C_{\mathfrak B,\IWSRes}\right)_{(\mathfrak B,\IWSRes)}
 \]
 of classes such that each projection of a fine class returns the
 corresponding coarser class. This limit does not assume that
@@ -770,17 +776,17 @@ protocol or the readout are enriched.
 
 Let
 \[
-Z_{\mathfrak B,\rho}:\mathfrak X\longrightarrow\mathcal Z
+Z_{\mathfrak B,\IWSRes}:\mathfrak X\longrightarrow\mathcal Z
 \]
 be a summary declared sufficient at a level of observation. This
 sufficiency means
 \begin{equation}
 \label{eq:annexe-G-resume-suffisant}
-Z_{\mathfrak B,\rho}(X)
+Z_{\mathfrak B,\IWSRes}(X)
 =
-Z_{\mathfrak B,\rho}(Y)
+Z_{\mathfrak B,\IWSRes}(Y)
 \quad\Longrightarrow\quad
-X\sim_{\mathfrak B,\rho}Y.
+X\sim_{\mathfrak B,\IWSRes}Y.
 \end{equation}
 It does not hold automatically after enrichment of the budget or of
 the resolution. Proposition~\ref{prop:G-monotonie-observabilite} authorizes only the implication
@@ -789,11 +795,11 @@ sufficient after projection to a less demanding level.
 
 Likewise, a switching set \(\Theta\), a boundary surface
 or a clock declared active must carry the indices
-\((\mathfrak B,\rho)\) as soon as their definition rests on the responses
+\((\mathfrak B,\IWSRes)\) as soon as their definition rests on the responses
 observed. Two resolutions may bring separations to light at
 different history levels. Two budgets may give
 different values of the separation depth
-\(\ell_{c,\mathfrak B,\rho}\), both correct within their domain.
+\(\ell_{c,\mathfrak B,\IWSRes}\), both correct within their domain.
 
 This dependence is not a weakness of the formalism. It constitutes
 its content: behavioral individuality is what resists a
@@ -816,7 +822,7 @@ Result & Level required & Reason \\
 \midrule
 \endhead
 Definition of
-\(\sim_{\mathfrak B,\rho}\)
+\(\sim_{\mathfrak B,\IWSRes}\)
 & Minimal class
 & It suffices that the responses be defined on
   \(\mathfrak B\). \\
@@ -866,7 +872,7 @@ Notation & Meaning \\
 \midrule
 \endhead
 \(\mathfrak X\)
-& Set of complete states or of system presentations. \\
+& Declared domain of realizations subjected to observational comparison (definition, beginning of the appendix). \\
 \addlinespace
 \(\mathcal E\)
 & Alphabet of elementary episodes, comprising active episodes and delays. \\
@@ -897,26 +903,26 @@ Notation & Meaning \\
 & Continuations \(\mathcal H\) such that
   \(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). \\
 \addlinespace
-\(\rho\)
+\(\IWSRes\)
 & Observation resolution. \\
 \addlinespace
-\(\omega_\rho\)
-& Readout of an execution at the resolution \(\rho\). \\
+\(\omega_\IWSRes\)
+& Readout of an execution at the resolution \(\IWSRes\). \\
 \addlinespace
-\(\mathcal R_X^\rho(\mathcal H)\)
+\(\mathcal R_X^\IWSRes(\mathcal H)\)
 & Response of the system \(X\) to the history \(\mathcal H\). \\
 \addlinespace
-\(X\sim_{\mathfrak B,\rho}Y\)
+\(X\sim_{\mathfrak B,\IWSRes}Y\)
 & Equality of the responses of \(X\) and \(Y\) over all of
-  \(\mathfrak B\), at the resolution \(\rho\). \\
+  \(\mathfrak B\), at the resolution \(\IWSRes\). \\
 \addlinespace
-\([X]_{\mathfrak B,\rho}\)
+\([X]_{\mathfrak B,\IWSRes}\)
 & Observational equivalence class of \(X\). \\
 \addlinespace
 \(c,\mathbf c\)
 & Scalar or vector complexity of a history. \\
 \addlinespace
-\(\ell_{c,\mathfrak B,\rho}(X,Y)\)
+\(\ell_{c,\mathfrak B,\IWSRes}(X,Y)\)
 & Separation depth of \(X\) and \(Y\): infimum of the complexities of the
   separating histories, or \(+\infty\) if no history of \(\mathfrak B\)
   separates them. \\
@@ -957,6 +963,6 @@ The remainder of Book III can therefore rely on a single language. A
 history is never separating in itself, but relative to a
 resolution. A class is never definitive, but situated within a
 filtration. A summary is never sufficient absolutely, but for a
-declared pair \((\mathfrak B,\rho)\). These formal precautions are
+declared pair \((\mathfrak B,\IWSRes)\). These formal precautions are
 what subsequently make it possible to speak rigorously of surviving content,
 of the slow state, of the appropriation boundary and of plasticity.

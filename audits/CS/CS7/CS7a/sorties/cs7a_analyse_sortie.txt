@@ -1,0 +1,4 @@
+hunks : 589 ; {'rédactionnel': 76, 'notationnel appliqué': 489, 'notationnel à traiter manuellement': 2, 'notationnel hors substitution (manuel)': 22}
+hunks sans site : 1
+sites couverts par un hunk : 755 / 755 ; non couverts : []
+par statut et type de site : {('rédactionnel', ''): 1, ('notationnel appliqué', 'substitution'): 489, ('rédactionnel', 'redactionnel'): 64, ('notationnel à traiter manuellement', 'substitution'): 2, ('notationnel hors substitution (manuel)', 'redactionnel'): 19, ('rédactionnel', 'redactionnel;substitution'): 9, ('notationnel hors substitution (manuel)', 'redactionnel;substitution'): 3, ('rédactionnel', 'substitution'): 2}

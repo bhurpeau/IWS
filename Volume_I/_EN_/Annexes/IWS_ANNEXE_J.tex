@@ -62,7 +62,7 @@ $D_{\mathrm r}$, unless stated otherwise.
 
 From now on we work on
 \[
-D:=D_{\mathrm r},
+D_{\mathrm r},
 \]
 endowed with its relative topology. This convention avoids attributing a
 physical status to points that are formally written but inaccessible.
@@ -70,7 +70,7 @@ physical status to points that are formally written but inaccessible.
 \section{Execution signature and hybrid cells}
 \label{annexe-J-signature}
 
-For $q\in D$, write
+For $q\in D_{\mathrm r}$, write
 \[
 \operatorname{Exec}(q)
 \]
@@ -92,7 +92,7 @@ classification.
 
 For $k\in\mathcal K$, set
 \[
-C_k=\operatorname{int}_D\{q\in D\mid \kappa(q)=k\}.
+C_k=\operatorname{int}_{D_{\mathrm r}}\{q\in D_{\mathrm r}\mid \kappa(q)=k\}.
 \]
 The non-empty connected components of the $C_k$ are called
 \emph{hybrid cells}. The recomposition locus is
@@ -100,7 +100,7 @@ The non-empty connected components of the $C_k$ are called
 \label{eq:annexe-J-K}
 K_\kappa
 =
-D\setminus\bigcup_k C_k.
+D_{\mathrm r}\setminus\bigcup_k C_k.
 \end{equation}
 It contains the points where the signature is not locally constant.
 It may comprise surfaces of event change, corners,
@@ -109,7 +109,7 @@ multiple intersections or more singular sets.
 \begin{encadre}[title={Precaution on scope}]
 $K_\kappa$ is not in itself an appropriation boundary. It marks
 a change of execution type. A recomposition of the schedule may
-be observationally neutral at the resolution $\rho$, and a switch
+be observationally neutral at the resolution $\IWSRes$, and a switch
 of outcome may on the contrary occur far from $K_\kappa$.
 \end{encadre}
 
@@ -118,14 +118,14 @@ of outcome may on the contrary occur far from $K_\kappa$.
 
 Let
 \[
-\widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho
+\widehat\IWSRespMap_{\IWSRes}:D_{\mathrm r}\longrightarrow\mathcal Y_\IWSRes
 \]
 be the response map obtained after fixing the probe and the external
 protocol. For a binary readout, we write
 \[
-A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},
+A=\{q\in D_{\mathrm r}\mid \widehat\IWSRespMap_\IWSRes(q)=1\},
 \qquad
-\Sigma=\partial_D A.
+\IWSFront=\partial_{D_{\mathrm r}} A.
 \]
 
 In a hybrid cell $C$, the succession of the events is fixed.
@@ -137,12 +137,12 @@ E_C:C\longrightarrow \mathcal X_C
 \]
 and a cellwise readout
 \[
-L_C:\mathcal X_C\longrightarrow\mathcal Y_\rho
+L_C:\mathcal X_C\longrightarrow\mathcal Y_\IWSRes
 \]
 such that
 \begin{equation}
 \label{eq:annexe-J-factorisation-cellule}
-\widehat\Omega_\rho|_C=L_C\circ E_C.
+\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C.
 \end{equation}
 This factorization does not claim that $E_C$ is injective nor that
 $L_C$ is continuous for a binary output.
@@ -155,7 +155,7 @@ g_C:C\longrightarrow\mathbb R,
 such that the outcome is given by the sign of $g_C$, outside any
 declared plateau:
 \[
-\widehat\Omega_\rho(q)=1
+\widehat\IWSRespMap_\IWSRes(q)=1
 \quad\Longleftrightarrow\quad
 g_C(q)>0.
 \]
@@ -165,23 +165,23 @@ g_C(q)>0.
 
 Define the cellwise part of the boundary by
 \[
-\Sigma_C=\Sigma\cap C
+\IWSFront_C=\IWSFront\cap C
 \]
 for each hybrid cell $C$, and the seam part by
 \[
-\Sigma_K=\Sigma\cap K_\kappa.
+\IWSFront_K=\IWSFront\cap K_\kappa.
 \]
 Since
 \[
-D=K_\kappa\sqcup\bigsqcup_C C,
+D_{\mathrm r}=K_\kappa\sqcup\bigsqcup_C C,
 \]
 we obtain exactly the disjoint decomposition
 \begin{equation}
 \label{eq:annexe-J-decomposition}
 \boxed{
-\Sigma
+\IWSFront
 =
-\Sigma_K\sqcup\bigsqcup_C\Sigma_C.
+\IWSFront_K\sqcup\bigsqcup_C\IWSFront_C.
 }
 \end{equation}
 This identity is set-theoretic and topological; it asserts no
@@ -192,10 +192,10 @@ describe the possible junction between distinct cellwise pieces.
 \begin{encadre}[title={Proposition \theproposition{} --- Fold and seam of the boundary}]
 Suppose:
 \begin{enumerate}
-\item the execution is deterministic on $D$;
+\item the execution is deterministic on $D_{\mathrm r}$;
 \item the signature $\kappa$ is locally constant outside $K_\kappa$;
 \item on each hybrid cell $C$, a factorization
-$\widehat\Omega_\rho|_C=L_C\circ E_C$ holds;
+$\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ holds;
 \item for the local level-set description, there is a continuous pre-binary
 observable $g_C$ with no sign plateau in the neighborhood considered.
 \end{enumerate}
@@ -205,11 +205,11 @@ Then:
 determined by the continuous deformation of the execution of fixed type;
 locally,
 \[
-\Sigma\cap C=\partial_C\{g_C>0\},
+\IWSFront\cap C=\partial_C\{g_C>0\},
 \]
 and, if $g_C$ is of class $C^1$ and zero is a regular value,
 \[
-\Sigma\cap C=\{g_C=0\};
+\IWSFront\cap C=\{g_C=0\};
 \]
 \item every outcome transition along a continuous path that remains in
 one and the same cell is of type C;
@@ -233,7 +233,7 @@ positive set is contained in the zero level set; in the absence of a sign
 plateau, it is locally equal to it. If zero is a regular value,
 the implicit function theorem gives a local hypersurface.
 
-Consider next a continuous path $\gamma:[a,b]\to D$. If a switch
+Consider next a continuous path $\gamma:[a,b]\to D_{\mathrm r}$. If a switch
 point $t_*$ has a neighborhood sent into a single cell, the
 signature remains constant around $t_*$: the transition is of type C.
 If $\kappa\circ\gamma$ is not locally constant at $t_*$,
@@ -250,7 +250,7 @@ $K_\kappa$. \hfill$\square$
 \section{Transitions along a one-dimensional family}
 \label{annexe-J-chemins}
 
-Let $\gamma:I\to D$ be a continuous family. A point $t_*$ is an
+Let $\gamma:I\to D_{\mathrm r}$ be a continuous family. A point $t_*$ is an
 effective switch if the binary readout takes different values
 on either side of $t_*$. We distinguish:
 
@@ -288,7 +288,7 @@ X_{\mathrm{cut}}(T)=\Phi_T(X_0).
 \]
 The subsequent response then factors in the form
 \[
-\widehat\Omega_\rho(T)
+\widehat\IWSRespMap_\IWSRes(T)
 =
 L\bigl(\Psi(X_{\mathrm{cut}}(T))\bigr),
 \]
@@ -304,15 +304,15 @@ coordinate.
 \section{Recomposition without switch and switch without recomposition}
 \label{annexe-J-independance}
 
-The sets $K_\kappa$ and $\Sigma$ are logically independent.
+The sets $K_\kappa$ and $\IWSFront$ are logically independent.
 Four situations are possible:
 \begin{enumerate}
-\item $q\notin K_\kappa$ and $q\notin\Sigma$: execution and outcome are
+\item $q\notin K_\kappa$ and $q\notin\IWSFront$: execution and outcome are
 locally stable;
-\item $q\notin K_\kappa$ and $q\in\Sigma$: fold of type C;
-\item $q\in K_\kappa$ and $q\notin\Sigma$: observationally neutral
+\item $q\notin K_\kappa$ and $q\in\IWSFront$: fold of type C;
+\item $q\in K_\kappa$ and $q\notin\IWSFront$: observationally neutral
 recomposition;
-\item $q\in K_\kappa$ and $q\in\Sigma$: seam of type K or mixed transition.
+\item $q\in K_\kappa$ and $q\in\IWSFront$: seam of type K or mixed transition.
 \end{enumerate}
 
 This table forbids two frequent confusions: counting the events
@@ -403,7 +403,7 @@ state/protocol dichotomy.
 Proposition~\ref{prop:J-pli-couture} does not assume:
 \begin{itemize}
 \item that $K_\kappa$ be a manifold;
-\item that $\Sigma$ be globally smooth or connected;
+\item that $\IWSFront$ be globally smooth or connected;
 \item that every recomposition change the outcome;
 \item that every switch change the number of events;
 \item that the event times be constant within a cell;
@@ -429,7 +429,7 @@ The signature must remain combinatorial.
 
 \paragraph{Non-uniqueness of the execution.}
 In the presence of multiple solutions or unresolved event
-conflicts, $\kappa$ and $\widehat\Omega$ become multivalued. The
+conflicts, $\kappa$ and $\widehat\IWSRespMap$ become multivalued. The
 proposition must be replaced by a version in terms of correspondences.
 
 \paragraph{Pre-binary plateaus.}
@@ -438,8 +438,8 @@ boundary. The readout convention on the plateau must be defined and
 one must work with the topological boundary of the outcome set.
 
 \paragraph{Tangencies.}
-A path may touch $\Sigma$ without changing outcome. Membership in
-$\gamma^{-1}(\Sigma)$ localizes the candidates, not the effective switches.
+A path may touch $\IWSFront$ without changing outcome. Membership in
+$\gamma^{-1}(\IWSFront)$ localizes the candidates, not the effective switches.
 
 \paragraph{Mixed points.}
 At the intersection of a cellwise fold and $K_\kappa$, attributing a single
@@ -471,9 +471,9 @@ The logical chain is
 \]
 
 The following appendix adds a slow law variable $\gamma$. Two
-presentations will then be able to produce the same response by augmenting
+state--law presentations will then be able to produce the same response by augmenting
 the state, while two different laws will be able to deform the folds
-$\Sigma_C$ or displace the seams $K_\kappa$. The distinction established
+$\IWSFront_C$ or displace the seams $K_\kappa$. The distinction established
 here is therefore necessary in order not to attribute to plasticity a
 variation that would come only from a recomposition of the protocol.
 
@@ -493,8 +493,8 @@ $C_k$ & relative interior of a class of constant signature \\
 $K_\kappa$ & locus where the signature is not locally constant \\
 $E_C$ & cut-state or observation map within a cell \\
 $g_C$ & cellwise pre-binary observable \\
-$\Sigma_C$ & part of the boundary situated within a cell \\
-$\Sigma_K$ & part of the boundary situated on the recomposition locus \\
+$\IWSFront_C$ & part of the boundary situated within a cell \\
+$\IWSFront_K$ & part of the boundary situated on the recomposition locus \\
 C & transition at locally constant signature \\
 K & transition meeting a recomposition of signature \\
 \bottomrule

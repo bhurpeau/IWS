@@ -760,7 +760,7 @@ An initial condition is said to be admissible if
 P_i(0)\in[0,\Theta]
 \qquad\text{for all }i,
 \]
-and if the initial graph belongs to \(\mathcal G_N\).
+and if the initial graph belongs to \(\mathfrak G_N\).
 No further constraint is imposed on
 \(H(0)\), \(V(0)\) or \(\tau(0)\).
 
@@ -1045,7 +1045,7 @@ Two levels must therefore be distinguished:
 \item
   \(R\), the target bound at the beginning and at the end of the control windows;
 \item
-  \(R_b\), the envelope permitted inside those windows.
+  \(\widehat R\), the envelope permitted inside those windows.
 \end{itemize}
 
 Set
@@ -1053,13 +1053,13 @@ Set
 \[
 r_J=(1+q)^N,
 \qquad
-C=\frac{b}{2a},
+R_\infty=\frac{b}{2a},
 \]
 
 and
 
 \[
-R_b=r_J(R+C).
+\widehat R=r_J(R+R_\infty).
 \]
 
 Assume
@@ -1071,7 +1071,7 @@ Assume
 As long as
 
 \[
-\mathcal L\leq R_b,
+\mathcal L\leq \widehat R,
 \]
 
 the norm equivalences provide the bounds
@@ -1079,11 +1079,11 @@ the norm equivalences provide the bounds
 \[
 \|H_i\|
 \leq
-\sqrt{\frac{2R_b}{c^-m_0}},
+\sqrt{\frac{2\widehat R}{c^-m_0}},
 \qquad
 \|V_i\|
 \leq
-\sqrt{\frac{2R_b}{c^-}}.
+\sqrt{\frac{2\widehat R}{c^-}}.
 \]
 
 Between two jumps of the same node, its pressure must rise back from
@@ -1091,19 +1091,19 @@ Between two jumps of the same node, its pressure must rise back from
 at least
 
 \[
-\delta(R_b)
+\delta(\widehat R)
 =
 \frac{(1-r_P)\Theta}
 {
 \kappa_1
-\sqrt{\dfrac{2R_b}{c^-m_0}}
+\sqrt{\dfrac{2\widehat R}{c^-m_0}}
 +
 \kappa_2
-\sqrt{\dfrac{2R_b}{c^-}}
+\sqrt{\dfrac{2\widehat R}{c^-}}
 }.
 \]
 
-In every half-open window of length \(\delta(R_b)\), each
+In every half-open window of length \(\delta(\widehat R)\), each
 node jumps at most once. There are therefore at most \(N\) jumps in
 such a window.
 
@@ -1113,13 +1113,13 @@ with the possible increases at the jumps gives
 \[
 \mathcal L(t)
 \leq
-r_J(R+C)
+r_J(R+R_\infty)
 =
-R_b.
+\widehat R.
 \]
 
 A first-crossing argument therefore shows that
-\(\mathcal L\) cannot exceed \(R_b\) inside the
+\(\mathcal L\) cannot exceed \(\widehat R\) inside the
 window.
 
 At the end of a complete window,
@@ -1129,7 +1129,7 @@ At the end of a complete window,
 \leq
 r_J
 \left[
-e^{-2a\delta(R_b)}R+C
+e^{-2a\delta(\widehat R)}R+R_\infty
 \right].
 \]
 
@@ -1137,7 +1137,7 @@ It then suffices to impose
 
 \[
 \boxed{
-r_J e^{-2a\delta(R_b)}
+r_J e^{-2a\delta(\widehat R)}
 \leq
 \frac12
 }
@@ -1173,7 +1173,7 @@ Under \((S)\) and \((Z_R^\sharp)\), every execution starting from
 \(\mathcal L(0)\leq R\) satisfies
 
 \[
-\mathcal L(t)\leq R_b
+\mathcal L(t)\leq \widehat R
 \]
 
 for all \(t\). The hybrid system is then globally bounded.
@@ -1376,7 +1376,7 @@ The deterministic core does not choose freely between these orders when they are
 \resultheading{Proposition}{prop:t1-historicite-structurelle}{ \texttt{{[}PROP{]}}} The family of nodal Kairos operators is not commutative. The structure obtained depends on the order of the local events.
 \end{quote}
 
-This property will be called \textbf{structural history dependence}.
+This property will be called \textbf{non-commutativity of the Kairos events}.
 
 It establishes that the order of local transformations may modify the structure reached. It does not, however, suffice to prove that the system is non-teleological.
 

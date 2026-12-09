@@ -431,9 +431,9 @@ The origin is a root for every \(g\). In a neighborhood of
 F_g(x)
 =
 x\left[
-a_1(g-g_c)
+a_{g}(g-g_c)
 +
-a_2x
+a_{x}x
 +
 a_3x^2
 +
@@ -444,12 +444,12 @@ a_3x^2
 with
 
 \[
-a_1<0,
+a_{g}<0,
 \qquad
-a_2<0.
+a_{x}<0.
 \]
 
-Since \(a_2\neq0\), the origin and the non-zero branch cross in a
+Since \(a_{x}\neq0\), the origin and the non-zero branch cross in a
 transcritical bifurcation \citep{kuznetsov2004elements}.
 
 \begin{quote}
@@ -479,17 +479,19 @@ The second-order expansion, for the reference parameters, is
 \boxed{
 x_{\mathrm{res}}(g)
 =
--2.1774(g-g_c)
+-2.1779(g-g_c)
 +
-0.3216(g-g_c)^2
+0.3220(g-g_c)^2
 +
 O((g-g_c)^3)
 }.
 \]
 
-The small value of the quadratic coefficient results from a
-near-cancellation between three contributions of the expansion. The general origin
-of this compensation is not yet established.
+The contributions of the second derivative \(m''(r_c)\) to the quadratic
+coefficient cancel exactly, by virtue of the first-order relation;
+the coefficient admits a closed form, established in
+section~\ref{annexe-resistance-second-ordre}, whose value at the
+reference parameters is the one given above.
 
 \section{Stability and Hopf-type loss}\label{t2-stabilite-et-rupture-par-hopf}
 
@@ -641,14 +643,14 @@ set of the autonomous dynamics starting from \(z\).
 from \(z_0\) if
 
 \[
-\omega_0(y_T)=\mathcal A,
+\omega_0(y_T)=\mathcal A_1,
 \qquad
 \omega_0(z_0)=\mathcal A_0,
 \qquad
-\mathcal A\neq\mathcal A_0,
+\mathcal A_1\neq\mathcal A_0,
 \]
 
-where \(\mathcal A_0\) and \(\mathcal A\) are autonomous attractors of
+where \(\mathcal A_0\) and \(\mathcal A_1\) are autonomous attractors of
 \(B\).
 \end{quote}
 
@@ -813,13 +815,13 @@ The coupling reduces to the transformation
 For \(g=0.2\), the existence boundary of the active wells moves from
 
 \[
-\zeta_{\min}=0.3986
+\zeta_{\inf}=0.3986
 \]
 
 to
 
 \[
-\zeta_{\min}=0.3772.
+\zeta_{\inf}=0.3772.
 \]
 
 The predicted common well equals \(3.3116\), against \(3.312\) measured.
@@ -858,7 +860,7 @@ The coupling reduces to
 The antipodal branch disappears when
 
 \[
-\zeta_{\min}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.
+\zeta_{\inf}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.
 \]
 
 For the reference parameters,
@@ -1818,16 +1820,16 @@ Let \(\mathcal H_1\) and \(\mathcal H_2\) be two histories. To
 each history we associate a response function
 
 \[
-\mathcal R_{\mathcal H}(u)
+\mathcal R_{\mathcal H}(\IWSProbe)
 =
 \left(
-T^\ast_{\mathcal H}(u),
-g_{\mathrm{app},\mathcal H}(u),
-\mathcal A_{\infty,\mathcal H}(u)
+T^\ast_{\mathcal H}(\IWSProbe),
+g_{\mathrm{app},\mathcal H}(\IWSProbe),
+\mathcal A_{\infty,\mathcal H}(\IWSProbe)
 \right).
 \]
 
-Two histories are separable by a given family of probes if they lead to different responses.
+This particular notation brings together a critical duration, an intensity threshold and a final attractor; its relation to the observational response, which reads an execution, is situated in Book~III (section~\ref{t3-sondes-lectures-separabilite}). Here, \(\IWSProbe\) is the parameter of a family of probes, defined in Book~III (section~\ref{t3-terrain-frontieres-reponse}). Two histories are separable by a given family of probes if they lead to different responses.
 
 The first question is that of order:
 

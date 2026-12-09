@@ -1,0 +1,5 @@
+EN compilation 1 : b1ab6a7edd4eb26b081612a60fe9b449b89c6437d57ddeb833e3fd2424e5e65e ; 306 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 6 ; underfull 8
+EN compilation 2 : b1ab6a7edd4eb26b081612a60fe9b449b89c6437d57ddeb833e3fd2424e5e65e ; 306 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 6 ; underfull 8
+EN : deux PDF identiques
+FR iws-notations-v1.0 : 77b3e8404cb6a2342e9c42351a5c2193fb8b6d6cbc6744b22e7291722ea1fb4e ; 309 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 2 ; underfull 8
+labels : FR v1.0 525, EN 525 ; absents EN [] ; en plus EN [] ; numéros imprimés différents : 0 []

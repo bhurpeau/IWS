@@ -316,7 +316,7 @@ The analytical expansion is
 \[
 x_{\mathrm{res}}(g)
 =
--2.1774(g-g_c)
+-2.1779(g-g_c)
 +
 0.3220(g-g_c)^2
 +
@@ -330,14 +330,15 @@ It is compared with the numerical root at multiples of \(g_c\).
 g & \text{expansion} & \text{numerical root}\\
 \hline
 2g_c & -0.0709 & -0.0710\\
-3g_c & -0.1411 & -0.1421
+3g_c & -0.1412 & -0.1421
 \end{array}
 \]
 
 The agreement confirms that the near-linearity observed on the branch does not
-come from a mere visual adjustment. It results from the small
-value of the quadratic term after compensation of its different
-contributions.
+come from a mere visual adjustment. It reflects the moderate value,
+at the reference parameters, of the quadratic term, whose closed form
+is established in section~\ref{annexe-resistance-second-ordre}: the
+contributions of \(m''(r_c)\) cancel exactly in it.
 
 \section{Minimum appropriation duration under R0}
 \label{annexe-num-tstar-r0}
@@ -737,7 +738,7 @@ For
 D\lesssim10,
 \]
 
-the variables \(p\), \(\chi\) and \(\theta\) remain strongly
+the variables \(p\), \(\chi\) and \(\theta\) (trace component) remain strongly
 loaded. At \(D=2\), for example,
 
 \[
@@ -854,7 +855,7 @@ c_s=8.
 A first subcritical exposure of duration \(41.9\) is followed
 by a forgetting delay of \(300\).
 
-After this delay:
+After this delay, \(\theta\) denoting the trace component:
 
 \[
 |x|\simeq10^{-18},
@@ -996,7 +997,7 @@ To test a memory specific to the content received, we use a
 vector variable
 
 \[
-\boldsymbol s\in\mathbb R^2.
+\IWSMem\in\mathbb R^2.
 \]
 
 The writing rule at the Kairos event becomes
@@ -1009,7 +1010,7 @@ The writing rule at the Kairos event becomes
 +
 \max\left(
 1+c_s\left\langle
-\boldsymbol s,
+\IWSMem,
 \widehat{\boldsymbol\chi}
 \right\rangle,
 0
@@ -1022,7 +1023,7 @@ The factor
 
 \[
 \left\langle
-\boldsymbol s,
+\IWSMem,
 \widehat{\boldsymbol\chi}
 \right\rangle
 \]
@@ -1112,7 +1113,7 @@ For the same direction, the facilitation is preserved:
 For the orthogonal direction,
 
 \[
-\left\langle\boldsymbol s,u_\perp\right\rangle=0.
+\left\langle\IWSMem,u_\perp\right\rangle=0.
 \]
 
 The preconditioning becomes exactly invisible in the compatibility rule:
@@ -1128,7 +1129,7 @@ relative to the arm without preconditioning.
 For the opposite direction,
 
 \[
-\left\langle\boldsymbol s,-u_1\right\rangle<0.
+\left\langle\IWSMem,-u_1\right\rangle<0.
 \]
 
 The gain of the quanta decreases and the number of appropriating durations becomes
@@ -1158,7 +1159,7 @@ individuated memory}.
 
 It does not yet demonstrate a memory of the identity of the partner. Two distinct partners producing the same projected direction remain indistinguishable for the protocol considered.
 
-It remains to test several partners with neighboring directions, the transferability of a preconditioning, the differential forgetting of the components of \(\boldsymbol s\), the saturation of the vector memory and the effect of the order of several preconditionings.
+It remains to test several partners with neighboring directions, the transferability of a preconditioning, the differential forgetting of the components of \(\IWSMem\), the saturation of the vector memory and the effect of the order of several preconditionings.
 
 \section{Summary of the controls}
 \label{annexe-num-synthese-controles}

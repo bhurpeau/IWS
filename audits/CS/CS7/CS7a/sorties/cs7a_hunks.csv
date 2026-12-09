@@ -1,0 +1,787 @@
+"fichier","hunk","tag","lignes_FR_g0","lignes_FR_v1","lignes_EN","sites","types","statut","detail","FR_avant","FR_apres"
+"main.tex","1","insert","10-9","10-10","","","","rédactionnel","","","\usepackage{iws-notations} % macros sémantiques G0.6 ; copie générée par notations/scripts/render_registry.py"
+"main.tex","3","replace","170-170","171-171","170","L1-R300","substitution","notationnel appliqué","170","Un second voisinage est celui des \textbf{équivalences comportementales}. La bisimulation et la coinduction fournissent une tradition générale pour comparer des systèmes par leurs comportements plutôt que par l’identité de leur représentation interne ; la formulation coalgébrique de Rutten étend notamment ce point de vue à diverses classes de systèmes de transition et de systèmes dynamiques \cite{rutten2000universal,sangiorgi2011bisimulation}. IWS ne prétend cependant pas que son équivalence en réponse soit une bisimulation au sens usuel. Pour une classe d’histoires admissibles \(\mathfrak B\) et une résolution de lecture \(\rho\), deux systèmes y sont déclarés équivalents lorsque leurs cartes de réponse coïncident sur \(\mathfrak B\). Cette équivalence est donc explicitement relative aux expériences autorisées et à ce que l’observateur choisit de lire : elle affirme une indiscernabilité dans un protocole déclaré, non une identité des systèmes comparés. ","Un second voisinage est celui des \textbf{équivalences comportementales}. La bisimulation et la coinduction fournissent une tradition générale pour comparer des systèmes par leurs comportements plutôt que par l’identité de leur représentation interne ; la formulation coalgébrique de Rutten étend notamment ce point de vue à diverses classes de systèmes de transition et de systèmes dynamiques \cite{rutten2000universal,sangiorgi2011bisimulation}. IWS ne prétend cependant pas que son équivalence en réponse soit une bisimulation au sens usuel. Pour une classe d’histoires admissibles \(\mathfrak B\) et une résolution de lecture \(\IWSRes\), deux systèmes y sont déclarés équivalents lorsque leurs cartes de réponse coïncident sur \(\mathfrak B\). Cette équivalence est donc explicitement relative aux expériences autorisées et à ce que l’observateur choisit de lire : elle affirme une indiscernabilité dans un protocole déclaré, non une identité des systèmes comparés. "
+"main.tex","5","replace","176-176","177-177","176","L1-E14","redactionnel","rédactionnel","","La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur expérimentale deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. ","La structure hiérarchique qui en résulte n’est pas non plus spécifique à IWS. La correspondance entre ultramétriques, familles de partitions emboîtées et représentations dendrogrammatiques est classique ; Carlsson et Mémoli en donnent notamment une formulation explicite dans leur étude des méthodes de classification hiérarchique \cite{carlsson2010characterization}. IWS n’en déduit pas une méthode de \textit{clustering}. Le dendrogramme sert seulement à représenter la filtration des classes d’indiscernabilité lorsque l’on augmente la complexité des histoires disponibles. Sa hauteur n’exprime ni une proximité d’état, ni une généalogie, ni une similarité intrinsèque de mécanisme : elle indique jusqu’à quelle profondeur de séparabilité deux systèmes restent interchangeables pour l’observateur déclaré. Cette restriction est explicite dans l’Annexe L. "
+"main.tex","7","replace","316-316","317-317","299","L4-E09","redactionnel","rédactionnel","","\chapter{Équivalence de présentation de la plasticité}\label{annexe-equivalence-presentation-plasticite}","\chapter{Équivalence de présentations état--loi de la plasticité}\label{annexe-equivalence-presentation-plasticite}"
+"IWS_PART_I.tex","1","replace","764-764","764-764","763","L3-R063","substitution","notationnel appliqué","763","et si le graphe initial appartient à \(\mathcal G_N\).","et si le graphe initial appartient à \(\mathfrak G_N\)."
+"IWS_PART_I.tex","3","replace","1049-1049","1049-1049","1048","L3-R049","substitution","notationnel appliqué","1048","  \(R_b\), enveloppe autorisée à l'intérieur de ces fenêtres.","  \(\widehat R\), enveloppe autorisée à l'intérieur de ces fenêtres."
+"IWS_PART_I.tex","5","replace","1057-1057","1057-1057","1056","L3-R040","substitution","notationnel appliqué","1056","C=\frac{b}{2a},","R_\infty=\frac{b}{2a},"
+"IWS_PART_I.tex","7","replace","1063-1063","1063-1063","1062","L3-R050;L3-R041","substitution","notationnel à traiter manuellement","1062:échec","R_b=r_J(R+C).","\widehat R=r_J(R+R_\infty)."
+"IWS_PART_I.tex","9","replace","1075-1075","1075-1075","1074","L3-R051","substitution","notationnel appliqué","1074","\mathcal L\leq R_b,","\mathcal L\leq \widehat R,"
+"IWS_PART_I.tex","11","replace","1083-1083","1083-1083","1082","L3-R052","substitution","notationnel appliqué","1082","\sqrt{\frac{2R_b}{c^-m_0}},","\sqrt{\frac{2\widehat R}{c^-m_0}},"
+"IWS_PART_I.tex","13","replace","1087-1087","1087-1087","1086","L3-R053","substitution","notationnel appliqué","1086","\sqrt{\frac{2R_b}{c^-}}.","\sqrt{\frac{2\widehat R}{c^-}}."
+"IWS_PART_I.tex","15","replace","1095-1095","1095-1095","1094","L3-R054","substitution","notationnel appliqué","1094","\delta(R_b)","\delta(\widehat R)"
+"IWS_PART_I.tex","17","replace","1100-1100","1100-1100","1099","L3-R055","substitution","notationnel appliqué","1099","\sqrt{\dfrac{2R_b}{c^-m_0}}","\sqrt{\dfrac{2\widehat R}{c^-m_0}}"
+"IWS_PART_I.tex","19","replace","1103-1103","1103-1103","1102","L3-R056","substitution","notationnel appliqué","1102","\sqrt{\dfrac{2R_b}{c^-}}","\sqrt{\dfrac{2\widehat R}{c^-}}"
+"IWS_PART_I.tex","21","replace","1107-1107","1107-1107","1106","L3-R057","substitution","notationnel appliqué","1106","Dans toute fenêtre semi-ouverte de longueur \(\delta(R_b)\), chaque","Dans toute fenêtre semi-ouverte de longueur \(\delta(\widehat R)\), chaque"
+"IWS_PART_I.tex","23","replace","1117-1117","1117-1117","1116","L3-R042","substitution","notationnel appliqué","1116","r_J(R+C)","r_J(R+R_\infty)"
+"IWS_PART_I.tex","25","replace","1119-1119","1119-1119","1118","L3-R058","substitution","notationnel à traiter manuellement","1118:échec","R_b.","\widehat R."
+"IWS_PART_I.tex","27","replace","1123-1123","1123-1123","1122","L3-R059","substitution","notationnel appliqué","1122","\(\mathcal L\) ne peut pas dépasser \(R_b\) à l'intérieur de la","\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la"
+"IWS_PART_I.tex","29","replace","1133-1133","1133-1133","1132","L3-R060;L3-R043","substitution","notationnel appliqué","1132","e^{-2a\delta(R_b)}R+C","e^{-2a\delta(\widehat R)}R+R_\infty"
+"IWS_PART_I.tex","31","replace","1141-1141","1141-1141","1140","L3-R061","substitution","notationnel appliqué","1140","r_J e^{-2a\delta(R_b)}","r_J e^{-2a\delta(\widehat R)}"
+"IWS_PART_I.tex","33","replace","1177-1177","1177-1177","1176","L3-R062","substitution","notationnel appliqué","1176","\mathcal L(t)\leq R_b","\mathcal L(t)\leq \widehat R"
+"IWS_PART_I.tex","35","replace","1380-1380","1380-1380","1379","L4-E14","redactionnel","rédactionnel","","Cette propriété sera appelée \textbf{historicité structurelle}.","Cette propriété sera appelée \textbf{non-commutativité des Kairos}."
+"IWS_PART_II.tex","1","replace","434-434","434-434","434","L3-R072","substitution","notationnel appliqué","434","a_1(g-g_c)","a_{g}(g-g_c)"
+"IWS_PART_II.tex","3","replace","436-436","436-436","436","L3-R073","substitution","notationnel appliqué","436","a_2x","a_{x}x"
+"IWS_PART_II.tex","5","replace","447-447","447-447","447","L3-R074","substitution","notationnel appliqué","447","a_1<0,","a_{g}<0,"
+"IWS_PART_II.tex","7","replace","449-449","449-449","449","L3-R075","substitution","notationnel appliqué","449","a_2<0.","a_{x}<0."
+"IWS_PART_II.tex","9","replace","452-452","452-452","452","L3-R076","substitution","notationnel appliqué","452","Comme \(a_2\neq0\), l'origine et la branche non nulle se croisent dans","Comme \(a_{x}\neq0\), l'origine et la branche non nulle se croisent dans"
+"IWS_PART_II.tex","11","replace","482-482","482-482","482","L5-E12","redactionnel","notationnel hors substitution (manuel)","","-2{,}1774(g-g_c)","-2{,}1779(g-g_c)"
+"IWS_PART_II.tex","13","replace","484-484","484-484","484","L5-E12","redactionnel","notationnel hors substitution (manuel)","","0{,}3216(g-g_c)^2","0{,}3220(g-g_c)^2"
+"IWS_PART_II.tex","15","replace","490-492","490-494","490,491,492","A15-E04","redactionnel","rédactionnel","","La faible valeur du coefficient quadratique résulte d'une
+quasi-annulation entre trois contributions du développement. L'origine
+générale de cette compensation n'est pas encore établie.","Les contributions de la dérivée seconde \(m''(r_c)\) au coefficient
+quadratique s'annulent exactement, en vertu de la relation d'ordre un ;
+le coefficient admet une forme close, établie à la
+section~\ref{annexe-resistance-second-ordre}, dont la valeur aux
+paramètres de référence est celle indiquée ci-dessus."
+"IWS_PART_II.tex","17","replace","644-644","646-646","644","L2-R300","substitution","notationnel appliqué","644","\omega_0(y_T)=\mathcal A,","\omega_0(y_T)=\mathcal A_1,"
+"IWS_PART_II.tex","19","replace","648-648","650-650","648","L2-R301","substitution","notationnel appliqué","648","\mathcal A\neq\mathcal A_0,","\mathcal A_1\neq\mathcal A_0,"
+"IWS_PART_II.tex","21","replace","651-651","653-653","651","L2-R302","substitution","notationnel appliqué","651","où \(\mathcal A_0\) et \(\mathcal A\) sont des attracteurs autonomes de","où \(\mathcal A_0\) et \(\mathcal A_1\) sont des attracteurs autonomes de"
+"IWS_PART_II.tex","23","replace","816-816","818-818","816","L5-E18","redactionnel","notationnel hors substitution (manuel)","","\zeta_{\min}=0{,}3986","\zeta_{\inf}=0{,}3986"
+"IWS_PART_II.tex","25","replace","822-822","824-824","822","L5-E18","redactionnel","notationnel hors substitution (manuel)","","\zeta_{\min}=0{,}3772.","\zeta_{\inf}=0{,}3772."
+"IWS_PART_II.tex","27","replace","861-861","863-863","861","L5-E19","redactionnel","notationnel hors substitution (manuel)","","\zeta_{\min}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta.","\zeta_{\inf}\!\left(\frac{\alpha-g}{\beta}\right)=\zeta."
+"IWS_PART_II.tex","29","replace","1822-1822","1824-1824","1821","L2-R242","substitution","notationnel appliqué","1821","\mathcal R_{\mathcal H}(u)","\mathcal R_{\mathcal H}(\IWSProbe)"
+"IWS_PART_II.tex","31","replace","1825-1827","1827-1829","1824,1825,1826","L2-R243;L2-R244;L2-R245","substitution","notationnel appliqué","1824 | 1825 | 1826","T^\ast_{\mathcal H}(u),
+g_{\mathrm{app},\mathcal H}(u),
+\mathcal A_{\infty,\mathcal H}(u)","T^\ast_{\mathcal H}(\IWSProbe),
+g_{\mathrm{app},\mathcal H}(\IWSProbe),
+\mathcal A_{\infty,\mathcal H}(\IWSProbe)"
+"IWS_PART_II.tex","33","replace","1831-1831","1833-1833","1830","L2-E10;L5-E05","redactionnel","rédactionnel","","Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes.","Cette écriture particulière rassemble une durée critique, un seuil d'intensité et un attracteur final ; son rapport avec la réponse observationnelle, qui lit une exécution, est situé au Tome~III (section~\ref{t3-sondes-lectures-separabilite}). Ici, \(\IWSProbe\) est le paramètre d'une famille de sondes, défini au Tome~III (section~\ref{t3-terrain-frontieres-reponse}). Deux histoires sont séparables par une même famille de sondes si elles conduisent à des réponses différentes."
+"IWS_PART_III.tex","1","replace","8-8","8-8","8","L2-R189","substitution","notationnel appliqué","8","\mathcal R_{\mathcal H}(u)","\mathcal R_{\mathcal H}(\IWSProbe)"
+"IWS_PART_III.tex","3","replace","11-13","11-13","11,12,13","L2-R190;L2-R191;L2-R192","substitution","notationnel appliqué","11 | 12 | 13","T^\ast_{\mathcal H}(u),
+g_{\mathrm{app},\mathcal H}(u),
+\mathcal A_{\infty,\mathcal H}(u)","T^\ast_{\mathcal H}(\IWSProbe),
+g_{\mathrm{app},\mathcal H}(\IWSProbe),
+\mathcal A_{\infty,\mathcal H}(\IWSProbe)"
+"IWS_PART_III.tex","5","replace","80-80","80-80","80","L2-R193","substitution","notationnel appliqué","80","Soumise à une intervention ultérieure $u$, la réalisation","Soumise à une intervention ultérieure $\IWSProbe$, la réalisation"
+"IWS_PART_III.tex","7","replace","83-83","83-83","83","L2-R194","substitution","notationnel appliqué","83","\mathcal R_{\mathcal H}(u).","\mathcal R_{\mathcal H}(\IWSProbe)."
+"IWS_PART_III.tex","9","replace","86-86","86-86","86","L2-R195","substitution","notationnel appliqué","86","Deux histoires $\mathcal H_1$ et $\mathcal H_2$, appliquées à deux réalisations comparables du même système initial, demeurent fonctionnellement séparables s'il existe au moins une intervention admissible $u$ telle que","Deux histoires $\mathcal H_1$ et $\mathcal H_2$, appliquées à deux réalisations comparables du même système initial, demeurent fonctionnellement séparables s'il existe au moins une intervention admissible $\IWSProbe$ telle que"
+"IWS_PART_III.tex","11","replace","88-88","88-88","88","L2-R196","substitution","notationnel appliqué","88","\mathcal R_{\mathcal H_1}(u)","\mathcal R_{\mathcal H_1}(\IWSProbe)"
+"IWS_PART_III.tex","13","replace","90-90","90-90","90","L2-R197","substitution","notationnel appliqué","90","\mathcal R_{\mathcal H_2}(u).","\mathcal R_{\mathcal H_2}(\IWSProbe)."
+"IWS_PART_III.tex","15","replace","98-99","98-99","98,99","L2-R198;L2-R199","substitution","notationnel appliqué","98 | 99","\;\xrightarrow{\;u\;}\;
+\mathcal R_{\mathcal H_j}(u),","\;\xrightarrow{\;\IWSProbe\;}\;
+\mathcal R_{\mathcal H_j}(\IWSProbe),"
+"IWS_PART_III.tex","17","replace","187-187","187-187","187","L2-R200","substitution","notationnel appliqué","187","sans qu'il existe nécessairement, parmi les sondes admissibles, une intervention $u$ telle que","sans qu'il existe nécessairement, parmi les sondes admissibles, une intervention $\IWSProbe$ telle que"
+"IWS_PART_III.tex","19","replace","189-189","189-189","189","L2-R201","substitution","notationnel appliqué","189","\mathcal R_{\mathcal H_1}(u)","\mathcal R_{\mathcal H_1}(\IWSProbe)"
+"IWS_PART_III.tex","21","replace","191-191","191-191","191","L2-R202","substitution","notationnel appliqué","191","\mathcal R_{\mathcal H_2}(u).","\mathcal R_{\mathcal H_2}(\IWSProbe)."
+"IWS_PART_III.tex","23","replace","223-223","223-223","223","L2-R203","substitution","notationnel appliqué","223","\mathcal R_{\mathcal H_1\cdot\mathcal H_2}(u)","\mathcal R_{\mathcal H_1\cdot\mathcal H_2}(\IWSProbe)"
+"IWS_PART_III.tex","25","replace","225-225","225-225","225","L2-R204","substitution","notationnel appliqué","225","\mathcal R_{\mathcal H_2\cdot\mathcal H_1}(u)","\mathcal R_{\mathcal H_2\cdot\mathcal H_1}(\IWSProbe)"
+"IWS_PART_III.tex","27","replace","227-227","227-227","227","L2-R205","substitution","notationnel appliqué","227","pour les interventions admissibles $u$.","pour les interventions admissibles $\IWSProbe$."
+"IWS_PART_III.tex","29","replace","300-300","300-300","300","L1-E11","redactionnel","rédactionnel","","On note $\rho$ le choix de ce qui est ainsi retenu. Dans la suite, $\rho$ désignera donc une \emph{lecture}, ou de manière équivalente une résolution d'observation.","On note $\IWSRes$ le choix de ce qui est ainsi retenu. Dans la suite, $\IWSRes$ désignera donc une \emph{résolution d'observation} ; on parle aussi de la lecture $\IWSRes$, en la distinguant des applications de lecture, terminales ou de chemin, de l'Annexe~\ref{annexe-histoires-equivalences}."
+"IWS_PART_III.tex","31","replace","302-302","302-302","302","L1-R227","substitution","notationnel appliqué","302","Le symbole $\rho$ ne décrit pas une variable interne du système. Il appartient au protocole utilisé pour l'interroger.","Le symbole $\IWSRes$ ne décrit pas une variable interne du système. Il appartient au protocole utilisé pour l'interroger."
+"IWS_PART_III.tex","33","replace","306-306","306-306","306","L1-R228","substitution","notationnel appliqué","306","\mathcal R_X^\rho(\mathcal H).","\mathcal R_X^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","35","replace","312-313","312-313","312,313","L1-R229;L1-R230","substitution","notationnel appliqué","312 | 313","\;\xrightarrow{\;\rho\;}\;
+\mathcal R_X^\rho(\mathcal H).","\;\xrightarrow{\;\IWSRes\;}\;
+\mathcal R_X^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","37","replace","333-333","333-333","333","L5-E06","redactionnel","rédactionnel","","L'écriture employée à la fin du Tome II peut maintenant être précisée.","L'écriture employée à la fin du Tome II peut maintenant être située."
+"IWS_PART_III.tex","39","replace","335-335","335-335","335","L2-R080;L2-R206;L5-E06","redactionnel;substitution","rédactionnel","","Lorsque l'état initial $X_0$, la lecture $\rho$ et une famille de sondes paramétrées par $u$ sont laissés implicites, l'expression","Lorsque l'état initial $X_0$, la lecture $\IWSRes$ et une famille de sondes paramétrées par $\IWSProbe$ sont laissés implicites, on abrège en"
+"IWS_PART_III.tex","41","replace","337-337","337-337","337","L2-R207;L5-E06","redactionnel;substitution","notationnel hors substitution (manuel)","","\mathcal R_{\mathcal H_0}(u)","\mathcal R_{\mathcal H_0}(\IWSProbe)"
+"IWS_PART_III.tex","43","replace","339-339","339-339","339","L2-R208;L5-E06","redactionnel;substitution","rédactionnel","","désigne la réponse obtenue après qu'une réalisation initiale a vécu l'histoire $\mathcal H_0$, puis a été soumise à la sonde associée à $u$.","la réponse obtenue après qu'une réalisation initiale a vécu l'histoire $\mathcal H_0$, puis a été soumise à la sonde associée à $\IWSProbe$. Cette abréviation reprend la forme de l'écriture du Tome II sans en identifier les composantes : la durée critique et le seuil d'intensité du triplet y sont des quantités construites sur des familles d'expériences, non des lectures d'une exécution, et l'attracteur final n'y est pas défini en général. La filiation est conceptuelle ; le paramètre $\IWSProbe$ n'y joue pas nécessairement le même rôle, et le raccord formel n'est pas établi."
+"IWS_PART_III.tex","45","replace","343-344","343-344","343,344","L1-R231;L2-R209","substitution","notationnel appliqué","343 | 344","\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\rho
+\bigl(\mathcal H_u\bigr).","\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\IWSRes
+\bigl(\mathcal H_\IWSProbe\bigr)."
+"IWS_PART_III.tex","47","replace","356-356","356-356","356","L1-E12","redactionnel","rédactionnel","","Elles sont dites \emph{équivalentes en réponse} relativement à la classe de sondes \(\mathfrak B\) et à la lecture \(\rho\) lorsque toute histoire admissible produit la même réponse à partir de $X$ et de $Y$ :","Elles sont dites \emph{équivalentes en réponse} relativement à la classe de sondes \(\mathfrak B\) et à la résolution \(\IWSRes\) lorsque toute histoire admissible produit la même réponse à partir de $X$ et de $Y$ :"
+"IWS_PART_III.tex","49","replace","360-360","360-360","360","L1-R232","substitution","notationnel appliqué","360","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"IWS_PART_III.tex","51","replace","364-364","364-364","364","L1-R233","substitution","notationnel appliqué","364","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","53","replace","366-366","366-366","366","L1-R234","substitution","notationnel appliqué","366","\mathcal R_Y^\rho(\mathcal H).","\mathcal R_Y^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","55","replace","378-378","378-378","378","L1-R235","substitution","notationnel appliqué","378","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","57","replace","380-380","380-380","380","L1-R236","substitution","notationnel appliqué","380","\mathcal R_Y^\rho(\mathcal H).","\mathcal R_Y^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","59","replace","383-383","383-383","383","L1-R237","substitution","notationnel appliqué","383","Une telle histoire sera dite \emph{séparatrice} pour $X$ et $Y$ à la lecture $\rho$.","Une telle histoire sera dite \emph{séparatrice} pour $X$ et $Y$ à la lecture $\IWSRes$."
+"IWS_PART_III.tex","61","replace","387-387","387-387","387","L1-R238","substitution","notationnel appliqué","387","X\not\sim_{\mathfrak B,\rho}Y","X\not\sim_{\mathfrak B,\IWSRes}Y"
+"IWS_PART_III.tex","63","replace","391-391","391-391","391","L1-R239","substitution","notationnel appliqué","391","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","65","replace","393-393","393-393","393","L1-R240","substitution","notationnel appliqué","393","\mathcal R_Y^\rho(\mathcal H).","\mathcal R_Y^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","67","replace","407-407","407-407","407","L1-R241","substitution","notationnel appliqué","407","\rho.","\IWSRes."
+"IWS_PART_III.tex","69","replace","420-420","420-420","420","L1-R242","substitution","notationnel appliqué","420","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"IWS_PART_III.tex","71","replace","455-455","455-455","455","L1-R243","substitution","notationnel appliqué","455","\sim_{\mathfrak B,\rho}","\sim_{\mathfrak B,\IWSRes}"
+"IWS_PART_III.tex","73","replace","480-480","480-480","480","L1-R244","substitution","notationnel appliqué","480","(\mathfrak B,\rho).","(\mathfrak B,\IWSRes)."
+"IWS_PART_III.tex","75","replace","707-707","707-707","707","L1-R245","substitution","notationnel appliqué","707","    \sim_{\mathfrak B,\rho}","    \sim_{\mathfrak B,\IWSRes}"
+"IWS_PART_III.tex","77","replace","1006-1006","1006-1006","1006","L1-R246","substitution","notationnel appliqué","1006","\mathcal R_{X_1}^{\rho}(\mathcal L)","\mathcal R_{X_1}^{\IWSRes}(\mathcal L)"
+"IWS_PART_III.tex","79","replace","1008-1008","1008-1008","1008","L1-R247","substitution","notationnel appliqué","1008","\mathcal R_{X_2}^{\rho}(\mathcal L).","\mathcal R_{X_2}^{\IWSRes}(\mathcal L)."
+"IWS_PART_III.tex","81","replace","1015-1015","1015-1015","1015","L1-R248","substitution","notationnel appliqué","1015","\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)","\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)"
+"IWS_PART_III.tex","83","replace","1017-1017","1017-1017","1017","L1-R249","substitution","notationnel appliqué","1017","\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L),","\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L),"
+"IWS_PART_III.tex","85","replace","1026-1026","1026-1026","1026","L1-R250","substitution","notationnel appliqué","1026","\mathcal R_{X_1}^{\rho}(\mathcal L)","\mathcal R_{X_1}^{\IWSRes}(\mathcal L)"
+"IWS_PART_III.tex","87","replace","1028-1028","1028-1028","1028","L1-R251","substitution","notationnel appliqué","1028","\mathcal R_{X_2}^{\rho}(\mathcal L),","\mathcal R_{X_2}^{\IWSRes}(\mathcal L),"
+"IWS_PART_III.tex","89","replace","1030-1030","1030-1030","1030","L1-R252","substitution","notationnel appliqué","1030","\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)","\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)"
+"IWS_PART_III.tex","91","replace","1032-1032","1032-1032","1032","L1-R253","substitution","notationnel appliqué","1032","\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L).","\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L)."
+"IWS_PART_III.tex","93","replace","1082-1082","1082-1082","1082","L1-R254","substitution","notationnel appliqué","1082","\mathcal R_{X_P}^{\rho}(\varepsilon)","\mathcal R_{X_P}^{\IWSRes}(\varepsilon)"
+"IWS_PART_III.tex","95","replace","1084-1084","1084-1084","1084","L1-R255","substitution","notationnel appliqué","1084","\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\varepsilon).","\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\varepsilon)."
+"IWS_PART_III.tex","97","replace","1091-1091","1091-1091","1091","L1-R256","substitution","notationnel appliqué","1091","\mathcal R_{X_P}^{\rho}(C\cdot\mathcal L)","\mathcal R_{X_P}^{\IWSRes}(C\cdot\mathcal L)"
+"IWS_PART_III.tex","99","replace","1093-1093","1093-1093","1093","L1-R257","substitution","notationnel appliqué","1093","\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(C\cdot\mathcal L),","\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(C\cdot\mathcal L),"
+"IWS_PART_III.tex","101","replace","1118-1118","1118-1118","1118","L1-R258","substitution","notationnel appliqué","1118","\mathcal R_{X_0}^{\rho}","\mathcal R_{X_0}^{\IWSRes}"
+"IWS_PART_III.tex","103","replace","1123-1123","1123-1123","1123","L1-R259","substitution","notationnel appliqué","1123","\mathcal R_{X_0}^{\rho}","\mathcal R_{X_0}^{\IWSRes}"
+"IWS_PART_III.tex","105","replace","1223-1223","1223-1223","1223","L1-R260","substitution","notationnel appliqué","1223","\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)","\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)"
+"IWS_PART_III.tex","107","replace","1225-1225","1225-1225","1225","L1-R261","substitution","notationnel appliqué","1225","\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),","\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),"
+"IWS_PART_III.tex","109","replace","1235-1235","1235-1235","1235","L1-R262","substitution","notationnel appliqué","1235","\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)","\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)"
+"IWS_PART_III.tex","111","replace","1237-1237","1237-1237","1237","L1-R263","substitution","notationnel appliqué","1237","\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),","\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),"
+"IWS_PART_III.tex","113","replace","1252-1252","1252-1252","1252","L1-R264","substitution","notationnel appliqué","1252","\mathcal R_{X_{P,\Delta}}^\rho","\mathcal R_{X_{P,\Delta}}^\IWSRes"
+"IWS_PART_III.tex","115","replace","1255-1255","1255-1255","1255","L1-R265","substitution","notationnel appliqué","1255","\mathcal R_{X_{\text{t\'emoin},\Delta}}^\rho","\mathcal R_{X_{\text{t\'emoin},\Delta}}^\IWSRes"
+"IWS_PART_III.tex","117","replace","1385-1385","1385-1385","1385","L1-E13","redactionnel","rédactionnel","","Pour une classe de sondes $\mathfrak B$ et une lecture $\rho$, on note","Pour une classe de sondes $\mathfrak B$ et une résolution $\IWSRes$, on note"
+"IWS_PART_III.tex","119","replace","1387-1387","1387-1387","1387","L1-R266","substitution","notationnel appliqué","1387","\operatorname{Acc}_{\mathfrak B,\rho}(X)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)"
+"IWS_PART_III.tex","121","replace","1392-1392","1392-1392","1392","L1-R267","substitution","notationnel appliqué","1392","\operatorname{Acc}_{\mathfrak B,\rho}(X)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)"
+"IWS_PART_III.tex","123","replace","1395-1395","1395-1395","1395","L1-R268","substitution","notationnel appliqué","1395","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","125","replace","1417-1417","1417-1417","1417","L1-R269","substitution","notationnel appliqué","1417","Une sonde absente de $\mathfrak B$ ne contribue pas à l'accessibilité déclarée. De même, une différence invisible pour $\rho$ ne crée pas deux réponses distinctes dans cet ensemble.","Une sonde absente de $\mathfrak B$ ne contribue pas à l'accessibilité déclarée. De même, une différence invisible pour $\IWSRes$ ne crée pas deux réponses distinctes dans cet ensemble."
+"IWS_PART_III.tex","127","replace","1427-1427","1427-1427","1427","L1-R270","substitution","notationnel appliqué","1427","\operatorname{Acc}_{\mathfrak B,\rho}(X_1)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)"
+"IWS_PART_III.tex","129","replace","1429-1429","1429-1429","1429","L1-R271","substitution","notationnel appliqué","1429","\operatorname{Acc}_{\mathfrak B,\rho}(X_2).","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2)."
+"IWS_PART_III.tex","131","replace","1446-1446","1446-1446","1446","L1-R272","substitution","notationnel appliqué","1446","\operatorname{Acc}_{\mathfrak B,\rho}(X_1)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)"
+"IWS_PART_III.tex","133","replace","1448-1448","1448-1448","1448","L1-R273","substitution","notationnel appliqué","1448","\operatorname{Acc}_{\mathfrak B,\rho}(X_2),","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),"
+"IWS_PART_III.tex","135","replace","1452-1452","1452-1452","1452","L1-R274","substitution","notationnel appliqué","1452","\mathcal R_{X_1}^\rho(\mathcal H)","\mathcal R_{X_1}^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","137","replace","1454-1454","1454-1454","1454","L1-R275","substitution","notationnel appliqué","1454","\mathcal R_{X_2}^\rho(\mathcal H).","\mathcal R_{X_2}^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","139","replace","1479-1479","1479-1479","1479","L1-R276","substitution","notationnel appliqué","1479","\operatorname{Acc}_{\mathfrak B,\rho}(X_{\mathcal H_0})","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_{\mathcal H_0})"
+"IWS_PART_III.tex","141","replace","1481-1481","1481-1481","1481","L1-R277","substitution","notationnel appliqué","1481","\operatorname{Acc}_{\mathfrak B,\rho}(X_0).","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_0)."
+"IWS_PART_III.tex","143","replace","1514-1514","1514-1514","1514","L1-R278","substitution","notationnel appliqué","1514","Une fois $\mathfrak B$ et $\rho$ fixés, la comparaison devient précise.","Une fois $\mathfrak B$ et $\IWSRes$ fixés, la comparaison devient précise."
+"IWS_PART_III.tex","145","replace","1542-1542","1542-1542","1542","L1-R279","substitution","notationnel appliqué","1542","\operatorname{Acc}_{\mathfrak B,\rho}(X_1)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)"
+"IWS_PART_III.tex","147","replace","1544-1544","1544-1544","1544","L1-R280","substitution","notationnel appliqué","1544","\operatorname{Acc}_{\mathfrak B,\rho}(X_2).","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2)."
+"IWS_PART_III.tex","149","replace","1557-1557","1557-1557","1557","L1-R281","substitution","notationnel appliqué","1557","\operatorname{Acc}_{\mathfrak B,\rho}(X_1)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)"
+"IWS_PART_III.tex","151","replace","1559-1559","1559-1559","1559","L1-R282","substitution","notationnel appliqué","1559","\operatorname{Acc}_{\mathfrak B,\rho}(X_2),","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),"
+"IWS_PART_III.tex","153","replace","1567-1567","1567-1567","1567","L1-R283","substitution","notationnel appliqué","1567","\mathcal R_{X_1}^{\rho}(\mathcal H)","\mathcal R_{X_1}^{\IWSRes}(\mathcal H)"
+"IWS_PART_III.tex","155","replace","1569-1569","1569-1569","1569","L1-R284","substitution","notationnel appliqué","1569","\mathcal R_{X_2}^{\rho}(\mathcal H).","\mathcal R_{X_2}^{\IWSRes}(\mathcal H)."
+"IWS_PART_III.tex","157","replace","1579-1579","1579-1579","1579","L1-R285","substitution","notationnel appliqué","1579","\mathcal R_{X_1}^{\rho}(\mathcal H)","\mathcal R_{X_1}^{\IWSRes}(\mathcal H)"
+"IWS_PART_III.tex","159","replace","1581-1581","1581-1581","1581","L1-R286","substitution","notationnel appliqué","1581","\mathcal R_{X_2}^{\rho}(\mathcal H).","\mathcal R_{X_2}^{\IWSRes}(\mathcal H)."
+"IWS_PART_III.tex","161","replace","1628-1628","1628-1628","1628","L1-R287","substitution","notationnel appliqué","1628","\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)","\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)"
+"IWS_PART_III.tex","163","replace","1630-1630","1630-1630","1630","L1-R288","substitution","notationnel appliqué","1630","\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),","\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\mathcal H),"
+"IWS_PART_III.tex","165","replace","1640-1640","1640-1640","1640","L1-R289","substitution","notationnel appliqué","1640","\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)","\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)"
+"IWS_PART_III.tex","167","replace","1642-1642","1642-1642","1642","L1-R290","substitution","notationnel appliqué","1642","\mathcal R_{X_{\text{t\'emoin}}}^{\rho}(\mathcal H),","\mathcal R_{X_{\text{t\'emoin}}}^{\IWSRes}(\mathcal H),"
+"IWS_PART_III.tex","169","replace","1662-1662","1662-1662","1662","L2-R210;L2-R090","substitution","notationnel appliqué","1662","u\in\Omega.","\IWSProbe\in\IWSProbeDom."
+"IWS_PART_III.tex","171","replace","1667-1667","1667-1667","1667","L2-R091","substitution","notationnel appliqué","1667","\Omega\subset\mathbb R^m","\IWSProbeDom\subset\mathbb R^m"
+"IWS_PART_III.tex","173","replace","1671-1671","1671-1671","1671","L2-R092","substitution","notationnel appliqué","1671","relativement à \(\Omega\).","relativement à \(\IWSProbeDom\)."
+"IWS_PART_III.tex","175","replace","1673-1673","1673-1673","1673","L2-R211","substitution","notationnel appliqué","1673","À chaque valeur de $u$ correspond une histoire de sonde","À chaque valeur de $\IWSProbe$ correspond une histoire de sonde"
+"IWS_PART_III.tex","177","replace","1675-1675","1675-1675","1675","L2-R212","substitution","notationnel appliqué","1675","\mathcal H_u.","\mathcal H_\IWSProbe."
+"IWS_PART_III.tex","179","replace","1680-1680","1680-1680","1680","L2-R081;L2-R213","substitution","notationnel appliqué","1680","\mathcal R_X^\rho(\mathcal H_u).","\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe)."
+"IWS_PART_III.tex","181","replace","1683-1683","1683-1683","1683","L2-R093;L2-R214;L2-R094","substitution","notationnel appliqué","1683","Dans certaines régions de \(\Omega\), des sondes proches produisent la même réponse. Dans d'autres, une faible variation de $u$ suffit à produire une issue différente. L'espace des sondes se trouve ainsi partagé en régions de réponse. Pour une réponse donnée, la frontière topologique de sa région dans \(\Omega\) constitue une frontière de réponse. Deux réalisations issues d'histoires différentes peuvent avoir les mêmes réponses accessibles tout en ne partageant pas la même organisation de ces régions. Une histoire peut ainsi modifier la manière dont les réponses se répartissent dans l'espace des sondes sans en créer ni en supprimer. Elle peut aussi ouvrir ou fermer une région entière. Dans les deux cas, la comparaison des seuls ensembles accessibles ne suffit plus, il faut examiner la géométrie de leur répartition.","Dans certaines régions de \(\IWSProbeDom\), des sondes proches produisent la même réponse. Dans d'autres, une faible variation de $\IWSProbe$ suffit à produire une issue différente. L'espace des sondes se trouve ainsi partagé en régions de réponse. Pour une réponse donnée, la frontière topologique de sa région dans \(\IWSProbeDom\) constitue une frontière de réponse. Deux réalisations issues d'histoires différentes peuvent avoir les mêmes réponses accessibles tout en ne partageant pas la même organisation de ces régions. Une histoire peut ainsi modifier la manière dont les réponses se répartissent dans l'espace des sondes sans en créer ni en supprimer. Elle peut aussi ouvrir ou fermer une région entière. Dans les deux cas, la comparaison des seuls ensembles accessibles ne suffit plus, il faut examiner la géométrie de leur répartition."
+"IWS_PART_III.tex","183","replace","1704-1704","1704-1704","1704","L6-E03;L6-E01","redactionnel","rédactionnel","","\caption{Exemple numérique de sections d'une frontière de réponse pour une sonde fixée. La première coupe montre la branche de seuil sur la section alignée ; les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées. La construction et les contrôles numériques sont donnés à l'Annexe~I.}","\caption{Exemple numérique de sections d'une frontière de réponse pour une sonde fixée. La première coupe montre la branche de seuil sur la section alignée ; les deux autres montrent sa variation lorsque des variables lentes résiduelles sont conservées. Les points marqués \emph{histoires reelles (F-III.6, $D\geq 15$)} proviennent de la note de travail \texttt{NOTE\_FIII6\_REGIMES.md} du dépôt \texttt{IWS\_1}, et non d'une figure du volume ; $D$ y désigne le délai d'oubli. La construction et les contrôles numériques sont donnés à l'Annexe~I. Dans la figure, $\Sigma_P$ désigne la frontière d'appropriation $\IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}$ de l'Annexe~I, pour la sonde de durée $T_2=80$ et la résolution binaire de bassin.}"
+"IWS_PART_III.tex","185","replace","1711-1711","1711-1711","1711","L2-R215;L2-R095;L2-R216;L2-R217;L2-R082;L2-R218;L2-R083;L2-R219","substitution","notationnel appliqué","1711","Considérons une famille de sondes paramétrées par $u\in\Omega$. À chaque valeur de $u$ correspond une histoire de sonde \(\mathcal H_u\). On fixe une réalisation $X$ et une lecture $\rho$. Pour chaque $u$, la sonde produit une réponse \(\mathcal R_X^\rho(\mathcal H_u)\).","Considérons une famille de sondes paramétrées par $\IWSProbe\in\IWSProbeDom$. À chaque valeur de $\IWSProbe$ correspond une histoire de sonde \(\mathcal H_\IWSProbe\). On fixe une réalisation $X$ et une lecture $\IWSRes$. Pour chaque $\IWSProbe$, la sonde produit une réponse \(\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe)\)."
+"IWS_PART_III.tex","187","replace","1720-1720","1720-1720","1720","L2-R220;L2-R096","substitution","notationnel appliqué","1720","u\in\Omega","\IWSProbe\in\IWSProbeDom"
+"IWS_PART_III.tex","189","replace","1722-1722","1722-1722","1722","L2-R084;L2-R221","substitution","notationnel appliqué","1722","\mathcal R_X^\rho(\mathcal H_u)=A","\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe)=A"
+"IWS_PART_III.tex","191","replace","1728-1728","1728-1728","1728","L2-R222","substitution","notationnel appliqué","1728","Il s'agit d'une région de l'espace des sondes. Deux valeurs proches de $u$ peuvent appartenir à la même région. Elles produisent alors la même réponse. Elles peuvent aussi appartenir à deux régions différentes. Une faible variation de la sonde suffit alors à changer d'issue. La forme de ces régions donne une première description de l'organisation du profil de réponse dans la famille étudiée.","Il s'agit d'une région de l'espace des sondes. Deux valeurs proches de $\IWSProbe$ peuvent appartenir à la même région. Elles produisent alors la même réponse. Elles peuvent aussi appartenir à deux régions différentes. Une faible variation de la sonde suffit alors à changer d'issue. La forme de ces régions donne une première description de l'organisation du profil de réponse dans la famille étudiée."
+"IWS_PART_III.tex","193","replace","1736-1736","1736-1736","1736","L2-R223;L2-R097","substitution","notationnel appliqué","1736","u\in\Omega","\IWSProbe\in\IWSProbeDom"
+"IWS_PART_III.tex","195","replace","1738-1738","1738-1738","1738","L2-R224","substitution","notationnel appliqué","1738","\mathcal H_u,","\mathcal H_\IWSProbe,"
+"IWS_PART_III.tex","197","replace","1740-1740","1740-1740","1740","L1-R291","substitution","notationnel appliqué","1740","avec la même lecture $\rho$.","avec la même lecture $\IWSRes$."
+"IWS_PART_III.tex","199","replace","1750-1750","1750-1750","1750","L2-R098","substitution","notationnel appliqué","1750","\partial_\Omega S_A(X_1)","\partial_\IWSProbeDom S_A(X_1)"
+"IWS_PART_III.tex","201","replace","1752-1752","1752-1752","1752","L2-R099","substitution","notationnel appliqué","1752","\partial_\Omega S_A(X_2).","\partial_\IWSProbeDom S_A(X_2)."
+"IWS_PART_III.tex","203","replace","1774-1774","1774-1774","1774","L2-R100","substitution","notationnel appliqué","1774","tout en occupant des parties différentes de $\Omega$.","tout en occupant des parties différentes de $\IWSProbeDom$."
+"IWS_PART_III.tex","205","replace","1782-1782","1782-1782","1782","L2-R101","substitution","notationnel appliqué","1782","\partial_\Omega S_A(X_1)","\partial_\IWSProbeDom S_A(X_1)"
+"IWS_PART_III.tex","207","replace","1784-1784","1784-1784","1784","L2-R102","substitution","notationnel appliqué","1784","\partial_\Omega S_A(X_2),","\partial_\IWSProbeDom S_A(X_2),"
+"IWS_PART_III.tex","209","replace","1788-1788","1788-1788","1788","L2-R103","substitution","notationnel appliqué","1788","Cette comparaison ne suppose pas encore que la frontière soit lisse, ni même qu'elle puisse être décrite par une fonction. Elle demande seulement que les régions de réponse soient définies dans le même espace $\Omega$ et avec la même lecture.","Cette comparaison ne suppose pas encore que la frontière soit lisse, ni même qu'elle puisse être décrite par une fonction. Elle demande seulement que les régions de réponse soient définies dans le même espace $\IWSProbeDom$ et avec la même lecture."
+"IWS_PART_III.tex","211","replace","1804-1804","1804-1804","1804","L2-R104","substitution","notationnel appliqué","1804","\partial_\Omega S_A(X)","\partial_\IWSProbeDom S_A(X)"
+"IWS_PART_III.tex","213","replace","1808-1808","1808-1808","1808","L2-R105;L2-R085","substitution","notationnel appliqué","1808","(X,\Omega,\rho).","(X,\IWSProbeDom,\IWSRes)."
+"IWS_PART_III.tex","215","replace","1833-1833","1833-1833","1833","L2-R225;L2-R106","substitution","notationnel appliqué","1833","u\in\Omega\subset\mathbb R.","\IWSProbe\in\IWSProbeDom\subset\mathbb R."
+"IWS_PART_III.tex","217","replace","1838-1838","1838-1838","1838","L2-R226;L2-R227","substitution","notationnel appliqué","1838","u<u^\ast.","\IWSProbe<\IWSProbe^\ast."
+"IWS_PART_III.tex","219","replace","1843-1843","1843-1843","1843","L2-R228;L2-R229","substitution","notationnel appliqué","1843","u=u^\ast.","\IWSProbe=\IWSProbe^\ast."
+"IWS_PART_III.tex","221","replace","1848-1848","1848-1848","1848","L2-R230;L2-R231","substitution","notationnel appliqué","1848","u=u^\ast_{\mathcal H_0}.","\IWSProbe=\IWSProbe^\ast_{\mathcal H_0}."
+"IWS_PART_III.tex","223","replace","1853-1853","1853-1853","1853","L2-R232;L2-R233","substitution","notationnel appliqué","1853","u^\ast_{\mathcal H_0}\neq u^\ast,","\IWSProbe^\ast_{\mathcal H_0}\neq \IWSProbe^\ast,"
+"IWS_PART_III.tex","225","replace","1865-1865","1865-1865","1865","L2-R234;L2-R107","substitution","notationnel appliqué","1865","u\in\Omega\subset\mathbb R^m,","\IWSProbe\in\IWSProbeDom\subset\mathbb R^m,"
+"IWS_PART_III.tex","227","replace","1910-1910","1910-1910","1910","L1-R292","substitution","notationnel appliqué","1910","\operatorname{Acc}_{\mathfrak B,\rho}(X_1)","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)"
+"IWS_PART_III.tex","229","replace","1912-1912","1912-1912","1912","L1-R293","substitution","notationnel appliqué","1912","\operatorname{Acc}_{\mathfrak B,\rho}(X_2).","\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2)."
+"IWS_PART_III.tex","231","replace","1974-1974","1974-1974","1974","L2-R108;L2-R086","substitution","notationnel appliqué","1974","\mathcal G_{\Omega,\rho}(X).","\mathcal G_{\IWSProbeDom,\IWSRes}(X)."
+"IWS_PART_III.tex","233","replace","1993-1993","1993-1993","1993","L2-R109;L2-R087","substitution","notationnel appliqué","1993","\mathcal G_{\Omega,\rho}(X).","\mathcal G_{\IWSProbeDom,\IWSRes}(X)."
+"IWS_PART_III.tex","235","replace","2000-2000","2000-2000","2000","L2-R110;L2-R088","substitution","notationnel appliqué","2000","\mathcal G_{\Omega,\rho}(X_1)","\mathcal G_{\IWSProbeDom,\IWSRes}(X_1)"
+"IWS_PART_III.tex","237","replace","2002-2002","2002-2002","2002","L2-R111;L2-R089","substitution","notationnel appliqué","2002","\mathcal G_{\Omega,\rho}(X_2),","\mathcal G_{\IWSProbeDom,\IWSRes}(X_2),"
+"IWS_PART_III.tex","239","replace","2069-2069","2069-2069","2069","L2-R235","substitution","notationnel appliqué","2069","paramètre $u$ varie.","paramètre $\IWSProbe$ varie."
+"IWS_PART_III.tex","241","replace","2084-2084","2084-2084","2084","L2-R112","substitution","notationnel appliqué","2084","Nous parlerons de pli lorsqu'une telle structure résulte localement de la géométrie de la frontière dans l'espace des sondes. Le pli ne crée pas nécessairement une nouvelle réponse. Il peut modifier seulement la manière dont des réponses déjà accessibles sont distribuées dans $\Omega$. Il dépend également de la famille de sondes choisie.","Nous parlerons de pli lorsqu'une telle structure résulte localement de la géométrie de la frontière dans l'espace des sondes. Le pli ne crée pas nécessairement une nouvelle réponse. Il peut modifier seulement la manière dont des réponses déjà accessibles sont distribuées dans $\IWSProbeDom$. Il dépend également de la famille de sondes choisie."
+"IWS_PART_III.tex","243","replace","2143-2143","2143-2143","2143","L2-R236;L2-R113","substitution","notationnel appliqué","2143","u^\ast\in\Omega","\IWSProbe^\ast\in\IWSProbeDom"
+"IWS_PART_III.tex","245","replace","2149-2149","2149-2149","2149","L2-R237","substitution","notationnel appliqué","2149","u^\ast","\IWSProbe^\ast"
+"IWS_PART_III.tex","247","replace","2159-2159","2159-2159","2159","L2-R238","substitution","notationnel appliqué","2159","Il peut aussi apparaître parce que l'une des régions se termine, se sépare ou devient trop mince pour persister au-delà de ce voisinage. La seule liste des réponses présentes ne suffit donc plus. Il faut examiner la manière dont leurs régions se raccordent autour de $u^\ast$.","Il peut aussi apparaître parce que l'une des régions se termine, se sépare ou devient trop mince pour persister au-delà de ce voisinage. La seule liste des réponses présentes ne suffit donc plus. Il faut examiner la manière dont leurs régions se raccordent autour de $\IWSProbe^\ast$."
+"IWS_PART_III.tex","249","replace","2179-2179","2179-2179","2179","L6-E02","redactionnel","rédactionnel","","\caption{Carte numérique d'un raccord de régions de réponse dans un plan de sondes. La couleur code le calendrier événementiel et le bord la classe d'issue ; les changements de calendrier et les changements d'issue ne coïncident donc pas partout. Ce cas sert de contrôle à la distinction entre recomposition hybride et déformation continue développée à l'Annexe~J.}","\caption{Carte numérique d'un raccord de régions de réponse dans un plan de sondes. La couleur code le calendrier événementiel et le bord la classe d'issue ; les changements de calendrier et les changements d'issue ne coïncident donc pas partout. Ce cas sert de contrôle à la distinction entre recomposition hybride et déformation continue développée à l'Annexe~J. Dans la figure, $\Sigma_P$ désigne la frontière d'appropriation notée $\IWSFront=\partial_{D_{\mathrm r}}A$ à l'Annexe~J, la sonde et le protocole extérieur étant fixés.}"
+"IWS_PART_III.tex","251","replace","2239-2239","2239-2239","2239","L1-R294","substitution","notationnel appliqué","2239","Soit un protocole d'observation déclaré \((\mathfrak B,\rho)\), dans","Soit un protocole d'observation déclaré \((\mathfrak B,\IWSRes)\), dans"
+"IWS_PART_III.tex","253","replace","2243-2243","2243-2243","2243","L2-R239;L2-R114","substitution","notationnel appliqué","2243","u\in\Omega\subset\mathbb R^m.","\IWSProbe\in\IWSProbeDom\subset\mathbb R^m."
+"IWS_PART_III.tex","255","replace","2250-2250","2250-2250","2250","L2-R115","substitution","notationnel appliqué","2250","S_A(X)\subset\Omega","S_A(X)\subset\IWSProbeDom"
+"IWS_PART_III.tex","257","replace","2270-2270","2270-2270","2270","L1-R295","substitution","notationnel appliqué","2270","Une même réalisation peut conduire à des géométries de réponse différentes lorsque le protocole d'observation $(\mathfrak B,\rho)$ est modifié. La géométrie de réponse n'est donc jamais une propriété absolue du système. Elle est toujours relative au protocole déclaré.","Une même réalisation peut conduire à des géométries de réponse différentes lorsque le protocole d'observation $(\mathfrak B,\IWSRes)$ est modifié. La géométrie de réponse n'est donc jamais une propriété absolue du système. Elle est toujours relative au protocole déclaré."
+"IWS_PART_III.tex","259","replace","2357-2357","2357-2357","2357","L1-R296","substitution","notationnel appliqué","2357","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"IWS_PART_III.tex","261","replace","2361-2361","2361-2361","2361","L1-R297","substitution","notationnel appliqué","2361","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"IWS_PART_III.tex","263","replace","2363-2363","2363-2363","2363","L1-R298","substitution","notationnel appliqué","2363","\mathcal R_Y^\rho(\mathcal H).","\mathcal R_Y^\IWSRes(\mathcal H)."
+"IWS_PART_III.tex","265","replace","2368-2368","2368-2368","2368","L2-R116","substitution","notationnel appliqué","2368","\mathfrak B_\Omega","\mathfrak B_\IWSProbeDom"
+"IWS_PART_III.tex","267","replace","2370-2370","2370-2370","2370","L2-R240;L2-R241;L2-R117","substitution","notationnel appliqué","2370","\{\mathcal H_u\,;\,u\in\Omega\}","\{\mathcal H_\IWSProbe\,;\,\IWSProbe\in\IWSProbeDom\}"
+"IWS_PART_III.tex","269","replace","2386-2386","2386-2386","2386","L1-R299","substitution","notationnel appliqué","2386","\ell_{c,\mathfrak B,\rho}(X,Y)","\ell_{c,\mathfrak B,\IWSRes}(X,Y)"
+"TABLE_ENONCES.tex","1","replace","27-27","27-27","27","L4-E15","redactionnel","rédactionnel","","\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Historicité structurelle des Kairos & règles de Kairos \\","\ref{prop:t1-historicite-structurelle} & \texttt{{[}PROP{]}} & Non-commutativité des Kairos & règles de Kairos \\"
+"TABLE_ENONCES.tex","3","replace","77-77","77-77","77","L4-E08","redactionnel","rédactionnel","","\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & Équivalence de présentation de la plasticité & K.1 + P1--P6 \\","\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & Équivalence de présentations état--loi de la plasticité & K.1 + P1--P6 \\"
+"Annexes/IWS_ANNEXE_A.tex","1","replace","979-979","979-979","979","L5-E08","redactionnel","rédactionnel","","avec \(r_V,r_P\in[0,1)\).","avec \(r_V,r_P\in[0,1)\). Comme \(P_{i^\ast}^-=\Theta\) au saut (section~\ref{annexe-existence-saut-bien-defini}), cette écriture est la spécialisation, au déclenchement exact au seuil, de la règle générale \(P_{i^\ast}^+=r_PP_{i^\ast}^-\) (section~\ref{t1-relaxation-locale})."
+"Annexes/IWS_ANNEXE_B.tex","1","replace","748-748","748-748","745","L5-E09","redactionnel","rédactionnel","","Après un saut,","Après un saut, déclenché exactement au seuil (\(P_i^-=\Theta\), section~\ref{annexe-existence-saut-bien-defini}), la règle générale \(P_i^+=r_PP_i^-\) donne"
+"Annexes/IWS_ANNEXE_B.tex","3","replace","815-815","815-815","812","L3-R044","substitution","notationnel appliqué","812","C=\frac{b}{2a},","R_\infty=\frac{b}{2a},"
+"Annexes/IWS_ANNEXE_B.tex","5","replace","824-824","824-824","821","L3-R045","substitution","notationnel appliqué","821","r_J(R+C)","r_J(R+R_\infty)"
+"Annexes/IWS_ANNEXE_B.tex","7","replace","841-841","841-841","838","L3-R046","substitution","notationnel appliqué","838","r_J\bigl(R+C\bigr)","r_J\bigl(R+R_\infty\bigr)"
+"Annexes/IWS_ANNEXE_B.tex","9","replace","857-857","857-857","854","L3-R047","substitution","notationnel appliqué","854","e^{-2a\delta(\widehat R)}R+C","e^{-2a\delta(\widehat R)}R+R_\infty"
+"Annexes/IWS_ANNEXE_B.tex","11","replace","861-861","861-861","858","L3-R048","substitution","notationnel appliqué","858","La quantité \(\widehat R=r_J(R+C)\) est d'abord déterminée par le","La quantité \(\widehat R=r_J(R+R_\infty)\) est d'abord déterminée par le"
+"Annexes/IWS_ANNEXE_C.tex","1","replace","71-71","71-71","71","L3-R001;L3-R002","substitution","notationnel appliqué","71","\theta=(\vartheta,\vartheta)","\theta=(\IWSDiag,\IWSDiag)"
+"Annexes/IWS_ANNEXE_C.tex","3","replace","203-203","203-203","203","L5-E10","redactionnel","rédactionnel","","priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut,","priorité sélectionne d'abord un nœud \(i^\ast\). Après ce saut, puisque \(P_{i^\ast}^-=\Theta\),"
+"Annexes/IWS_ANNEXE_C.tex","5","replace","836-836","836-836","836","L3-R003;L3-R004","substitution","notationnel appliqué","836","\(\theta=(\vartheta,\vartheta)\),","\(\theta=(\IWSDiag,\IWSDiag)\),"
+"Annexes/IWS_ANNEXE_C.tex","7","replace","839-839","839-839","839","L3-R005","substitution","notationnel appliqué","839","\|\theta\|=\sqrt2\,|\vartheta|.","\|\theta\|=\sqrt2\,|\IWSDiag|."
+"Annexes/IWS_ANNEXE_C.tex","9","replace","974-976","974-974","974,975,976","L3-E01","redactionnel","rédactionnel","","x=h,
+\qquad
+\vartheta=\theta.","x=h\,;"
+"Annexes/IWS_ANNEXE_C.tex","11","insert","978-977","976-976","","L3-E01","redactionnel","rédactionnel","","","la trace \(\theta\) est alors scalaire."
+"Annexes/IWS_ANNEXE_C.tex","13","replace","988-988","987-987","988","L3-R006","substitution","notationnel appliqué","988","-\Gamma(\vartheta)v","-\Gamma(\theta)v"
+"Annexes/IWS_ANNEXE_C.tex","15","replace","990-990","989-989","990","L3-R007","substitution","notationnel appliqué","990","m(\vartheta)x","m(\theta)x"
+"Annexes/IWS_ANNEXE_C.tex","17","replace","996-996","995-995","996","L3-R008","substitution","notationnel appliqué","996","\dot\vartheta","\dot\theta"
+"Annexes/IWS_ANNEXE_C.tex","19","replace","998-998","997-997","998","L3-R009","substitution","notationnel appliqué","998","\alpha\tanh x-\beta\vartheta,","\alpha\tanh x-\beta\theta,"
+"Annexes/IWS_ANNEXE_C.tex","21","replace","1004-1004","1003-1003","1004","L3-R010","substitution","notationnel appliqué","1004","m(\vartheta)","m(\theta)"
+"Annexes/IWS_ANNEXE_C.tex","23","replace","1006-1007","1005-1006","1006,1007","L3-R011;L3-R012","substitution","notationnel appliqué","1006 | 1007","\frac{1+\vartheta^2}
+{1+(1+\lambda)\vartheta^2}.","\frac{1+\theta^2}
+{1+(1+\lambda)\theta^2}."
+"Annexes/IWS_ANNEXE_C.tex","25","replace","1013-1013","1012-1012","1013","L3-R013","substitution","notationnel appliqué","1013","\vartheta^\ast","\theta^\ast"
+"Annexes/IWS_ANNEXE_C.tex","27","replace","1035-1035","1034-1034","1035","L3-R014","substitution","notationnel appliqué","1035","m(\vartheta^\ast),","m(\theta^\ast),"
+"Annexes/IWS_ANNEXE_C.tex","29","replace","1043-1043","1042-1042","1043","L3-R015","substitution","notationnel appliqué","1043","-m'(\vartheta^\ast)x^\ast","-m'(\theta^\ast)x^\ast"
+"Annexes/IWS_ANNEXE_C.tex","31","replace","1046-1046","1045-1045","1046","L3-R016","substitution","notationnel appliqué","1046","2\lambda\vartheta^\ast x^\ast","2\lambda\theta^\ast x^\ast"
+"Annexes/IWS_ANNEXE_C.tex","33","replace","1049-1049","1048-1048","1049","L3-R017","substitution","notationnel appliqué","1049","1+(1+\lambda)(\vartheta^\ast)^2","1+(1+\lambda)(\theta^\ast)^2"
+"Annexes/IWS_ANNEXE_C.tex","35","replace","1054-1054","1053-1053","1054","L3-R018","substitution","notationnel appliqué","1054","Le produit \(\vartheta^\ast x^\ast\) est positif, donc \(b_\ast>0\).","Le produit \(\theta^\ast x^\ast\) est positif, donc \(b_\ast>0\)."
+"Annexes/IWS_ANNEXE_C.tex","37","replace","1073-1073","1072-1072","1073","L3-R019","substitution","notationnel appliqué","1073","\gamma_0+\gamma_1|\vartheta^\ast|.","\gamma_0+\gamma_1|\theta^\ast|."
+"Annexes/IWS_ANNEXE_C.tex","39","replace","1142-1142","1141-1141","1142","L3-R020","substitution","notationnel appliqué","1142","m'(\vartheta^\ast)","m'(\theta^\ast)"
+"Annexes/IWS_ANNEXE_C.tex","41","replace","1241-1241","1240-1240","1241","L3-R021","substitution","notationnel appliqué","1241","\theta^\ast=(\vartheta^\ast,0),","\theta^\ast=(\theta_1^\ast,0),"
+"Annexes/IWS_ANNEXE_C.tex","43","replace","1247-1247","1246-1246","1247","L3-R022","substitution","notationnel appliqué","1247","\vartheta^\ast=k\tanh x^\ast.","\theta_1^\ast=k\tanh x^\ast."
+"Annexes/IWS_ANNEXE_C.tex","45","replace","1259-1259","1258-1258","1259","L3-R023","substitution","notationnel appliqué","1259","m(\vartheta^\ast)&0\\","m(\theta_1^\ast)&0\\"
+"Annexes/IWS_ANNEXE_C.tex","47","replace","1271-1271","1270-1270","1271","L3-R024","substitution","notationnel appliqué","1271","\lambda\vartheta^\ast x^\ast","\lambda\theta_1^\ast x^\ast"
+"Annexes/IWS_ANNEXE_C.tex","49","replace","1273-1273","1272-1272","1273","L3-R025","substitution","notationnel appliqué","1273","1+(1+\lambda)(\vartheta^\ast)^2","1+(1+\lambda)(\theta_1^\ast)^2"
+"Annexes/IWS_ANNEXE_C.tex","51","replace","1343-1343","1342-1342","1343","L3-R026;L3-R027","substitution","notationnel appliqué","1343","\theta^\ast=(\vartheta^\ast,\vartheta^\ast).","\theta^\ast=(\IWSDiag^\ast,\IWSDiag^\ast)."
+"Annexes/IWS_ANNEXE_C.tex","53","replace","1376-1376","1375-1375","1376","L3-R028","substitution","notationnel appliqué","1376","\sqrt2\,|\vartheta^\ast|,","\sqrt2\,|\IWSDiag^\ast|,"
+"Annexes/IWS_ANNEXE_C.tex","55","replace","1398-1398","1397-1397","1398","L3-R029","substitution","notationnel appliqué","1398","non en \(|\vartheta^\ast|\) comme dans la section en dimension un.","non en \(|\theta^\ast|\) comme dans la section en dimension un."
+"Annexes/IWS_ANNEXE_C.tex","57","replace","1736-1736","1735-1735","1736","L3-R030;L3-R031","substitution","notationnel appliqué","1736","\theta=(\vartheta,\vartheta).","\theta=(\IWSDiag,\IWSDiag)."
+"Annexes/IWS_ANNEXE_C.tex","59","replace","1752-1752","1751-1751","1752","L3-R032","substitution","notationnel appliqué","1752","\sqrt2\,|\vartheta|.","\sqrt2\,|\IWSDiag|."
+"Annexes/IWS_ANNEXE_C.tex","61","replace","1760-1760","1759-1759","1760","L3-R033","substitution","notationnel appliqué","1760","m(\sqrt2|\vartheta|)h,","m(\sqrt2|\IWSDiag|)h,"
+"Annexes/IWS_ANNEXE_C.tex","63","replace","1781-1781","1780-1780","1781","L3-R034","substitution","notationnel appliqué","1781","-\Gamma(\sqrt2|\vartheta|)y","-\Gamma(\sqrt2|\IWSDiag|)y"
+"Annexes/IWS_ANNEXE_C.tex","65","replace","1783-1783","1782-1782","1783","L3-R035","substitution","notationnel appliqué","1783","m(\sqrt2|\vartheta|)x","m(\sqrt2|\IWSDiag|)x"
+"Annexes/IWS_ANNEXE_C.tex","67","replace","1789-1789","1788-1788","1789","L3-R036","substitution","notationnel appliqué","1789","\dot\vartheta","\dot\IWSDiag"
+"Annexes/IWS_ANNEXE_C.tex","69","replace","1791-1791","1790-1790","1791","L3-R037","substitution","notationnel appliqué","1791","\alpha\tanh x-\beta\vartheta.","\alpha\tanh x-\beta\IWSDiag."
+"Annexes/IWS_ANNEXE_C.tex","71","replace","1800-1800","1799-1799","1800","L3-R038","substitution","notationnel appliqué","1800","\dot\vartheta","\dot\IWSDiag"
+"Annexes/IWS_ANNEXE_C.tex","73","replace","1806-1806","1805-1805","1806","L3-R039","substitution","notationnel appliqué","1806","\beta\vartheta.","\beta\IWSDiag."
+"Annexes/IWS_ANNEXE_D.tex","1","replace","661-661","661-661","661","L3-R064","substitution","notationnel appliqué","661","a_1\delta","a_{g}\delta"
+"Annexes/IWS_ANNEXE_D.tex","3","replace","663-663","663-663","663","L3-R065","substitution","notationnel appliqué","663","a_2x","a_{x}x"
+"Annexes/IWS_ANNEXE_D.tex","5","replace","679-679","679-679","679","L3-R066","substitution","notationnel appliqué","679","a_1=m_1B,","a_{g}=m_1B,"
+"Annexes/IWS_ANNEXE_D.tex","7","replace","683-683","683-683","683","L3-R067","substitution","notationnel appliqué","683","a_2=m_1A,","a_{x}=m_1A,"
+"Annexes/IWS_ANNEXE_D.tex","9","replace","721-721","721-721","721","L3-R068;L3-R069","substitution","notationnel appliqué","721","a_1+a_2c_1=0,","a_{g}+a_{x}c_1=0,"
+"Annexes/IWS_ANNEXE_D.tex","11","replace","733-733","733-733","733","L3-R070","substitution","notationnel appliqué","733","a_2c_2","a_{x}c_2"
+"Annexes/IWS_ANNEXE_D.tex","13","replace","758-758","758-758","758","L3-R071","substitution","notationnel appliqué","758","a_2","a_{x}"
+"Annexes/IWS_ANNEXE_D.tex","15","replace","783-783","783-783","783","A15-E01","redactionnel","rédactionnel","","Les trois contributions au numérateur valent approximativement","Les trois contributions au numérateur valent"
+"Annexes/IWS_ANNEXE_D.tex","17","replace","786-786","786-786","786","A15-E01","redactionnel","notationnel hors substitution (manuel)","","27{,}40,","a_{xx}c_1^2\simeq27{,}41,"
+"Annexes/IWS_ANNEXE_D.tex","19","replace","788-788","788-788","788","A15-E01","redactionnel","notationnel hors substitution (manuel)","","-52{,}31,","a_{xg}c_1\simeq-52{,}29,"
+"Annexes/IWS_ANNEXE_D.tex","21","replace","790-790","790-790","790","A15-E01","redactionnel","notationnel hors substitution (manuel)","","26{,}15.","a_{gg}\simeq26{,}15."
+"Annexes/IWS_ANNEXE_D.tex","23","replace","793-793","793-827","793","A15-E02","redactionnel","rédactionnel","","Elles s'annulent presque. On obtient","Leur somme résulte d'une identité exacte, et non d'une compensation numérique
+approchée. À l'ordre un, \(a_{g}+a_{x}c_1=0\) s'écrit \(m_1(Ac_1+B)=0\) ;
+comme \(a_{x}=m_1A\neq0\), condition sous laquelle \(c_2\) est défini, il vient
+
+\[
+Ac_1+B=0.
+\]
+
+Les termes en \(m_2\) du numérateur forment alors un carré nul :
+
+\[
+\frac12m_2A^2c_1^2+m_2ABc_1+\frac12m_2B^2
+=
+\frac12m_2\,(Ac_1+B)^2
+=
+0,
+\]
+
+de sorte que
+
+\[
+a_{xx}c_1^2+a_{xg}c_1+a_{gg}
+=
+\frac{\zeta}{3}c_1^2
+\qquad\text{et}\qquad
+\boxed{
+c_2=-\frac{\zeta c_1^2}{3m_1A}.
+}
+\]
+
+Ces deux égalités sont exactes. Dans les valeurs ci-dessus, les parts en
+\(m_2\) valent environ \(26{,}15\), \(-52{,}29\) et \(26{,}15\) et se
+compensent exactement ; il reste \(\zeta c_1^2/3\simeq1{,}2649\). Pour
+les paramètres de référence, \(m_1A\simeq-3{,}9287\), d'où l'évaluation
+numérique"
+"Annexes/IWS_ANNEXE_D.tex","25","replace","798-798","832-832","798","A15-E02","redactionnel","notationnel hors substitution (manuel)","","0{,}3220","0{,}3220."
+"Annexes/IWS_ANNEXE_D.tex","27","replace","801-801","835-838","801","A15-E02","redactionnel","rédactionnel","","à la précision retenue dans les calculs numériques.","Cette annulation ne porte que sur le coefficient d'ordre deux de la
+branche en \(g_c\) : la fonction \(G\) et ses coefficients dépendent de
+\(m_2\), et rien n'est affirmé ici sur les ordres supérieurs ni sur le
+jacobien."
+"Annexes/IWS_ANNEXE_D.tex","29","replace","809-809","846-846","809","L5-E13","redactionnel","notationnel hors substitution (manuel)","","-2{,}1774(g-g_c)","-2{,}1779(g-g_c)"
+"Annexes/IWS_ANNEXE_D.tex","31","replace","820-821","857-859","820,821","A15-E03","redactionnel","rédactionnel","","quadratique. Elle vient d'une compensation entre trois contributions
+distinctes.","quadratique. Aux paramètres de référence, le coefficient \(c_2\) est modéré
+parce que le quotient \(\zeta c_1^2/(3|m_1A|)\) l'est ; sa valeur dépend
+des paramètres."
+"Annexes/IWS_ANNEXE_D.tex","33","replace","1919-1919","1957-1957","1919","L5-E16","redactionnel","notationnel hors substitution (manuel)","","\zeta_{\min}(k)","\zeta_{\inf}(k)"
+"Annexes/IWS_ANNEXE_D.tex","35","replace","1921-1921","1959-1959","1921","L5-E16","redactionnel","notationnel hors substitution (manuel)","","\min_{x>0}","\inf_{x>0}"
+"Annexes/IWS_ANNEXE_D.tex","37","replace","1929-1929","1967-1967","1929","L5-E16","redactionnel","rédactionnel","","Un état actif existe si","Pour \(\lambda\geq0\), \(q\in\mathbb N\) et \(k\) réel, un état actif existe si \(\zeta>\zeta_{\inf}(k)\) et n'existe pas si \(\zeta<\zeta_{\inf}(k)\). Lorsque \(\zeta_{\inf}(k)<1\), l'infimum est atteint en un \(x>0\). Pour \(\zeta<1\), un état actif existe si et seulement si"
+"Annexes/IWS_ANNEXE_D.tex","39","replace","1932-1932","1970-1970","1932","L5-E16","redactionnel","notationnel hors substitution (manuel)","","\zeta\geq\zeta_{\min}(k).","\zeta\geq\zeta_{\inf}(k)."
+"Annexes/IWS_ANNEXE_D.tex","41","insert","1934-1933","1972-1973","","L5-E16","redactionnel","rédactionnel","","","
+L'infimum n'est pas toujours un minimum : pour \(k=0\), la fonction minimisée est strictement supérieure à \(1\) sur \(]0,+\infty[\) et tend vers \(1\) en \(0\)."
+"Annexes/IWS_ANNEXE_D.tex","43","replace","1947-1947","1987-1987","1947","L5-E17","redactionnel","notationnel hors substitution (manuel)","","\zeta_{\min}","\zeta_{\inf}"
+"Annexes/IWS_ANNEXE_D.tex","45","replace","1995-1995","2035-2036","1995","A15-E06","redactionnel","rédactionnel","","  formule du terme quadratique ;","  formule du terme quadratique, annulation exacte de ses contributions
+  en \(m_2\) et forme close \(c_2=-\zeta c_1^2/(3m_1A)\) ;"
+"Annexes/IWS_ANNEXE_D.tex","47","replace","2015-2015","2056-2056","2015","A15-E07","redactionnel","rédactionnel","","  coefficient quadratique","  évaluation numérique du coefficient quadratique (forme close ci-dessus)"
+"Annexes/IWS_ANNEXE_D.tex","49","replace","2017-2017","2058-2058","2017","A15-E07","redactionnel","notationnel hors substitution (manuel)","","  0{,}3220;","  c_2\simeq0{,}3220;"
+"Annexes/IWS_ANNEXE_E.tex","1","replace","548-548","548-548","548","L5-E11","redactionnel","rédactionnel","","Lors d'un Kairos,","Lors d'un Kairos, déclenché dans ce modèle au repos exactement au seuil \(p^-=\Theta\) (la règle générale \(p^+=r_Pp^-\) du chapitre~\ref{t2-r2-ecriture-aux-kairos} y devient \(p^+=r_P\Theta\)),"
+"Annexes/IWS_ANNEXE_F.tex","1","replace","319-319","319-319","319","L5-E14","redactionnel","notationnel hors substitution (manuel)","","-2{,}1774(g-g_c)","-2{,}1779(g-g_c)"
+"Annexes/IWS_ANNEXE_F.tex","3","replace","333-333","333-333","333","L5-E15","redactionnel","notationnel hors substitution (manuel)","","3g_c & -0{,}1411 & -0{,}1421","3g_c & -0{,}1412 & -0{,}1421"
+"Annexes/IWS_ANNEXE_F.tex","5","replace","338-340","338-341","338,339,340","A15-E05","redactionnel","rédactionnel","","vient pas d'un simple ajustement visuel. Elle résulte de la faible
+valeur du terme quadratique après compensation de ses différentes
+contributions.","vient pas d'un simple ajustement visuel. Elle reflète la valeur modérée,
+aux paramètres de référence, du terme quadratique, dont la forme close
+est établie à la section~\ref{annexe-resistance-second-ordre} : les
+contributions de \(m''(r_c)\) s'y annulent exactement."
+"Annexes/IWS_ANNEXE_F.tex","7","replace","740-740","741-741","740","L3-E02","redactionnel","rédactionnel","","les variables \(p\), \(\chi\) et \(\theta\) restent fortement","les variables \(p\), \(\chi\) et \(\theta\) (composante de trace) restent fortement"
+"Annexes/IWS_ANNEXE_F.tex","9","replace","857-857","858-858","857","L3-E03","redactionnel","rédactionnel","","Après ce délai :","Après ce délai, \(\theta\) désignant la composante de trace :"
+"Annexes/IWS_ANNEXE_F.tex","11","replace","999-999","1000-1000","999","L2-R280","substitution","notationnel appliqué","999","\boldsymbol s\in\mathbb R^2.","\IWSMem\in\mathbb R^2."
+"Annexes/IWS_ANNEXE_F.tex","13","replace","1012-1012","1013-1013","1012","L2-R281","substitution","notationnel appliqué","1012","\boldsymbol s,","\IWSMem,"
+"Annexes/IWS_ANNEXE_F.tex","15","replace","1025-1025","1026-1026","1025","L2-R282","substitution","notationnel appliqué","1025","\boldsymbol s,","\IWSMem,"
+"Annexes/IWS_ANNEXE_F.tex","17","replace","1115-1115","1116-1116","1115","L2-R283","substitution","notationnel appliqué","1115","\left\langle\boldsymbol s,u_\perp\right\rangle=0.","\left\langle\IWSMem,u_\perp\right\rangle=0."
+"Annexes/IWS_ANNEXE_F.tex","19","replace","1131-1131","1132-1132","1131","L2-R284","substitution","notationnel appliqué","1131","\left\langle\boldsymbol s,-u_1\right\rangle<0.","\left\langle\IWSMem,-u_1\right\rangle<0."
+"Annexes/IWS_ANNEXE_F.tex","21","replace","1161-1161","1162-1162","1161","L2-R285","substitution","notationnel appliqué","1161","Il reste à tester plusieurs partenaires de directions voisines, la transférabilité d'un amorçage, l'oubli différentiel des composantes de \(\boldsymbol s\), la saturation de la mémoire vectorielle et l'effet de l'ordre de plusieurs amorçages.","Il reste à tester plusieurs partenaires de directions voisines, la transférabilité d'un amorçage, l'oubli différentiel des composantes de \(\IWSMem\), la saturation de la mémoire vectorielle et l'effet de l'ordre de plusieurs amorçages."
+"Annexes/IWS_ANNEXE_G.tex","1","replace","37-37","37-37","37","L1-R001","substitution","notationnel appliqué","37","(\mathfrak B,\rho),","(\mathfrak B,\IWSRes),"
+"Annexes/IWS_ANNEXE_G.tex","3","replace","40-40","40-40","40","L1-R002","substitution","notationnel appliqué","40","\(\rho\) ce que l'on choisit d'observer.","\(\IWSRes\) ce que l'on choisit d'observer."
+"Annexes/IWS_ANNEXE_G.tex","5","replace","46-47","46-47","46,47","L1-E01","redactionnel","rédactionnel","","Soit \(\mathfrak X\) l'ensemble des états complets ou, plus
+généralement, des présentations de systèmes admises dans le Tome III.","Soit \(\mathfrak X\) le domaine déclaré de réalisations soumises à comparaison
+observationnelle. La comparaison des états complets d'un système fixé en est un cas particulier, sous les conditions d'exécutabilité et de comparabilité applicables."
+"Annexes/IWS_ANNEXE_G.tex","7","replace","220-221","220-221","220,221","L1-R003;L1-R004","substitution","notationnel appliqué","220 | 221","Une résolution \(\rho\) associe à une exécution une observation dans un
+espace \(\mathcal Y_\rho\). Deux types de lectures doivent être","Une résolution \(\IWSRes\) associe à une exécution une observation dans un
+espace \(\mathcal Y_\IWSRes\). Deux types de lectures doivent être"
+"Annexes/IWS_ANNEXE_G.tex","9","replace","228-228","228-228","228","L1-R005;L1-R006","substitution","notationnel appliqué","228","\tau_\rho:\mathfrak X\longrightarrow\mathcal Y_\rho,","\tau_\IWSRes:\mathfrak X\longrightarrow\mathcal Y_\IWSRes,"
+"Annexes/IWS_ANNEXE_G.tex","11","replace","230-230","230-230","230","L1-R007","substitution","notationnel appliqué","230","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","13","replace","232-232","232-232","232","L1-R008","substitution","notationnel appliqué","232","\tau_\rho\!\left(\Phi_{\mathcal H}(X)\right).","\tau_\IWSRes\!\left(\Phi_{\mathcal H}(X)\right)."
+"Annexes/IWS_ANNEXE_G.tex","15","replace","243-243","243-243","243","L1-R009;L1-R010","substitution","notationnel appliqué","243","\omega_\rho:\operatorname{Exec}\longrightarrow\mathcal Y_\rho,","\omega_\IWSRes:\operatorname{Exec}\longrightarrow\mathcal Y_\IWSRes,"
+"Annexes/IWS_ANNEXE_G.tex","17","replace","245-245","245-245","245","L1-R011","substitution","notationnel appliqué","245","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","19","replace","247-247","247-247","247","L1-R012","substitution","notationnel appliqué","247","\omega_\rho\!\left(\operatorname{Exec}_{\mathcal H}(X)\right).","\omega_\IWSRes\!\left(\operatorname{Exec}_{\mathcal H}(X)\right)."
+"Annexes/IWS_ANNEXE_G.tex","21","replace","257-257","257-257","257","L1-R013","substitution","notationnel appliqué","257","\omega_\rho^{\mathrm{fin}}(E_0\frown E)","\omega_\IWSRes^{\mathrm{fin}}(E_0\frown E)"
+"Annexes/IWS_ANNEXE_G.tex","23","replace","259-259","259-259","259","L1-R014","substitution","notationnel appliqué","259","\omega_\rho(E).","\omega_\IWSRes(E)."
+"Annexes/IWS_ANNEXE_G.tex","25","replace","273-273","273-273","273","L1-R015","substitution","notationnel appliqué","273","  \(\mathcal R_X^\rho(\mathcal H)\) sont déterminées.","  \(\mathcal R_X^\IWSRes(\mathcal H)\) sont déterminées."
+"Annexes/IWS_ANNEXE_G.tex","27","replace","281-282","281-282","281,282","L1-R016;L1-R017;L1-R018;L1-R019","substitution","notationnel appliqué","281 | 282","  Si \(\rho_2\) raffine \(\rho_1\), il existe une application
+  \(\pi_{21}:\mathcal Y_{\rho_2}\to\mathcal Y_{\rho_1}\) telle que la","  Si \(\IWSRes_2\) raffine \(\IWSRes_1\), il existe une application
+  \(\pi_{21}:\mathcal Y_{\IWSRes_2}\to\mathcal Y_{\IWSRes_1}\) telle que la"
+"Annexes/IWS_ANNEXE_G.tex","29","replace","286-287","286-287","286,287","L1-R020;L1-R021;L1-R022","substitution","notationnel appliqué","286 | 287","  sont compatibles : si \(\rho_3\) raffine \(\rho_2\), qui raffine
+  \(\rho_1\), alors","  sont compatibles : si \(\IWSRes_3\) raffine \(\IWSRes_2\), qui raffine
+  \(\IWSRes_1\), alors"
+"Annexes/IWS_ANNEXE_G.tex","31","replace","295-295","295-295","295","L5-E07","redactionnel","rédactionnel","","appropriation. Une résolution plus fine peut joindre à cette issue une","appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. Une résolution plus fine peut joindre à cette issue une"
+"Annexes/IWS_ANNEXE_G.tex","33","replace","303-303","303-309","303","L1-R023;L5-E01","redactionnel;substitution","rédactionnel","","\(\rho\). Deux systèmes \(X,Y\in\mathfrak X\) sont","\(\IWSRes\). Sous l'hypothèse de la section~\ref{annexe-histoires-admissibilite}, selon laquelle chaque histoire de \(\mathfrak B\) possède une exécution et une lecture bien définies, on appelle \emph{application globale de réponse} sur \(\mathfrak B\) l'application
+\[
+\IWSGlobResp:\mathfrak X\longrightarrow(\IWSObs)^{\mathfrak B},
+\qquad
+X\longmapsto\bigl(\IWSResp{X}{\mathcal H}\bigr)_{\mathcal H\in\mathfrak B},
+\]
+où \((\IWSObs)^{\mathfrak B}\) désigne l'ensemble des applications de \(\mathfrak B\) dans \(\IWSObs\), sans structure supplémentaire. Elle se distingue des réponses individuelles \(\IWSResp{X}{\mathcal H}\) et des cartes de réponse des annexes suivantes. Deux systèmes \(X,Y\in\mathfrak X\) sont"
+"Annexes/IWS_ANNEXE_G.tex","35","replace","305-305","311-311","305","L1-R024","substitution","notationnel appliqué","305","\((\mathfrak B,\rho)\)} si leurs réponses coïncident sur toute la","\((\mathfrak B,\IWSRes)\)} si leurs réponses coïncident sur toute la"
+"Annexes/IWS_ANNEXE_G.tex","37","replace","309-309","315-315","309","L1-R025","substitution","notationnel appliqué","309","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_G.tex","39","replace","313-313","319-319","313","L1-R026","substitution","notationnel appliqué","313","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","41","replace","315-315","321-321","315","L1-R027","substitution","notationnel appliqué","315","\mathcal R_Y^\rho(\mathcal H).","\mathcal R_Y^\IWSRes(\mathcal H)."
+"Annexes/IWS_ANNEXE_G.tex","43","replace","318-318","324-324","318","L5-E02","redactionnel","rédactionnel","","Cette relation est réflexive, symétrique et transitive, puisqu'elle est","Autrement dit, \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement si \(\IWSGlobResp(X)=\IWSGlobResp(Y)\). Cette relation est réflexive, symétrique et transitive, puisqu'elle est"
+"Annexes/IWS_ANNEXE_G.tex","45","replace","322-322","328-328","322","L1-R028","substitution","notationnel appliqué","322","\mathfrak X/{\sim_{\mathfrak B,\rho}}.","\mathfrak X/{\sim_{\mathfrak B,\IWSRes}}."
+"Annexes/IWS_ANNEXE_G.tex","47","replace","326-326","332-332","326","L1-R029","substitution","notationnel appliqué","326","[X]_{\mathfrak B,\rho}.","[X]_{\mathfrak B,\IWSRes}."
+"Annexes/IWS_ANNEXE_G.tex","49","replace","331-331","337-337","331","L1-R030","substitution","notationnel appliqué","331","histoire de \(\mathfrak B\), lue à la résolution \(\rho\), ne les","histoire de \(\mathfrak B\), lue à la résolution \(\IWSRes\), ne les"
+"Annexes/IWS_ANNEXE_G.tex","51","replace","339-339","345-345","339","L1-E03","redactionnel","rédactionnel","","congruence comportementale. Le système effectif du Tome III est la","congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la"
+"Annexes/IWS_ANNEXE_G.tex","53","replace","341-341","347-347","341","L1-E04","redactionnel","rédactionnel","","isolé supposé définitif.","isolé supposé définitif. Le volume~II emploie le terme pour une équivalence restreinte à une fibre d'opacité, sous la condition explicite d'égalité des domaines d'histoires admissibles ; cette clause n'est pas identifiée ici à l'exécutabilité des histoires de \(\mathfrak B\)."
+"Annexes/IWS_ANNEXE_G.tex","55","replace","353-353","359-359","353","L1-R031","substitution","notationnel appliqué","353","Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible","Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible"
+"Annexes/IWS_ANNEXE_G.tex","57","replace","361-361","367-367","361","L1-R032","substitution","notationnel appliqué","361","\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)","\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","59","replace","363-363","369-369","363","L1-R033","substitution","notationnel appliqué","363","\mathcal R_X^{\rho,\mathrm{fin}}","\mathcal R_X^{\IWSRes,\mathrm{fin}}"
+"Annexes/IWS_ANNEXE_G.tex","61","replace","370-370","376-376","370","L1-R034","substitution","notationnel appliqué","370","\tau_\rho\!\left(","\tau_\IWSRes\!\left("
+"Annexes/IWS_ANNEXE_G.tex","63","replace","374-374","380-380","374","L1-R035","substitution","notationnel appliqué","374","\tau_\rho\!\left(","\tau_\IWSRes\!\left("
+"Annexes/IWS_ANNEXE_G.tex","65","replace","382-382","388-388","382","L1-R036","substitution","notationnel appliqué","382","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_G.tex","67","replace","385-385","391-391","385","L1-R037","substitution","notationnel appliqué","385","\sim_{\mathcal H_0^{-1}\mathfrak B,\rho}","\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}"
+"Annexes/IWS_ANNEXE_G.tex","69","replace","399-399","405-405","399","L1-R038","substitution","notationnel appliqué","399","et l'application de \(\tau_\rho\) établit immédiatement","et l'application de \(\tau_\IWSRes\) établit immédiatement"
+"Annexes/IWS_ANNEXE_G.tex","71","replace","417-417","423-423","417","L1-R039","substitution","notationnel appliqué","417","Supposons maintenant \(X\sim_{\mathfrak B,\rho}Y\), et prenons","Supposons maintenant \(X\sim_{\mathfrak B,\IWSRes}Y\), et prenons"
+"Annexes/IWS_ANNEXE_G.tex","73","replace","423-423","429-429","423","L1-R040","substitution","notationnel appliqué","423","\mathcal R_{\Phi_{\mathcal H_0}(X)}^\rho(\mathcal H)","\mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","75","replace","425-425","431-431","425","L1-R041","substitution","notationnel appliqué","425","\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\rho(\mathcal H).","\mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H)."
+"Annexes/IWS_ANNEXE_G.tex","77","replace","445-445","451-451","445","L1-R042","substitution","notationnel appliqué","445","\sim_{\mathfrak B,\rho}","\sim_{\mathfrak B,\IWSRes}"
+"Annexes/IWS_ANNEXE_G.tex","79","replace","466-466","472-472","466","L1-R043","substitution","notationnel appliqué","466","Soit \(\rho\) une lecture terminale ou une lecture de chemin compatible","Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible"
+"Annexes/IWS_ANNEXE_G.tex","81","replace","469-469","475-475","469","L1-R044","substitution","notationnel appliqué","469","X\sim_{\mathfrak M,\rho}Y","X\sim_{\mathfrak M,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_G.tex","83","replace","473-473","479-479","473","L1-R045","substitution","notationnel appliqué","473","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","85","replace","475-475","481-481","475","L1-R046","substitution","notationnel appliqué","475","\mathcal R_Y^\rho(\mathcal H)","\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","87","replace","481-481","487-487","481","L1-R047","substitution","notationnel appliqué","481","X\sim_{\mathfrak M,\rho}Y","X\sim_{\mathfrak M,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_G.tex","89","replace","484-484","490-490","484","L1-R048","substitution","notationnel appliqué","484","\sim_{\mathfrak M,\rho}","\sim_{\mathfrak M,\IWSRes}"
+"Annexes/IWS_ANNEXE_G.tex","91","replace","500-500","506-506","500","L1-R049","substitution","notationnel appliqué","500","\mathfrak X/{\sim_{\mathfrak M,\rho}}","\mathfrak X/{\sim_{\mathfrak M,\IWSRes}}"
+"Annexes/IWS_ANNEXE_G.tex","93","replace","502-502","508-508","502","L1-R050","substitution","notationnel appliqué","502","est le quotient comportemental complet à la résolution \(\rho\). Deux","est le quotient comportemental complet à la résolution \(\IWSRes\). Deux"
+"Annexes/IWS_ANNEXE_G.tex","95","replace","577-578","583-584","577,578","L1-R051;L1-R052","substitution","notationnel appliqué","577 | 578","Pour une classe \(\mathfrak B\) et une résolution \(\rho\) fixées, la
+relation \(\sim_{\mathfrak B,\rho}\) ne dépend d'aucune fonction de","Pour une classe \(\mathfrak B\) et une résolution \(\IWSRes\) fixées, la
+relation \(\sim_{\mathfrak B,\IWSRes}\) ne dépend d'aucune fonction de"
+"Annexes/IWS_ANNEXE_G.tex","97","replace","593-593","599-599","593","L1-R053","substitution","notationnel appliqué","593","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_G.tex","99","replace","603-603","609-609","603","L1-R054","substitution","notationnel appliqué","603","\ell_{c,\mathfrak B,\rho}(X,Y)","\ell_{c,\mathfrak B,\IWSRes}(X,Y)"
+"Annexes/IWS_ANNEXE_G.tex","101","replace","609-609","615-615","609","L1-R055","substitution","notationnel appliqué","609"," \ \mathcal R_X^\rho(\mathcal H)"," \ \mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","103","replace","611-611","617-617","611","L1-R056","substitution","notationnel appliqué","611"," \mathcal R_Y^\rho(\mathcal H)"," \mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","105","replace","624-624","630-630","624","L1-R057","substitution","notationnel appliqué","624","\ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.","\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty."
+"Annexes/IWS_ANNEXE_G.tex","107","replace","627-627","633-633","627","L1-R058","substitution","notationnel appliqué","627","\((X,Y,\mathfrak B,\rho)\), puis à la graduation \(c\). Elle n'est pas","\((X,Y,\mathfrak B,\IWSRes)\), puis à la graduation \(c\). Elle n'est pas"
+"Annexes/IWS_ANNEXE_G.tex","109","replace","633-634","639-640","633,634","L1-R059;L1-R060","substitution","notationnel appliqué","633 | 634","On ordonne les budgets par inclusion. On dit que \(\rho_2\) raffine
+\(\rho_1\), et l'on note","On ordonne les budgets par inclusion. On dit que \(\IWSRes_2\) raffine
+\(\IWSRes_1\), et l'on note"
+"Annexes/IWS_ANNEXE_G.tex","111","replace","636-636","642-642","636","L1-R061;L1-R062","substitution","notationnel appliqué","636","\rho_1\preceq\rho_2,","\IWSRes_1\preceq\IWSRes_2,"
+"Annexes/IWS_ANNEXE_G.tex","113","replace","646-646","652-652","646","L1-R063;L1-R064","substitution","notationnel appliqué","646","\rho_1\preceq\rho_2,","\IWSRes_1\preceq\IWSRes_2,"
+"Annexes/IWS_ANNEXE_G.tex","115","replace","652-652","658-658","652","L1-R065","substitution","notationnel appliqué","652","\sim_{\mathfrak B_2,\rho_2}","\sim_{\mathfrak B_2,\IWSRes_2}"
+"Annexes/IWS_ANNEXE_G.tex","117","replace","654-654","660-660","654","L1-R066","substitution","notationnel appliqué","654","\sim_{\mathfrak B_1,\rho_1}.","\sim_{\mathfrak B_1,\IWSRes_1}."
+"Annexes/IWS_ANNEXE_G.tex","119","replace","663-663","669-669","663","L1-R067","substitution","notationnel appliqué","663","\(X\sim_{\mathfrak B_2,\rho_2}Y\). Pour toute","\(X\sim_{\mathfrak B_2,\IWSRes_2}Y\). Pour toute"
+"Annexes/IWS_ANNEXE_G.tex","121","replace","667-667","673-673","667","L1-R068","substitution","notationnel appliqué","667","\mathcal R_X^{\rho_2}(\mathcal H)","\mathcal R_X^{\IWSRes_2}(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","123","replace","669-669","675-675","669","L1-R069","substitution","notationnel appliqué","669","\mathcal R_Y^{\rho_2}(\mathcal H).","\mathcal R_Y^{\IWSRes_2}(\mathcal H)."
+"Annexes/IWS_ANNEXE_G.tex","125","replace","671-671","677-677","671","L1-R070;L1-R071","substitution","notationnel appliqué","671","Comme \(\rho_2\) raffine \(\rho_1\), il existe \(\pi_{21}\) telle que","Comme \(\IWSRes_2\) raffine \(\IWSRes_1\), il existe \(\pi_{21}\) telle que"
+"Annexes/IWS_ANNEXE_G.tex","127","replace","673-673","679-679","673","L1-R072","substitution","notationnel appliqué","673","\mathcal R_Z^{\rho_1}(\mathcal H)","\mathcal R_Z^{\IWSRes_1}(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","129","replace","676-676","682-682","676","L1-R073","substitution","notationnel appliqué","676","\mathcal R_Z^{\rho_2}(\mathcal H)","\mathcal R_Z^{\IWSRes_2}(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","131","replace","682-682","688-688","682","L1-R074","substitution","notationnel appliqué","682","\mathcal R_X^{\rho_1}(\mathcal H)","\mathcal R_X^{\IWSRes_1}(\mathcal H)"
+"Annexes/IWS_ANNEXE_G.tex","133","replace","684-684","690-690","684","L1-R075","substitution","notationnel appliqué","684","\mathcal R_Y^{\rho_1}(\mathcal H).","\mathcal R_Y^{\IWSRes_1}(\mathcal H)."
+"Annexes/IWS_ANNEXE_G.tex","135","replace","687-687","693-693","687","L1-R076","substitution","notationnel appliqué","687","\(X\sim_{\mathfrak B_1,\rho_1}Y\).","\(X\sim_{\mathfrak B_1,\IWSRes_1}Y\)."
+"Annexes/IWS_ANNEXE_G.tex","137","replace","694-694","700-700","694","L1-R077","substitution","notationnel appliqué","694","\sim_{\mathfrak B_2,\rho}","\sim_{\mathfrak B_2,\IWSRes}"
+"Annexes/IWS_ANNEXE_G.tex","139","replace","696-696","702-702","696","L1-R078","substitution","notationnel appliqué","696","\sim_{\mathfrak B_1,\rho},","\sim_{\mathfrak B_1,\IWSRes},"
+"Annexes/IWS_ANNEXE_G.tex","141","replace","700-700","706-706","700","L1-R079;L1-R080","substitution","notationnel appliqué","700","\rho_1\preceq\rho_2","\IWSRes_1\preceq\IWSRes_2"
+"Annexes/IWS_ANNEXE_G.tex","143","replace","702-702","708-708","702","L1-R081","substitution","notationnel appliqué","702","\sim_{\mathfrak B,\rho_2}","\sim_{\mathfrak B,\IWSRes_2}"
+"Annexes/IWS_ANNEXE_G.tex","145","replace","704-704","710-710","704","L1-R082","substitution","notationnel appliqué","704","\sim_{\mathfrak B,\rho_1}.","\sim_{\mathfrak B,\IWSRes_1}."
+"Annexes/IWS_ANNEXE_G.tex","147","replace","712-712","718-718","712","L1-R083","substitution","notationnel appliqué","712","Considérons l'ensemble ordonné des couples \((\mathfrak B,\rho)\), avec","Considérons l'ensemble ordonné des couples \((\mathfrak B,\IWSRes)\), avec"
+"Annexes/IWS_ANNEXE_G.tex","149","replace","715-715","721-721","715","L1-R084","substitution","notationnel appliqué","715","(\mathfrak B_1,\rho_1)","(\mathfrak B_1,\IWSRes_1)"
+"Annexes/IWS_ANNEXE_G.tex","151","replace","717-717","723-723","717","L1-R085","substitution","notationnel appliqué","717","(\mathfrak B_2,\rho_2)","(\mathfrak B_2,\IWSRes_2)"
+"Annexes/IWS_ANNEXE_G.tex","153","replace","721-721","727-727","721","L1-R086;L1-R087","substitution","notationnel appliqué","721","\rho_1\preceq\rho_2.","\IWSRes_1\preceq\IWSRes_2."
+"Annexes/IWS_ANNEXE_G.tex","155","replace","728-728","734-734","728","L1-R088","substitution","notationnel appliqué","728","\mathfrak X/{\sim_{\mathfrak B_2,\rho_2}}","\mathfrak X/{\sim_{\mathfrak B_2,\IWSRes_2}}"
+"Annexes/IWS_ANNEXE_G.tex","157","replace","730-730","736-736","730","L1-R089","substitution","notationnel appliqué","730","\mathfrak X/{\sim_{\mathfrak B_1,\rho_1}},","\mathfrak X/{\sim_{\mathfrak B_1,\IWSRes_1}},"
+"Annexes/IWS_ANNEXE_G.tex","159","replace","732-732","738-738","732","L1-R090","substitution","notationnel appliqué","732","q_{21}\!\left([X]_{\mathfrak B_2,\rho_2}\right)","q_{21}\!\left([X]_{\mathfrak B_2,\IWSRes_2}\right)"
+"Annexes/IWS_ANNEXE_G.tex","161","replace","734-734","740-740","734","L1-R091","substitution","notationnel appliqué","734","[X]_{\mathfrak B_1,\rho_1}.","[X]_{\mathfrak B_1,\IWSRes_1}."
+"Annexes/IWS_ANNEXE_G.tex","163","replace","749-749","755-755","749","L1-R092;L1-R093","substitution","notationnel appliqué","749","\left(C_{\mathfrak B,\rho}\right)_{(\mathfrak B,\rho)}","\left(C_{\mathfrak B,\IWSRes}\right)_{(\mathfrak B,\IWSRes)}"
+"Annexes/IWS_ANNEXE_G.tex","165","replace","773-773","779-779","773","L1-R094","substitution","notationnel appliqué","773","Z_{\mathfrak B,\rho}:\mathfrak X\longrightarrow\mathcal Z","Z_{\mathfrak B,\IWSRes}:\mathfrak X\longrightarrow\mathcal Z"
+"Annexes/IWS_ANNEXE_G.tex","167","replace","779-779","785-785","779","L1-R095","substitution","notationnel appliqué","779","Z_{\mathfrak B,\rho}(X)","Z_{\mathfrak B,\IWSRes}(X)"
+"Annexes/IWS_ANNEXE_G.tex","169","replace","781-781","787-787","781","L1-R096","substitution","notationnel appliqué","781","Z_{\mathfrak B,\rho}(Y)","Z_{\mathfrak B,\IWSRes}(Y)"
+"Annexes/IWS_ANNEXE_G.tex","171","replace","783-783","789-789","783","L1-R097","substitution","notationnel appliqué","783","X\sim_{\mathfrak B,\rho}Y.","X\sim_{\mathfrak B,\IWSRes}Y."
+"Annexes/IWS_ANNEXE_G.tex","173","replace","792-792","798-798","792","L1-R098","substitution","notationnel appliqué","792","\((\mathfrak B,\rho)\) dès que leur définition repose sur les réponses","\((\mathfrak B,\IWSRes)\) dès que leur définition repose sur les réponses"
+"Annexes/IWS_ANNEXE_G.tex","175","replace","796-796","802-802","796","L1-R099","substitution","notationnel appliqué","796","\(\ell_{c,\mathfrak B,\rho}\), toutes deux correctes dans leur domaine.","\(\ell_{c,\mathfrak B,\IWSRes}\), toutes deux correctes dans leur domaine."
+"Annexes/IWS_ANNEXE_G.tex","177","replace","819-819","825-825","819","L1-R100","substitution","notationnel appliqué","819","\(\sim_{\mathfrak B,\rho}\)","\(\sim_{\mathfrak B,\IWSRes}\)"
+"Annexes/IWS_ANNEXE_G.tex","179","replace","869-869","875-875","869","L1-E02","redactionnel","rédactionnel","","& Ensemble des états complets ou des présentations de systèmes. \\","& Domaine déclaré de réalisations soumises à comparaison observationnelle (définition, début de l'annexe). \\"
+"Annexes/IWS_ANNEXE_G.tex","181","replace","900-900","906-906","900","L1-R101","substitution","notationnel appliqué","900","\(\rho\)","\(\IWSRes\)"
+"Annexes/IWS_ANNEXE_G.tex","183","replace","903-904","909-910","903,904","L1-R102;L1-R103","substitution","notationnel appliqué","903 | 904","\(\omega_\rho\)
+& Lecture d'une exécution à la résolution \(\rho\). \\","\(\omega_\IWSRes\)
+& Lecture d'une exécution à la résolution \(\IWSRes\). \\"
+"Annexes/IWS_ANNEXE_G.tex","185","replace","906-906","912-912","906","L1-R104","substitution","notationnel appliqué","906","\(\mathcal R_X^\rho(\mathcal H)\)","\(\mathcal R_X^\IWSRes(\mathcal H)\)"
+"Annexes/IWS_ANNEXE_G.tex","187","replace","909-909","915-915","909","L1-R105","substitution","notationnel appliqué","909","\(X\sim_{\mathfrak B,\rho}Y\)","\(X\sim_{\mathfrak B,\IWSRes}Y\)"
+"Annexes/IWS_ANNEXE_G.tex","189","replace","911-911","917-917","911","L1-R106","substitution","notationnel appliqué","911","  \(\mathfrak B\), à la résolution \(\rho\). \\","  \(\mathfrak B\), à la résolution \(\IWSRes\). \\"
+"Annexes/IWS_ANNEXE_G.tex","191","replace","913-913","919-919","913","L1-R107","substitution","notationnel appliqué","913","\([X]_{\mathfrak B,\rho}\)","\([X]_{\mathfrak B,\IWSRes}\)"
+"Annexes/IWS_ANNEXE_G.tex","193","replace","919-919","925-925","919","L1-R108","substitution","notationnel appliqué","919","\(\ell_{c,\mathfrak B,\rho}(X,Y)\)","\(\ell_{c,\mathfrak B,\IWSRes}(X,Y)\)"
+"Annexes/IWS_ANNEXE_G.tex","195","replace","960-960","966-966","960","L1-R109","substitution","notationnel appliqué","960","couple \((\mathfrak B,\rho)\) déclaré. Ces précautions formelles sont","couple \((\mathfrak B,\IWSRes)\) déclaré. Ces précautions formelles sont"
+"Annexes/IWS_ANNEXE_H.tex","1","replace","18-18","18-18","18","L1-R110","substitution","notationnel appliqué","18","Dans tout l'appendice, le couple d'observation $(\mathfrak B,\rho)$ est","Dans tout l'appendice, le couple d'observation $(\mathfrak B,\IWSRes)$ est"
+"Annexes/IWS_ANNEXE_H.tex","3","replace","20-20","20-20","20","L1-R111","substitution","notationnel appliqué","20","par continuation n'est utilisée. La résolution $\rho$ est supposée","par continuation n'est utilisée. La résolution $\IWSRes$ est supposée"
+"Annexes/IWS_ANNEXE_H.tex","5","replace","28-28","28-28","28","L2-R118;L2-R001","substitution","notationnel appliqué","28","\Omega_{\mathcal P,\rho}","\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","7","replace","32-32","32-32","32","L1-R112","substitution","notationnel appliqué","32","\mathcal R_X^{\rho}(\mathcal P)","\mathcal R_X^{\IWSRes}(\mathcal P)"
+"Annexes/IWS_ANNEXE_H.tex","9","replace","34-34","34-34","34","L2-R119;L2-R002","substitution","notationnel appliqué","34","\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r})."
+"Annexes/IWS_ANNEXE_H.tex","11","replace","36-36","36-36","36","L2-R120;L2-R003","substitution","notationnel appliqué","36","La fonction $\Omega_{\mathcal P,\rho}$ est la carte de réponse de la","La fonction $\IWSRespMap_{\mathcal P,\IWSRes}$ est la carte de réponse de la"
+"Annexes/IWS_ANNEXE_H.tex","13","replace","63-63","63-63","63","L3-E04","redactionnel","rédactionnel","","variables $(p,\chi,\theta)$ doivent être éteintes, tandis que","variables $(p,\chi,\theta)$, $\theta$ désignant ici l'horloge intermédiaire, doivent être éteintes, tandis que"
+"Annexes/IWS_ANNEXE_H.tex","15","replace","116-116","116-116","116","L2-E01","redactionnel","rédactionnel","","On le note","Ce régime d'extinction exacte est l'ensemble des états"
+"Annexes/IWS_ANNEXE_H.tex","17","delete","118-119","118-117","118,119","L2-E01","redactionnel","rédactionnel","","\Sigma_{\mathrm{ext}}
+=",""
+"Annexes/IWS_ANNEXE_H.tex","19","replace","153-153","151-151","153","L1-R113","substitution","notationnel appliqué","153","La lecture $\omega_\rho$ appliquée à cette exécution est donc elle aussi","La lecture $\omega_\IWSRes$ appliquée à cette exécution est donc elle aussi"
+"Annexes/IWS_ANNEXE_H.tex","21","replace","184-184","182-182","184","L2-R121;L2-R004","substitution","notationnel appliqué","184","\item monotonie de $\Omega_{\mathcal P,\rho}$ ;","\item monotonie de $\IWSRespMap_{\mathcal P,\IWSRes}$ ;"
+"Annexes/IWS_ANNEXE_H.tex","23","replace","198-198","196-196","198","L1-R114","substitution","notationnel appliqué","198","Soient $\mathcal P$ une sonde admissible et $\rho$ une résolution","Soient $\mathcal P$ une sonde admissible et $\IWSRes$ une résolution"
+"Annexes/IWS_ANNEXE_H.tex","25","replace","200-200","198-198","200","L2-E02","redactionnel","rédactionnel","","de la regraine appartient à $\Sigma_{\mathrm{ext}}$, il existe une","de la regraine est dans le régime d'extinction exacte ($p=\chi=\theta=0$), il existe une"
+"Annexes/IWS_ANNEXE_H.tex","27","replace","203-203","201-201","203","L2-R122;L2-R005;L2-R286;L2-R006","substitution","notationnel appliqué","203","\Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho","\IWSRespMap_{\mathcal P,\IWSRes}:\IWSContents\longrightarrow\mathcal Y_\IWSRes"
+"Annexes/IWS_ANNEXE_H.tex","29","replace","209-209","207-207","209","L1-R115","substitution","notationnel appliqué","209","\mathcal R_X^{\rho}(\mathcal P)","\mathcal R_X^{\IWSRes}(\mathcal P)"
+"Annexes/IWS_ANNEXE_H.tex","31","replace","211-211","209-209","211","L2-R123;L2-R007","substitution","notationnel appliqué","211","\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}),"
+"Annexes/IWS_ANNEXE_H.tex","33","replace","214-214","212-212","214","L2-E07","redactionnel","rédactionnel","","où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine.","où $\mathbf s_{\mathrm r}$ est le contenu survivant à la regraine et $\IWSContents$ l'espace des contenus survivants."
+"Annexes/IWS_ANNEXE_H.tex","35","replace","216-216","214-214","216","L2-R124;L2-R008","substitution","notationnel appliqué","216","$\Omega_{\mathcal P,\rho}$ se réduit à une fonction d'une variable","$\IWSRespMap_{\mathcal P,\IWSRes}$ se réduit à une fonction d'une variable"
+"Annexes/IWS_ANNEXE_H.tex","37","replace","222-223","220-221","222,223","L2-E03","redactionnel","rédactionnel","","état au moment de la regraine appartienne à
+$\Sigma_{\mathrm{ext}}$. Par (E2), on a","état au moment de la regraine soit dans le
+régime d'extinction exacte. Par (E2), on a"
+"Annexes/IWS_ANNEXE_H.tex","39","replace","242-242","240-240","242","L1-R116","substitution","notationnel appliqué","242","application avec la lecture $\omega_\rho$, on définit","application avec la lecture $\omega_\IWSRes$, on définit"
+"Annexes/IWS_ANNEXE_H.tex","41","replace","245-245","243-243","245","L2-R125;L2-R009","substitution","notationnel appliqué","245","\Omega_{\mathcal P,\rho}(\mathbf s)","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)"
+"Annexes/IWS_ANNEXE_H.tex","43","replace","247-247","245-245","247","L1-R117","substitution","notationnel appliqué","247","\omega_\rho\!\left(","\omega_\IWSRes\!\left("
+"Annexes/IWS_ANNEXE_H.tex","45","replace","254-254","252-252","254","L1-R118","substitution","notationnel appliqué","254","\mathcal R_X^{\rho}(\mathcal P)","\mathcal R_X^{\IWSRes}(\mathcal P)"
+"Annexes/IWS_ANNEXE_H.tex","47","replace","256-256","254-254","256","L2-R126;L2-R010","substitution","notationnel appliqué","256","\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r})."
+"Annexes/IWS_ANNEXE_H.tex","49","replace","259-259","257-257","259","L2-R127;L2-R011","substitution","notationnel appliqué","259","$\Omega_{\mathcal P,\rho}$ à cette droite est une fonction du scalaire","$\IWSRespMap_{\mathcal P,\IWSRes}$ à cette droite est une fonction du scalaire"
+"Annexes/IWS_ANNEXE_H.tex","51","replace","262-262","260-260","262","L2-E08","redactionnel","rédactionnel","","\subsection{Nature de la fonction \texorpdfstring{$\Omega$}{Omega}}","\subsection{Nature de la fonction \texorpdfstring{$\IWSRespMap$}{Q}}"
+"Annexes/IWS_ANNEXE_H.tex","53","replace","265-265","263-263","265","L2-R128;L2-R012","substitution","notationnel appliqué","265","La fonction $\Omega_{\mathcal P,\rho}$ n'est pas une quantité ajoutée au","La fonction $\IWSRespMap_{\mathcal P,\IWSRes}$ n'est pas une quantité ajoutée au"
+"Annexes/IWS_ANNEXE_H.tex","55","replace","276-276","274-274","276","L1-R119","substitution","notationnel appliqué","276","\mathcal Y_\rho.","\mathcal Y_\IWSRes."
+"Annexes/IWS_ANNEXE_H.tex","57","replace","284-284","282-282","284","L2-R129;L2-R013","substitution","notationnel appliqué","284","\Omega_{\mathcal P,\rho}(\mathbf s)","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)"
+"Annexes/IWS_ANNEXE_H.tex","59","replace","286-286","284-284","286","L1-R120","substitution","notationnel appliqué","286","\mathbf 1_{A_{\mathcal P,\rho}}(\mathbf s),","\mathbf 1_{A_{\mathcal P,\IWSRes}}(\mathbf s),"
+"Annexes/IWS_ANNEXE_H.tex","61","replace","290-290","288-288","290","L1-R121","substitution","notationnel appliqué","290","A_{\mathcal P,\rho}","A_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","63","replace","293-293","291-291","293","L2-R287","substitution","notationnel appliqué","293","\mathbf s\in\mathcal S","\mathbf s\in\IWSContents"
+"Annexes/IWS_ANNEXE_H.tex","65","replace","295-295","293-293","295","L2-R130;L2-R014","substitution","notationnel appliqué","295","\Omega_{\mathcal P,\rho}(\mathbf s)=1","\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)=1"
+"Annexes/IWS_ANNEXE_H.tex","67","replace","301-301","299-299","301","L1-R122","substitution","notationnel appliqué","301","\partial A_{\mathcal P,\rho}","\partial A_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","69","replace","323-323","321-321","323","L2-E04","redactionnel","rédactionnel","","regraine. Lorsque le protocole rejoint $\Sigma_{\mathrm{ext}}$, il","regraine. Lorsque le protocole conduit au régime d'extinction exacte, il"
+"Annexes/IWS_ANNEXE_H.tex","71","replace","352-352","350-350","352","L2-R131;L2-R015","substitution","notationnel appliqué","352","\Omega_{\mathcal P,\rho}\circ S_{\mathcal A},","\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A},"
+"Annexes/IWS_ANNEXE_H.tex","73","replace","370-370","368-368","370","L1-R123","substitution","notationnel appliqué","370","\mathcal R_{X_0(s_0)}^{\rho}","\mathcal R_{X_0(s_0)}^{\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","75","replace","373-373","371-371","373","L2-R132;L2-R016","substitution","notationnel appliqué","373","\Omega_{\mathcal P,\rho}","\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","77","replace","379-379","377-377","379","L1-R124","substitution","notationnel appliqué","379","\mathcal R_{X_0(s_0)}^{\rho}","\mathcal R_{X_0(s_0)}^{\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","79","replace","382-382","380-380","382","L2-R133;L2-R017","substitution","notationnel appliqué","382","\Omega_{\mathcal P,\rho}","\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","81","replace","396-396","394-394","396","L2-R134;L2-R018","substitution","notationnel appliqué","396","$\Omega_{\mathcal P,\rho}$ et la carte d'écriture","$\IWSRespMap_{\mathcal P,\IWSRes}$ et la carte d'écriture"
+"Annexes/IWS_ANNEXE_H.tex","83","replace","412-412","410-410","412","L2-R135;L2-R019","substitution","notationnel appliqué","412","\Omega_{\mathcal P,\rho}(s)","\IWSRespMap_{\mathcal P,\IWSRes}(s)"
+"Annexes/IWS_ANNEXE_H.tex","85","replace","447-447","445-445","447","L2-R136;L2-R020","substitution","notationnel appliqué","447","$\Omega_{\mathcal P,\rho}(S_{\mathcal A}(s_0))$. Dans la plage où","$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Dans la plage où"
+"Annexes/IWS_ANNEXE_H.tex","87","replace","449-449","447-447","449","L2-R137","substitution","notationnel appliqué","449","change exactement lorsque l'argument de $\Omega$ traverse","change exactement lorsque l'argument de $\IWSRespMap$ traverse"
+"Annexes/IWS_ANNEXE_H.tex","89","replace","457-457","455-455","457","L2-R138","substitution","notationnel appliqué","457","\Omega\circ S","\IWSRespMap\circ S"
+"Annexes/IWS_ANNEXE_H.tex","91","replace","465-465","463-463","465","L2-R139","substitution","notationnel appliqué","465","Même si $\Omega$ possède une unique commutation, l'équation","Même si $\IWSRespMap$ possède une unique commutation, l'équation"
+"Annexes/IWS_ANNEXE_H.tex","93","replace","469-469","467-467","469","L1-R125","substitution","notationnel appliqué","469","frontière de $A_{\mathcal P,\rho}$ peuvent engendrer plusieurs","frontière de $A_{\mathcal P,\IWSRes}$ peuvent engendrer plusieurs"
+"Annexes/IWS_ANNEXE_H.tex","95","replace","520-520","518-518","520","L1-R126","substitution","notationnel appliqué","520","\mathcal R^{\rho}_{X_0}","\mathcal R^{\IWSRes}_{X_0}"
+"Annexes/IWS_ANNEXE_H.tex","97","replace","523-523","521-521","523","L1-R127","substitution","notationnel appliqué","523","\mathcal R^{\rho}_{X_0}","\mathcal R^{\IWSRes}_{X_0}"
+"Annexes/IWS_ANNEXE_H.tex","99","replace","558-558","556-556","558","L2-R140;L2-R021","substitution","notationnel appliqué","558","\Omega_{\mathcal P,\rho}","\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","101","replace","563-563","561-561","563","L1-R128","substitution","notationnel appliqué","563","$A_{\mathcal P,\rho}$.","$A_{\mathcal P,\IWSRes}$."
+"Annexes/IWS_ANNEXE_H.tex","103","replace","576-576","574-574","576","L2-R141","substitution","notationnel appliqué","576","$\Omega\circ S$. Elle ne permet pas d'attribuer un motif à la seule","$\IWSRespMap\circ S$. Elle ne permet pas d'attribuer un motif à la seule"
+"Annexes/IWS_ANNEXE_H.tex","105","replace","579-579","577-577","579","L2-R142","substitution","notationnel appliqué","579","malgré tout être anti-monotone si $\Omega$ possède une île de repos ou","malgré tout être anti-monotone si $\IWSRespMap$ possède une île de repos ou"
+"Annexes/IWS_ANNEXE_H.tex","107","replace","585-586","583-597","585,586","L5-E20","redactionnel","rédactionnel","","Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, l'ensemble des points de bascule
+de la famille préfixée est contenu dans","Sous les hypothèses du Théorème~\ref{thm:H-contenu-survivant}, considérons
+la famille préfixée alignée $(X_0(s_0))_{s_0\in I}$, pour une lecture binaire.
+Notons
+\[
+\Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+\]
+muni de la topologie induite par $\mathbb R$, le domaine scalaire des contenus
+alignés, et $\IWSRespMap_{\mathcal P,\IWSRes}(s)$ l'abréviation de
+$\IWSRespMap_{\mathcal P,\IWSRes}(s\mathbf u_1)$ pour $s\in\Lambda$.
+La carte totale d'écriture prend ses valeurs dans $\Lambda$, et la réponse
+préfixée est $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$.
+Un paramètre $s_0\in I$ est un \emph{point de bascule} de la famille préfixée
+si $f$ n'est constante sur aucun voisinage de $s_0$ relatif à $I$.
+Si $S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule
+est contenu dans"
+"Annexes/IWS_ANNEXE_H.tex","109","replace","590-590","601-601","590","L1-R129;L5-E20","redactionnel;substitution","notationnel hors substitution (manuel)","","\bigl(\partial A_{\mathcal P,\rho}\bigr).","\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),"
+"Annexes/IWS_ANNEXE_H.tex","111","replace","592-596","603-605","592,593,594,595,596","L2-R143;L2-R022;L2-R288;L2-R023;L5-E20","redactionnel;substitution","rédactionnel","","Si $\Omega_{\mathcal P,\rho}$ est localement constante sur chaque
+composante de
+$\mathcal S\setminus\partial A_{\mathcal P,\rho}$ et si
+$S_{\mathcal A}$ est continue, les changements effectifs de réponse ne
+peuvent se produire qu'en ces antécédents.","où $\partial_\Lambda$ désigne la frontière relative à $\Lambda$ et
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ la trace de
+$A_{\mathcal P,\IWSRes}$ sur la droite des contenus alignés."
+"Annexes/IWS_ANNEXE_H.tex","113","replace","600-604","609-620","600,601,602,603,604","L2-R144;L5-E20","redactionnel;substitution","rédactionnel","","Si $S_{\mathcal A}(s_0)$ appartient à l'intérieur d'une composante sur
+laquelle $\Omega$ est constante, la continuité de $S_{\mathcal A}$
+garantit que, dans un voisinage assez petit de $s_0$, son image reste
+dans cette composante ; la réponse ne change pas. Toute bascule doit
+donc correspondre à un point dont l'image rencontre la frontière.","Soit $s_0\in I$ tel que $S_{\mathcal A}(s_0)\notin
+\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$. La lecture étant
+binaire, $\Lambda\setminus\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$
+est la réunion des intérieurs relatifs de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ et de
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(0)$, ouverts de $\Lambda$ sur lesquels
+$\IWSRespMap_{\mathcal P,\IWSRes}$ vaut respectivement $1$ et $0$ : elle y est
+localement constante. Il existe donc un ouvert $V$ de $\Lambda$ contenant
+$S_{\mathcal A}(s_0)$ sur lequel $\IWSRespMap_{\mathcal P,\IWSRes}$ est
+constante. Par continuité de $S_{\mathcal A}$, il existe un voisinage $U$ de
+$s_0$ relatif à $I$ tel que $S_{\mathcal A}(U)\subseteq V$. Alors $f$ est
+constante sur $U$, et $s_0$ n'est pas un point de bascule."
+"Annexes/IWS_ANNEXE_H.tex","115","replace","607-609","623-630","607,608,609","L5-E20","redactionnel","rédactionnel","","L'inclusion peut être stricte : une tangence à la frontière peut ne pas
+changer la valeur binaire, et certaines composantes de frontière peuvent
+être inaccessibles à la carte d'écriture.","Le corollaire n'énonce qu'une inclusion. Elle peut être stricte : une
+tangence à la frontière peut ne pas changer la valeur binaire, et certains
+points de la frontière peuvent n'être atteints par aucune valeur de la carte
+d'écriture. Un point de bascule est une propriété locale de $f$ en un
+paramètre ; que $f$ prenne des valeurs différentes en deux paramètres séparés
+n'en fournit un entre eux que si l'intervalle qui les joint est contenu dans
+$I$. Aucune évolution temporelle n'intervient : chaque valeur de $f$ est la
+réponse, lue en fin de sonde, d'un système de la famille."
+"Annexes/IWS_ANNEXE_H.tex","117","replace","615-615","636-636","615","L1-R130","substitution","notationnel appliqué","615","$A_{\mathcal P,\rho}$ sur l'axe ou la section étudiée. Une \emph{île de","$A_{\mathcal P,\IWSRes}$ sur l'axe ou la section étudiée. Une \emph{île de"
+"Annexes/IWS_ANNEXE_H.tex","119","replace","628-628","649-649","628","L2-E05","redactionnel","rédactionnel","","Le Théorème~\ref{thm:H-contenu-survivant} est exact sur $\Sigma_{\mathrm{ext}}$. En pratique, les","Le Théorème~\ref{thm:H-contenu-survivant} est exact dans le régime d'extinction exacte $p=\chi=\theta=0$. En pratique, les"
+"Annexes/IWS_ANNEXE_H.tex","121","replace","657-657","678-678","657","L2-R145;L2-R024","substitution","notationnel appliqué","657","$\Omega_{\mathcal P,\rho}(\mathbf s)$ pour tout contenu situé à une","$\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)$ pour tout contenu situé à une"
+"Annexes/IWS_ANNEXE_H.tex","123","replace","696-696","717-717","696","L2-R146;L2-R025","substitution","notationnel appliqué","696","la carte nue $\Omega_{80,\rho}$. La prédiction","la carte nue $\IWSRespMap_{80,\IWSRes}$. La prédiction"
+"Annexes/IWS_ANNEXE_H.tex","125","replace","700-700","721-721","700","L2-R147;L2-R026","substitution","notationnel appliqué","700","\Omega_{80,\rho}","\IWSRespMap_{80,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","127","replace","718-718","739-739","718","L2-R148;L2-R027","substitution","notationnel appliqué","718","\Omega_{\mathcal P,\rho}","\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_H.tex","129","replace","779-779","800-800","779","L2-R149;L2-R028","substitution","notationnel appliqué","779","\mathcal R(\mathcal P)=\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r})","\mathcal R(\mathcal P)=\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r})"
+"Annexes/IWS_ANNEXE_H.tex","131","replace","786-786","807-807","786","L2-R150;L2-R029","substitution","notationnel appliqué","786","\Omega_{\mathcal P,\rho}\circ S_{\mathcal A}","\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}"
+"Annexes/IWS_ANNEXE_H.tex","133","replace","795-796","816-817","795,796","L1-R131;H816-E01","redactionnel;substitution","notationnel hors substitution (manuel)","","S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\rho}),
+&\text{pour localiser les bascules générales}.","S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{qui contient les bascules d'une famille alignée}."
+"Annexes/IWS_ANNEXE_H.tex","135","insert","800-799","821-828","","H816-E02","redactionnel","rédactionnel","","","
+La troisième ligne reprend le corollaire~\ref{cor:H-localisation-bascules} :
+pour une famille préfixée alignée et une lecture binaire, lorsque
+$S_{\mathcal A}:I\to\Lambda$ est continue, l'ensemble des points de bascule,
+définis par des voisinages relatifs à $I$, est contenu dans cette préimage de
+la frontière relative à $\Lambda$. C'est une inclusion, non une égalité. Hors
+de ce cadre, aucune topologie n'étant posée sur $\IWSContents$, la frontière
+$\partial A_{\mathcal P,\IWSRes}$ garde un rôle descriptif."
+"Annexes/IWS_ANNEXE_H.tex","137","replace","811-811","840-840","811","L2-R151;L2-R030","substitution","notationnel appliqué","811","$\Omega_{\mathcal P,\rho}$.","$\IWSRespMap_{\mathcal P,\IWSRes}$."
+"Annexes/IWS_ANNEXE_H.tex","139","delete","832-833","861-860","832,833","L2-E06","redactionnel","rédactionnel","","$\Sigma_{\mathrm{ext}}$
+& régime d'extinction exacte $p=\chi=\theta=0$ \\",""
+"Annexes/IWS_ANNEXE_H.tex","141","replace","838-840","865-867","838,839,840","L1-R132;L1-R133;L2-R152;L2-R031","substitution","notationnel appliqué","838 | 839 | 840","$\Omega_{\mathcal P,\rho}$
+& carte de réponse de la sonde nue à la résolution $\rho$ \\
+$A_{\mathcal P,\rho}$","$\IWSRespMap_{\mathcal P,\IWSRes}$
+& carte de réponse de la sonde nue à la résolution $\IWSRes$ \\
+$A_{\mathcal P,\IWSRes}$"
+"Annexes/IWS_ANNEXE_H.tex","143","replace","842-843","869-875","842,843","L1-R134;H816-E03;L5-E21","redactionnel;substitution","rédactionnel","","$\partial A_{\mathcal P,\rho}$
+& frontière de commutation sur l'espace des contenus \\","$\Lambda$
+& domaine scalaire des contenus alignés \\
+$\partial A_{\mathcal P,\IWSRes}$
+& frontière de commutation sur l'espace des contenus, au sens descriptif
+(aucune topologie n'est posée sur $\IWSContents$) ; pour une famille
+alignée, le corollaire~\ref{cor:H-localisation-bascules} emploie la
+frontière $\partial_\Lambda$ relative à $\Lambda$ \\"
+"Annexes/IWS_ANNEXE_I.tex","1","replace","31-31","31-31","31","L2-R153;L2-R032;L2-R033","substitution","notationnel appliqué","31","\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho","\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes"
+"Annexes/IWS_ANNEXE_I.tex","3","replace","35-35","35-35","35","L1-R135","substitution","notationnel appliqué","35","\mathcal R_z^\rho(\mathcal P)","\mathcal R_z^\IWSRes(\mathcal P)"
+"Annexes/IWS_ANNEXE_I.tex","5","replace","37-37","37-37","37","L2-R154;L2-R034","substitution","notationnel appliqué","37","\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s)."
+"Annexes/IWS_ANNEXE_I.tex","7","replace","111-111","111-111","111","L1-R136","substitution","notationnel appliqué","111","Le couple d'observation $(\mathfrak B,\rho)$ et la sonde $\mathcal P$","Le couple d'observation $(\mathfrak B,\IWSRes)$ et la sonde $\mathcal P$"
+"Annexes/IWS_ANNEXE_I.tex","9","replace","117-117","117-117","117","L1-R137","substitution","notationnel appliqué","117","\mathcal R_X^\rho(\mathcal P)","\mathcal R_X^\IWSRes(\mathcal P)"
+"Annexes/IWS_ANNEXE_I.tex","11","replace","119-119","119-119","119","L1-R138","substitution","notationnel appliqué","119","\omega_\rho\!\left(","\omega_\IWSRes\!\left("
+"Annexes/IWS_ANNEXE_I.tex","13","replace","143-143","143-143","143","L1-R139","substitution","notationnel appliqué","143","\mathcal R_{\iota(z;ssc_1)}^\rho(\mathcal P)","\mathcal R_{\iota(z;ssc_1)}^\IWSRes(\mathcal P)"
+"Annexes/IWS_ANNEXE_I.tex","15","replace","145-145","145-145","145","L1-R140","substitution","notationnel appliqué","145","\mathcal R_{\iota(z;ssc_2)}^\rho(\mathcal P).","\mathcal R_{\iota(z;ssc_2)}^\IWSRes(\mathcal P)."
+"Annexes/IWS_ANNEXE_I.tex","17","replace","200-200","200-200","200","L1-R141","substitution","notationnel appliqué","200","résolution $\rho$, il existe une application unique sur le domaine","résolution $\IWSRes$, il existe une application unique sur le domaine"
+"Annexes/IWS_ANNEXE_I.tex","19","replace","203-203","203-203","203","L2-R155;L2-R035;L2-R036","substitution","notationnel appliqué","203","\widehat\Omega_{\mathcal P,\rho}:Z\longrightarrow\mathcal Y_\rho","\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes"
+"Annexes/IWS_ANNEXE_I.tex","21","replace","210-210","210-210","210","L1-R142","substitution","notationnel appliqué","210","\mathcal R_z^\rho(\mathcal P)","\mathcal R_z^\IWSRes(\mathcal P)"
+"Annexes/IWS_ANNEXE_I.tex","23","replace","212-212","212-212","212","L2-R156;L2-R037","substitution","notationnel appliqué","212","\widehat\Omega_{\mathcal P,\rho}(p,\chi,\theta,s).","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(p,\chi,\theta,s)."
+"Annexes/IWS_ANNEXE_I.tex","25","replace","216-216","216-216","216","L1-R143","substitution","notationnel appliqué","216","indiscernables par cette sonde à la résolution $\rho$.","indiscernables par cette sonde à la résolution $\IWSRes$."
+"Annexes/IWS_ANNEXE_I.tex","27","replace","228-228","228-228","228","L2-R157;L2-R038","substitution","notationnel appliqué","228","\widehat\Omega_{\mathcal P,\rho}(z)","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)"
+"Annexes/IWS_ANNEXE_I.tex","29","replace","230-230","230-230","230","L1-R144","substitution","notationnel appliqué","230","\omega_\rho\!\left(","\omega_\IWSRes\!\left("
+"Annexes/IWS_ANNEXE_I.tex","31","replace","237-237","237-237","237","L2-R158;L2-R039","substitution","notationnel appliqué","237","$\widehat\Omega_{\mathcal P,\rho}$ est bien définie et toute histoire","$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ est bien définie et toute histoire"
+"Annexes/IWS_ANNEXE_I.tex","33","replace","255-255","255-255","255","L2-R159;L2-R040","substitution","notationnel appliqué","255","\Omega_{\mathcal P,\rho}(s)","\IWSRespMap_{\mathcal P,\IWSRes}(s)"
+"Annexes/IWS_ANNEXE_I.tex","35","replace","257-257","257-257","257","L2-R160;L2-R041","substitution","notationnel appliqué","257","\widehat\Omega_{\mathcal P,\rho}(0,0,0,s).","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(0,0,0,s)."
+"Annexes/IWS_ANNEXE_I.tex","37","replace","290-290","290-290","290","L1-R145","substitution","notationnel appliqué","290","A_{\mathcal P,\rho}","A_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_I.tex","39","replace","295-295","295-295","295","L2-R161;L2-R042","substitution","notationnel appliqué","295","\widehat\Omega_{\mathcal P,\rho}(z)=1","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)=1"
+"Annexes/IWS_ANNEXE_I.tex","41","replace","301-301","301-301","301","L2-R246;L2-R043","substitution","notationnel appliqué","301","\Sigma_{\mathcal P,\rho}","\IWSFront_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_I.tex","43","replace","303-303","303-303","303","L1-R146","substitution","notationnel appliqué","303","\partial_Z A_{\mathcal P,\rho}.","\partial_Z A_{\mathcal P,\IWSRes}."
+"Annexes/IWS_ANNEXE_I.tex","45","replace","315-315","315-315","315","L2-R247;L2-R044","substitution","notationnel appliqué","315","H^{-1}(\Sigma_{\mathcal P,\rho}).","H^{-1}(\IWSFront_{\mathcal P,\IWSRes})."
+"Annexes/IWS_ANNEXE_I.tex","47","replace","318-318","318-318","318","L2-R248;L2-R045","substitution","notationnel appliqué","318","composante de $Z\setminus\Sigma_{\mathcal P,\rho}$, alors tout changement effectif d'issue se produit en un tel antécédent.","composante de $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, alors tout changement effectif d'issue se produit en un tel antécédent."
+"Annexes/IWS_ANNEXE_I.tex","49","replace","323-323","323-323","323","L2-R162;L2-R046","substitution","notationnel appliqué","323","$\widehat\Omega_{\mathcal P,\rho}\circ H$. Tant que $H(a)$ demeure dans","$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. Tant que $H(a)$ demeure dans"
+"Annexes/IWS_ANNEXE_I.tex","51","replace","332-332","332-332","332","L1-R147","substitution","notationnel appliqué","332","\partial A^{\mathrm{ext}}_{\mathcal P,\rho}","\partial A^{\mathrm{ext}}_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_I.tex","53","replace","334-334","334-334","334","L2-R249;L2-R047","substitution","notationnel appliqué","334","\Sigma_{\mathcal P,\rho}","\IWSFront_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_I.tex","55","replace","360-360","360-360","360","L2-R163;L2-R048","substitution","notationnel appliqué","360","\widehat\Omega_{\mathcal P,\rho}(z)","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)"
+"Annexes/IWS_ANNEXE_I.tex","57","replace","362-362","362-362","362","L2-R164;L2-R049","substitution","notationnel appliqué","362","\widehat\Omega_{\mathcal P,\rho}(\operatorname{abl}_i(z)).","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(\operatorname{abl}_i(z))."
+"Annexes/IWS_ANNEXE_I.tex","59","replace","378-378","378-378","378","L2-R165;L2-R050","substitution","notationnel appliqué","378","\widehat\Omega_{\mathcal P,\rho}(z)","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)"
+"Annexes/IWS_ANNEXE_I.tex","61","replace","380-380","380-380","380","L2-R166;L2-R051","substitution","notationnel appliqué","380","\widehat\Omega_{\mathcal P,\rho}(z').","\widehat\IWSRespMap_{\mathcal P,\IWSRes}(z')."
+"Annexes/IWS_ANNEXE_I.tex","63","replace","448-450","448-450","448,449,450","L1-R148;L2-R167;L2-R052;L2-R250;L2-R053","substitution","notationnel appliqué","448 | 449 | 450","\item que $\widehat\Omega_{\mathcal P,\rho}$ soit continue ;
+\item que $A_{\mathcal P,\rho}$ soit connexe ;
+\item que $\Sigma_{\mathcal P,\rho}$ soit une variété lisse ;","\item que $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ soit continue ;
+\item que $A_{\mathcal P,\IWSRes}$ soit connexe ;
+\item que $\IWSFront_{\mathcal P,\IWSRes}$ soit une variété lisse ;"
+"Annexes/IWS_ANNEXE_I.tex","65","replace","494-494","494-494","494","L1-E10","redactionnel","rédactionnel","","les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, une borne de la","les supprimer sans hypothèse quantitative de stabilité. Pour une observable pré-binaire, si l'espace de lecture \(\mathcal Y_{\IWSRes}\) est muni d'une distance déclarée \(d_{\IWSRes}\), une borne de la"
+"Annexes/IWS_ANNEXE_I.tex","67","replace","497-499","497-499","497,498,499","L1-R149;L2-R168;L2-R169","substitution","notationnel appliqué","497 | 498 | 499","d_\rho\!\left(
+\widehat\Omega(p,\chi,\theta,s),
+\Omega(s)","d_\IWSRes\!\left(
+\widehat\IWSRespMap(p,\chi,\theta,s),
+\IWSRespMap(s)"
+"Annexes/IWS_ANNEXE_I.tex","69","replace","506-506","506-506","506","L2-R251;L2-R054","substitution","notationnel appliqué","506","$\Sigma_{\mathcal P,\rho}$ ; il faut exclure une bande de frontière,","$\IWSFront_{\mathcal P,\IWSRes}$ ; il faut exclure une bande de frontière,"
+"Annexes/IWS_ANNEXE_I.tex","71","replace","512-512","512-512","512","L1-R150","substitution","notationnel appliqué","512","relatives à $(\mathfrak B,\rho)$.","relatives à $(\mathfrak B,\IWSRes)$."
+"Annexes/IWS_ANNEXE_I.tex","73","replace","522-523","522-523","522,523","L2-R170;L2-R055;L2-R252;L2-R056","substitution","notationnel appliqué","522 | 523","&\qquad\Longrightarrow \text{carte }\widehat\Omega_{\mathcal P,\rho}\\
+&\qquad\Longrightarrow \text{frontière }\Sigma_{\mathcal P,\rho}.","&\qquad\Longrightarrow \text{carte }\widehat\IWSRespMap_{\mathcal P,\IWSRes}\\
+&\qquad\Longrightarrow \text{frontière }\IWSFront_{\mathcal P,\IWSRes}."
+"Annexes/IWS_ANNEXE_I.tex","75","replace","535-535","535-535","535","L2-R253;L2-R057","substitution","notationnel appliqué","535","  $\Sigma_{\mathcal P,\rho}$ ;","  $\IWSFront_{\mathcal P,\IWSRes}$ ;"
+"Annexes/IWS_ANNEXE_I.tex","77","replace","553-556","553-556","553,554,555,556","L1-R151;L2-R171;L2-R058;L2-R172;L2-R059;L2-R254;L2-R060","substitution","notationnel appliqué","553 | 554 | 555 | 556","$\widehat\Omega_{\mathcal P,\rho}$ & carte de réponse sur l'état lent aligné \\
+$\Omega_{\mathcal P,\rho}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
+$A_{\mathcal P,\rho}$ & ensemble d'appropriation dans $Z$ \\
+$\Sigma_{\mathcal P,\rho}$ & frontière relative de l'ensemble d'appropriation \\","$\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ & carte de réponse sur l'état lent aligné \\
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
+$A_{\mathcal P,\IWSRes}$ & ensemble d'appropriation dans $Z$ \\
+$\IWSFront_{\mathcal P,\IWSRes}$ & frontière relative de l'ensemble d'appropriation \\"
+"Annexes/IWS_ANNEXE_J.tex","1","replace","65-65","65-65","65","L2-E09","redactionnel","notationnel hors substitution (manuel)","","D:=D_{\mathrm r},","D_{\mathrm r},"
+"Annexes/IWS_ANNEXE_J.tex","3","replace","73-73","73-73","73","L2-R289","substitution","notationnel appliqué","73","Pour $q\in D$, notons","Pour $q\in D_{\mathrm r}$, notons"
+"Annexes/IWS_ANNEXE_J.tex","5","replace","95-95","95-95","95","L2-R290;L2-R291","substitution","notationnel appliqué","95","C_k=\operatorname{int}_D\{q\in D\mid \kappa(q)=k\}.","C_k=\operatorname{int}_{D_{\mathrm r}}\{q\in D_{\mathrm r}\mid \kappa(q)=k\}."
+"Annexes/IWS_ANNEXE_J.tex","7","replace","103-103","103-103","103","L2-R292","substitution","notationnel appliqué","103","D\setminus\bigcup_k C_k.","D_{\mathrm r}\setminus\bigcup_k C_k."
+"Annexes/IWS_ANNEXE_J.tex","9","replace","112-112","112-112","112","L1-R152","substitution","notationnel appliqué","112","être observationnellement neutre à la résolution $\rho$, et une bascule","être observationnellement neutre à la résolution $\IWSRes$, et une bascule"
+"Annexes/IWS_ANNEXE_J.tex","11","replace","121-121","121-121","121","L2-R173;L2-R061;L2-R293;L2-R062","substitution","notationnel appliqué","121","\widehat\Omega_{\rho}:D\longrightarrow\mathcal Y_\rho","\widehat\IWSRespMap_{\IWSRes}:D_{\mathrm r}\longrightarrow\mathcal Y_\IWSRes"
+"Annexes/IWS_ANNEXE_J.tex","13","replace","126-126","126-126","126","L2-R294;L2-R174;L2-R063","substitution","notationnel appliqué","126","A=\{q\in D\mid \widehat\Omega_\rho(q)=1\},","A=\{q\in D_{\mathrm r}\mid \widehat\IWSRespMap_\IWSRes(q)=1\},"
+"Annexes/IWS_ANNEXE_J.tex","15","replace","128-128","128-128","128","L2-R255;L2-R295","substitution","notationnel appliqué","128","\Sigma=\partial_D A.","\IWSFront=\partial_{D_{\mathrm r}} A."
+"Annexes/IWS_ANNEXE_J.tex","17","replace","140-140","140-140","140","L1-R153","substitution","notationnel appliqué","140","L_C:\mathcal X_C\longrightarrow\mathcal Y_\rho","L_C:\mathcal X_C\longrightarrow\mathcal Y_\IWSRes"
+"Annexes/IWS_ANNEXE_J.tex","19","replace","145-145","145-145","145","L2-R175;L2-R064","substitution","notationnel appliqué","145","\widehat\Omega_\rho|_C=L_C\circ E_C.","\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C."
+"Annexes/IWS_ANNEXE_J.tex","21","replace","158-158","158-158","158","L2-R176;L2-R065","substitution","notationnel appliqué","158","\widehat\Omega_\rho(q)=1","\widehat\IWSRespMap_\IWSRes(q)=1"
+"Annexes/IWS_ANNEXE_J.tex","23","replace","168-168","168-168","168","L2-R256;L2-R257","substitution","notationnel appliqué","168","\Sigma_C=\Sigma\cap C","\IWSFront_C=\IWSFront\cap C"
+"Annexes/IWS_ANNEXE_J.tex","25","replace","172-172","172-172","172","L2-R258;L2-R259","substitution","notationnel appliqué","172","\Sigma_K=\Sigma\cap K_\kappa.","\IWSFront_K=\IWSFront\cap K_\kappa."
+"Annexes/IWS_ANNEXE_J.tex","27","replace","176-176","176-176","176","L2-R296","substitution","notationnel appliqué","176","D=K_\kappa\sqcup\bigsqcup_C C,","D_{\mathrm r}=K_\kappa\sqcup\bigsqcup_C C,"
+"Annexes/IWS_ANNEXE_J.tex","29","replace","182-182","182-182","182","L2-R260","substitution","notationnel appliqué","182","\Sigma","\IWSFront"
+"Annexes/IWS_ANNEXE_J.tex","31","replace","184-184","184-184","184","L2-R261;L2-R262","substitution","notationnel appliqué","184","\Sigma_K\sqcup\bigsqcup_C\Sigma_C.","\IWSFront_K\sqcup\bigsqcup_C\IWSFront_C."
+"Annexes/IWS_ANNEXE_J.tex","33","replace","195-195","195-195","195","L2-R297","substitution","notationnel appliqué","195","\item l'exécution déterministe sur $D$ ;","\item l'exécution déterministe sur $D_{\mathrm r}$ ;"
+"Annexes/IWS_ANNEXE_J.tex","35","replace","198-198","198-198","198","L2-R177;L2-R066","substitution","notationnel appliqué","198","$\widehat\Omega_\rho|_C=L_C\circ E_C$ ;","$\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ ;"
+"Annexes/IWS_ANNEXE_J.tex","37","replace","208-208","208-208","208","L2-R263","substitution","notationnel appliqué","208","\Sigma\cap C=\partial_C\{g_C>0\},","\IWSFront\cap C=\partial_C\{g_C>0\},"
+"Annexes/IWS_ANNEXE_J.tex","39","replace","212-212","212-212","212","L2-R264","substitution","notationnel appliqué","212","\Sigma\cap C=\{g_C=0\};","\IWSFront\cap C=\{g_C=0\};"
+"Annexes/IWS_ANNEXE_J.tex","41","replace","236-236","236-236","236","L2-R298","substitution","notationnel appliqué","236","Considérons ensuite un chemin continu $\gamma:[a,b]\to D$. Si un point","Considérons ensuite un chemin continu $\gamma:[a,b]\to D_{\mathrm r}$. Si un point"
+"Annexes/IWS_ANNEXE_J.tex","43","replace","253-253","253-253","253","L2-R299","substitution","notationnel appliqué","253","Soit $\gamma:I\to D$ une famille continue. Un point $t_*$ est une","Soit $\gamma:I\to D_{\mathrm r}$ une famille continue. Un point $t_*$ est une"
+"Annexes/IWS_ANNEXE_J.tex","45","replace","291-291","291-291","291","L2-R178;L2-R067","substitution","notationnel appliqué","291","\widehat\Omega_\rho(T)","\widehat\IWSRespMap_\IWSRes(T)"
+"Annexes/IWS_ANNEXE_J.tex","47","replace","307-307","307-307","307","L2-R265","substitution","notationnel appliqué","307","Les ensembles $K_\kappa$ et $\Sigma$ sont logiquement indépendants.","Les ensembles $K_\kappa$ et $\IWSFront$ sont logiquement indépendants."
+"Annexes/IWS_ANNEXE_J.tex","49","replace","310-310","310-310","310","L2-R266","substitution","notationnel appliqué","310","\item $q\notin K_\kappa$ et $q\notin\Sigma$ : exécution et issue sont","\item $q\notin K_\kappa$ et $q\notin\IWSFront$ : exécution et issue sont"
+"Annexes/IWS_ANNEXE_J.tex","51","replace","312-313","312-313","312,313","L2-R267;L2-R268","substitution","notationnel appliqué","312 | 313","\item $q\notin K_\kappa$ et $q\in\Sigma$ : pli C ;
+\item $q\in K_\kappa$ et $q\notin\Sigma$ : recomposition","\item $q\notin K_\kappa$ et $q\in\IWSFront$ : pli C ;
+\item $q\in K_\kappa$ et $q\notin\IWSFront$ : recomposition"
+"Annexes/IWS_ANNEXE_J.tex","53","replace","315-315","315-315","315","L2-R269","substitution","notationnel appliqué","315","\item $q\in K_\kappa$ et $q\in\Sigma$ : couture K ou transition mixte.","\item $q\in K_\kappa$ et $q\in\IWSFront$ : couture K ou transition mixte."
+"Annexes/IWS_ANNEXE_J.tex","55","replace","406-406","406-406","406","L2-R270","substitution","notationnel appliqué","406","\item que $\Sigma$ soit globalement lisse ou connexe ;","\item que $\IWSFront$ soit globalement lisse ou connexe ;"
+"Annexes/IWS_ANNEXE_J.tex","57","replace","432-432","432-432","432","L2-R179","substitution","notationnel appliqué","432","résolus, $\kappa$ et $\widehat\Omega$ deviennent multivoques. La","résolus, $\kappa$ et $\widehat\IWSRespMap$ deviennent multivoques. La"
+"Annexes/IWS_ANNEXE_J.tex","59","replace","441-442","441-442","441,442","L2-R271;L2-R272","substitution","notationnel appliqué","441 | 442","Un chemin peut toucher $\Sigma$ sans changer d'issue. L'appartenance à
+$\gamma^{-1}(\Sigma)$ localise les candidats, non les bascules effectives.","Un chemin peut toucher $\IWSFront$ sans changer d'issue. L'appartenance à
+$\gamma^{-1}(\IWSFront)$ localise les candidats, non les bascules effectives."
+"Annexes/IWS_ANNEXE_J.tex","61","replace","474-474","474-474","474","L4-E13","redactionnel","rédactionnel","","présentations pourront alors produire la même réponse en augmentant","présentations état--loi pourront alors produire la même réponse en augmentant"
+"Annexes/IWS_ANNEXE_J.tex","63","replace","476-476","476-476","476","L2-R273","substitution","notationnel appliqué","476","$\Sigma_C$ ou déplacer les coutures $K_\kappa$. La distinction établie","$\IWSFront_C$ ou déplacer les coutures $K_\kappa$. La distinction établie"
+"Annexes/IWS_ANNEXE_J.tex","65","replace","496-497","496-497","496,497","L2-R274;L2-R275","substitution","notationnel appliqué","496 | 497","$\Sigma_C$ & partie de la frontière située dans une cellule \\
+$\Sigma_K$ & partie de la frontière située sur le lieu de recomposition \\","$\IWSFront_C$ & partie de la frontière située dans une cellule \\
+$\IWSFront_K$ & partie de la frontière située sur le lieu de recomposition \\"
+"Annexes/IWS_ANNEXE_K.tex","1","replace","4-4","4-4","4","L4-E01","redactionnel","rédactionnel","","Cette annexe formalise l'équivalence de présentation de la plasticité.","Cette annexe formalise l'équivalence de présentations état--loi de la plasticité."
+"Annexes/IWS_ANNEXE_K.tex","3","replace","13-13","13-13","13","L1-R154","substitution","notationnel appliqué","13","résolution $\rho$ et à un domaine réalisable. Il ne dit pas que toute","résolution $\IWSRes$ et à un domaine réalisable. Il ne dit pas que toute"
+"Annexes/IWS_ANNEXE_K.tex","5","replace","20-20","20-20","20","L1-R155","substitution","notationnel appliqué","20","présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions ; elles sont donc équivalentes en réponse pour \((\mathfrak B,\rho)\).","présentation où $\gamma$ est promue coordonnée d'état et où la loi d'action est figée. Les deux présentations engendrent les mêmes exécutions ; elles sont donc équivalentes en réponse pour \((\mathfrak B,\IWSRes)\)."
+"Annexes/IWS_ANNEXE_K.tex","7","replace","23-23","23-23","23","L4-E02","redactionnel","rédactionnel","","\section{Deux présentations d'un même mécanisme}","\section{Deux présentations état--loi d'un même mécanisme}"
+"Annexes/IWS_ANNEXE_K.tex","9","replace","69-69","69-69","69","L4-E03","redactionnel","rédactionnel","","\begin{encadre}[title={Convention de présentation}]","\begin{encadre}[title={Convention de présentation état--loi}]"
+"Annexes/IWS_ANNEXE_K.tex","11","replace","101-103","101-102","101,102,103","L1-R156;L1-R157;L5-E03","redactionnel;substitution","rédactionnel","","$\omega_\rho$ et la réponse $\mathcal R^{\mathfrak B,\rho}$ dépendent de
+l'exécution produite, non de l'étiquette ``état'' ou ``loi'' attachée à
+ses coordonnées.","$\omega_\IWSRes$ ne dépend que de l'exécution produite, non de la convention de factorisation entre état et loi, c'est-à-dire de l'étiquette ``état'' ou ``loi'' attachée à
+ses coordonnées. L'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence}) est formée de ces lectures. (P5) ne suppose pas l'égalité des réponses des deux présentations : cette égalité résulte de l'identité des exécutions et de cette invariance de la lecture."
+"Annexes/IWS_ANNEXE_K.tex","13","replace","163-163","162-162","163","L4-E04","redactionnel","rédactionnel","","\section{Théorème d'équivalence de présentation}","\section{Théorème d'équivalence de présentations état--loi}"
+"Annexes/IWS_ANNEXE_K.tex","15","replace","167-167","166-166","167","L4-E05","redactionnel","rédactionnel","","\begin{encadre}[title={Théorème \theproposition{} --- Équivalence de présentation de la plasticité}]","\begin{encadre}[title={Théorème \theproposition{} --- Équivalence de présentations état--loi de la plasticité}]"
+"Annexes/IWS_ANNEXE_K.tex","17","replace","177-177","176-176","177","L1-R158","substitution","notationnel appliqué","177","$\mathfrak B$ et toute résolution $\rho$ compatibles avec le domaine","$\mathfrak B$ et toute résolution $\IWSRes$ compatibles avec le domaine"
+"Annexes/IWS_ANNEXE_K.tex","19","replace","181-181","180-180","181","L1-R159","substitution","notationnel appliqué","181","\sim_{\mathfrak B,\rho}","\sim_{\mathfrak B,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","21","replace","186-186","185-185","186","L1-R160","substitution","notationnel appliqué","186","\mathcal R_{\mathrm{pl}}^{\rho}(\mathcal H)","\mathcal R_{\mathrm{pl}}^{\IWSRes}(\mathcal H)"
+"Annexes/IWS_ANNEXE_K.tex","23","replace","188-188","187-187","188","L1-R161","substitution","notationnel appliqué","188","\mathcal R_{\mathrm{fig}}^{\rho}(\mathcal H).","\mathcal R_{\mathrm{fig}}^{\IWSRes}(\mathcal H)."
+"Annexes/IWS_ANNEXE_K.tex","25","replace","194-194","193-193","194","L1-R162","substitution","notationnel appliqué","194","admissible. Par (P5), la lecture à résolution $\rho$ prend donc la même","admissible. Par (P5), la lecture à résolution $\IWSRes$ prend donc la même"
+"Annexes/IWS_ANNEXE_K.tex","27","replace","227-227","226-226","227","L2-R180;L2-R068","substitution","notationnel appliqué","227","\widehat\Omega_{\mathcal P,\rho}","\widehat\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","29","replace","230-230","229-229","230","L2-R181;L2-R069","substitution","notationnel appliqué","230","\widehat\Omega_{\mathcal P,\rho}","\widehat\IWSRespMap_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","31","replace","241-241","240-240","242","L1-R163","substitution","notationnel appliqué","242","À $(\mathfrak B,\rho)$ fixés, l'observation peut établir :","À $(\mathfrak B,\IWSRes)$ fixés, l'observation peut établir :"
+"Annexes/IWS_ANNEXE_K.tex","33","replace","257-258","256-257","259,260","L1-R164;L2-R182;L2-R070","substitution","notationnel appliqué","259 | 260","\widehat\Omega^{(5)}_{\mathcal P,\rho}:
+Z_5\longrightarrow\mathcal Y_\rho,","\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}:
+Z_5\longrightarrow\mathcal Y_\IWSRes,"
+"Annexes/IWS_ANNEXE_K.tex","35","replace","264-264","263-263","266","L1-R165","substitution","notationnel appliqué","266","\mathcal R^{\rho}_{z_5}(\mathcal P)","\mathcal R^{\IWSRes}_{z_5}(\mathcal P)"
+"Annexes/IWS_ANNEXE_K.tex","37","replace","266-266","265-265","268","L2-R183;L2-R071","substitution","notationnel appliqué","268","\widehat\Omega^{(5)}_{\mathcal P,\rho}(p,\chi,\theta,s,\gamma).","\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(p,\chi,\theta,s,\gamma)."
+"Annexes/IWS_ANNEXE_K.tex","39","replace","277-277","276-276","279","L2-R184;L2-R072","substitution","notationnel appliqué","279","\widehat\Omega^{(5)}_{\mathcal P,\rho}","\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","41","replace","279-279","278-278","281","L2-R185;L2-R073","substitution","notationnel appliqué","281","\widehat\Omega^{(4)}_{\mathcal P,\rho}\circ\pi_4.","\widehat\IWSRespMap^{(4)}_{\mathcal P,\IWSRes}\circ\pi_4."
+"Annexes/IWS_ANNEXE_K.tex","43","replace","290-291","289-290","292,293","L2-R186;L2-R074;L2-R187;L2-R075","substitution","notationnel appliqué","292 | 293","\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)\neq
+\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5'),","\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5)\neq
+\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5'),"
+"Annexes/IWS_ANNEXE_K.tex","45","replace","307-307","306-306","309","L1-R166","substitution","notationnel appliqué","309","A^{(5)}_{\mathcal P,\rho}","A^{(5)}_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","47","replace","309-309","308-308","311","L2-R188;L2-R076","substitution","notationnel appliqué","311","\{z_5\in Z_5:\widehat\Omega^{(5)}_{\mathcal P,\rho}(z_5)=1\},","\{z_5\in Z_5:\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}(z_5)=1\},"
+"Annexes/IWS_ANNEXE_K.tex","49","replace","311-311","310-310","313","L2-R276;L2-R077","substitution","notationnel appliqué","313","\Sigma^{(5)}_{\mathcal P,\rho}","\IWSFront^{(5)}_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","51","replace","313-313","312-312","315","L1-R167","substitution","notationnel appliqué","315","\partial_{Z_5}A^{(5)}_{\mathcal P,\rho}.","\partial_{Z_5}A^{(5)}_{\mathcal P,\IWSRes}."
+"Annexes/IWS_ANNEXE_K.tex","53","replace","317-317","316-316","319","L2-R277;L2-R078","substitution","notationnel appliqué","319","\Sigma_{\mathcal P,\rho}^{\gamma}","\IWSFront_{\mathcal P,\IWSRes}^{\gamma}"
+"Annexes/IWS_ANNEXE_K.tex","55","replace","319-319","318-318","321","L2-R278;L2-R079","substitution","notationnel appliqué","321","\Sigma^{(5)}_{\mathcal P,\rho}","\IWSFront^{(5)}_{\mathcal P,\IWSRes}"
+"Annexes/IWS_ANNEXE_K.tex","57","replace","329-329","328-328","331","L2-R279","substitution","notationnel appliqué","331","$\Sigma^{(5)}$. Le déplacement résiduel de la frontière à $z_4$ égal est","$\IWSFront^{(5)}$. Le déplacement résiduel de la frontière à $z_4$ égal est"
+"Annexes/IWS_ANNEXE_K.tex","59","replace","348-348","347-347","350","L1-R168;L5-E04","redactionnel;substitution","rédactionnel","","Elle ne constitue pas un invariant de $\mathcal R^{\mathfrak B,\rho}$.","Elle ne constitue pas un invariant de l'application globale de réponse $\IWSGlobResp$ (section~\ref{annexe-histoires-equivalence})."
+"Annexes/IWS_ANNEXE_K.tex","61","replace","372-372","371-371","373","L1-R169","substitution","notationnel appliqué","373","Ce spectre est relatif à $(\mathfrak B,\rho)$ : une coordonnée inactive","Ce spectre est relatif à $(\mathfrak B,\IWSRes)$ : une coordonnée inactive"
+"Annexes/IWS_ANNEXE_K.tex","63","replace","437-437","436-436","438","L1-R170","substitution","notationnel appliqué","438","de suffisance restent indexées par $(\mathfrak B,\rho)$.","de suffisance restent indexées par $(\mathfrak B,\IWSRes)$."
+"Annexes/IWS_ANNEXE_K.tex","65","replace","459-459","458-458","460","L4-E06","redactionnel","rédactionnel","","\item[Théorème~\ref{thm:K-equivalence-plasticite}.] Équivalence de présentation de la plasticité sous","\item[Théorème~\ref{thm:K-equivalence-plasticite}.] Équivalence de présentations état--loi de la plasticité sous"
+"Annexes/IWS_ANNEXE_K.tex","67","replace","461-461","460-460","462","L4-E07","redactionnel","rédactionnel","","\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations.","\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi."
+"Annexes/IWS_ANNEXE_L.tex","1","replace","7-7","7-7","7","L4-E10","redactionnel","rédactionnel","","frontières et l'équivalence de présentation. Il reste à identifier la","frontières et l'équivalence de présentations état--loi. Il reste à identifier la"
+"Annexes/IWS_ANNEXE_L.tex","3","replace","13-13","13-13","13","L1-R171","substitution","rédactionnel","","\ell_{c,\mathfrak B,\rho}","\ell_{c,\mathfrak B,\IWSRes}"
+"Annexes/IWS_ANNEXE_L.tex","5","replace","22-22","22-22","22","L1-E05","redactionnel","rédactionnel","","\item un ensemble de systèmes ou de conditions initiales \(\mathfrak X\) ;","\item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initiales ;"
+"Annexes/IWS_ANNEXE_L.tex","7","replace","24-24","24-24","24","L1-E06","redactionnel","rédactionnel","","\item une résolution de lecture \(\rho\) ;","\item une résolution d'observation \(\IWSRes\) ;"
+"Annexes/IWS_ANNEXE_L.tex","9","replace","39-39","39-39","39","L1-R172","substitution","notationnel appliqué","39","Pour \(X\in\mathfrak X\), la carte de réponse à résolution \(\rho\) est","Pour \(X\in\mathfrak X\), la carte de réponse à résolution \(\IWSRes\) est"
+"Annexes/IWS_ANNEXE_L.tex","11","replace","41-41","41-41","41","L1-R173;L1-R174","substitution","notationnel appliqué","41","\mathcal R_X^\rho:\mathfrak B\longrightarrow\mathcal Y_\rho.","\mathcal R_X^\IWSRes:\mathfrak B\longrightarrow\mathcal Y_\IWSRes."
+"Annexes/IWS_ANNEXE_L.tex","13","replace","45-45","45-45","45","L1-R175","substitution","notationnel appliqué","45","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_L.tex","15","replace","47-47","47-47","47","L1-R176","substitution","notationnel appliqué","47","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","17","replace","49-49","49-49","49","L1-R177","substitution","notationnel appliqué","49","\mathcal R_Y^\rho(\mathcal H)","\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","19","replace","57-57","57-57","57","L1-R178","substitution","notationnel appliqué","57","\operatorname{Sep}_{\mathfrak B,\rho}(X,Y)","\operatorname{Sep}_{\mathfrak B,\IWSRes}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","21","replace","62-62","62-62","62","L1-R179","substitution","notationnel appliqué","62","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","23","replace","64-64","64-64","64","L1-R180","substitution","notationnel appliqué","64","\mathcal R_Y^\rho(\mathcal H)","\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","25","replace","68-68","68-68","68","L1-R181","substitution","notationnel appliqué","68","\(X\sim_{\mathfrak B,\rho}Y\).","\(X\sim_{\mathfrak B,\IWSRes}Y\)."
+"Annexes/IWS_ANNEXE_L.tex","27","replace","76-76","76-76","76","L1-R182","substitution","notationnel appliqué","76","\ell_{c,\mathfrak B,\rho}(X,Y)","\ell_{c,\mathfrak B,\IWSRes}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","29","replace","82-82","82-82","82","L1-R183","substitution","notationnel appliqué","82"," \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)"," \operatorname{Sep}_{\mathfrak B,\IWSRes}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","31","replace","90-90","90-90","90","L1-R184","substitution","notationnel appliqué","90","X\sim_{\mathfrak B,\rho}Y","X\sim_{\mathfrak B,\IWSRes}Y"
+"Annexes/IWS_ANNEXE_L.tex","33","replace","92-92","92-92","92","L1-R185","substitution","notationnel appliqué","92","\ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.","\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty."
+"Annexes/IWS_ANNEXE_L.tex","35","replace","95-95","95-95","95","L1-R186","substitution","notationnel appliqué","95","histoires qui la rompent. À \((\mathfrak B,\rho)\) fixés, changer \(c\)","histoires qui la rompent. À \((\mathfrak B,\IWSRes)\) fixés, changer \(c\)"
+"Annexes/IWS_ANNEXE_L.tex","37","replace","107-107","107-107","107","L1-R187","substitution","notationnel appliqué","107","\ell_{c,\mathfrak B,\rho}(X,Z)","\ell_{c,\mathfrak B,\IWSRes}(X,Z)"
+"Annexes/IWS_ANNEXE_L.tex","39","replace","110-111","110-111","110,111","L1-R188;L1-R189","substitution","notationnel appliqué","110 | 111","\ell_{c,\mathfrak B,\rho}(X,Y),
+\ell_{c,\mathfrak B,\rho}(Y,Z)","\ell_{c,\mathfrak B,\IWSRes}(X,Y),
+\ell_{c,\mathfrak B,\IWSRes}(Y,Z)"
+"Annexes/IWS_ANNEXE_L.tex","41","replace","130-130","130-130","130","L1-R190","substitution","notationnel appliqué","130","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","43","replace","132-132","132-132","132","L1-R191","substitution","notationnel appliqué","132","\mathcal R_Y^\rho(\mathcal H)","\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","45","replace","134-134","134-134","134","L1-R192","substitution","notationnel appliqué","134","\mathcal R_Y^\rho(\mathcal H)","\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","47","replace","136-136","136-136","136","L1-R193","substitution","notationnel appliqué","136","\mathcal R_Z^\rho(\mathcal H).","\mathcal R_Z^\IWSRes(\mathcal H)."
+"Annexes/IWS_ANNEXE_L.tex","49","replace","140-140","140-140","140","L1-R194","substitution","notationnel appliqué","140","\mathcal R_X^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","51","replace","142-142","142-142","142","L1-R195","substitution","notationnel appliqué","142","\mathcal R_Z^\rho(\mathcal H).","\mathcal R_Z^\IWSRes(\mathcal H)."
+"Annexes/IWS_ANNEXE_L.tex","53","replace","176-176","176-176","176","L1-R196","substitution","notationnel appliqué","176","d_{c,\mathfrak B,\rho}(X,Y)","d_{c,\mathfrak B,\IWSRes}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","55","replace","178-178","178-178","178","L1-R197","substitution","notationnel appliqué","178","\exp\!\left[-\ell_{c,\mathfrak B,\rho}(X,Y)\right].","\exp\!\left[-\ell_{c,\mathfrak B,\IWSRes}(X,Y)\right]."
+"Annexes/IWS_ANNEXE_L.tex","57","replace","184-184","184-184","184","L1-R198","substitution","notationnel appliqué","184","La fonction \(d_{c,\mathfrak B,\rho}\) est une pseudo-ultramétrique sur","La fonction \(d_{c,\mathfrak B,\IWSRes}\) est une pseudo-ultramétrique sur"
+"Annexes/IWS_ANNEXE_L.tex","59","replace","193-193","193-193","193","L1-R199","substitution","notationnel appliqué","193","\mathfrak X/\!\sim_{\mathfrak B,\rho}.","\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}."
+"Annexes/IWS_ANNEXE_L.tex","61","replace","207-207","207-207","207","L1-R200","substitution","notationnel appliqué","207","X\sim_{\mathfrak B,\rho}Y.","X\sim_{\mathfrak B,\IWSRes}Y."
+"Annexes/IWS_ANNEXE_L.tex","63","replace","237-237","237-237","237","L1-R201","substitution","notationnel appliqué","237","X\sim_{\mathfrak B_{<b}^{c},\rho}Y.","X\sim_{\mathfrak B_{<b}^{c},\IWSRes}Y."
+"Annexes/IWS_ANNEXE_L.tex","65","replace","248-248","248-248","248","L1-R202","substitution","notationnel appliqué","248","\ell_{c,\mathfrak B,\rho}(X,Y)\geq b","\ell_{c,\mathfrak B,\IWSRes}(X,Y)\geq b"
+"Annexes/IWS_ANNEXE_L.tex","67","replace","250-250","250-250","250","L1-R203","substitution","notationnel appliqué","250","d_{c,\mathfrak B,\rho}(X,Y)\leq e^{-b}.","d_{c,\mathfrak B,\IWSRes}(X,Y)\leq e^{-b}."
+"Annexes/IWS_ANNEXE_L.tex","69","replace","299-299","299-299","299","L1-R204","substitution","notationnel appliqué","299","\((\mathfrak B,\rho,c)\).","\((\mathfrak B,\IWSRes,c)\)."
+"Annexes/IWS_ANNEXE_L.tex","71","replace","313-313","313-313","313","L1-R205;L1-R206","substitution","notationnel appliqué","313","\rho_1\preceq\rho_2.","\IWSRes_1\preceq\IWSRes_2."
+"Annexes/IWS_ANNEXE_L.tex","73","replace","317-317","317-317","317","L1-R207","substitution","notationnel appliqué","317","\sim_{\mathfrak B_2,\rho_2}","\sim_{\mathfrak B_2,\IWSRes_2}"
+"Annexes/IWS_ANNEXE_L.tex","75","replace","319-319","319-319","319","L1-R208","substitution","notationnel appliqué","319","\sim_{\mathfrak B_1,\rho_1}.","\sim_{\mathfrak B_1,\IWSRes_1}."
+"Annexes/IWS_ANNEXE_L.tex","77","replace","327-327","327-327","327","L1-R209","substitution","notationnel appliqué","327","\ell_{c,\mathfrak B_2,\rho_2}(X,Y)","\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","79","replace","329-329","329-329","329","L1-R210","substitution","notationnel appliqué","329","\ell_{c,\mathfrak B_1,\rho_1}(X,Y),","\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y),"
+"Annexes/IWS_ANNEXE_L.tex","81","replace","332-332","332-332","332","L1-R211;L1-R212","substitution","notationnel appliqué","332","après projection de \(\rho_2\) vers \(\rho_1\). Par conséquent,","après projection de \(\IWSRes_2\) vers \(\IWSRes_1\). Par conséquent,"
+"Annexes/IWS_ANNEXE_L.tex","83","replace","334-334","334-334","334","L1-R213","substitution","notationnel appliqué","334","d_{c,\mathfrak B_2,\rho_2}(X,Y)","d_{c,\mathfrak B_2,\IWSRes_2}(X,Y)"
+"Annexes/IWS_ANNEXE_L.tex","85","replace","336-336","336-336","336","L1-R214","substitution","notationnel appliqué","336"," d_{c,\mathfrak B_1,\rho_1}(X,Y)."," d_{c,\mathfrak B_1,\IWSRes_1}(X,Y)."
+"Annexes/IWS_ANNEXE_L.tex","87","replace","348-348","348-348","348","L1-E09","redactionnel","rédactionnel","","Soient deux présentations \(P\) et \(P'\) telles que, pour toute histoire","Soient deux présentations \(P\) et \(P'\) d'un système, comparées comme réalisations du domaine \(\mathfrak X\), telles que, pour toute histoire"
+"Annexes/IWS_ANNEXE_L.tex","89","replace","351-351","351-351","351","L1-R215","substitution","notationnel appliqué","351","\mathcal R_P^\rho(\mathcal H)","\mathcal R_P^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","91","replace","353-353","353-353","353","L1-R216","substitution","notationnel appliqué","353","\mathcal R_{P'}^\rho(\mathcal H).","\mathcal R_{P'}^\IWSRes(\mathcal H)."
+"Annexes/IWS_ANNEXE_L.tex","93","replace","362-363","362-363","362,363","L1-R217;L1-R218;L4-E11","redactionnel;substitution","rédactionnel","","conserve \(\ell_{c,\mathfrak B,\rho}\), donc
+\(d_{c,\mathfrak B,\rho}\). En particulier, les deux présentations du","conserve \(\ell_{c,\mathfrak B,\IWSRes}\), donc
+\(d_{c,\mathfrak B,\IWSRes}\). En particulier, les deux présentations état--loi du"
+"Annexes/IWS_ANNEXE_L.tex","95","replace","371-372","371-372","371,373","L1-R219;L1-R220","substitution","rédactionnel","","\mathcal R_X^\rho(\mathcal H)\neq
+\mathcal R_Y^\rho(\mathcal H)","\mathcal R_X^\IWSRes(\mathcal H)\neq
+\mathcal R_Y^\IWSRes(\mathcal H)"
+"Annexes/IWS_ANNEXE_L.tex","97","replace","389-390","389-390","390,391","L1-R221;L1-R222","substitution","notationnel appliqué","390 | 391","soit suffisant pour la classe \((\mathfrak B,\rho)\), c'est-à-dire qu'il
+existe des cartes \(\overline{\mathcal R}_z^\rho\) telles que","soit suffisant pour la classe \((\mathfrak B,\IWSRes)\), c'est-à-dire qu'il
+existe des cartes \(\overline{\mathcal R}_z^\IWSRes\) telles que"
+"Annexes/IWS_ANNEXE_L.tex","99","replace","392-392","392-392","393","L1-R223","substitution","notationnel appliqué","393","\mathcal R_X^\rho","\mathcal R_X^\IWSRes"
+"Annexes/IWS_ANNEXE_L.tex","101","replace","394-394","394-394","395","L1-R224","substitution","notationnel appliqué","395","\overline{\mathcal R}_{z(X)}^\rho.","\overline{\mathcal R}_{z(X)}^\IWSRes."
+"Annexes/IWS_ANNEXE_L.tex","103","replace","444-444","444-444","445","L1-R225","substitution","notationnel appliqué","445","La relation d'équivalence dépend de \((\mathfrak B,\rho)\), mais la","La relation d'équivalence dépend de \((\mathfrak B,\IWSRes)\), mais la"
+"Annexes/IWS_ANNEXE_L.tex","105","replace","484-484","484-484","485","L4-E12","redactionnel","notationnel hors substitution (manuel)","","&\Longrightarrow \text{présentations équivalentes (K)}\\","&\Longrightarrow \text{présentations état--loi équivalentes (K)}\\"
+"Annexes/IWS_ANNEXE_L.tex","107","replace","500-500","500-500","501","L1-E07","redactionnel","rédactionnel","","\(\mathfrak X\) & systèmes ou conditions initiales comparés \\","\(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\"
+"Annexes/IWS_ANNEXE_L.tex","109","replace","502-502","502-502","503","L1-E08","redactionnel","rédactionnel","","\(\rho\) & résolution de lecture \\","\(\IWSRes\) & résolution d'observation \\"
+"Annexes/IWS_ANNEXE_L.tex","111","replace","504-504","504-504","505","L1-R226","substitution","notationnel appliqué","505","\(\mathcal R_X^\rho\) & carte de réponse du système \(X\) \\","\(\mathcal R_X^\IWSRes\) & carte de réponse du système \(X\) \\"

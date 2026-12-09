@@ -5,12 +5,12 @@ Book II ended on a question of composition.
 
 To each history $\mathcal H$ was associated a response function
 \[
-\mathcal R_{\mathcal H}(u)
+\mathcal R_{\mathcal H}(\IWSProbe)
 =
 \left(
-T^\ast_{\mathcal H}(u),
-g_{\mathrm{app},\mathcal H}(u),
-\mathcal A_{\infty,\mathcal H}(u)
+T^\ast_{\mathcal H}(\IWSProbe),
+g_{\mathrm{app},\mathcal H}(\IWSProbe),
+\mathcal A_{\infty,\mathcal H}(\IWSProbe)
 \right),
 \]
 and the possibility of a dependence on order was formulated by
@@ -77,17 +77,17 @@ X_{\mathcal H}.
 
 This notation does not assume that the whole history is encoded in an instantaneous state, nor that it can be reconstructed from it. It indicates only that the future responses of the system may depend on the history it has traversed.
 
-Subjected to a later intervention $u$, the realization
+Subjected to a later intervention $\IWSProbe$, the realization
 $X_{\mathcal H}$ produces a response
 \[
-\mathcal R_{\mathcal H}(u).
+\mathcal R_{\mathcal H}(\IWSProbe).
 \]
 
-Two histories $\mathcal H_1$ and $\mathcal H_2$, applied to two comparable realizations of the same initial system, remain functionally separable if there exists at least one admissible intervention $u$ such that
+Two histories $\mathcal H_1$ and $\mathcal H_2$, applied to two comparable realizations of the same initial system, remain functionally separable if there exists at least one admissible intervention $\IWSProbe$ such that
 \[
-\mathcal R_{\mathcal H_1}(u)
+\mathcal R_{\mathcal H_1}(\IWSProbe)
 \neq
-\mathcal R_{\mathcal H_2}(u).
+\mathcal R_{\mathcal H_2}(\IWSProbe).
 \]
 
 The comparison thus bears on a diagram of the form
@@ -95,8 +95,8 @@ The comparison thus bears on a diagram of the form
 X_0
 \;\xrightarrow{\;\mathcal H_j\;}\;
 X_{\mathcal H_j}
-\;\xrightarrow{\;u\;}\;
-\mathcal R_{\mathcal H_j}(u),
+\;\xrightarrow{\;\IWSProbe\;}\;
+\mathcal R_{\mathcal H_j}(\IWSProbe),
 \qquad j\in\{1,2\}.
 \]
 
@@ -184,11 +184,11 @@ Conversely, two distinct transitions may fail to be distinguished by the respons
 \neq
 \Phi_{\mathcal H_2},
 \]
-without there necessarily existing, among the admissible probes, an intervention $u$ such that
+without there necessarily existing, among the admissible probes, an intervention $\IWSProbe$ such that
 \[
-\mathcal R_{\mathcal H_1}(u)
+\mathcal R_{\mathcal H_1}(\IWSProbe)
 \neq
-\mathcal R_{\mathcal H_2}(u).
+\mathcal R_{\mathcal H_2}(\IWSProbe).
 \]
 
 Three levels of comparison thus appear:
@@ -220,11 +220,11 @@ At the level of transitions, it becomes
 \]
 At the level of future responses, it is written
 \[
-\mathcal R_{\mathcal H_1\cdot\mathcal H_2}(u)
+\mathcal R_{\mathcal H_1\cdot\mathcal H_2}(\IWSProbe)
 \stackrel{?}{=}
-\mathcal R_{\mathcal H_2\cdot\mathcal H_1}(u)
+\mathcal R_{\mathcal H_2\cdot\mathcal H_1}(\IWSProbe)
 \]
-for the admissible interventions $u$.
+for the admissible interventions $\IWSProbe$.
 
 A difference observed at the last level establishes that order remains functionally detectable. It does not, however, suffice to identify the mechanism that produces it.
 
@@ -297,20 +297,20 @@ It may, for example, observe only:
   or a particular portion of the trajectory.
 \end{itemize}
 
-We write $\rho$ for the choice of what is thus retained. In what follows, $\rho$ will therefore denote a \emph{readout}, or equivalently an observation resolution.
+We write $\IWSRes$ for the choice of what is thus retained. In what follows, $\IWSRes$ will therefore denote an \emph{observation resolution}; one also speaks of the readout $\IWSRes$, distinguishing it from the terminal or path readout maps of Appendix~\ref{annexe-histoires-equivalences}.
 
-The symbol $\rho$ does not describe an internal variable of the system. It belongs to the protocol used to interrogate it.
+The symbol $\IWSRes$ does not describe an internal variable of the system. It belongs to the protocol used to interrogate it.
 
 For a fixed readout, the observed response is written
 \[
-\mathcal R_X^\rho(\mathcal H).
+\mathcal R_X^\IWSRes(\mathcal H).
 \]
 
 The passage from execution to response may be represented by
 \[
 \operatorname{Exec}_{\mathcal H}(X)
-\;\xrightarrow{\;\rho\;}\;
-\mathcal R_X^\rho(\mathcal H).
+\;\xrightarrow{\;\IWSRes\;}\;
+\mathcal R_X^\IWSRes(\mathcal H).
 \]
 
 A terminal readout retains only what can be determined from the state reached at the end of the probe. It may in particular indicate the terminal basin or the attractor rejoined.
@@ -330,18 +330,18 @@ The response therefore depends on three elements:
 \text{the readout retained}.
 \]
 
-The notation used at the end of Book II can now be made precise.
+The notation used at the end of Book II can now be situated.
 
-When the initial state $X_0$, the readout $\rho$ and a family of probes parameterized by $u$ are left implicit, the expression
+When the initial state $X_0$, the readout $\IWSRes$ and a family of probes parameterized by $\IWSProbe$ are left implicit, we abbreviate as
 \[
-\mathcal R_{\mathcal H_0}(u)
+\mathcal R_{\mathcal H_0}(\IWSProbe)
 \]
-denotes the response obtained after an initial realization has undergone the history $\mathcal H_0$ and has then been subjected to the probe associated with $u$.
+the response obtained after an initial realization has undergone the history $\mathcal H_0$ and has then been subjected to the probe associated with $\IWSProbe$. This abbreviation takes up the form of the notation of Book II without identifying its components: the critical duration and the intensity threshold of the triple are there quantities constructed on families of experiments, not readouts of an execution, and the final attractor is not defined there in general. The filiation is conceptual; the parameter $\IWSProbe$ does not necessarily play the same role there, and the formal connection is not established.
 
 Developing the elements left implicit, this response is written
 \[
-\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\rho
-\bigl(\mathcal H_u\bigr).
+\mathcal R_{\Phi_{\mathcal H_0}(X_0)}^\IWSRes
+\bigl(\mathcal H_\IWSProbe\bigr).
 \]
 \subsection{A declared equivalence}
 \label{t3-equivalence-declaree}
@@ -353,17 +353,17 @@ Let there be two realizations
 X,Y\in\mathfrak X.
 \]
 
-They are said to be \emph{response-equivalent} relative to the probe class \(\mathfrak B\) and to the readout \(\rho\) when every admissible history produces the same response from $X$ and from $Y$:
+They are said to be \emph{response-equivalent} relative to the probe class \(\mathfrak B\) and to the resolution \(\IWSRes\) when every admissible history produces the same response from $X$ and from $Y$:
 \begin{equation}
 \label{eq:t3-equivalence-observationnelle}
 \boxed{
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 }
 \end{equation}
 
@@ -375,22 +375,22 @@ Conversely, the two realizations are separable in the declared protocol if there
 \]
 such that
 \[
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
-Such a history will be said to be \emph{separating} for $X$ and $Y$ at the readout $\rho$.
+Such a history will be said to be \emph{separating} for $X$ and $Y$ at the readout $\IWSRes$.
 
 Separability thus possesses an explicit witness:
 \[
-X\not\sim_{\mathfrak B,\rho}Y
+X\not\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \exists\mathcal H\in\mathfrak B
 \ \text{such that}\
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
 The absence of a separating probe does not, however, allow one to conclude that the two realizations are identical.
@@ -404,7 +404,7 @@ The equivalence therefore depends jointly on two choices:
 \[
 \mathfrak B,
 \qquad
-\rho.
+\IWSRes.
 \]
 
 The first determines what the system may be made to undergo. The second determines what is retained of its responses.
@@ -417,7 +417,7 @@ This relativity does not weaken the comparison. It makes its scope precise.
 
 To assert
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \]
 amounts to saying exactly that, for the declared probes and readout, $X$ and $Y$ possess the same response profile.
 
@@ -452,7 +452,7 @@ The difference between $\mathcal H_1$ and $\mathcal H_2$ remains accessible to t
 Conversely, if
 \[
 \Phi_{\mathcal H_1}(X_0)
-\sim_{\mathfrak B,\rho}
+\sim_{\mathfrak B,\IWSRes}
 \Phi_{\mathcal H_2}(X_0),
 \]
 then all admissible probes produce, under the readout retained, the same response from the two realizations.
@@ -477,7 +477,7 @@ A difference may thus persist in an internal variable without being functionally
 
 Forgetting is therefore itself relative to
 \[
-(\mathfrak B,\rho).
+(\mathfrak B,\IWSRes).
 \]
 
 A distinction lost for a terminal readout may persist for a path readout. A distinction invisible under short probes may reappear when a longer history is permitted.
@@ -704,7 +704,7 @@ Then:
     the realization issuing from the history is indistinguishable, for the declared protocol, from a realization placed at rest with the slow memory $\vec s_{\mathcal H}$ alone:
     \[
     \Phi_{\mathcal H}(X_0)
-    \sim_{\mathfrak B,\rho}
+    \sim_{\mathfrak B,\IWSRes}
     X_{\mathrm{repos}}[\vec s_{\mathcal H}] ;
     \]
 
@@ -1003,18 +1003,18 @@ X_1,X_2\in\mathfrak X.
 
 We assume that they are indistinguishable for the terminal readout retained. Subjected to the same relaxation protocol $\mathcal L$, they therefore produce the same response:
 \[
-\mathcal R_{X_1}^{\rho}(\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal L)
 =
-\mathcal R_{X_2}^{\rho}(\mathcal L).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal L).
 \]
 
 This equality does not mean that their internal states are identical. It indicates only that their difference does not suffice, on its own, to modify the observed outcome.
 
 The same episode $e$ is now applied to them, followed by the same relaxation protocol. If
 \[
-\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)
 \neq
-\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L),
+\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L),
 \]
 then the episode reveals a difference that had until then remained silent.
 
@@ -1023,13 +1023,13 @@ The criterion may be summarized by
 \label{eq:t3-episode-change-issue}
 \boxed{
 \begin{aligned}
-\mathcal R_{X_1}^{\rho}(\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal L)
 &=
-\mathcal R_{X_2}^{\rho}(\mathcal L),
+\mathcal R_{X_2}^{\IWSRes}(\mathcal L),
 \\
-\mathcal R_{X_1}^{\rho}(e\cdot\mathcal L)
+\mathcal R_{X_1}^{\IWSRes}(e\cdot\mathcal L)
 &\neq
-\mathcal R_{X_2}^{\rho}(e\cdot\mathcal L).
+\mathcal R_{X_2}^{\IWSRes}(e\cdot\mathcal L).
 \end{aligned}
 }
 \end{equation}
@@ -1079,18 +1079,18 @@ X_{\text{control}}
 
 We assume that the preconditioning remains silent for the terminal readout retained:
 \[
-\mathcal R_{X_P}^{\rho}(\varepsilon)
+\mathcal R_{X_P}^{\IWSRes}(\varepsilon)
 =
-\mathcal R_{X_{\text{control}}}^{\rho}(\varepsilon).
+\mathcal R_{X_{\text{control}}}^{\IWSRes}(\varepsilon).
 \]
 
 The two realizations therefore appear to have rejoined the same autonomous situation.
 
 They are then subjected to the same episode $C$, followed by the same relaxation. If
 \[
-\mathcal R_{X_P}^{\rho}(C\cdot\mathcal L)
+\mathcal R_{X_P}^{\IWSRes}(C\cdot\mathcal L)
 \neq
-\mathcal R_{X_{\text{control}}}^{\rho}(C\cdot\mathcal L),
+\mathcal R_{X_{\text{control}}}^{\IWSRes}(C\cdot\mathcal L),
 \]
 then the preconditioning has transformed the way the episode $C$ acts.
 
@@ -1115,12 +1115,12 @@ This structure constitutes an elementary form of history dependence. The signifi
 
 When $P$ prepares a realization on which $C$ changes outcome, exchanging the two episodes may lead to different responses:
 \[
-\mathcal R_{X_0}^{\rho}
+\mathcal R_{X_0}^{\IWSRes}
 \left(
 P\cdot\mathcal L\cdot C\cdot\mathcal L
 \right)
 \neq
-\mathcal R_{X_0}^{\rho}
+\mathcal R_{X_0}^{\IWSRes}
 \left(
 C\cdot\mathcal L\cdot P\cdot\mathcal L
 \right).
@@ -1220,9 +1220,9 @@ protocol.
 If
 
 \[
-\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)
 \neq
-\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
 \]
 
 then the slow memory does not suffice, at this delay, to determine the effect
@@ -1232,9 +1232,9 @@ transients still active.
 Conversely, if
 
 \[
-\mathcal R^\rho_{X_{P,\Delta}}(C\cdot\mathcal L)
+\mathcal R^\IWSRes_{X_{P,\Delta}}(C\cdot\mathcal L)
 =
-\mathcal R^\rho_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
+\mathcal R^\IWSRes_{X^{\rm repos}_{P,\Delta}}(C\cdot\mathcal L),
 \]
 
 then the remaining transient components do not modify the
@@ -1249,10 +1249,10 @@ The role of overlap can also be studied by varying the delay $\Delta$ between th
 
 For short delays, the effect of $P$ on the response to $C$ may be strong:
 \[
-\mathcal R_{X_{P,\Delta}}^\rho
+\mathcal R_{X_{P,\Delta}}^\IWSRes
 \left(C\cdot\mathcal L\right)
 \neq
-\mathcal R_{X_{\text{control},\Delta}}^\rho
+\mathcal R_{X_{\text{control},\Delta}}^\IWSRes
 \left(C\cdot\mathcal L\right).
 \]
 
@@ -1382,17 +1382,17 @@ Let there be a realization
 X\in\mathfrak X.
 \]
 
-For a probe class $\mathfrak B$ and a readout $\rho$, we write
+For a probe class $\mathfrak B$ and a resolution $\IWSRes$, we write
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)
 \]
 for the set of responses accessible from $X$:
 \begin{equation}
 \label{eq:t3-accessibilite}
-\operatorname{Acc}_{\mathfrak B,\rho}(X)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X)
 =
 \left\{
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \; ; \;
 \mathcal H\in\mathfrak B
 \right\}.
@@ -1414,7 +1414,7 @@ Accessibility therefore depends on three elements:
   the readout retained.
 \end{itemize}
 
-A probe absent from $\mathfrak B$ does not contribute to the declared accessibility. Likewise, a difference invisible to $\rho$ does not create two distinct responses in this set.
+A probe absent from $\mathfrak B$ does not contribute to the declared accessibility. Likewise, a difference invisible to $\IWSRes$ does not create two distinct responses in this set.
 
 \subsection{Same observed state, different accessibilities}
 
@@ -1424,9 +1424,9 @@ They may lie in the same basin. They may also carry the same values for the vari
 
 They may nevertheless not have the same accessibility:
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 \neq
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 There then exists at least one response accessible from one of the realizations that is not accessible from the other.
@@ -1443,15 +1443,15 @@ Two realizations may permit the same responses without producing them under the 
 
 One may have
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),
 \]
 while having, for a probe $\mathcal H$,
 \[
-\mathcal R_{X_1}^\rho(\mathcal H)
+\mathcal R_{X_1}^\IWSRes(\mathcal H)
 \neq
-\mathcal R_{X_2}^\rho(\mathcal H).
+\mathcal R_{X_2}^\IWSRes(\mathcal H).
 \]
 
 The set of accessible responses indicates what can be reached.
@@ -1476,9 +1476,9 @@ X_{\mathcal H_0}
 
 The history has modified accessibility when
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_{\mathcal H_0})
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_{\mathcal H_0})
 \neq
-\operatorname{Acc}_{\mathfrak B,\rho}(X_0).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_0).
 \]
 
 It may have opened a response that was not open before.
@@ -1511,7 +1511,7 @@ A response may be inaccessible with short probes and become accessible with long
 
 This relativity does not make the notion arbitrary.
 
-Once $\mathfrak B$ and $\rho$ are fixed, the comparison becomes precise.
+Once $\mathfrak B$ and $\IWSRes$ are fixed, the comparison becomes precise.
 
 The modification is persistent if it remains after the extinction of the transients. It then no longer depends on an episode still active.
 
@@ -1539,9 +1539,9 @@ This equality does not guarantee that they will respond in the same way to futur
 
 One may first compare the responses accessible to them in the declared protocol:
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 \qquad\text{and}\qquad
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 If these sets differ, certain responses are accessible from one realization and not from the other.
@@ -1554,9 +1554,9 @@ Two realizations may make the same responses accessible without the same probes 
 
 One may thus have
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2),
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2),
 \]
 while there exists a history
 \[
@@ -1564,9 +1564,9 @@ while there exists a history
 \]
 such that
 \[
-\mathcal R_{X_1}^{\rho}(\mathcal H)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal H)
 \neq
-\mathcal R_{X_2}^{\rho}(\mathcal H).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal H).
 \]
 
 The possible responses then remain the same, but their organization in the space of probes has changed.
@@ -1576,9 +1576,9 @@ profile:
 \[
 \forall \mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_{X_1}^{\rho}(\mathcal H)
+\mathcal R_{X_1}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{X_2}^{\rho}(\mathcal H).
+\mathcal R_{X_2}^{\IWSRes}(\mathcal H).
 \]
 
 When this relation is satisfied, the two realizations are
@@ -1625,9 +1625,9 @@ If
 \[
 \forall \mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)
 =
-\mathcal R_{X_{\text{control}}}^{\rho}(\mathcal H),
+\mathcal R_{X_{\text{control}}}^{\IWSRes}(\mathcal H),
 \]
 no functional difference is detected by the declared protocol.
 
@@ -1637,9 +1637,9 @@ If, on the contrary, there exists a probe
 \]
 such that
 \[
-\mathcal R_{X_{\mathcal H_0}}^{\rho}(\mathcal H)
+\mathcal R_{X_{\mathcal H_0}}^{\IWSRes}(\mathcal H)
 \neq
-\mathcal R_{X_{\text{control}}}^{\rho}(\mathcal H),
+\mathcal R_{X_{\text{control}}}^{\IWSRes}(\mathcal H),
 \]
 then a difference has survived the relaxation and the alignment.
 
@@ -1659,28 +1659,28 @@ exists. It remains to understand where this difference appears.
 
 Consider a family of probes depending on a parameter
 \[
-u\in\Omega.
+\IWSProbe\in\IWSProbeDom.
 \]
 
 In what follows we assume
 \[
-\Omega\subset\mathbb R^m
+\IWSProbeDom\subset\mathbb R^m
 \]
 endowed with its relative topology. The notions of proximity, closure,
 boundary, component and neighborhood are always understood
-relative to \(\Omega\).
+relative to \(\IWSProbeDom\).
 
-To each value of $u$ corresponds a probe history
+To each value of $\IWSProbe$ corresponds a probe history
 \[
-\mathcal H_u.
+\mathcal H_\IWSProbe.
 \]
 
 For a realization $X$, one then observes the response
 \[
-\mathcal R_X^\rho(\mathcal H_u).
+\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe).
 \]
 
-In certain regions of \(\Omega\), nearby probes produce the same response. In others, a small variation of $u$ suffices to produce a different outcome. The space of probes is thus divided into response regions. For a given response, the topological boundary of its region in \(\Omega\) constitutes a response boundary. Two realizations issuing from different histories may have the same accessible responses while not sharing the same organization of these regions. A history may thus modify the way the responses are distributed in the space of probes without creating or suppressing any. It may also open or close an entire region. In both cases, comparing the accessible sets alone no longer suffices; the geometry of their distribution must be examined.
+In certain regions of \(\IWSProbeDom\), nearby probes produce the same response. In others, a small variation of $\IWSProbe$ suffices to produce a different outcome. The space of probes is thus divided into response regions. For a given response, the topological boundary of its region in \(\IWSProbeDom\) constitutes a response boundary. Two realizations issuing from different histories may have the same accessible responses while not sharing the same organization of these regions. A history may thus modify the way the responses are distributed in the space of probes without creating or suppressing any. It may also open or close an entire region. In both cases, comparing the accessible sets alone no longer suffices; the geometry of their distribution must be examined.
 
 The question then becomes:
 \begin{quote}
@@ -1701,14 +1701,14 @@ A history may modify this geometry. It may displace a boundary, deform it, or mo
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.96\textwidth]{fig/scientifiques/figure_frontiere_reponse.png}
-\caption{Numerical example of sections of a response boundary for a fixed probe. The first section shows the threshold branch on the aligned section; the two others show its variation when residual slow variables are conserved. The construction and the numerical checks are given in Appendix~I.}
+\caption{Numerical example of sections of a response boundary for a fixed probe. The first section shows the threshold branch on the aligned section; the two others show its variation when residual slow variables are conserved. The points marked \emph{histoires reelles (F-III.6, $D\geq 15$)} come from the working note \texttt{NOTE\_FIII6\_REGIMES.md} of the \texttt{IWS\_1} repository, and not from a figure of the volume; $D$ there denotes the forgetting delay. The construction and the numerical checks are given in Appendix~I. In the figure, $\Sigma_P$ denotes the appropriation boundary $\IWSFront_{\mathcal P,\IWSRes}=\partial_Z A_{\mathcal P,\IWSRes}$ of Appendix~I, for the probe of duration $T_2=80$ and the binary basin resolution.}
 \label{fig:t3-frontiere-reponse}
 \end{figure}
 
 \section{Response regions}
 \label{t3-regions-reponse}
 
-Consider a family of probes parameterized by $u\in\Omega$. To each value of $u$ corresponds a probe history \(\mathcal H_u\). We fix a realization $X$ and a readout $\rho$. For each $u$, the probe produces a response \(\mathcal R_X^\rho(\mathcal H_u)\).
+Consider a family of probes parameterized by $\IWSProbe\in\IWSProbeDom$. To each value of $\IWSProbe$ corresponds a probe history \(\mathcal H_\IWSProbe\). We fix a realization $X$ and a readout $\IWSRes$. For each $\IWSProbe$, the probe produces a response \(\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe)\).
 
 Suppose first that the readout distinguishes a discrete set of responses. These may be, for example, the basin reached after relaxation, a type of event, or a category of outcome retained by the protocol.
 
@@ -1717,15 +1717,15 @@ For a response $A$, we define
 S_A(X)
 =
 \left\{
-u\in\Omega
+\IWSProbe\in\IWSProbeDom
 \; ; \;
-\mathcal R_X^\rho(\mathcal H_u)=A
+\mathcal R_X^\IWSRes(\mathcal H_\IWSProbe)=A
 \right\}.
 \]
 
 The set $S_A(X)$ therefore gathers the probes of the family that produce the response $A$ from the realization $X$.
 
-It is a region of the space of probes. Two nearby values of $u$ may belong to the same region. They then produce the same response. They may also belong to two different regions. A small variation of the probe then suffices to change outcome. The shape of these regions gives a first description of the organization of the response profile within the family studied.
+It is a region of the space of probes. Two nearby values of $\IWSProbe$ may belong to the same region. They then produce the same response. They may also belong to two different regions. A small variation of the probe then suffices to change outcome. The shape of these regions gives a first description of the organization of the response profile within the family studied.
 
 \section{Comparing two boundaries}
 \label{t3-comparer-deux-frontieres}
@@ -1733,11 +1733,11 @@ It is a region of the space of probes. Two nearby values of $u$ may belong to th
 Let two realizations $X_1$ and $X_2$ be interrogated by the same family
 of probes
 \[
-u\in\Omega
+\IWSProbe\in\IWSProbeDom
 \longmapsto
-\mathcal H_u,
+\mathcal H_\IWSProbe,
 \]
-with the same readout $\rho$.
+with the same readout $\IWSRes$.
 
 For a response $A$, they define two regions
 \[
@@ -1747,9 +1747,9 @@ S_A(X_2),
 \]
 and their boundaries
 \[
-\partial_\Omega S_A(X_1)
+\partial_\IWSProbeDom S_A(X_1)
 \qquad\text{and}\qquad
-\partial_\Omega S_A(X_2).
+\partial_\IWSProbeDom S_A(X_2).
 \]
 
 The simplest comparison consists in asking whether these regions coincide.
@@ -1771,7 +1771,7 @@ S_A(X_1)\neq\varnothing,
 \qquad
 S_A(X_2)\neq\varnothing,
 \]
-while occupying different parts of $\Omega$.
+while occupying different parts of $\IWSProbeDom$.
 
 The response then remains accessible in both cases, but the conditions that make it possible to obtain it have changed.
 
@@ -1779,13 +1779,13 @@ One may examine their boundaries more precisely.
 
 If
 \[
-\partial_\Omega S_A(X_1)
+\partial_\IWSProbeDom S_A(X_1)
 \neq
-\partial_\Omega S_A(X_2),
+\partial_\IWSProbeDom S_A(X_2),
 \]
 the switches between $A$ and the neighboring responses no longer occur at the same places in the space of probes.
 
-This comparison does not yet assume that the boundary is smooth, nor even that it can be described by a function. It requires only that the response regions be defined in the same space $\Omega$ and with the same readout.
+This comparison does not yet assume that the boundary is smooth, nor even that it can be described by a function. It requires only that the response regions be defined in the same space $\IWSProbeDom$ and with the same readout.
 
 The difference between two boundaries thus constitutes a more precise description than a mere difference of accessibility. It indicates not only that a response can be obtained, but that the conditions for obtaining it have been reorganized.
 
@@ -1801,11 +1801,11 @@ preceding readout distinguished.
 
 The boundary
 \[
-\partial_\Omega S_A(X)
+\partial_\IWSProbeDom S_A(X)
 \]
 must therefore always be understood relative to
 \[
-(X,\Omega,\rho).
+(X,\IWSProbeDom,\IWSRes).
 \]
 
 Its modification shows that a functional difference has become visible in the family studied.
@@ -1830,27 +1830,27 @@ The simplest case is that of a boundary that changes position without its genera
 
 Consider a family of probes described by a scalar parameter
 \[
-u\in\Omega\subset\mathbb R.
+\IWSProbe\in\IWSProbeDom\subset\mathbb R.
 \]
 
 Suppose that the response $A$ is obtained for
 \[
-u<u^\ast.
+\IWSProbe<\IWSProbe^\ast.
 \]
 
 The boundary is then located at
 \[
-u=u^\ast.
+\IWSProbe=\IWSProbe^\ast.
 \]
 
 After a history $\mathcal H_0$, one may obtain a new threshold
 \[
-u=u^\ast_{\mathcal H_0}.
+\IWSProbe=\IWSProbe^\ast_{\mathcal H_0}.
 \]
 
 If
 \[
-u^\ast_{\mathcal H_0}\neq u^\ast,
+\IWSProbe^\ast_{\mathcal H_0}\neq \IWSProbe^\ast,
 \]
 the boundary has been displaced.
 
@@ -1862,7 +1862,7 @@ When the space of probes has several dimensions, a boundary generally no longer 
 
 For
 \[
-u\in\Omega\subset\mathbb R^m,
+\IWSProbe\in\IWSProbeDom\subset\mathbb R^m,
 \qquad m\geq 2,
 \]
 in the regular cases, the boundary may form a curve or a surface; without an additional regularity assumption, it may be a more complex set. Two realizations may then present different boundaries without this difference reducing to a uniform displacement. Certain parts may advance, others recede.
@@ -1907,9 +1907,9 @@ the appearance of a new response.
 Suppose that two realizations possess the same set of accessible
 responses:
 \[
-\operatorname{Acc}_{\mathfrak B,\rho}(X_1)
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_1)
 =
-\operatorname{Acc}_{\mathfrak B,\rho}(X_2).
+\operatorname{Acc}_{\mathfrak B,\IWSRes}(X_2).
 \]
 
 This equality does not say which probes produce each of these
@@ -1971,7 +1971,7 @@ A first description of the organization of the regions consists in retaining onl
 
 To a realization $X$ we associate a graph
 \[
-\mathcal G_{\Omega,\rho}(X).
+\mathcal G_{\IWSProbeDom,\IWSRes}(X).
 \]
 
 Its vertices correspond to the responses whose region is non-empty:
@@ -1990,16 +1990,16 @@ S_A(X)
 \]
 without modifying
 \[
-\mathcal G_{\Omega,\rho}(X).
+\mathcal G_{\IWSProbeDom,\IWSRes}(X).
 \]
 
 In that case, the geometry has changed, but the adjacencies between responses have been conserved.
 
 Conversely, if
 \[
-\mathcal G_{\Omega,\rho}(X_1)
+\mathcal G_{\IWSProbeDom,\IWSRes}(X_1)
 \not\simeq
-\mathcal G_{\Omega,\rho}(X_2),
+\mathcal G_{\IWSProbeDom,\IWSRes}(X_2),
 \]
 then the organization of the adjacencies has changed.
 
@@ -2066,7 +2066,7 @@ We shall distinguish two situations useful for what follows: the fold and the se
 Consider first a one-dimensional section of the space of probes.
 
 In the simplest case, a response changes only once as the
-parameter $u$ varies.
+parameter $\IWSProbe$ varies.
 
 One may then encounter a succession of the type
 \[
@@ -2081,7 +2081,7 @@ A \;|\; B \;|\; A.
 
 The region associated with $B$ is then framed, in this section, by two switches. This observation may be produced by a boundary geometry that folds with respect to the direction explored.
 
-We shall speak of a fold when such a structure results locally from the geometry of the boundary in the space of probes. The fold does not necessarily create a new response. It may modify only the way responses already accessible are distributed in $\Omega$. It also depends on the family of probes chosen.
+We shall speak of a fold when such a structure results locally from the geometry of the boundary in the space of probes. The fold does not necessarily create a new response. It may modify only the way responses already accessible are distributed in $\IWSProbeDom$. It also depends on the family of probes chosen.
 
 One section may reveal several switches where another direction of exploration reveals only one. The fold must therefore be interpreted as a geometric property relative to the probing protocol.
 
@@ -2140,13 +2140,13 @@ A regular boundary locally separates two response regions. Other configurations 
 
 There may exist a point
 \[
-u^\ast\in\Omega
+\IWSProbe^\ast\in\IWSProbeDom
 \]
 in a neighborhood of which several responses are present.
 
 For three responses $A$, $B$ and $C$, one may for example have
 \[
-u^\ast
+\IWSProbe^\ast
 \in
 \overline{S_A(X)}
 \cap
@@ -2156,7 +2156,7 @@ u^\ast
 \]
 
 This condition indicates that the three regions reach the same point. It does not yet specify how they are organized there. The point may correspond to the meeting of several boundaries.
-It may also appear because one of the regions ends, splits or becomes too thin to persist beyond that neighborhood. The mere list of the responses present therefore no longer suffices. One must examine the way their regions join around $u^\ast$.
+It may also appear because one of the regions ends, splits or becomes too thin to persist beyond that neighborhood. The mere list of the responses present therefore no longer suffices. One must examine the way their regions join around $\IWSProbe^\ast$.
 
 \section{Seam of response regions}
 \label{t3-couture-regions-reponse}
@@ -2176,7 +2176,7 @@ A stronger formalization, based on the combinatorial signature of hybrid executi
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.90\textwidth]{fig/scientifiques/figure_raccord_frontiere.png}
-\caption{Numerical map of a response-region junction in a plane of probes. Color encodes the event schedule and the border encodes the outcome class; changes of schedule and changes of outcome therefore do not coincide everywhere. This case serves as a control for the distinction between hybrid recomposition and continuous deformation developed in Appendix~J.}
+\caption{Numerical map of a response-region junction in a plane of probes. Color encodes the event schedule and the border encodes the outcome class; changes of schedule and changes of outcome therefore do not coincide everywhere. This case serves as a control for the distinction between hybrid recomposition and continuous deformation developed in Appendix~J. In the figure, $\Sigma_P$ denotes the appropriation boundary written $\IWSFront=\partial_{D_{\mathrm r}}A$ in Appendix~J, the probe and the external protocol being fixed.}
 \label{fig:t3-raccord-frontiere}
 \end{figure}
 
@@ -2236,18 +2236,18 @@ Certain boundaries may remain invisible in a first exploration. Others may appea
 
 \paragraph*{Response geometry}
 
-Let there be a declared observation protocol \((\mathfrak B,\rho)\), in
+Let there be a declared observation protocol \((\mathfrak B,\IWSRes)\), in
 which the family of probes is parameterized by
 
 \[
-u\in\Omega\subset\mathbb R^m.
+\IWSProbe\in\IWSProbeDom\subset\mathbb R^m.
 \]
 
 The \emph{response geometry} of a realization \(X\) is
 the organization of the regions
 
 \[
-S_A(X)\subset\Omega
+S_A(X)\subset\IWSProbeDom
 \]
 
 and of their boundaries relative to this declared protocol.
@@ -2267,7 +2267,7 @@ One and the same response geometry may be compatible with several internal organ
 
 \item \textbf{Non-absoluteness.}
 
-One and the same realization may lead to different response geometries when the observation protocol $(\mathfrak B,\rho)$ is modified. The response geometry is therefore never an absolute property of the system. It is always relative to the declared protocol.
+One and the same realization may lead to different response geometries when the observation protocol $(\mathfrak B,\IWSRes)$ is modified. The response geometry is therefore never an absolute property of the system. It is always relative to the declared protocol.
 \end{enumerate}
 
 Every interpretation of a response geometry must therefore carefully distinguish what is effectively observed from what is inferred about the internal organization of the system.
@@ -2354,20 +2354,20 @@ These levels do not constitute an absolute hierarchy. They simply describe incre
 The response geometry does not require introducing a new notion of equivalence. We take up the response equivalence defined in section~\ref{t3-equivalence-declaree}:
 
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
 \forall\mathcal H\in\mathfrak B,
 \qquad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H).
+\mathcal R_Y^\IWSRes(\mathcal H).
 \]
 
 In the case of a parameterized family
 \[
-\mathfrak B_\Omega
+\mathfrak B_\IWSProbeDom
 =
-\{\mathcal H_u\,;\,u\in\Omega\}
+\{\mathcal H_\IWSProbe\,;\,\IWSProbe\in\IWSProbeDom\}
 \]
 and a discrete readout, this equality amounts to requiring
 
@@ -2383,7 +2383,7 @@ When the admissible histories are moreover endowed with a complexity measure \(c
 
 The separation depth
 \[
-\ell_{c,\mathfrak B,\rho}(X,Y)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)
 \]
 and the ultrametric it induces on the observation quotient are constructed in Appendix~\ref{annexe-ultrametrique-separabilite}. This geometry remains relative to the declared class of histories, readout and complexity; it does not define a physical distance between states.
 

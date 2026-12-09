@@ -68,7 +68,7 @@ When \(d=2\), we also introduce
 \left\{
 h=(x,x),\;
 v=(y,y),\;
-\theta=(\vartheta,\vartheta)
+\theta=(\IWSDiag,\IWSDiag)
 \right\}.
 \]
 
@@ -200,7 +200,7 @@ p=\Theta.
 \]
 
 All the nodes therefore reach the threshold at the same instant. The
-priority rule first selects a node \(i^\ast\). After this jump,
+priority rule first selects a node \(i^\ast\). After this jump, since \(P_{i^\ast}^-=\Theta\),
 
 \[
 P_{i^\ast}^+=r_P\Theta,
@@ -833,10 +833,10 @@ hence
 \]
 
 The threshold concerns the norm of the trace. On the internal diagonal
-\(\theta=(\vartheta,\vartheta)\),
+\(\theta=(\IWSDiag,\IWSDiag)\),
 
 \[
-\|\theta\|=\sqrt2\,|\vartheta|.
+\|\theta\|=\sqrt2\,|\IWSDiag|.
 \]
 
 \section{Global extinction when the trace does not act on the restoring term}
@@ -971,10 +971,9 @@ the weakening of the restoring term produced by the trace.
 In dimension \(d=1\), write
 
 \[
-x=h,
-\qquad
-\vartheta=\theta.
+x=h\,;
 \]
+the trace \(\theta\) is then scalar.
 
 The autonomous dynamics is
 
@@ -985,32 +984,32 @@ The autonomous dynamics is
 \[
 \dot v
 =
--\Gamma(\vartheta)v
+-\Gamma(\theta)v
 -
-m(\vartheta)x
+m(\theta)x
 +
 \zeta\tanh x,
 \]
 
 \[
-\dot\vartheta
+\dot\theta
 =
-\alpha\tanh x-\beta\vartheta,
+\alpha\tanh x-\beta\theta,
 \]
 
 with
 
 \[
-m(\vartheta)
+m(\theta)
 =
-\frac{1+\vartheta^2}
-{1+(1+\lambda)\vartheta^2}.
+\frac{1+\theta^2}
+{1+(1+\lambda)\theta^2}.
 \]
 
 At a non-zero equilibrium,
 
 \[
-\vartheta^\ast
+\theta^\ast
 =
 k\tanh x^\ast.
 \]
@@ -1032,7 +1031,7 @@ c_\ast
 \[
 m_\ast
 =
-m(\vartheta^\ast),
+m(\theta^\ast),
 \]
 
 and
@@ -1040,18 +1039,18 @@ and
 \[
 b_\ast
 =
--m'(\vartheta^\ast)x^\ast
+-m'(\theta^\ast)x^\ast
 =
 \frac{
-2\lambda\vartheta^\ast x^\ast
+2\lambda\theta^\ast x^\ast
 }{
 \left[
-1+(1+\lambda)(\vartheta^\ast)^2
+1+(1+\lambda)(\theta^\ast)^2
 \right]^2
 }.
 \]
 
-The product \(\vartheta^\ast x^\ast\) is positive, hence \(b_\ast>0\).
+The product \(\theta^\ast x^\ast\) is positive, hence \(b_\ast>0\).
 
 The Jacobian is
 
@@ -1070,7 +1069,7 @@ where
 \[
 \Gamma_\ast
 =
-\gamma_0+\gamma_1|\vartheta^\ast|.
+\gamma_0+\gamma_1|\theta^\ast|.
 \]
 
 Its characteristic polynomial is
@@ -1139,7 +1138,7 @@ m_\ast
 -
 \zeta s_\ast
 +
-m'(\vartheta^\ast)
+m'(\theta^\ast)
 \left(
 ks_\ast
 \right)x^\ast
@@ -1238,13 +1237,13 @@ Consider an axis point
 \[
 h^\ast=(x^\ast,0),
 \qquad
-\theta^\ast=(\vartheta^\ast,0),
+\theta^\ast=(\theta_1^\ast,0),
 \]
 
 with
 
 \[
-\vartheta^\ast=k\tanh x^\ast.
+\theta_1^\ast=k\tanh x^\ast.
 \]
 
 The longitudinal dynamics, in the first component, is that of the
@@ -1256,7 +1255,7 @@ Let us study a perturbation in the second component. At equilibrium,
 M(\theta^\ast)
 =
 \begin{pmatrix}
-m(\vartheta^\ast)&0\\
+m(\theta_1^\ast)&0\\
 0&1
 \end{pmatrix}.
 \]
@@ -1268,9 +1267,9 @@ coefficient
 b_\perp
 =
 \frac{
-\lambda\vartheta^\ast x^\ast
+\lambda\theta_1^\ast x^\ast
 }{
-1+(1+\lambda)(\vartheta^\ast)^2
+1+(1+\lambda)(\theta_1^\ast)^2
 }.
 \]
 
@@ -1340,7 +1339,7 @@ Consider, by symmetry,
 \[
 h^\ast=(x^\ast,x^\ast),
 \qquad
-\theta^\ast=(\vartheta^\ast,\vartheta^\ast).
+\theta^\ast=(\IWSDiag^\ast,\IWSDiag^\ast).
 \]
 
 The other choices of signs have the same spectrum.
@@ -1373,7 +1372,7 @@ r_\ast
 =
 \|\theta^\ast\|
 =
-\sqrt2\,|\vartheta^\ast|,
+\sqrt2\,|\IWSDiag^\ast|,
 \]
 
 \[
@@ -1395,7 +1394,7 @@ s_\ast
 \]
 
 Here \(\Gamma_\ast\) is evaluated at \(\|\theta^\ast\|=r_\ast\), and not at
-\(|\vartheta^\ast|\) as in the one-dimensional section.
+\(|\theta^\ast|\) as in the one-dimensional section.
 
 For the longitudinal block,
 
@@ -1733,7 +1732,7 @@ h=(x,x),
 \qquad
 v=(y,y),
 \qquad
-\theta=(\vartheta,\vartheta).
+\theta=(\IWSDiag,\IWSDiag).
 \]
 
 The function \(\tanh\) preserves this diagonal:
@@ -1749,7 +1748,7 @@ The trace is parallel to \(h\), and
 \[
 \|\theta\|
 =
-\sqrt2\,|\vartheta|.
+\sqrt2\,|\IWSDiag|.
 \]
 
 In the direction of the trace,
@@ -1757,7 +1756,7 @@ In the direction of the trace,
 \[
 M(\theta)h
 =
-m(\sqrt2|\vartheta|)h,
+m(\sqrt2|\IWSDiag|)h,
 \]
 
 with
@@ -1778,17 +1777,17 @@ The autonomous dynamics becomes
 \[
 \dot y
 =
--\Gamma(\sqrt2|\vartheta|)y
+-\Gamma(\sqrt2|\IWSDiag|)y
 -
-m(\sqrt2|\vartheta|)x
+m(\sqrt2|\IWSDiag|)x
 +
 \zeta\tanh x,
 \]
 
 \[
-\dot\vartheta
+\dot\IWSDiag
 =
-\alpha\tanh x-\beta\vartheta.
+\alpha\tanh x-\beta\IWSDiag.
 \]
 
 If an external system writes into the trace with a constant
@@ -1797,13 +1796,13 @@ modified:
 
 \[
 \boxed{
-\dot\vartheta
+\dot\IWSDiag
 =
 \alpha\tanh x
 +
 gw
 -
-\beta\vartheta.
+\beta\IWSDiag.
 }
 \]
 

@@ -15,9 +15,9 @@ usual threshold equations, the translations of maps and the
 classification of the non-monotone patterns then appear as
 additional consequences, valid under explicit assumptions.
 
-Throughout the appendix, the observation pair $(\mathfrak B,\rho)$ is
+Throughout the appendix, the observation pair $(\mathfrak B,\IWSRes)$ is
 declared. The class $\mathfrak B$ may be minimal: no closure
-under continuation is used. The resolution $\rho$ is assumed
+under continuation is used. The resolution $\IWSRes$ is assumed
 compatible with the probe considered in the sense of Appendix~G.
 
 \begin{encadre}[title={Guiding result}]
@@ -25,15 +25,15 @@ In the exact-extinction regime, the response to a probe $\mathcal P$
 depends on the past history only through the surviving content
 $\mathbf s_{\mathrm r}$. There therefore exists a map
 \[
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \]
 such that
 \[
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}).
 \]
-The function $\Omega_{\mathcal P,\rho}$ is the response map of the
+The function $\IWSRespMap_{\mathcal P,\IWSRes}$ is the response map of the
 bare probe on the space of surviving contents.
 \end{encadre}
 
@@ -60,7 +60,7 @@ where:
 This writing is functional. It does not claim that these variables
 constitute the only possible parameterization of the state; it isolates the
 components whose status differs in the reduction. The three
-variables $(p,\chi,\theta)$ must be extinguished, whereas
+variables $(p,\chi,\theta)$, $\theta$ denoting here the intermediate clock, must be extinguished, whereas
 $\mathbf s$ is precisely the component allowed to survive.
 
 For a family aligned along a unit direction $\mathbf u_1$, we
@@ -113,10 +113,8 @@ at the moment of the reseeding, satisfy
  \qquad
  \theta=0.
 \end{equation}
-We write it
+This exact-extinction regime is the set of states
 \[
-\Sigma_{\mathrm{ext}}
-=
 \left\{
 (y,p,\chi,\theta,\mathbf s)
 \;\middle|\;
@@ -150,7 +148,7 @@ exists a unique execution
 \[
 \operatorname{Exec}_{\mathcal P}(X).
 \]
-The readout $\omega_\rho$ applied to this execution is therefore also
+The readout $\omega_\IWSRes$ applied to this execution is therefore also
 unambiguous.
 
 \paragraph{(E1) --- Canonical reseeding.}
@@ -181,7 +179,7 @@ law that reads $ssc$, (E3) would require its inclusion in the summary.
 \begin{encadre}[title={What the theorem does not assume}]
 None of the following properties is required:
 \begin{itemize}
-\item monotonicity of $\Omega_{\mathcal P,\rho}$;
+\item monotonicity of $\IWSRespMap_{\mathcal P,\IWSRes}$;
 \item existence or uniqueness of a switching;
 \item monotonicity of the writing of the prefix;
 \item linearity of the memory law;
@@ -195,32 +193,32 @@ These properties intervene only in certain corollaries.
 
 \resultstep{thm:H-contenu-survivant}
 \begin{encadre}[title={Theorem \theproposition{} --- Reduction to surviving content}]
-Let $\mathcal P$ be an admissible probe and $\rho$ an observation
+Let $\mathcal P$ be an admissible probe and $\IWSRes$ an observation
 resolution. Under O1 and (E1)--(E3), for every system whose state at the moment
-of the reseeding belongs to $\Sigma_{\mathrm{ext}}$, there exists a
+of the reseeding is in the exact-extinction regime ($p=\chi=\theta=0$), there exists a
 function
 \[
-\Omega_{\mathcal P,\rho}:\mathcal S\longrightarrow\mathcal Y_\rho
+\IWSRespMap_{\mathcal P,\IWSRes}:\IWSContents\longrightarrow\mathcal Y_\IWSRes
 \]
 such that
 \begin{equation}
 \label{eq:annexe-H-theoreme-reduction}
 \boxed{
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}),
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}),
 }
 \end{equation}
-where $\mathbf s_{\mathrm r}$ is the content surviving the reseeding.
+where $\mathbf s_{\mathrm r}$ is the content surviving the reseeding and $\IWSContents$ the space of surviving contents.
 For an aligned family $\mathbf s=s\mathbf u_1$, the function
-$\Omega_{\mathcal P,\rho}$ reduces to a function of one real
+$\IWSRespMap_{\mathcal P,\IWSRes}$ reduces to a function of one real
 variable.
 \end{encadre}
 
 \paragraph{Proof.}
 Let $X$ be a system issuing from an arbitrary history and suppose that its
-state at the moment of the reseeding belongs to
-$\Sigma_{\mathrm{ext}}$. By (E2), we have
+state at the moment of the reseeding is in the
+exact-extinction regime. By (E2), we have
 \[
 p=\chi=\theta=0.
 \]
@@ -239,30 +237,30 @@ in order to determine the future dynamics. By O1, the execution
 \bigl(X_{\mathrm r}(\mathbf s_{\mathrm r})\bigr)
 \]
 is an unambiguous function of $\mathbf s_{\mathrm r}$. Composing this
-map with the readout $\omega_\rho$, we define
+map with the readout $\omega_\IWSRes$, we define
 \begin{equation}
 \label{eq:annexe-H-definition-omega}
-\Omega_{\mathcal P,\rho}(\mathbf s)
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)
 :=
-\omega_\rho\!\left(
+\omega_\IWSRes\!\left(
 \operatorname{Exec}_{\mathcal P}
 (y_0,0,0,0,\mathbf s)
 \right).
 \end{equation}
 It follows immediately that
 \[
-\mathcal R_X^{\rho}(\mathcal P)
+\mathcal R_X^{\IWSRes}(\mathcal P)
 =
-\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r}).
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r}).
 \]
 In an aligned family, $\mathbf s=s\mathbf u_1$ and the restriction of
-$\Omega_{\mathcal P,\rho}$ to this line is a function of the scalar
+$\IWSRespMap_{\mathcal P,\IWSRes}$ to this line is a function of the scalar
 $s$. \hfill$\square$
 
-\subsection{Nature of the function \texorpdfstring{$\Omega$}{Omega}}
+\subsection{Nature of the function \texorpdfstring{$\IWSRespMap$}{Q}}
 \label{annexe-H-nature-Omega}
 
-The function $\Omega_{\mathcal P,\rho}$ is not a quantity added to the
+The function $\IWSRespMap_{\mathcal P,\IWSRes}$ is not a quantity added to the
 model. It is the response map of the bare probe, obtained by
 injecting a content directly into a canonical extinguished system and then
 applying the probe:
@@ -273,7 +271,7 @@ applying the probe:
 \longmapsto
 \operatorname{Exec}_{\mathcal P}
 \longmapsto
-\mathcal Y_\rho.
+\mathcal Y_\IWSRes.
 \]
 It may be computed analytically, measured numerically or estimated
 experimentally. The theorem asserts that this bare map then suffices
@@ -281,24 +279,24 @@ to predict every prefixed experiment that reaches the extinction regime.
 
 For a binary appropriation readout, one may write
 \[
-\Omega_{\mathcal P,\rho}(\mathbf s)
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)
 =
-\mathbf 1_{A_{\mathcal P,\rho}}(\mathbf s),
+\mathbf 1_{A_{\mathcal P,\IWSRes}}(\mathbf s),
 \]
 where
 \[
-A_{\mathcal P,\rho}
+A_{\mathcal P,\IWSRes}
 =
 \left\{
-\mathbf s\in\mathcal S
+\mathbf s\in\IWSContents
 \;\middle|\;
-\Omega_{\mathcal P,\rho}(\mathbf s)=1
+\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)=1
 \right\}
 \]
 is the appropriation set of the probe on the extinguished section. Its
 boundary
 \[
-\partial A_{\mathcal P,\rho}
+\partial A_{\mathcal P,\IWSRes}
 \]
 may possess several components. Theorem~\ref{thm:H-contenu-survivant} assumes it neither
 connected nor reduced to a point.
@@ -320,7 +318,7 @@ X_0(s_0)=(y_{\mathrm{init}},p_{\mathrm{init}},
 \chi_{\mathrm{init}},\theta_{\mathrm{init}},s_0\mathbf u_1)
 \]
 and a prefix $\mathcal A$ followed by an extinction delay and a
-reseeding. When the protocol reaches $\Sigma_{\mathrm{ext}}$, it
+reseeding. When the protocol leads to the exact-extinction regime, it
 induces a map
 \[
 S_{\mathcal A}:I\longrightarrow\mathbb R,
@@ -349,7 +347,7 @@ of $S_{\mathcal A}$.
 This distinction avoids a frequent error: the passage from an initial
 pattern to a final pattern depends on
 \[
-\Omega_{\mathcal P,\rho}\circ S_{\mathcal A},
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A},
 \]
 and not on $\delta_{\mathcal A}$ taken in isolation.
 
@@ -367,19 +365,19 @@ $S_{\mathcal A}(s_0)\mathbf u_1$, then
 \begin{equation}
 \label{eq:annexe-H-composition}
 \boxed{
-\mathcal R_{X_0(s_0)}^{\rho}
+\mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr).
 }
 \end{equation}
 When $S_{\mathcal A}(s_0)=s_0+\delta_{\mathcal A}(s_0)$,
 \[
-\mathcal R_{X_0(s_0)}^{\rho}
+\mathcal R_{X_0(s_0)}^{\IWSRes}
 (\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(s_0+\delta_{\mathcal A}(s_0)\bigr).
 \]
 \end{encadre}
@@ -393,7 +391,7 @@ Applying Theorem~\ref{thm:H-contenu-survivant} to this state gives directly
 \eqref{eq:annexe-H-composition}. \hfill$\square$
 
 This formula is predictive: once the bare map
-$\Omega_{\mathcal P,\rho}$ and the writing map
+$\IWSRespMap_{\mathcal P,\IWSRes}$ and the writing map
 $S_{\mathcal A}$ have been measured separately, no new simulation of the prefixed system is
 necessary in order to determine its response.
 
@@ -409,7 +407,7 @@ single switching on $J$ if there exists $s^{\star}\in J$ such that, up to
 orientation,
 \begin{equation}
 \label{eq:annexe-H-omega-seuil}
-\Omega_{\mathcal P,\rho}(s)
+\IWSRespMap_{\mathcal P,\IWSRes}(s)
 =
 \mathbf 1_{[s^{\star},+\infty)}(s)
 \qquad
@@ -444,9 +442,9 @@ b+\delta=s^{\star}.
 
 \paragraph{Proof.}
 By Corollary~\ref{cor:H-prediction-prefixe}, the prefixed response equals
-$\Omega_{\mathcal P,\rho}(S_{\mathcal A}(s_0))$. In the range where
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. In the range where
 \eqref{eq:annexe-H-omega-seuil} is valid, the value of the response
-changes exactly when the argument of $\Omega$ crosses
+changes exactly when the argument of $\IWSRespMap$ crosses
 $s^{\star}$. The switch points are therefore the preimages of
 $s^{\star}$ under $S_{\mathcal A}$. The constant case gives
 \eqref{eq:annexe-H-seuil-translation}. \hfill$\square$
@@ -454,7 +452,7 @@ $s^{\star}$ under $S_{\mathcal A}$. The constant case gives
 The equation $b+\delta=s^{\star}$ is therefore not the fundamental result.
 It is the particular form of
 \[
-\Omega\circ S
+\IWSRespMap\circ S
 \]
 when the boundary of the probe is a single point over the range studied and
 the writing of the prefix is a translation.
@@ -462,11 +460,11 @@ the writing of the prefix is a translation.
 \subsection{Number of thresholds of the prefixed family}
 \label{annexe-H-nombre-seuils}
 
-Even if $\Omega$ possesses a single switching, the equation
+Even if $\IWSRespMap$ possesses a single switching, the equation
 $S_{\mathcal A}(s_0)=s^{\star}$ may have several solutions when
 $S_{\mathcal A}$ is not injective. Conversely, even if
 $S_{\mathcal A}$ is strictly monotone, several components of the
-boundary of $A_{\mathcal P,\rho}$ may generate several
+boundary of $A_{\mathcal P,\IWSRes}$ may generate several
 switchings of the prefixed family.
 
 Thus, uniqueness of the final threshold requires at least two distinct checks:
@@ -517,10 +515,10 @@ every admissible probe $\mathcal P$ placed after extinction and reseeding,
 =
 \mathbf s_{\mathrm r}(\mathcal H')
 \quad\Longrightarrow\quad
-\mathcal R^{\rho}_{X_0}
+\mathcal R^{\IWSRes}_{X_0}
 (\mathcal H\cdot\mathcal P)
 =
-\mathcal R^{\rho}_{X_0}
+\mathcal R^{\IWSRes}_{X_0}
 (\mathcal H'\cdot\mathcal P).
 \end{equation}
 In particular, injecting the content
@@ -555,12 +553,12 @@ In the scalar family, the prefixed response is exactly
 \[
 f(s_0)
 =
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr).
 \]
 Every alternation of the response is therefore produced by the intersection of
 the curve $S_{\mathcal A}(I)$ with the boundary of the set
-$A_{\mathcal P,\rho}$.
+$A_{\mathcal P,\IWSRes}$.
 
 For a binary readout, two mechanisms suffice to generate complex
 patterns:
@@ -573,46 +571,69 @@ patterns:
 \end{enumerate}
 
 This dichotomy must be understood at the level of the composition
-$\Omega\circ S$. It does not allow a pattern to be attributed to the
+$\IWSRespMap\circ S$. It does not allow a pattern to be attributed to the
 function $\delta$ alone. An increasing net writing $\delta$ may produce
 an increasing total map $S=s_0+\delta(s_0)$, and the response may
-nevertheless be anti-monotone if $\Omega$ possesses a rest island or an
+nevertheless be anti-monotone if $\IWSRespMap$ possesses a rest island or an
 appropriation island. Conversely, a monotone bare probe may give
 several switches if $S$ crosses its threshold several times.
 
 \resultstep{cor:H-localisation-bascules}
 \begin{encadre}[title={Corollary \theproposition{} --- Exhaustive localization of the switches}]
-Under the assumptions of Theorem~\ref{thm:H-contenu-survivant}, the set of switch points
-of the prefixed family is contained in
+Under the assumptions of Theorem~\ref{thm:H-contenu-survivant}, consider
+the aligned prefixed family $(X_0(s_0))_{s_0\in I}$, for a binary readout.
+Write
+\[
+\Lambda=\{s\in\mathbb R\mid s\mathbf u_1\in\IWSContents\},
+\]
+endowed with the topology induced by $\mathbb R$, for the scalar domain of aligned
+contents, and $\IWSRespMap_{\mathcal P,\IWSRes}(s)$ for the abbreviation of
+$\IWSRespMap_{\mathcal P,\IWSRes}(s\mathbf u_1)$ for $s\in\Lambda$.
+The total writing map takes its values in $\Lambda$, and the prefixed
+response is $f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$.
+A parameter $s_0\in I$ is a \emph{switch point} of the prefixed family
+if $f$ is constant on no neighborhood of $s_0$ relative to $I$.
+If $S_{\mathcal A}:I\to\Lambda$ is continuous, the set of switch points
+is contained in
 \begin{equation}
 \label{eq:annexe-H-preimage-frontiere}
 S_{\mathcal A}^{-1}
-\bigl(\partial A_{\mathcal P,\rho}\bigr).
+\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
 \end{equation}
-If $\Omega_{\mathcal P,\rho}$ is locally constant on each
-component of
-$\mathcal S\setminus\partial A_{\mathcal P,\rho}$ and if
-$S_{\mathcal A}$ is continuous, effective changes of response can
-occur only at these preimages.
+where $\partial_\Lambda$ denotes the boundary relative to $\Lambda$ and
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ the trace of
+$A_{\mathcal P,\IWSRes}$ on the line of aligned contents.
 \end{encadre}
 
 \paragraph{Proof.}
-If $S_{\mathcal A}(s_0)$ belongs to the interior of a component on
-which $\Omega$ is constant, the continuity of $S_{\mathcal A}$
-guarantees that, in a sufficiently small neighborhood of $s_0$, its image remains
-in that component; the response does not change. Every switch must
-therefore correspond to a point whose image meets the boundary.
+Let $s_0\in I$ be such that $S_{\mathcal A}(s_0)\notin
+\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$. The readout being
+binary, $\Lambda\setminus\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$
+is the union of the relative interiors of
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)$ and of
+$\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(0)$, open subsets of $\Lambda$ on which
+$\IWSRespMap_{\mathcal P,\IWSRes}$ equals $1$ and $0$ respectively: it is
+locally constant there. There therefore exists an open subset $V$ of $\Lambda$ containing
+$S_{\mathcal A}(s_0)$ on which $\IWSRespMap_{\mathcal P,\IWSRes}$ is
+constant. By continuity of $S_{\mathcal A}$, there exists a neighborhood $U$ of
+$s_0$ relative to $I$ such that $S_{\mathcal A}(U)\subseteq V$. Then $f$ is
+constant on $U$, and $s_0$ is not a switch point.
 \hfill$\square$
 
-The inclusion may be strict: a tangency to the boundary may fail to
-change the binary value, and certain boundary components may
-be inaccessible to the writing map.
+The corollary states only an inclusion. It may be strict: a
+tangency to the boundary may fail to change the binary value, and certain
+points of the boundary may be reached by no value of the writing
+map. A switch point is a local property of $f$ at a
+parameter; that $f$ takes different values at two separated parameters
+yields one between them only if the interval joining them is contained in
+$I$. No temporal evolution is involved: each value of $f$ is the
+response, read at the end of the probe, of a system of the family.
 
 \subsection{Islands of the bare probe}
 \label{annexe-H-iles}
 
 An \emph{appropriation island} is a bounded component of
-$A_{\mathcal P,\rho}$ on the axis or section studied. A \emph{rest
+$A_{\mathcal P,\IWSRes}$ on the axis or section studied. A \emph{rest
 island} is a bounded component of its complement. These objects
 already belong to the geometry of the bare probe. They are therefore not,
 in general, artifacts produced by the composition with a preconditioning.
@@ -625,7 +646,7 @@ anti-monotone pattern, without any inversion of the writing.
 \section{Approximate extinction}
 \label{annexe-H-extinction-approchee}
 
-Theorem~\ref{thm:H-contenu-survivant} is exact on $\Sigma_{\mathrm{ext}}$. In practice, the
+Theorem~\ref{thm:H-contenu-survivant} is exact in the exact-extinction regime $p=\chi=\theta=0$. In practice, the
 variables $(p,\chi,\theta)$ may only be small. We write
 \[
 z=(p,\chi,\theta,\mathbf s),
@@ -654,7 +675,7 @@ $\eta(\varepsilon)\to0$ such that, if
 \|(p,\chi,\theta)\|\leq\varepsilon,
 \]
 the response of the system coincides with
-$\Omega_{\mathcal P,\rho}(\mathbf s)$ for every content situated at a
+$\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s)$ for every content situated at a
 distance greater than $\eta(\varepsilon)$ from the relevant boundary.
 No uniform bound is claimed in the neighborhood of the changes of
 schedule of the probe.
@@ -693,11 +714,11 @@ reduction.
 
 For two extinguished prefixes, the writing map
 $S_{\mathcal A}(s_0)$ was measured point by point, then injected into
-the bare map $\Omega_{80,\rho}$. The prediction
+the bare map $\IWSRespMap_{80,\IWSRes}$. The prediction
 \[
 s_0
 \longmapsto
-\Omega_{80,\rho}
+\IWSRespMap_{80,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr)
 \]
 coincides cell by cell with the map obtained by simulating
@@ -715,7 +736,7 @@ The non-monotone response observed after a prefix is then explained by the
 crossing of that island by an increasing total writing map. The
 pointwise predicate
 \[
-\Omega_{\mathcal P,\rho}
+\IWSRespMap_{\mathcal P,\IWSRes}
 \bigl(S_{\mathcal A}(s_0)\bigr)
 \]
 reproduces all the cells of the control, whereas a single-threshold
@@ -776,14 +797,14 @@ The role of the results may be summarized as follows:
 \\[2mm]
 \Downarrow
 \\[2mm]
-\mathcal R(\mathcal P)=\Omega_{\mathcal P,\rho}(\mathbf s_{\mathrm r})
+\mathcal R(\mathcal P)=\IWSRespMap_{\mathcal P,\IWSRes}(\mathbf s_{\mathrm r})
 \qquad\text{(Theorem~\ref{thm:H-contenu-survivant})}
 \\[2mm]
 \Downarrow
 \\[2mm]
 \mathcal R(\mathcal A\cdot\mathcal P)
 =
-\Omega_{\mathcal P,\rho}\circ S_{\mathcal A}
+\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}
 \\[2mm]
 \Downarrow
 \\[2mm]
@@ -792,11 +813,19 @@ S_{\mathcal A}(b)=s^{\star},
 &\text{if the probe has a single switching},\\
 \text{compression by }\mathbf s,
 &\text{for separated subcritical histories},\\
-S_{\mathcal A}^{-1}(\partial A_{\mathcal P,\rho}),
-&\text{to localize the general switches}.
+S_{\mathcal A}^{-1}\bigl(\partial_\Lambda\IWSRespMap_{\mathcal P,\IWSRes}^{-1}(1)\bigr),
+&\text{which contains the switches of an aligned family}.
 \end{cases}
 \end{array}
 \]
+
+The third line takes up Corollary~\ref{cor:H-localisation-bascules}:
+for an aligned prefixed family and a binary readout, when
+$S_{\mathcal A}:I\to\Lambda$ is continuous, the set of switch points,
+defined by neighborhoods relative to $I$, is contained in this preimage of
+the boundary relative to $\Lambda$. This is an inclusion, not an equality. Outside
+this framework, no topology being posed on $\IWSContents$, the boundary
+$\partial A_{\mathcal P,\IWSRes}$ retains a descriptive role.
 
 Theorem~\ref{thm:H-contenu-survivant} is therefore more general than the threshold equation and more
 fundamental than the linear superposition of the memory. It separates three
@@ -808,7 +837,7 @@ questions that initially tended to be confused:
 \end{enumerate}
 The first belongs to the extinction regime, the second to the map
 $S_{\mathcal A}$, the third to
-$\Omega_{\mathcal P,\rho}$.
+$\IWSRespMap_{\mathcal P,\IWSRes}$.
 
 \section{Table of notation}
 \label{annexe-H-notations}
@@ -829,18 +858,21 @@ $y_0$
 & canonical mechanical configuration imposed by the reseeding \\
 $\mathcal G$
 & reseeding episode, belonging to the protocol \\
-$\Sigma_{\mathrm{ext}}$
-& exact-extinction regime $p=\chi=\theta=0$ \\
 $\mathbf s_{\mathrm r}$
 & content surviving at the start of the probe \\
 $\mathcal P$
 & probe applied after extinction and reseeding \\
-$\Omega_{\mathcal P,\rho}$
-& response map of the bare probe at the resolution $\rho$ \\
-$A_{\mathcal P,\rho}$
+$\IWSRespMap_{\mathcal P,\IWSRes}$
+& response map of the bare probe at the resolution $\IWSRes$ \\
+$A_{\mathcal P,\IWSRes}$
 & set of contents giving appropriation for the bare probe \\
-$\partial A_{\mathcal P,\rho}$
-& switching boundary on the space of contents \\
+$\Lambda$
+& scalar domain of aligned contents \\
+$\partial A_{\mathcal P,\IWSRes}$
+& switching boundary on the space of contents, in the descriptive sense
+(no topology is posed on $\IWSContents$); for an aligned
+family, Corollary~\ref{cor:H-localisation-bascules} uses the
+boundary $\partial_\Lambda$ relative to $\Lambda$ \\
 $\mathcal A$
 & history prefix studied before the probe \\
 $S_{\mathcal A}$

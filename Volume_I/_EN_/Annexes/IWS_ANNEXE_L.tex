@@ -4,13 +4,13 @@
 This appendix closes the formal grammar of Book III. Appendices G to
 K have successively defined the admissible histories, the reduction to
 surviving content, the sufficient slow summaries, the geometry of the
-boundaries and presentation equivalence. It remains to identify the
+boundaries and state--law presentation equivalence. It remains to identify the
 canonical geometry carried by the question that traverses them all:
 \emph{what separation depth is associated with two systems?}
 
 The answer is the separation depth
 \(
-\ell_{c,\mathfrak B,\rho}
+\ell_{c,\mathfrak B,\IWSRes}
 \)
 already introduced in Appendix G. Its decreasing transformation
 generates a pseudo-ultrametric on the systems and an ultrametric
@@ -19,9 +19,9 @@ distance between states. It measures a common depth of decision.
 
 All the results are relative to:
 \begin{itemize}
-\item a set of systems or initial conditions \(\mathfrak X\);
+\item a declared domain of realizations \(\mathfrak X\) (Appendix~G), for example systems or initial conditions;
 \item a declared class of histories \(\mathfrak B\);
-\item a readout resolution \(\rho\);
+\item an observation resolution \(\IWSRes\);
 \item a finite-valued complexity \(c:\mathfrak B\to\mathbb R_+\).
 \end{itemize}
 
@@ -36,17 +36,17 @@ earlier than one of the two pairs obtained by interposing a third system.
 \section{Responses, indistinguishability and separators}
 \label{annexe-L-separateurs}
 
-For \(X\in\mathfrak X\), the response map at resolution \(\rho\) is
+For \(X\in\mathfrak X\), the response map at resolution \(\IWSRes\) is
 \[
-\mathcal R_X^\rho:\mathfrak B\longrightarrow\mathcal Y_\rho.
+\mathcal R_X^\IWSRes:\mathfrak B\longrightarrow\mathcal Y_\IWSRes.
 \]
 Two systems are response-equivalent when
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \quad
 \text{for every }\mathcal H\in\mathfrak B.
 \]
@@ -54,18 +54,18 @@ X\sim_{\mathfrak B,\rho}Y
 The set of separating histories of a pair is
 \begin{equation}
 \label{eq:annexe-L-separateurs}
-\operatorname{Sep}_{\mathfrak B,\rho}(X,Y)
+\operatorname{Sep}_{\mathfrak B,\IWSRes}(X,Y)
 =
 \left\{
 \mathcal H\in\mathfrak B
 \;\middle|\;
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \right\}.
 \end{equation}
 It is symmetric in \(X,Y\), and it is empty exactly when
-\(X\sim_{\mathfrak B,\rho}Y\).
+\(X\sim_{\mathfrak B,\IWSRes}Y\).
 
 \resultstep{def:L-profondeur-separabilite}
 \paragraph{Definition \theproposition{} --- separation depth.}
@@ -73,13 +73,13 @@ We set
 \begin{equation}
 \label{eq:annexe-L-ell}
 \boxed{
-\ell_{c,\mathfrak B,\rho}(X,Y)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)
 =
 \inf\left\{
  c(\mathcal H)
  \;\middle|\;
  \mathcal H\in
- \operatorname{Sep}_{\mathfrak B,\rho}(X,Y)
+ \operatorname{Sep}_{\mathfrak B,\IWSRes}(X,Y)
 \right\},
 }
 \end{equation}
@@ -87,12 +87,12 @@ with the convention \(\inf\varnothing=+\infty\).
 
 Thus,
 \[
-X\sim_{\mathfrak B,\rho}Y
+X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longleftrightarrow\quad
-\ell_{c,\mathfrak B,\rho}(X,Y)=+\infty.
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
 The complexity does not define the equivalence: it only grades the
-histories that break it. At fixed \((\mathfrak B,\rho)\), changing \(c\)
+histories that break it. At fixed \((\mathfrak B,\IWSRes)\), changing \(c\)
 therefore does not modify the quotient, but may modify its geometry.
 
 \section{The strong triangle inequality}
@@ -104,11 +104,11 @@ For all \(X,Y,Z\in\mathfrak X\),
 \begin{equation}
 \label{eq:annexe-L-ell-forte}
 \boxed{
-\ell_{c,\mathfrak B,\rho}(X,Z)
+\ell_{c,\mathfrak B,\IWSRes}(X,Z)
 \geq
 \min\!\left\{
-\ell_{c,\mathfrak B,\rho}(X,Y),
-\ell_{c,\mathfrak B,\rho}(Y,Z)
+\ell_{c,\mathfrak B,\IWSRes}(X,Y),
+\ell_{c,\mathfrak B,\IWSRes}(Y,Z)
 \right\}
 }
 \end{equation}
@@ -127,19 +127,19 @@ the indices being omitted in the proof. For every history
 \(\mathcal H\in\mathfrak B\) such that \(c(\mathcal H)<a\), the definition
 of the infimum imposes
 \[
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \quad\text{and}\quad
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 =
-\mathcal R_Z^\rho(\mathcal H).
+\mathcal R_Z^\IWSRes(\mathcal H).
 \]
 By transitivity of equality,
 \[
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 =
-\mathcal R_Z^\rho(\mathcal H).
+\mathcal R_Z^\IWSRes(\mathcal H).
 \]
 No history of complexity strictly less than \(a\) therefore separates
 \(X\) and \(Z\). By definition of the depth,
@@ -173,15 +173,15 @@ We define
 \begin{equation}
 \label{eq:annexe-L-distance}
 \boxed{
-d_{c,\mathfrak B,\rho}(X,Y)
+d_{c,\mathfrak B,\IWSRes}(X,Y)
 =
-\exp\!\left[-\ell_{c,\mathfrak B,\rho}(X,Y)\right].
+\exp\!\left[-\ell_{c,\mathfrak B,\IWSRes}(X,Y)\right].
 }
 \end{equation}
 
 \resultstep{cor:L-geometrie-ultrametrique}
 \begin{encadre}[title={Corollary \theproposition{} --- Ultrametric geometry}]
-The function \(d_{c,\mathfrak B,\rho}\) is a pseudo-ultrametric on
+The function \(d_{c,\mathfrak B,\IWSRes}\) is a pseudo-ultrametric on
 \(\mathfrak X\):
 \[
 d(X,Z)
@@ -190,7 +190,7 @@ d(X,Z)
 \]
 It factors into an ultrametric on the quotient
 \[
-\mathfrak X/\!\sim_{\mathfrak B,\rho}.
+\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}.
 \]
 \end{encadre}
 
@@ -204,7 +204,7 @@ d(X,Y)=0
 \quad\Longleftrightarrow\quad
 \ell(X,Y)=+\infty
 \quad\Longleftrightarrow\quad
-X\sim_{\mathfrak B,\rho}Y.
+X\sim_{\mathfrak B,\IWSRes}Y.
 \]
 Separation of points is therefore exact after passage to the quotient.
 \hfill\(\square\)
@@ -234,7 +234,7 @@ and the relation
 \[
 X\equiv_bY
 \quad\Longleftrightarrow\quad
-X\sim_{\mathfrak B_{<b}^{c},\rho}Y.
+X\sim_{\mathfrak B_{<b}^{c},\IWSRes}Y.
 \]
 
 \resultstep{cor:L-boules-budgets}
@@ -245,9 +245,9 @@ For all \(X,Y\in\mathfrak X\),
 \boxed{
 X\equiv_bY
 \quad\Longleftrightarrow\quad
-\ell_{c,\mathfrak B,\rho}(X,Y)\geq b
+\ell_{c,\mathfrak B,\IWSRes}(X,Y)\geq b
 \quad\Longleftrightarrow\quad
-d_{c,\mathfrak B,\rho}(X,Y)\leq e^{-b}.
+d_{c,\mathfrak B,\IWSRes}(X,Y)\leq e^{-b}.
 }
 \end{equation}
 The closed ball of radius \(e^{-b}\) around \([X]\) therefore gathers the
@@ -296,7 +296,7 @@ The common height of two leaves is neither a proximity of states, nor
 a resemblance of trajectories. It is the quantity of history under
 which the two systems remain interchangeable for the declared
 observer. The tree thus carries a behavioral taxonomy relative to
-\((\mathfrak B,\rho,c)\).
+\((\mathfrak B,\IWSRes,c)\).
 \end{encadre}
 
 The tree adds no result to the quotient: it gives a
@@ -310,13 +310,13 @@ Consider two observation frameworks such that
 \[
 \mathfrak B_1\subseteq\mathfrak B_2,
 \qquad
-\rho_1\preceq\rho_2.
+\IWSRes_1\preceq\IWSRes_2.
 \]
 By Proposition~\ref{prop:G-monotonie-observabilite} of Appendix G,
 \[
-\sim_{\mathfrak B_2,\rho_2}
+\sim_{\mathfrak B_2,\IWSRes_2}
 \subseteq
-\sim_{\mathfrak B_1,\rho_1}.
+\sim_{\mathfrak B_1,\IWSRes_1}.
 \]
 The enriched observer can only split the former classes.
 
@@ -324,16 +324,16 @@ If one and the same complexity \(c\) is defined on \(\mathfrak B_2\), then
 for every pair
 \begin{equation}
 \label{eq:annexe-L-monotonie-ell}
-\ell_{c,\mathfrak B_2,\rho_2}(X,Y)
+\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)
 \leq
-\ell_{c,\mathfrak B_1,\rho_1}(X,Y),
+\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y),
 \end{equation}
 with the convention that the comparison bears on the same readouts
-after projection of \(\rho_2\) onto \(\rho_1\). Consequently,
+after projection of \(\IWSRes_2\) onto \(\IWSRes_1\). Consequently,
 \[
-d_{c,\mathfrak B_2,\rho_2}(X,Y)
+d_{c,\mathfrak B_2,\IWSRes_2}(X,Y)
 \geq
- d_{c,\mathfrak B_1,\rho_1}(X,Y).
+ d_{c,\mathfrak B_1,\IWSRes_1}(X,Y).
 \]
 The more the observer can act or read, the earlier the differences may
 appear.
@@ -345,12 +345,12 @@ depths without modifying the quotient at fixed budget.
 \section{Invariance under change of presentation}
 \label{annexe-L-invariance}
 
-Let \(P\) and \(P'\) be two presentations such that, for every
+Let \(P\) and \(P'\) be two presentations of a system, compared as realizations of the domain \(\mathfrak X\), such that, for every
 admissible history,
 \[
-\mathcal R_P^\rho(\mathcal H)
+\mathcal R_P^\IWSRes(\mathcal H)
 =
-\mathcal R_{P'}^\rho(\mathcal H).
+\mathcal R_{P'}^\IWSRes(\mathcal H).
 \]
 They possess exactly the same separating histories relative
 to any third system compared, after the declared identification of the
@@ -359,8 +359,8 @@ initial conditions.
 \resultstep{cor:L-invariance-rebapteme}
 \begin{encadre}[title={Corollary \theproposition{} --- Invariance under renaming}]
 Every presentation equivalence that preserves the response maps
-preserves \(\ell_{c,\mathfrak B,\rho}\), hence
-\(d_{c,\mathfrak B,\rho}\). In particular, the two presentations of
+preserves \(\ell_{c,\mathfrak B,\IWSRes}\), hence
+\(d_{c,\mathfrak B,\IWSRes}\). In particular, the two state--law presentations of
 Theorem~\ref{thm:K-equivalence-plasticite} induce the same ultrametric on their
 corresponding classes.
 \end{encadre}
@@ -368,9 +368,9 @@ corresponding classes.
 \paragraph{Proof.}
 Since the response maps are identical, the relations
 \(
-\mathcal R_X^\rho(\mathcal H)
+\mathcal R_X^\IWSRes(\mathcal H)
 \neq
-\mathcal R_Y^\rho(\mathcal H)
+\mathcal R_Y^\IWSRes(\mathcal H)
 \)
 are identical history by history. The sets of separators,
 their infima under \(c\), and then their images under \(r\mapsto e^{-r}\)
@@ -387,12 +387,12 @@ Suppose that a summary
 \[
 z:\mathfrak X\longrightarrow Z
 \]
-is sufficient for the class \((\mathfrak B,\rho)\), that is, that there
-exist maps \(\overline{\mathcal R}_z^\rho\) such that
+is sufficient for the class \((\mathfrak B,\IWSRes)\), that is, that there
+exist maps \(\overline{\mathcal R}_z^\IWSRes\) such that
 \[
-\mathcal R_X^\rho
+\mathcal R_X^\IWSRes
 =
-\overline{\mathcal R}_{z(X)}^\rho.
+\overline{\mathcal R}_{z(X)}^\IWSRes.
 \]
 Then
 \[
@@ -442,7 +442,7 @@ proof of Proposition~\ref{prop:L-inegalite-ultrametrique}.
 \label{annexe-L-limites}
 
 \paragraph{Non-canonical complexity.}
-The equivalence relation depends on \((\mathfrak B,\rho)\), but the
+The equivalence relation depends on \((\mathfrak B,\IWSRes)\), but the
 height of the branches depends on \(c\). Two complexities may produce
 the same quotient and metrically different dendrograms. They are
 comparable only if a declared monotone transformation relates them.
@@ -482,7 +482,7 @@ The formal chain is now closed:
 &\Longrightarrow \text{surviving content (H)}\\
 &\Longrightarrow \text{slow summary (I)}\\
 &\Longrightarrow \text{boundaries (J)}\\
-&\Longrightarrow \text{equivalent presentations (K)}\\
+&\Longrightarrow \text{equivalent state--law presentations (K)}\\
 &\Longrightarrow \text{ultrametric separability (L)}.
 \end{aligned}
 }
@@ -498,11 +498,11 @@ The arrow toward L is not, however, a proof dependency at every stage: Propositi
 \hline
 Symbol & Meaning \\
 \hline
-\(\mathfrak X\) & systems or initial conditions compared \\
+\(\mathfrak X\) & compared realizations (declared domain, Appendix~G) \\
 \(\mathfrak B\) & declared class of histories \\
-\(\rho\) & readout resolution \\
+\(\IWSRes\) & observation resolution \\
 \(c\) & complexity of the histories \\
-\(\mathcal R_X^\rho\) & response map of the system \(X\) \\
+\(\mathcal R_X^\IWSRes\) & response map of the system \(X\) \\
 \(\operatorname{Sep}(X,Y)\) & histories separating \(X\) and \(Y\) \\
 \(\ell(X,Y)\) & separation depth \\
 \(d(X,Y)\) & \(e^{-\ell(X,Y)}\) \\
