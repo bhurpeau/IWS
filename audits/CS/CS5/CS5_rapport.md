@@ -231,4 +231,4 @@ Journal : 25 lignes CS5 (36 clés ; 183 lignes antérieures identiques). Clés r
 
 ### 9.6 Suite
 
-Commit CS5, puis commit documentaire renseignant `commit_FR` ; ouverture de CS4.
+Commit CS5 : `9464bff`. Commit documentaire : `commit_FR` = `9464bff` pour les 25 lignes CS5 (`journal_cs5.py`, `CIBLE`). Ouverture de CS4.

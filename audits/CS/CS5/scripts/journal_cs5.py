@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 from journal_cs1 import CHAMPS, clusters, cle_ok, git_show, label_before  # noqa: E402
 
 BASE = '96cbbaf'   # fin de CS3 (commit documentaire ; Volume_I identique à 6edb895)
-CIBLE = None        # commit CS5 (à fixer par un commit documentaire ultérieur)
+CIBLE = '9464bff'   # commit CS5
 COMMIT_FR = CIBLE or 'à renseigner'
 OUT = 'audits/CS/JOURNAL_FR.csv'
 GAP = 10
