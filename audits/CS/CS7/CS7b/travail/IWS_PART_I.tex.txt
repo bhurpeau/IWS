@@ -1,0 +1,233 @@
+@@ CS7b-PI-3 | FR v1.0 3-2 | FR CS6 3-3 | EN 3-2
+--- FR v1.0
++++ FR CS6
+\markboth{\MakeUppercase{Statut du document}}{\MakeUppercase{Statut du document}}
+=== EN CS7a
+
+@@ CS7b-PI-36 | FR v1.0 36-35 | FR CS6 37-59 | EN 36-35
+--- FR v1.0
++++ FR CS6
+
+La table des énoncés applique cette taxonomie aux énoncés numérotés des trois tomes et des annexes. Un énoncé y est marqué \texttt{{[}OUVERT{]}} lorsque sa démonstration n'est pas acquise~: l'argument qui l'accompagne est alors une esquisse, et l'énoncé n'est pas employé comme résultat établi. Un énoncé démontré sous la conclusion d'un énoncé ouvert, ou sous d'autres conditions explicites qui ne sont pas établies dans le volume, est marqué \texttt{{[}PROP-COND{]}}~; ces conditions sont indiquées dans l'annexe correspondante ou dans la table.
+
+\paragraph{Note de certification.}
+Une partie des résultats analytiques des annexes a fait l'objet d'une formalisation vérifiée en Lean~4~\cite{demoura2021lean4}, avec la bibliothèque mathlib~\cite{mathlib2020} et la bibliothèque LeanForControl~\cite{leanforcontrol}. Cette formalisation est rassemblée dans le dépôt IWS-Lean~\cite{iwslean}, dont la référence pour le présent volume est le commit documentaire \texttt{19ce946}~: Lean et mathlib \texttt{v4.36.0}, LeanForControl épinglé au commit \texttt{21cb162}. Chaque périmètre certifié est identifié par un tag publié, sauf celui de l'Annexe~A, désigné par son commit~:
+
+\begin{itemize}
+\tightlist
+\item
+  Annexe~A, bien-posé du système hybride, sur le système concret~: certification obtenue sous Lean et mathlib \texttt{v4.33.1} au commit \texttt{e1dcb10}, que désigne un tag historique conservé localement et non publié, puis ré-auditée sous \texttt{v4.36.0} lors de la migration de la bibliothèque, avec le même résultat~;
+\item
+  Annexes~B, C et~D, bornitude conditionnelle, réductions exactes et système réduit forcé, sur les systèmes concrets~: \nolinkurl{annex-b-certified-v4.36.0}, \nolinkurl{annex-c-certified-v4.36.0}, \nolinkurl{annex-d-certified-v4.36.0}~;
+\item
+  Annexe~E, interfaces réduites R1 et R2~: \nolinkurl{annex-e-reduced-interfaces-certified-v4.36.0}~;
+\item
+  Annexe~G, cadre abstrait, puis instanciation scalaire sur le système réduit de l'Annexe~D~: \nolinkurl{annex-g-abstract-certified-v4.36.0}, \nolinkurl{annex-g-scalar-instance-certified-v4.36.0}~;
+\item
+  Annexes~H à~K et Annexe~L, couches abstraites sous hypothèses déclarées~: \nolinkurl{annex-hijk-abstract-certified-v4.36.0}, \nolinkurl{annex-l-abstract-certified-v4.36.0}.
+\end{itemize}
+
+L'Annexe~F, consacrée aux protocoles numériques, ne fait l'objet d'aucune certification. Les certifications n'admettent pas d'autres axiomes que \texttt{propext}, \texttt{Classical.choice} et \texttt{Quot.sound}.
+
+Leur portée est limitée. Une certification porte sur les énoncés formels et sur leurs hypothèses déclarées~; une certification abstraite ne vérifie pas le modèle canonique. Les énoncés formalisés ont été confrontés à des états antérieurs du manuscrit~; le volume ne renvoie pas, énoncé par énoncé, à la formalisation. Les correspondances sont documentées dans les dossiers de certification et dans les tables de correspondance de IWS-Lean, qui citent les numéros de ces états antérieurs~; la table de correspondance des numéros établie lors de la consolidation du volume (\texttt{audits/CS/CS6/CS6\_correspondance\_numeros.csv}) relie ces numéros aux numéros actuels. Les résultats numériques (\texttt{{[}PROP-NUM{]}}, \texttt{{[}NUM{]}}, \texttt{{[}CTRL{]}}), les interprétations et les obligations ouvertes signalées dans le volume ne sont pas certifiés. La table des énoncés ne porte aucune indication de certification, et l'achèvement des programmes de certification ne vaut pas démonstration de toutes les affirmations du manuscrit.
+=== EN CS7a
+
+@@ CS7b-PI-493 | FR v1.0 493-493 | FR CS6 517-517 | EN 493-493
+--- FR v1.0
+fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne ce terme par \(\zeta\sqrt d\).
++++ FR CS6
+fait dépendre la dynamique de l'état moyen du voisinage. La saturation borne la norme de ce terme par \(|\zeta|\sqrt d\).
+=== EN CS7a
+makes the dynamics depend on the mean neighborhood state. Saturation bounds this term by \(\zeta\sqrt d\).
+
+@@ CS7b-PI-712 | FR v1.0 712-712 | FR CS6 736-736 | EN 711-711
+--- FR v1.0
+B=\zeta\sqrt d+u_{\max}.
++++ FR CS6
+B=|\zeta|\sqrt d+u_{\max}.
+=== EN CS7a
+B=\zeta\sqrt d+u_{\max}.
+
+@@ CS7b-PI-864 | FR v1.0 864-864 | FR CS6 888-888 | EN 863-863
+--- FR v1.0
+permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Les états restent bornés.
++++ FR CS6
+permet d'obtenir une estimation de type \emph{input-to-state stability}\footnote{\emph{Input-to-state stability} est le terme usuel. Il désigne une stabilité pour laquelle la taille de l'état est contrôlée par la condition initiale et par la taille de l'entrée.}\cite{sontag1989smooth}. Le long du flot, l'état reste ainsi contrôlé par sa valeur initiale et par la taille de l'entrée. Les sauts peuvent toutefois accroître l'énergie~; la bornitude du système hybride complet relève du résultat conditionnel de l'Annexe~\ref{annexe-energie-flots-sauts}, dont les hypothèses admettent un forçage non nul, mais dont la non-vacuité n'est établie par un témoin qu'en l'absence de forçage.
+=== EN CS7a
+makes it possible to obtain an estimate of \emph{input-to-state stability} type\footnote{\emph{Input-to-state stability} is the standard term. It designates a stability for which the size of the state is controlled by the initial condition and by the size of the input.}\cite{sontag1989smooth}. The states remain bounded.
+
+@@ CS7b-PI-942 | FR v1.0 942-942 | FR CS6 966-966 | EN 941-941
+--- FR v1.0
+Sous la condition \((S)\), son évolution pendant le flot vérifie une estimation de la forme
++++ FR CS6
+Sous la condition \((S)\), et pour \(\zeta\geq0\), de sorte que \(B=|\zeta|\sqrt d+u_{\max}=\zeta\sqrt d+u_{\max}\) majore le forçage \(\|f_i\|\), son évolution pendant le flot vérifie une estimation de la forme
+=== EN CS7a
+Under condition \((S)\), its evolution during the flow satisfies an estimate of the form
+
+@@ CS7b-PI-1091 | FR v1.0 1091-1091 | FR CS6 1115-1116 | EN 1090-1090
+--- FR v1.0
+\(r_P\Theta\) à \(\Theta\). Le temps continu nécessaire est donc
++++ FR CS6
+\(r_P\Theta\) à \(\Theta\). Lorsque le dénominateur ci-dessous est
+strictement positif, le temps continu nécessaire est donc
+=== EN CS7a
+\(r_P\Theta\) to \(\Theta\). The continuous time required is therefore
+
+@@ CS7b-PI-1109 | FR v1.0 1109-1109 | FR CS6 1134-1138 | EN 1108-1108
+--- FR v1.0
+une telle fenêtre.
++++ FR CS6
+une telle fenêtre. Lorsque le dénominateur est nul, aucun nœud ne saute
+deux fois tant que \(\mathcal L\leq\widehat R\), et toute longueur de
+fenêtre convient~; l'Annexe~\ref{annexe-energie-flots-sauts} formule
+l'argument pour une fenêtre \(T\) quelconque vérifiant
+\(T\nu(\widehat R)\leq(1-r_P)\Theta\), sans division.
+=== EN CS7a
+such a window.
+
+@@ CS7b-PI-1111 | FR v1.0 1111-1112 | FR CS6 1140-1144 | EN 1110-1111
+--- FR v1.0
+Sur toute portion de cette fenêtre, la combinaison de l'estimation
+du flot et des augmentations possibles aux sauts donne
++++ FR CS6
+Ce décompte suppose déjà \(\mathcal L\leq\widehat R\)~; il ne peut
+donc être invoqué qu'au moyen d'une récurrence sur les sauts successifs
+de la fenêtre, et non sur un premier instant de franchissement. Tant que
+\(c\leq N\) sauts ont eu lieu dans la fenêtre, la combinaison de
+l'estimation du flot et des augmentations possibles aux sauts donne
+=== EN CS7a
+On every portion of this window, combining the flow estimate
+with the possible increases at the jumps gives
+
+@@ CS7b-PI-1117 | FR v1.0 1117-1116 | FR CS6 1149-1150 | EN 1116-1115
+--- FR v1.0
++++ FR CS6
+(1+q)^c(R+R_\infty)
+\leq
+=== EN CS7a
+
+@@ CS7b-PI-1119 | FR v1.0 1119-1119 | FR CS6 1153-1153 | EN 1118-1118
+--- FR v1.0
+\widehat R.
++++ FR CS6
+\widehat R ;
+=== EN CS7a
+\widehat R.
+
+@@ CS7b-PI-1122 | FR v1.0 1122-1124 | FR CS6 1156-1160 | EN 1121-1123
+--- FR v1.0
+Un argument de premier franchissement montre donc que
+\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
+fenêtre.
++++ FR CS6
+le décompte précédent, appliqué sur la portion déjà parcourue, montre
+alors que le saut suivant porte sur un nœud qui n'a pas encore sauté
+dans la fenêtre, de sorte que l'on a encore \(c+1\leq N\). Ainsi
+\(\mathcal L\) reste inférieure à \(\widehat R\) dans toute la fenêtre
+(Annexe~\ref{annexe-energie-flots-sauts}, section~\ref{annexe-energie-combinaison}).
+=== EN CS7a
+A first-crossing argument therefore shows that
+\(\mathcal L\) cannot exceed \(\widehat R\) inside the
+window.
+
+@@ CS7b-PI-1137 | FR v1.0 1137-1137 | FR CS6 1173-1174 | EN 1136-1136
+--- FR v1.0
+Il suffit alors d'imposer
++++ FR CS6
+Il suffit alors d'imposer la condition \((Z_R^\sharp)\), conjonction
+des deux inégalités
+=== EN CS7a
+It then suffices to impose
+
+@@ CS7b-PI-1144 | FR v1.0 1144-1150 | FR CS6 1181-1181 | EN 1143-1149
+--- FR v1.0
+}
+\]
+
+et
+
+\[
+\boxed{
++++ FR CS6
+\qquad\text{et}\qquad
+=== EN CS7a
+}
+\]
+
+and
+
+\[
+\boxed{
+
+@@ CS7b-PI-1153 | FR v1.0 1153-1153 | FR CS6 1184-1184 | EN 1152-1152
+--- FR v1.0
+2r_JC
++++ FR CS6
+2r_JR_\infty
+=== EN CS7a
+2r_JC
+
+@@ CS7b-PI-1165 | FR v1.0 1165-1165 | FR CS6 1196-1196 | EN 1164-1164
+--- FR v1.0
+\frac{R}{2}+r_JC
++++ FR CS6
+\frac{R}{2}+r_JR_\infty
+=== EN CS7a
+\frac{R}{2}+r_JC
+
+@@ CS7b-PI-1173 | FR v1.0 1173-1173 | FR CS6 1204-1204 | EN 1172-1172
+--- FR v1.0
+Sous \((S)\) et \((Z_R^\sharp)\), toute exécution issue de
++++ FR CS6
+Sous \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\), avec \(\delta(\widehat R)\) défini (dénominateur strictement positif), ou sous la forme à fenêtre de cette condition (Annexe~\ref{annexe-energie-flots-sauts}, Proposition~\ref{prop:B-bornitude-conditionnelle}), qui couvre le cas d'un dénominateur nul, toute exécution hybride de Carathéodory issue d'un état initial admissible vérifiant
+=== EN CS7a
+Under \((S)\) and \((Z_R^\sharp)\), every execution starting from
+
+@@ CS7b-PI-1177 | FR v1.0 1177-1177 | FR CS6 1208-1208 | EN 1176-1176
+--- FR v1.0
+\mathcal L(t)\leq \widehat R
++++ FR CS6
+\mathcal L\leq \widehat R
+=== EN CS7a
+\mathcal L(t)\leq \widehat R
+
+@@ CS7b-PI-1180 | FR v1.0 1180-1180 | FR CS6 1211-1211 | EN 1179-1179
+--- FR v1.0
+pour tout \(t\). Le système hybride est alors globalement borné.
++++ FR CS6
+en tout point \((t,j)\) de son domaine hybride, états intermédiaires d'une cascade de sauts compris. Le système hybride est alors globalement borné.
+=== EN CS7a
+for all \(t\). The hybrid system is then globally bounded.
+
+@@ CS7b-PI-1187 | FR v1.0 1187-1187 | FR CS6 1218-1218 | EN 1186-1186
+--- FR v1.0
+Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation : borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à l'ordre de quelques pourcents. Ce calcul ne constitue cependant pas une preuve de bornitude globale : la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.
++++ FR CS6
+Une réévaluation des termes intervenant dans \((S)\) montre en effet que l'essentiel de cet écart provient des majorations uniformes utilisées dans sa dérivation~: borne globale de la différentielle de \(M\), coercivité remplacée par son minimum uniforme, bornes extrêmes sur la friction et absence de corrélation entre ces quantités, qui dépendent toutes de \(s=\|\tau\|\). Dans la réduction \(d=2\), une localisation ponctuelle de ces termes ramène le déficit de la même famille quadratique à un facteur d'environ \(1{,}027\), soit un dépassement de l'ordre de \(3\,\%\) (Annexe~\ref{annexe-energie-limites}). Ce calcul ne constitue cependant pas une preuve de bornitude globale~: la fonction ainsi optimisée dépend de \(s\), et le contrôle du système hybride doit en outre inclure les sauts.
+=== EN CS7a
+A re-evaluation of the terms entering \((S)\) shows in fact that most of this gap comes from the uniform upper bounds used in its derivation: a global bound on the differential of \(M\), coercivity replaced by its uniform minimum, extreme bounds on the friction, and the absence of any correlation between these quantities, which all depend on \(s=\|\tau\|\). In the reduction \(d=2\), a pointwise localization of these terms brings the deficit of the same quadratic family down to the order of a few percent. This computation does not, however, constitute a proof of global boundedness: the function so optimized depends on \(s\), and the control of the hybrid system must in addition include the jumps.
+
+@@ CS7b-PI-1193 | FR v1.0 1193-1193 | FR CS6 1224-1224 | EN 1192-1192
+--- FR v1.0
+les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \((S)\) et \((Z_R^\sharp)\) ;
++++ FR CS6
+les trajectoires hybrides sont démontrées globalement bornées dans une région explicite de l'espace des paramètres, sous les conditions suffisantes \(\zeta\geq0\), \((S)\) et \((Z_R^\sharp)\)~;
+=== EN CS7a
+hybrid trajectories are proved globally bounded in an explicit region of parameter space, under the sufficient conditions \((S)\) and \((Z_R^\sharp)\);
+
+@@ CS7b-PI-1227 | FR v1.0 1227-1227 | FR CS6 1258-1258 | EN 1226-1226
+--- FR v1.0
+B=\zeta\sqrt d+u_{\max}.
++++ FR CS6
+B=|\zeta|\sqrt d+u_{\max}.
+=== EN CS7a
+B=\zeta\sqrt d+u_{\max}.
+
+@@ CS7b-PI-1398 | FR v1.0 1398-1398 | FR CS6 1429-1429 | EN 1397-1397
+--- FR v1.0
+  La dynamique continue possède une solution unique au sens de Carathéodory.
++++ FR CS6
+  La dynamique continue possède une solution unique au sens de Carathéodory~; avec \(r_P<1\), les sauts ne s'accumulent pas en temps fini, et l'exécution hybride est unique pour tout temps continu positif (Proposition~\ref{prop:t1-absence-zenon}).
+=== EN CS7a
+  The continuous dynamics possesses a unique solution in the sense of Carathéodory.
+

@@ -1,0 +1,225 @@
+@@ CS7b-J-49 | FR v1.0 49-49 | FR CS6 49-49 | EN 49-49
+--- FR v1.0
+la sonde. Dans le cadre de l'Appendice~I, il s'agit du domaine où
++++ FR CS6
+la sonde. Dans le cadre de l'Annexe~I, il s'agit du domaine où
+=== EN CS7a
+the probe. In the setting of Appendix~I, this is the domain where
+
+@@ CS7b-J-105 | FR v1.0 105-105 | FR CS6 105-106 | EN 105-105
+--- FR v1.0
+Il contient les points où la signature n'est pas localement constante.
++++ FR CS6
+Il est exactement l'ensemble des points où la signature n'est pas
+localement constante, et il est fermé dans $D_{\mathrm r}$.
+=== EN CS7a
+It contains the points where the signature is not locally constant.
+
+@@ CS7b-J-195 | FR v1.0 195-196 | FR CS6 196-198 | EN 195-196
+--- FR v1.0
+\item l'exécution déterministe sur $D_{\mathrm r}$ ;
+\item une signature $\kappa$ localement constante hors de $K_\kappa$ ;
++++ FR CS6
+\item l'exécution déterministe sur $D_{\mathrm r}$~;
+\item une signature $\kappa$ localement constante hors de $K_\kappa$,
+ce que la définition \eqref{eq:annexe-J-K} assure~;
+=== EN CS7a
+\item the execution is deterministic on $D_{\mathrm r}$;
+\item the signature $\kappa$ is locally constant outside $K_\kappa$;
+
+@@ CS7b-J-200 | FR v1.0 200-200 | FR CS6 202-203 | EN 200-200
+--- FR v1.0
+continue $g_C$ sans plateau de signe au voisinage considéré.
++++ FR CS6
+$g_C$ donnant l'issue par son signe sur $C$ et continue sur l'intérieur
+relatif $C^\circ=\operatorname{int}_{D_{\mathrm r}}C$.
+=== EN CS7a
+observable $g_C$ with no sign plateau in the neighborhood considered.
+
+@@ CS7b-J-204 | FR v1.0 204-206 | FR CS6 207-209 | EN 204-206
+--- FR v1.0
+\item dans l'intérieur d'une cellule, la frontière est entièrement
+déterminée par la déformation continue de l'exécution de type fixe ;
+localement,
++++ FR CS6
+\item dans l'intérieur relatif $C^\circ$ d'une cellule, la frontière est
+entièrement déterminée par la déformation continue de l'exécution de type
+fixe~;
+=== EN CS7a
+\item in the interior of a cell, the boundary is entirely
+determined by the continuous deformation of the execution of fixed type;
+locally,
+
+@@ CS7b-J-208 | FR v1.0 208-208 | FR CS6 211-212 | EN 208-208
+--- FR v1.0
+\IWSFront\cap C=\partial_C\{g_C>0\},
++++ FR CS6
+\IWSFront\cap C^\circ=\partial_{C^\circ}\{g_C>0\}
+=\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ},
+=== EN CS7a
+\IWSFront\cap C=\partial_C\{g_C>0\},
+
+@@ CS7b-J-210 | FR v1.0 210-210 | FR CS6 214-214 | EN 210-210
+--- FR v1.0
+et, si $g_C$ est de classe $C^1$ et zéro une valeur régulière,
++++ FR CS6
+où l'adhérence est prise dans $C^\circ$~; on a
+=== EN CS7a
+and, if $g_C$ is of class $C^1$ and zero is a regular value,
+
+@@ CS7b-J-212 | FR v1.0 212-212 | FR CS6 216-216 | EN 212-212
+--- FR v1.0
+\IWSFront\cap C=\{g_C=0\};
++++ FR CS6
+\IWSFront\cap C^\circ=\{q\in C^\circ\mid g_C(q)=0\}
+=== EN CS7a
+\IWSFront\cap C=\{g_C=0\};
+
+@@ CS7b-J-214 | FR v1.0 214-213 | FR CS6 218-223 | EN 214-213
+--- FR v1.0
++++ FR CS6
+si et seulement si tout zéro de $g_C$ dans $C^\circ$ est adhérent, dans
+$C^\circ$, à $\{g_C>0\}$. Cette condition est satisfaite notamment si,
+en chaque zéro $q$ de $g_C$ dans $C^\circ$, $D_{\mathrm r}$ contient un
+voisinage de $q$ dans l'espace ambiant et $g_C$ est différentiable en
+$q$, de différentielle non nulle~; la régularité seule, sans cette
+condition de voisinage, ne suffit pas sur un domaine relatif~;
+=== EN CS7a
+
+@@ CS7b-J-220 | FR v1.0 220-222 | FR CS6 230-234 | EN 220-222
+--- FR v1.0
+elle est mixte ;
+\item les morceaux de frontière provenant de cellules de signatures
+différentes ne peuvent être raccordés qu'à travers leur adhérence sur
++++ FR CS6
+elle est mixte~;
+\item si $C$ et $C'$ sont deux cellules de signatures différentes,
+$\overline C\cap\overline{C'}\subseteq K_\kappa$, les adhérences étant
+prises dans $D_{\mathrm r}$~; les morceaux de frontière provenant de ces
+deux cellules ne peuvent donc être raccordés qu'en des points de
+=== EN CS7a
+it is mixed;
+\item boundary pieces coming from cells of different
+signatures can be joined only through their closure on
+
+@@ CS7b-J-230 | FR v1.0 230-234 | FR CS6 242-264 | EN 230-234
+--- FR v1.0
+$L_C$, non d'un changement d'ordre ou de type des événements. Pour une
+observable pré-binaire continue, la frontière relative de l'ensemble
+positif est contenue dans le niveau zéro ; en l'absence de plateau de
+signe, elle lui est égale localement. Si zéro est une valeur régulière,
+le théorème des fonctions implicites donne une hypersurface locale.
++++ FR CS6
+$L_C$, non d'un changement d'ordre ou de type des événements. Comme
+$C^\circ$ est ouvert dans $D_{\mathrm r}$, la trace sur $C^\circ$ de la
+frontière relative de $A$ est la frontière, relative à $C^\circ$, de
+$A\cap C^\circ=\{g_C>0\}$. Cet ensemble est ouvert dans $C^\circ$ par
+continuité de $g_C$~; sa frontière est donc son adhérence privée de
+lui-même, et cette adhérence est contenue dans $\{g_C\geq0\}$. On obtient
+$\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ}$, qui coïncide avec le
+niveau zéro exactement lorsque chaque zéro est adhérent à l'ensemble
+positif. Si, en un zéro $q$, $D_{\mathrm r}$ contient un voisinage ambiant
+de $q$ et $\mathrm dg_C(q)\neq0$, choisissons $v$ tel que
+$\mathrm dg_C(q)v>0$. Comme $C^\circ$ est ouvert dans $D_{\mathrm r}$
+et que $D_{\mathrm r}$ contient un voisinage ambiant de $q$, $C^\circ$
+contient lui-même un voisinage ambiant de $q$~; pour $t>0$ petit,
+$q+tv\in C^\circ$ et
+$g_C(q+tv)=t\,\mathrm dg_C(q)v+o(t)>0$, donc $q$ est adhérent à
+$\{g_C>0\}$. Sans la condition de voisinage, la cellule peut ne contenir
+que le côté négatif~: pour $D_{\mathrm r}=\{y\leq0\}$, $\kappa$ constante
+et $g_C=y$, on a $\mathrm dg_C\neq0$ mais $\IWSFront\cap C^\circ=\varnothing$,
+alors que le niveau zéro rencontre $C^\circ$ selon la droite $y=0$. Si
+zéro est une valeur régulière d'une observable de classe $C^1$ sur un
+ouvert ambiant, le théorème des fonctions implicites donne en outre une
+hypersurface locale~; cette régularité n'est pas utilisée par les
+égalités d'ensembles précédentes.
+=== EN CS7a
+$L_C$, not from a change of order or type of the events. For a
+continuous pre-binary observable, the relative boundary of the
+positive set is contained in the zero level set; in the absence of a sign
+plateau, it is locally equal to it. If zero is a regular value,
+the implicit function theorem gives a local hypersurface.
+
+@@ CS7b-J-245 | FR v1.0 245-248 | FR CS6 275-283 | EN 245-248
+--- FR v1.0
+Enfin, deux cellules distinctes ne se rencontrent pas dans leur intérieur ;
+tout raccord entre leurs frontières relatives passe donc par leurs
+adhérences, incluses dans le complément des intérieurs, donc sur
+$K_\kappa$. \hfill$\square$
++++ FR CS6
+Enfin, soient $C$ et $C'$ deux cellules de signatures différentes $k$ et
+$k'$, et $q$ un point commun à leurs adhérences. Si $q\notin K_\kappa$,
+il appartient à l'un des ouverts $C_j$ de $D_{\mathrm r}$ définis plus
+haut, sur lequel la signature vaut constamment $j$~; ce voisinage de $q$
+rencontre $C$ et $C'$, puisque $q$ est adhérent à l'une et à l'autre, d'où $j=k$ et
+$j=k'$, ce qui est impossible. Donc $\overline C\cap\overline{C'}\subseteq K_\kappa$,
+et tout raccord entre les morceaux de frontière issus de ces deux
+cellules a lieu en des points de $K_\kappa$. L'adhérence d'une cellule n'est pas pour autant contenue dans
+le complément des intérieurs~: elle contient la cellule elle-même. \hfill$\square$
+=== EN CS7a
+Finally, two distinct cells do not meet in their interiors;
+every junction between their relative boundaries therefore passes through their
+closures, contained in the complement of the interiors, hence on
+$K_\kappa$. \hfill$\square$
+
+@@ CS7b-J-267 | FR v1.0 267-266 | FR CS6 302-314 | EN 267-266
+--- FR v1.0
++++ FR CS6
+Une bascule effective est en particulier un point de bascule au sens de
+l'Annexe~H~: la réponse n'y est constante sur aucun voisinage. La
+réciproque est fausse, et les énoncés établis pour les points de bascule
+valent a fortiori pour les bascules effectives. Les types C et K forment
+une partition des bascules~; le caractère mixte leur est transverse.
+L'appartenance d'un point à la fois à $K_\kappa$, à la frontière et à
+l'adhérence d'un pli n'entraîne à elle seule aucune transition. De même, une couture
+n'est pas une transition~: pour la signature $\kappa=\mathbf 1[y\geq0]$ du plan, le
+lieu $K_\kappa$ est la droite $\{y=0\}$, et le chemin $t\mapsto(t,0)$ y
+reste sans que $\kappa$ change de valeur le long de ce chemin. Couture, frontière de réponse et transition
+effective sont trois propriétés distinctes~; les quatre combinaisons de
+couture et de frontière sont réalisées par des exemples élémentaires.
+
+=== EN CS7a
+
+@@ CS7b-J-352 | FR v1.0 352-352 | FR CS6 400-400 | EN 352-352
+--- FR v1.0
+l'Appendice~I.
++++ FR CS6
+l'Annexe~I.
+=== EN CS7a
+Appendix~I.
+
+@@ CS7b-J-451 | FR v1.0 451-452 | FR CS6 499-501 | EN 451-452
+--- FR v1.0
+porter sur l'exécution segmentée complète. Le transport par préfixe
+requiert la compatibilité au suffixe de l'Appendice~G.
++++ FR CS6
+porter sur l'exécution segmentée complète. Le transport par préfixe,
+c'est-à-dire l'identité de transport \eqref{eq:annexe-G-identite-transport},
+requiert la compatibilité au suffixe de l'Annexe~G.
+=== EN CS7a
+bear on the complete segmented execution. Prefix transport
+requires the suffix compatibility of Appendix~G.
+
+@@ CS7b-J-460 | FR v1.0 460-459 | FR CS6 509-515 | EN 460-459
+--- FR v1.0
++++ FR CS6
+\paragraph{Instanciation.}
+La signature $\kappa$, les cellules, le domaine $D_{\mathrm r}$, les
+observables $g_C$, la factorisation cellulaire, la continuité des
+chemins et l'accessibilité ambiante sont ici des données déclarées~;
+leur construction dans le modèle canonique est une obligation
+d'instanciation ouverte.
+
+=== EN CS7a
+
+@@ CS7b-J-466 | FR v1.0 466-467 | FR CS6 522-523 | EN 466-467
+--- FR v1.0
+&\text{Appendice G : segmentation et transport}\\
+&\qquad\Longrightarrow \text{Appendices H--I : état suffisant}\\
++++ FR CS6
+&\text{Annexe~G : segmentation et transport}\\
+&\qquad\Longrightarrow \text{Annexes~H--I : état suffisant}\\
+=== EN CS7a
+&\text{Appendix G: segmentation and transport}\\
+&\qquad\Longrightarrow \text{Appendices H--I: sufficient state}\\
+

@@ -1,0 +1,269 @@
+@@ CS7b-H-18 | FR v1.0 18-19 | FR CS6 18-19 | EN 18-19
+--- FR v1.0
+Dans tout l'appendice, le couple d'observation $(\mathfrak B,\IWSRes)$ est
+déclaré. La classe $\mathfrak B$ peut être minimale : aucune stabilité
++++ FR CS6
+Dans toute l'annexe, le couple d'observation $(\mathfrak B,\IWSRes)$ est
+déclaré. La classe $\mathfrak B$ peut être minimale~: aucune stabilité
+=== EN CS7a
+Throughout the appendix, the observation pair $(\mathfrak B,\IWSRes)$ is
+declared. The class $\mathfrak B$ may be minimal: no closure
+
+@@ CS7b-H-21 | FR v1.0 21-21 | FR CS6 21-21 | EN 21-21
+--- FR v1.0
+compatible avec la sonde considérée au sens de l'Appendice~G.
++++ FR CS6
+compatible avec la sonde considérée au sens de l'Annexe~G.
+=== EN CS7a
+compatible with the probe considered in the sense of Appendix~G.
+
+@@ CS7b-H-138 | FR v1.0 138-138 | FR CS6 138-138 | EN 138-138
+--- FR v1.0
+de proposition conditionnelle à la fin de l'appendice.
++++ FR CS6
+de proposition conditionnelle à la fin de l'annexe.
+=== EN CS7a
+of a conditional proposition at the end of the appendix.
+
+@@ CS7b-H-250 | FR v1.0 250-250 | FR CS6 250-252 | EN 250-250
+--- FR v1.0
+Il vient immédiatement
++++ FR CS6
+Les variables autres que le contenu y sont fixées à la référence
+$(y_0,0,0,0)$ de l'état regrainé~; sous (E3), cette définition ne dépend
+d'aucune autre information sur l'histoire. Il vient immédiatement
+=== EN CS7a
+It follows immediately that
+
+@@ CS7b-H-296 | FR v1.0 296-296 | FR CS6 298-301 | EN 296-296
+--- FR v1.0
+est l'ensemble d'appropriation de la sonde sur la section éteinte. Sa
++++ FR CS6
+est l'ensemble d'appropriation de la sonde sur la section éteinte.
+L'attracteur de référence de ce verdict est fixé par le protocole~:
+toute expérience part de l'état éteint $(y_0,0,0,0,\mathbf s)$, et la
+lecture est terminale au sens de l'Annexe~G. Sa
+=== EN CS7a
+is the appropriation set of the probe on the extinguished section. Its
+
+@@ CS7b-H-362 | FR v1.0 362-362 | FR CS6 367-367 | EN 362-362
+--- FR v1.0
+segmentation déclarée au sens de l'Appendice~G, si le préfixe complet
++++ FR CS6
+segmentation déclarée au sens de l'Annexe~G, si le préfixe complet
+=== EN CS7a
+declared segmentation in the sense of Appendix~G, if the complete prefix
+
+@@ CS7b-H-407 | FR v1.0 407-407 | FR CS6 412-412 | EN 407-407
+--- FR v1.0
+orientation près,
++++ FR CS6
+orientation près, c'est-à-dire à l'échange des valeurs $0$ et $1$ près,
+=== EN CS7a
+orientation,
+
+@@ CS7b-H-416 | FR v1.0 416-417 | FR CS6 421-425 | EN 416-417
+--- FR v1.0
+Cette hypothèse est locale : la même sonde peut avoir d'autres
+commutations hors de $J$.
++++ FR CS6
+Cette hypothèse est locale~: la même sonde peut avoir d'autres
+commutations hors de $J$. Seul compte le comportement de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ sur les contenus effectivement atteints
+par la famille préfixée~: aucune caractérisation globale de
+$\IWSRespMap_{\mathcal P,\IWSRes}$ n'est requise.
+=== EN CS7a
+This assumption is local: the same probe may have other
+switchings outside $J$.
+
+@@ CS7b-H-422 | FR v1.0 422-423 | FR CS6 430-437 | EN 422-423
+--- FR v1.0
+\eqref{eq:annexe-H-omega-seuil}, les points de bascule $b$ de la famille
+préfixée sont les solutions de
++++ FR CS6
+\eqref{eq:annexe-H-omega-seuil}, l'intervalle $J$ contenant les contenus
+$S_{\mathcal A}(s_0)$, $s_0\in I$, considérons la réponse préfixée
+$f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$ de la famille
+$(X_0(s_0))_{s_0\in I}$. Un paramètre $b\in I$ est un \emph{point de
+bascule} si $f$ n'est constante sur aucun voisinage de $b$ relatif à $I$
+(Corollaire~\ref{cor:H-localisation-bascules}). Si $S_{\mathcal A}$ est
+continue en $b$ relativement à $I$, alors $b$ est un point de bascule si
+et seulement si
+=== EN CS7a
+\eqref{eq:annexe-H-omega-seuil}, the switch points $b$ of the prefixed
+family are the solutions of
+
+@@ CS7b-H-429 | FR v1.0 429-429 | FR CS6 443-443 | EN 429-429
+--- FR v1.0
+b+\delta_{\mathcal A}(b)=s^{\star}.
++++ FR CS6
+b+\delta_{\mathcal A}(b)=s^{\star},
+=== EN CS7a
+b+\delta_{\mathcal A}(b)=s^{\star}.
+
+@@ CS7b-H-432 | FR v1.0 432-431 | FR CS6 446-446 | EN 432-431
+--- FR v1.0
++++ FR CS6
+et $b$ est adhérent à $\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$.
+=== EN CS7a
+
+@@ CS7b-H-433 | FR v1.0 433-434 | FR CS6 448-450 | EN 433-434
+--- FR v1.0
+$\delta_{\mathcal A}(s_0)=\delta$, alors $\delta$ est un invariant du
+préfixe complet et l'équation prend sa forme historique
++++ FR CS6
+$\delta_{\mathcal A}(s_0)=\delta$, et si $I$ est un intervalle, alors
+$\delta$ est un invariant du préfixe complet, et $b\in I$ est un point de
+bascule si et seulement si l'équation prend sa forme historique
+=== EN CS7a
+$\delta_{\mathcal A}(s_0)=\delta$, then $\delta$ is an invariant of the
+complete prefix and the equation takes its historical form
+
+@@ CS7b-H-438 | FR v1.0 438-438 | FR CS6 454-454 | EN 438-438
+--- FR v1.0
+b+\delta=s^{\star}.
++++ FR CS6
+b+\delta=s^{\star}
+=== EN CS7a
+b+\delta=s^{\star}.
+
+@@ CS7b-H-441 | FR v1.0 441-440 | FR CS6 457-457 | EN 441-440
+--- FR v1.0
++++ FR CS6
+et $b$ n'est pas l'extrémité gauche de $I$.
+=== EN CS7a
+
+@@ CS7b-H-445 | FR v1.0 445-450 | FR CS6 462-488 | EN 445-450
+--- FR v1.0
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Dans la plage où
+\eqref{eq:annexe-H-omega-seuil} est valide, la valeur de la réponse
+change exactement lorsque l'argument de $\IWSRespMap$ traverse
+$s^{\star}$. Les points de bascule sont donc les antécédents de
+$s^{\star}$ par $S_{\mathcal A}$. Le cas constant donne
+\eqref{eq:annexe-H-seuil-translation}. \hfill$\square$
++++ FR CS6
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Échanger les
+valeurs $0$ et $1$ ne modifie pas les points de bascule~; on peut donc
+supposer $f(u)=1$ si et seulement si $S_{\mathcal A}(u)\geq s^{\star}$,
+pour $u\in I$. Si $b$ est un point de bascule et $S_{\mathcal A}(b)\neq
+s^{\star}$, la continuité de $S_{\mathcal A}$ en $b$ fournit un voisinage
+de $b$ relatif à $I$ sur lequel $S_{\mathcal A}-s^{\star}$ garde un signe
+strict, donc sur lequel $f$ est constante~: contradiction. Ainsi
+$S_{\mathcal A}(b)=s^{\star}$ et $f(b)=1$~; tout voisinage de $b$ relatif
+à $I$ contient alors un point $u$ où $f(u)=0$, c'est-à-dire
+$S_{\mathcal A}(u)<s^{\star}$. Réciproquement, si
+$S_{\mathcal A}(b)=s^{\star}$ et si $b$ est adhérent à
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$, tout voisinage de $b$
+relatif à $I$ contient un point où $f$ vaut $0$, alors que $f(b)=1$~;
+cette implication n'utilise pas la continuité. Dans le cas constant,
+$S_{\mathcal A}(u)=u+\delta$ est continue et, si $b+\delta=s^{\star}$,
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}=\{u\in I\mid u<b\}$~; lorsque
+$I$ est un intervalle, $b$ est adhérent à cet ensemble si et seulement
+s'il n'est pas vide, c'est-à-dire si $b$ n'est pas l'extrémité gauche de
+$I$. \hfill$\square$
+
+Une solution de \eqref{eq:annexe-H-seuil-general} n'est donc pas
+nécessairement un point de bascule~: si $S_{\mathcal A}$ atteint
+$s^{\star}$ en $b$ sans prendre de valeur inférieure au voisinage de $b$,
+par exemple par tangence, la réponse reste constante. Sans continuité de
+$S_{\mathcal A}$, un point de bascule peut au contraire n'être solution
+d'aucune des deux équations, si $S_{\mathcal A}$ saute par-dessus
+$s^{\star}$.
+=== EN CS7a
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. In the range where
+\eqref{eq:annexe-H-omega-seuil} is valid, the value of the response
+changes exactly when the argument of $\IWSRespMap$ crosses
+$s^{\star}$. The switch points are therefore the preimages of
+$s^{\star}$ under $S_{\mathcal A}$. The constant case gives
+\eqref{eq:annexe-H-seuil-translation}. \hfill$\square$
+
+@@ CS7b-H-545 | FR v1.0 545-544 | FR CS6 583-649 | EN 545-544
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Compression sous conditions structurelles.}
+L'hypothèse de linéarité de la classe précédente n'est pas abandonnée~:
+elle reste celle de la Proposition~\ref{prop:t3-compression-sous-critique}
+et fournit le calcul \eqref{eq:annexe-H-superposition} du contenu. Elle
+n'est cependant pas nécessaire à l'implication
+\eqref{eq:annexe-H-compression-equivalence}, qui vaut sous les seules
+conditions structurelles suivantes.
+
+\resultstep{prop:H-compression-structurelle}
+\begin{encadre}[title={Proposition \theproposition{} --- Compression sans hypothèse de linéarité}]
+Soient deux états initiaux $X_0$ et $X_0'$, deux préfixes
+$\mathcal A_{\mathrm{act}}$ et $\mathcal A'_{\mathrm{act}}$, délais
+d'extinction compris, un épisode de
+regraine $\mathcal G$ et une classe déclarée de sondes admissibles. On
+suppose~:
+\begin{enumerate}
+\item la regraine vérifie (E1)~: elle impose $y_0$ et préserve les
+  variables $(p,\chi,\theta,\mathbf s)$~;
+\item l'état atteint après $\mathcal A_{\mathrm{act}}$ depuis $X_0$, et
+  celui atteint après $\mathcal A'_{\mathrm{act}}$ depuis $X_0'$, sont
+  dans le régime d'extinction exacte \eqref{eq:annexe-H-extinction}~;
+\item ces deux états ont le même contenu $\mathbf s$~;
+\item (E3) vaut sous la forme suivante~: pour toute sonde de la classe
+  déclarée et tout contenu $\mathbf s$, la réponse depuis l'état
+  regrainé éteint $(y_0,0,0,0,\mathbf s)$ ne dépend pas des variables
+  internes omises du résumé.
+\end{enumerate}
+Alors, pour toute sonde $\mathcal P$ de cette classe et une lecture
+terminale,
+\[
+\mathcal R^{\IWSRes}_{X_0}
+(\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P)
+=
+\mathcal R^{\IWSRes}_{X_0'}
+(\mathcal A'_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P),
+\]
+et cette réponse est celle de l'état regrainé éteint
+$(y_0,0,0,0,\mathbf s)$, quelle que soit la valeur des variables omises.
+Pour une lecture de chemin compatible au suffixe, la même égalité vaut
+pour la lecture ancrée sur le segment produit par $\mathcal P$.
+\end{encadre}
+
+\paragraph{Démonstration.}
+Par (E1) et l'extinction exacte, la regraine conduit les deux exécutions
+aux états $(y_0,0,0,0,\mathbf s,o)$ et $(y_0,0,0,0,\mathbf s,o')$, où $o$
+et $o'$ désignent les variables omises, qui peuvent différer. Pour une
+lecture terminale, la composition des transformations d'état ramène la
+réponse à $\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P$ à la
+réponse à $\mathcal P$ depuis l'état regrainé~; pour une lecture de chemin
+compatible au suffixe, l'identité de transport
+\eqref{eq:annexe-G-identite-transport} fait de même pour la lecture
+ancrée. La condition~4 rend ces deux réponses égales à celle de
+$(y_0,0,0,0,\mathbf s)$. \hfill$\square$
+
+Aucune linéarité de la loi de mémoire, aucune sous-criticalité, aucune
+condition de bassin et aucune stabilité de la classe d'histoires par
+continuation ne sont utilisées~: ces hypothèses de la classe historique
+servent à garantir l'extinction exacte et à calculer $\mathbf s$, non à
+établir la compression. Il s'agit d'une compression \emph{exacte}, qui
+suppose l'extinction exacte des variables non survivantes. Elle ne dit
+rien sous extinction approchée, qui relève seulement de la proposition
+conditionnelle~\ref{prop:H-extinction-approchee}. La condition~4 est une
+condition sur les réponses~; elle n'exige pas que le résumé soit
+dynamiquement autonome. Inversement, l'autonomie dynamique du résumé
+n'est pas requise pour la suffisance observationnelle~: un résumé peut
+déterminer les réponses sans déterminer seul les transitions.
+=== EN CS7a
+
+@@ CS7b-H-777 | FR v1.0 777-777 | FR CS6 882-882 | EN 777-777
+--- FR v1.0
+la segmentation déclarée, conformément à l'Appendice~G.
++++ FR CS6
+la segmentation déclarée, conformément à l'Annexe~G.
+=== EN CS7a
+the declared segmentation, in accordance with Appendix~G.
+
+@@ CS7b-H-784 | FR v1.0 784-783 | FR CS6 889-893 | EN 784-783
+--- FR v1.0
++++ FR CS6
+\paragraph{Instanciation.}
+Les hypothèses (E1) et (E3), l'exactitude de l'extinction et la carte
+d'écriture sont posées dans le cadre de cette annexe~; leur vérification
+dans le modèle canonique est une obligation d'instanciation ouverte.
+
+=== EN CS7a
+

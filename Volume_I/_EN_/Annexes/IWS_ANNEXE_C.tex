@@ -443,6 +443,9 @@ with
 The factor \(\zeta\Lambda(h^\ast)\) is common to all the
 components.
 
+% Short running title for this section only (typography, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Non-zero components: same amplitude}\global\let\sectionmark\IWSsectionmarkorig}
 \section{Why all non-zero components have the same
 amplitude}
 \label{annexe-reduction-amplitude-commune}
@@ -832,6 +835,12 @@ hence
 }
 \]
 
+This threshold is a \emph{frozen-trace} statement, at fixed \(r\): for
+\(r<\tau_{\mathrm{ign}}\), the preceding linear block is asymptotically
+stable; for \(r>\tau_{\mathrm{ign}}\), it admits an eigenvalue with
+strictly positive real part. It does not describe, on its own, a
+bifurcation of the complete system, in which the trace evolves.
+
 The threshold concerns the norm of the trace. On the internal diagonal
 \(\theta=(\IWSDiag,\IWSDiag)\),
 
@@ -839,6 +848,9 @@ The threshold concerns the norm of the trace. On the internal diagonal
 \|\theta\|=\sqrt2\,|\IWSDiag|.
 \]
 
+% Short running title for this section only (typography, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Global extinction without action on the restoring term}\global\let\sectionmark\IWSsectionmarkorig}
 \section{Global extinction when the trace does not act on the restoring term}
 \label{annexe-reduction-extinction-lambda-zero}
 

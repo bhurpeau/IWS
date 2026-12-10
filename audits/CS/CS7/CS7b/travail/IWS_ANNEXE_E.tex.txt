@@ -1,0 +1,1110 @@
+@@ CS7b-E-137 | FR v1.0 137-138 | FR CS6 137-139 | EN 137-138
+--- FR v1.0
+L'équilibre \(q_\infty(g)\) est globalement exponentiellement stable,
+avec un temps caractéristique
++++ FR CS6
+L'équilibre \(q_\infty(g)\) est l'équilibre unique de la dynamique de
+\(q\)~; il est globalement attractif, toute solution y convergeant
+exponentiellement, avec un temps caractéristique
+=== EN CS7a
+The equilibrium \(q_\infty(g)\) is globally exponentially stable,
+with characteristic time
+
+@@ CS7b-E-303 | FR v1.0 303-303 | FR CS6 304-305 | EN 303-303
+--- FR v1.0
+R1 transporte un seuil \(g_\star^0\) par la formule précédente lorsque
++++ FR CS6
+R1 transporte le seuil quasi-statique associé à \(g_\star^0\) par la
+formule précédente lorsque
+=== EN CS7a
+R1 transports a threshold \(g_\star^0\) by the preceding formula when
+
+@@ CS7b-E-311 | FR v1.0 311-311 | FR CS6 313-316 | EN 311-311
+--- FR v1.0
+le seuil est inaccessible par une augmentation finie de \(g\).
++++ FR CS6
+le seuil est inaccessible par une augmentation finie de \(g\)~:
+\(g_{\mathrm{eff}}^\infty(g)<g_\star^0\) pour tout \(g\geq0\), y compris
+dans le cas d'égalité, où \(g_\star^0\) n'est atteint qu'à la limite
+\(g\to\infty\).
+=== EN CS7a
+the threshold is inaccessible through a finite increase of \(g\).
+
+@@ CS7b-E-313 | FR v1.0 313-312 | FR CS6 318-438 | EN 313-312
+--- FR v1.0
++++ FR CS6
+
+Ce transport est quasi-statique~: il porte sur le couplage effectif
+asymptotique \(g_{\mathrm{eff}}^\infty\) à \(g\) fixé, non sur la
+dynamique transitoire de la perméabilité.
+
+\paragraph{Transport dynamique local du seuil \(g_c^0\).}
+Le transport précédent concerne l'interface seule. Considérons
+maintenant le receveur couplé~: l'état \((q,x,v,\theta)\) obéit à la loi
+de perméabilité de la section~\ref{annexe-r1-modele} et, pour \(q\)
+donné, au système forcé réduit de
+l'Annexe~\ref{annexe-branche-resistante-appropriation}
+(section~\ref{annexe-resistance-systeme}) pris à l'intensité \(gq\),
+c'est-à-dire avec l'écriture continue \(qgw\) au lieu de \(gw\). Le
+sous-système en \(q\) est autonome. Notons \(g_c^0\) le seuil
+\(g_c=\beta\tau_{\mathrm{ign}}/(\sqrt2\,w)\) de la
+section~\ref{annexe-resistance-gc}. On appelle \emph{repos couplé}
+l'état
+\[
+\Bigl(q_\infty(g),\,0,\,0,\,\frac{g_{\mathrm{eff}}^\infty(g)\,w}{\beta}\Bigr).
+\]
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-transport-dynamique-R1}{}
+Supposons \(\rho>0\), \(\eta>0\), \(w>0\), \(g\geq0\), \(\lambda\geq0\),
+\(1<\zeta(1+\lambda)\), \(\zeta<1\) et \(\beta>0\). Alors le repos
+couplé est un équilibre du receveur couplé, et~:
+\begin{enumerate}
+\item
+  si \(\gamma_0>0\), \(\gamma_1\geq0\) et
+  \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), le repos couplé est localement
+  exponentiellement stable~;
+\item
+  si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), il est instable.
+\end{enumerate}
+En particulier, lorsque \(\rho/(\eta w)>g_c^0\), le repos couplé est
+localement exponentiellement stable pour \(g<g_c^{R1}\) et instable pour
+\(g>g_c^{R1}\), où \(g_c^{R1}=\rho g_c^0/(\rho-\eta wg_c^0)\)~; lorsque
+\(\rho/(\eta w)\leq g_c^0\), il est localement exponentiellement stable
+pour tout \(g\geq0\) (sous \(\gamma_0>0\), \(\gamma_1\geq0\)).
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Équilibres.} L'équation de \(q\) ne dépend que de \(q\)~; elle
+s'annule exactement en \(q_\infty(g)\). Pour \(q=q_\infty(g)\),
+l'intensité reçue est \(gq_\infty(g)=g_{\mathrm{eff}}^\infty(g)\)~: les
+équilibres du receveur couplé sont exactement les
+\((q_\infty(g),z)\), où \(z\) est un équilibre du système forcé de
+l'Annexe~\ref{annexe-branche-resistante-appropriation} à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\). Le repos de ce dernier étant
+\((0,0,g_{\mathrm{eff}}^\infty(g)w/\beta)\), le repos couplé est un
+équilibre.
+
+\emph{Jacobienne.} Puisque \(\dot q\) ne dépend pas de \((x,v,\theta)\),
+la jacobienne au repos couplé est triangulaire par blocs~:
+\[
+\begin{pmatrix}
+-a_R(g) & 0\\
+(0,\,0,\,gw)^{\top} & J_D
+\end{pmatrix},
+\]
+où \(J_D\) est la jacobienne du système forcé de
+l'Annexe~\ref{annexe-branche-resistante-appropriation} en son repos, à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\). Son spectre est
+\(\{-a_R(g)\}\cup\operatorname{spec}J_D\), et \(-a_R(g)<0\)~: le mode de
+perméabilité est toujours stable. D'après la
+section~\ref{annexe-resistance-gc}, \(\operatorname{spec}J_D\) est formé
+de \(-\beta\) et des racines de
+\(s^2+\Gamma(r_0)s+m(r_0)-\zeta\), avec
+\(r_0=\sqrt2\,g_{\mathrm{eff}}^\infty(g)w/\beta\). Sous les hypothèses
+faites, \(\lambda>0\)~; \(m\) est donc strictement décroissante sur
+\([0,\infty)\), et \(m(\tau_{\mathrm{ign}})=\zeta\). Comme \(r_0\geq0\),
+\(m(r_0)>\zeta\) si et seulement si \(r_0<\tau_{\mathrm{ign}}\),
+c'est-à-dire \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), et
+\(m(r_0)<\zeta\) si et seulement si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\).
+
+\emph{Stabilité.} Si \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), \(\gamma_0>0\)
+et \(\gamma_1\geq0\), on a \(\Gamma(r_0)>0\) et \(m(r_0)-\zeta>0\)~: toutes
+les valeurs propres sont de partie réelle strictement négative. Le champ
+couplé n'est pas de classe \(C^1\) en général, à cause du terme
+\(|\theta|\) du frottement~; il est cependant différentiable au sens de
+Fréchet au repos couplé, y compris pour \(g=0\), où la trace au repos est
+nulle. Le principe de linéarisation, qui n'exige que cette
+différentiabilité ponctuelle, donne la stabilité exponentielle locale.
+
+\emph{Instabilité.} Si \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), alors
+\(m(r_0)-\zeta<0\) et le polynôme caractéristique du bloc \((x,v)\)
+possède une racine réelle strictement positive. Comme
+\(g_{\mathrm{eff}}^\infty(g)>g_c^0>0\), la trace au repos est strictement
+positive~; le champ est de classe \(C^1\) sur une boule autour du repos,
+et une valeur propre de partie réelle strictement positive entraîne
+l'instabilité.
+
+\emph{Seuil transporté.} La fonction \(g\mapsto g_{\mathrm{eff}}^\infty(g)\)
+est strictement croissante. Lorsque \(\rho>\eta wg_c^0\), on a
+\(g_{\mathrm{eff}}^\infty(g)<g_c^0\) si et seulement si \(g<g_c^{R1}\),
+et l'inégalité inverse si et seulement si \(g>g_c^{R1}\)
+(proposition~\ref{prop:E-transport-seuil-R1}). Lorsque
+\(\rho\leq\eta wg_c^0\), \(g_{\mathrm{eff}}^\infty(g)<g_c^0\) pour tout
+\(g\geq0\). \hfill\(\square\)
+
+\paragraph{Transport spectral de la condition de Hopf.}
+La même structure triangulaire vaut en tout équilibre couplé de trace
+strictement positive~: un tel équilibre s'écrit \((q_\infty(g),z)\), où
+\(z\) est un équilibre du système forcé à l'intensité
+\(g_{\mathrm{eff}}^\infty(g)\), et le spectre de la jacobienne couplée est
+\(\{-a_R(g)\}\cup\operatorname{spec}J(z)\). Une paire de valeurs propres
+imaginaires pures de \(J(z)\), telle que la caractérise la condition de
+Hopf de la section~\ref{annexe-resistance-hopf-condition}, est donc
+une paire de valeurs propres de la jacobienne couplée, et
+réciproquement. Seule cette condition spectrale est transportée.
+
+\paragraph{Portée.}
+Ces énoncés portent sur le receveur couplé et non sur l'interface seule~;
+ils complètent le transport quasi-statique sans le remplacer. Rien n'est
+affirmé au seuil critique \(g_{\mathrm{eff}}^\infty(g)=g_c^0\). Pour
+Hopf, aucune bifurcation, aucune orbite périodique et aucune stabilité
+d'orbite ne sont établies. Les bassins d'attraction, les allumages
+transitoires, l'appropriation et l'absence d'hystérésis du système couplé
+complet ne sont pas traités~; la stabilité asymptotique locale n'exclut
+pas les effets transitoires de la fenêtre initiale
+(section~\ref{annexe-r1-fenetre-initiale}).
+=== EN CS7a
+
+@@ CS7b-E-418 | FR v1.0 418-418 | FR CS6 544-547 | EN 418-418
+--- FR v1.0
+Son intégrale totale est
++++ FR CS6
+Sous les hypothèses du modèle, \(\rho>0\), \(\eta>0\), \(g\geq0\), et
+pour \(w>0\), on a \(a_R(g)=\rho+\eta gw>0\). Pour toute valeur initiale
+\(q_0\), l'excès est donc intégrable sur \((0,\infty)\), et son
+intégrale totale est
+=== EN CS7a
+Its total integral is
+
+@@ CS7b-E-461 | FR v1.0 461-461 | FR CS6 590-591 | EN 461-461
+--- FR v1.0
+équilibre unique \(q_\infty(g)\), globalement stable.
++++ FR CS6
+équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel
+toute solution converge exponentiellement.
+=== EN CS7a
+unique equilibrium \(q_\infty(g)\), globally stable.
+
+@@ CS7b-E-465 | FR v1.0 465-465 | FR CS6 595-599 | EN 465-465
+--- FR v1.0
+d'hystérésis propre.
++++ FR CS6
+d'hystérésis propre de l'interface~: l'unicité et l'attractivité de
+l'équilibre portent sur le sous-système \(q\). Elles ne s'étendent pas
+au receveur forcé par \(g_{\mathrm{eff}}^\infty(g)\), qui peut posséder
+des équilibres coexistants à la même valeur de \(g\)~; une telle
+coexistence relève de la dynamique du receveur, non de l'interface.
+=== EN CS7a
+hysteresis of its own.
+
+@@ CS7b-E-722 | FR v1.0 722-723 | FR CS6 856-857 | EN 722-723
+--- FR v1.0
+Le prochain Kairos se produit au plus petit temps positif
+\(\Delta\) tel que
++++ FR CS6
+Le temps de premier passage \(\Delta\in(0,\infty]\) est le plus petit
+temps \(t>0\) tel que
+=== EN CS7a
+The next Kairos event occurs at the smallest positive time
+\(\Delta\) such that
+
+@@ CS7b-E-726 | FR v1.0 726-726 | FR CS6 860-860 | EN 726-726
+--- FR v1.0
+p(\Delta)=\Theta.
++++ FR CS6
+p(t)=\Theta,
+=== EN CS7a
+p(\Delta)=\Theta.
+
+@@ CS7b-E-728 | FR v1.0 728-727 | FR CS6 862-869 | EN 728-727
+--- FR v1.0
++++ FR CS6
+
+s'il en existe un, et \(\Delta=\infty\) sinon. Lorsque \(r_P<1\), on a
+\(p_0<\Theta\)~; l'ensemble des temps \(t>0\) où \(p(t)=\Theta\) est
+alors, s'il est non vide, fermé et éloigné de \(0\), de sorte que son
+plus petit élément existe et est strictement positif. Le prochain Kairos
+se produit à l'instant \(\Delta\) lorsque celui-ci est fini~; lorsque
+\(\Delta=\infty\), aucun nouvel événement ne se produit. Un temps de
+passage absent n'est jamais assimilé à un temps nul.
+=== EN CS7a
+
+@@ CS7b-E-794 | FR v1.0 794-794 | FR CS6 936-936 | EN 794-794
+--- FR v1.0
+g_K=0{,}03608.
++++ FR CS6
+g_K=0{,}03607.
+=== EN CS7a
+g_K=0.03608.
+
+@@ CS7b-E-798 | FR v1.0 798-797 | FR CS6 940-944 | EN 798-797
+--- FR v1.0
++++ FR CS6
+Cette valeur correspond à \(w=0{,}98006\), paramétrage du protocole de
+référence de l'Annexe~\ref{annexe-methodes-validations-numeriques}~; la
+même formule donne \(0{,}03608\) avec la valeur \(w=\tanh(2{,}2959)\)
+des scripts historiques.
+
+=== EN CS7a
+
+@@ CS7b-E-801 | FR v1.0 801-800 | FR CS6 948-1044 | EN 801-800
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Domaine de la caractérisation.}
+Cette caractérisation s'entend sur le domaine
+\[
+\{\,0\leq\chi\leq\chi_\infty,\ p<\Theta\,\}.
+\]
+L'intervalle \([0,\chi_\infty]\) est invariant par le flot de \(\chi\)
+et par les sauts \(\chi\mapsto(1-r_\chi)\chi\), \(0\leq r_\chi\leq1\).
+Pour \(g\leq g_K\), \(\chi_0\leq\chi_\infty\) et \(p_0<\Theta\), la
+pression vérifie
+\[
+p(t)\leq e^{-\kappa_3t}p_0+p_\infty\left(1-e^{-\kappa_3t}\right)<\Theta
+\qquad(t\geq0),
+\]
+et aucun premier passage n'a lieu. Pour \(g>g_K\), un premier passage
+fini a lieu depuis tout \(p_0<\Theta\), quelle que soit la charge
+initiale \(\chi_0\). La condition \(p<\Theta\) n'est pas invariante par
+le flot non interrompu lorsque \(g>g_K\)~: la pression atteint
+\(\Theta\), ce qui déclenche un événement, après lequel
+\(p=r_P\Theta<\Theta\). Lorsque \(\chi_0>\chi_\infty\), rien n'est
+affirmé ici sur le nombre ni sur la finitude des événements, au-delà de
+ce premier passage.
+
+L'activité événementielle est dite soutenue lorsqu'elle comporte une
+infinité d'événements dont les instants divergent. Cette notion est
+distincte de la seule existence d'un premier passage depuis chaque état
+post-événement~: la présente section établit cette dernière, et son
+itération, que permettent l'invariance de \([0,\chi_\infty]\) et le
+retour \(p=r_P\Theta<\Theta\) après chaque saut~; la proposition
+suivante y ajoute la divergence des instants.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-gK-premiers-passages}{}
+Supposons \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\) et \(w>0\).
+\begin{enumerate}
+\item
+  \emph{Pression asymptotique.} Pour tout \(g\) réel,
+  \(p_\infty=\Theta\) si et seulement si \(g=g_K\), et
+  \(p_\infty>\Theta\) si et seulement si \(g>g_K\).
+\item
+  \emph{Premier passage.} Soit \(p_0<\Theta\). Si \(g>g_K\), le premier
+  passage de \(p\) au seuil \(\Theta\) depuis \((\chi_0,p_0)\) existe,
+  pour toute charge \(\chi_0\) réelle. Si \(g\leq g_K\) et
+  \(\chi_0\leq\chi_\infty\), il n'existe pas.
+\item
+  \emph{Suite de premiers passages.} Supposons de plus \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\), \(g>g_K\) et \(\chi_0\in[0,\chi_\infty]\). Il
+  existe des suites \((\chi_n)_{n\geq0}\) et \((\Delta_n)_{n\geq0}\)
+  telles que \(\chi_n\in[0,\chi_\infty]\), \(\Delta_n\) est le temps de
+  premier passage depuis \((\chi_n,r_P\Theta)\),
+  \(\chi_{n+1}=(1-r_\chi)\chi(\Delta_n)\), où \(\chi(\cdot)\) est issue
+  de \(\chi_n\), et
+  \[
+  \Delta_n\geq\frac{(1-r_P)\Theta}{c_\chi\chi_\infty}>0
+  \qquad(n\geq0).
+  \]
+  En particulier, \(\sum_{k<n}\Delta_k\to+\infty\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) On a \(p_\infty-\Theta=(c_\chi w/(\kappa_3\lambda_\chi))(g-g_K)\),
+de coefficient strictement positif.
+
+(2) Si \(g>g_K\), la solution explicite de la
+section~\ref{annexe-r2-solution-pression} tend vers \(p_\infty>\Theta\),
+quel que soit \(\chi_0\)~; l'ensemble des \(t\geq0\) tels que
+\(p(t)\geq\Theta\) est donc non vide, fermé par continuité, et ne
+contient pas \(0\). Son plus petit élément \(\Delta\) est strictement
+positif, vérifie \(p(\Delta)=\Theta\) et \(p(t)<\Theta\) sur
+\([0,\Delta)\). Si \(g\leq g_K\) et \(\chi_0\leq\chi_\infty\), alors
+\(\chi(t)\leq\chi_\infty\) pour tout \(t\geq0\), et la majoration du
+paragraphe précédent donne \(p(t)<\Theta\) pour tout \(t\geq0\).
+
+(3) Comme \(r_P<1\) et \(\Theta>0\), \(r_P\Theta<\Theta\)~; d'après (2),
+un premier passage existe depuis toute charge. On définit les suites par
+récurrence, en choisissant à chaque étape le premier passage, qui est
+unique. L'intervalle \([0,\chi_\infty]\) est invariant par le flot de
+\(\chi\) et par le saut \(\chi\mapsto(1-r_\chi)\chi\)~: toutes les
+charges \(\chi_n\) y restent. Sur ce domaine, avec \(p_0=r_P\Theta\geq0\),
+la pression reste positive et
+\(\dot p=c_\chi\chi-\kappa_3p\leq c_\chi\chi_\infty\)~; donc
+\(p(t)\leq r_P\Theta+c_\chi\chi_\infty t\). En \(t=\Delta_n\), on obtient
+\((1-r_P)\Theta\leq c_\chi\chi_\infty\Delta_n\). Enfin
+\(c_\chi\chi_\infty>0\), car \(g>g_K>0\)~; les temps de séjour sont
+uniformément minorés et leur somme diverge. \hfill\(\square\)
+
+\paragraph{Portée.}
+La proposition établit, pour le modèle réduit au repos, une suite infinie
+d'événements dont les instants divergent~: c'est l'activité soutenue au
+sens précédent, obtenue comme suite de premiers passages. Elle ne
+recompose pas ces premiers passages en une exécution hybride du noyau,
+et la divergence des instants est démontrée par le temps de séjour
+uniforme propre à ce modèle, non déduite d'une théorie générale. Rien
+n'est affirmé pour \(\chi_0>\chi_\infty\) au-delà du premier passage, ni
+sur la convergence de la suite \((\chi_n)\) vers un cycle.
+=== EN CS7a
+
+@@ CS7b-E-818 | FR v1.0 818-819 | FR CS6 1062-1063 | EN 818-819
+--- FR v1.0
+\(\Delta_n\) jusqu'au prochain événement est le plus petit zéro positif
+de
++++ FR CS6
+\(\Delta_n\in(0,\infty]\) jusqu'au prochain événement est le temps de
+premier passage de
+=== EN CS7a
+\(\Delta_n\) until the next event is the smallest positive zero
+of
+
+@@ CS7b-E-822 | FR v1.0 822-822 | FR CS6 1066-1066 | EN 822-822
+--- FR v1.0
+p(t;\chi_n^+,r_P\Theta)-\Theta.
++++ FR CS6
+p(t;\chi_n^+,r_P\Theta)
+=== EN CS7a
+p(t;\chi_n^+,r_P\Theta)-\Theta.
+
+@@ CS7b-E-824 | FR v1.0 824-823 | FR CS6 1068-1069 | EN 824-823
+--- FR v1.0
++++ FR CS6
+
+au seuil \(\Theta\).
+=== EN CS7a
+
+@@ CS7b-E-856 | FR v1.0 856-856 | FR CS6 1102-1103 | EN 856-856
+--- FR v1.0
+Cette relation définit une application de retour scalaire
++++ FR CS6
+Cette relation, définie aux charges \(\chi_n^+\) pour lesquelles
+\(\Delta_n\) est fini, définit une application de retour scalaire
+=== EN CS7a
+This relation defines a scalar return map
+
+@@ CS7b-E-958 | FR v1.0 958-958 | FR CS6 1205-1210 | EN 958-958
+--- FR v1.0
+Il s'agit d'une équation scalaire transcendante en \(\Delta\).
++++ FR CS6
+Il s'agit d'une équation scalaire transcendante en \(\Delta\). Un
+cycle de l'interface est la donnée d'une période finie \(\Delta\),
+temps de premier passage depuis l'état post-événement, qui vérifie
+cette équation, et de la charge \(\chi_\ast^-(\Delta)\) associée.
+Plusieurs solutions de l'équation de période ne sont pas exclues par les
+résultats établis ici.
+=== EN CS7a
+This is a transcendental scalar equation in \(\Delta\).
+
+@@ CS7b-E-960 | FR v1.0 960-964 | FR CS6 1212-1322 | EN 960-964
+--- FR v1.0
+Pour les paramètres étudiés et \(g>g_K\), la résolution numérique
+donne un cycle attractif de l'interface. L'existence du seuil \(g_K\)
+et les formules précédentes sont analytiques ; l'unicité et
+l'attractivité globales du cycle pour toute valeur admissible des
+paramètres ne sont pas démontrées ici.
++++ FR CS6
+\begin{quote}
+\resultheading{Proposition}{prop:E-existence-cycle-R2}{}
+Supposons \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\), \(w>0\), \(0\leq r_\chi\leq1\) et \(r_P<1\).
+\begin{enumerate}
+\item
+  Si \(g>g_K\), l'interface admet un cycle~: il existe \(\Delta>0\) tel
+  que \(\Delta\) soit le temps de premier passage depuis
+  \((\chi_\ast^+(\Delta),r_P\Theta)\) et que la charge
+  \(\chi_\ast^-(\Delta)\) soit reproduite après un saut et un flot de
+  durée \(\Delta\). La charge \(\chi_\ast^+(\Delta)\) est alors un point
+  fixe de l'application de retour \(\mathcal R_g\).
+\item
+  Pour \(g\geq0\), l'interface admet un cycle si et seulement si
+  \(g>g_K\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Réduction à l'équation de la période.} Pour \(\Delta>0\), le
+dénominateur \(1-(1-r_\chi)e^{-\lambda_\chi\Delta}\) est strictement
+positif, et la relation de fermeture de la charge a pour unique solution
+\(\chi_\ast^-(\Delta)\). Pour \(g\geq0\), \(\chi_\ast^+(\Delta)\) et
+\(\chi_\ast^-(\Delta)\) appartiennent à \([0,\chi_\infty]\). On appelle
+\emph{écart de période} la fonction
+\(\Delta\mapsto p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)-\Theta\)
+sur \((0,\infty)\). Une période \(\Delta>0\) qui annule l'écart de période
+est un temps de premier passage. En effet, pour une charge initiale
+\(\chi_0\leq\chi_\infty\), la charge reste \(\leq\chi_\infty\) et
+\[
+\frac{\mathrm d}{\mathrm dt}\Bigl(e^{\kappa_3t}\dot p(t)\Bigr)
+=
+c_\chi e^{\kappa_3t}\bigl(gw-\lambda_\chi\chi(t)\bigr)\geq0 .
+\]
+Soit \(t_1\in(0,\Delta]\) le premier instant où \(p\) atteint \(\Theta\),
+qui existe puisque \(p(0)=r_P\Theta<\Theta=p(\Delta)\). Par les
+accroissements finis, \(\dot p(s)>0\) en un point \(s\in(0,t_1)\)~; la
+quantité \(e^{\kappa_3t}\dot p(t)\) étant croissante, \(\dot p>0\) sur
+\([s,\infty)\), et \(p\) y est strictement croissante. Si l'on avait
+\(t_1<\Delta\), on aurait \(p(\Delta)>p(t_1)=\Theta\)~: donc
+\(t_1=\Delta\). Ainsi, pour \(g\geq0\), les cycles sont exactement les
+zéros strictement positifs de l'écart de période, avec la charge
+\(\chi_\ast^-(\Delta)\).
+
+\emph{Existence pour \(g>g_K\).} L'écart de période est continu sur
+\((0,\infty)\). Comme \(\chi_\ast^+(\Delta)\in[0,\chi_\infty]\),
+\[
+r_P\Theta e^{-\kappa_3\Delta}
+\leq
+p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)
+\leq
+r_P\Theta e^{-\kappa_3\Delta}+p_\infty\bigl(1-e^{-\kappa_3\Delta}\bigr),
+\]
+d'où l'écart de période tend vers \(-(1-r_P)\Theta<0\) lorsque
+\(\Delta\to0^+\),
+uniformément en \(r_\chi\in[0,1]\). Lorsque \(\Delta\to\infty\), la seule
+borne \(|\chi_\ast^+(\Delta)-\chi_\infty|\leq\chi_\infty\) et la
+décroissance des termes exponentiels de la solution, dans les deux cas
+\(\kappa_3\neq\lambda_\chi\) et \(\kappa_3=\lambda_\chi\), donnent
+sa convergence vers \(p_\infty-\Theta>0\). Le théorème des valeurs
+intermédiaires fournit un zéro \(\Delta>0\). La charge
+\(\chi_\ast^+(\Delta)\) est fixe pour \(\mathcal R_g\) par construction.
+
+\emph{Absence pour \(0\leq g\leq g_K\).} Un cycle exigerait un premier
+passage depuis \((\chi_\ast^+(\Delta),r_P\Theta)\), avec
+\(\chi_\ast^+(\Delta)\leq\chi_\infty\) et \(r_P\Theta<\Theta\)~; la
+proposition~\ref{prop:E-gK-premiers-passages} l'exclut.
+\hfill\(\square\)
+
+\paragraph{Portée.}
+La proposition établit l'existence, non l'unicité~: plusieurs zéros de
+l'écart de période ne sont pas exclus. Elle n'établit ni l'attractivité du
+cycle, ni la convergence de la suite de premiers passages de la
+proposition~\ref{prop:E-gK-premiers-passages} vers un cycle, ni aucune
+sélection canonique ou continue en \(g\) d'un cycle. Pour les paramètres
+étudiés et \(g>g_K\), la résolution numérique donne un cycle de
+l'interface, attractif dans les simulations. L'unicité et l'attractivité
+du cycle pour toute valeur admissible des paramètres ne sont pas
+démontrées ici (\S\,\ref{annexe-interfaces-limites}).
+
+\paragraph{Trois caractérisations de \(g_K\).}
+Le seuil \(g_K\), défini algébriquement par \(p_\infty=\Theta\), admet
+ainsi trois caractérisations démontrées, chacune sous ses hypothèses~:
+\begin{itemize}
+\item
+  \emph{seuil de pression asymptotique}~: \(p_\infty>\Theta\) si et
+  seulement si \(g>g_K\), pour tout \(g\) réel
+  (proposition~\ref{prop:E-gK-premiers-passages}, point~1)~;
+\item
+  \emph{seuil d'activité événementielle sur le domaine invariant}~:
+  depuis \(p_0<\Theta\), un premier passage existe pour \(g>g_K\) et
+  toute charge, et n'existe pas pour \(g\leq g_K\) et
+  \(\chi_0\leq\chi_\infty\)~; sous \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\) et \(\chi_0\in[0,\chi_\infty]\), les premiers
+  passages se répètent à instants divergents (même proposition,
+  points~2 et~3)~;
+\item
+  \emph{seuil exact d'existence d'un cycle}~: pour \(g\geq0\),
+  \(0\leq r_\chi\leq1\) et \(r_P<1\), un cycle existe si et seulement si
+  \(g>g_K\) (proposition~\ref{prop:E-existence-cycle-R2}).
+\end{itemize}
+Rien n'est affirmé pour \(g<0\) au-delà du premier point, ni pour
+\(\chi_0>\chi_\infty\) au-delà de l'existence du premier passage. La
+valeur \(g_K=0{,}03607\) n'est qu'une évaluation de la formule aux
+paramètres de référence.
+
+On réserve l'expression \emph{cycle de l'interface} à l'orbite
+périodique du sous-système \((\chi,p)\), et l'expression \emph{repos
+périodique} à la solution \(x=v=0\) portée par ce cycle. L'attractivité
+du premier et la stabilité de Floquet du second sont deux propriétés
+distinctes.
+=== EN CS7a
+For the parameters studied and \(g>g_K\), numerical solution
+gives an attracting cycle of the interface. The existence of the threshold \(g_K\)
+and the preceding formulas are analytical; global uniqueness and
+attractivity of the cycle for every admissible value of the
+parameters are not proved here.
+
+@@ CS7b-E-1100 | FR v1.0 1100-1100 | FR CS6 1458-1458 | EN 1100-1100
+--- FR v1.0
+Dans le cycle événementiel stationnaire de R2,
++++ FR CS6
+Sur tout cycle admissible de l'interface de R2, la trace étant en régime stationnaire, sans hypothèse d'unicité ni d'attractivité du cycle,
+=== EN CS7a
+In the stationary event cycle of R2,
+
+@@ CS7b-E-1162 | FR v1.0 1162-1162 | FR CS6 1520-1521 | EN 1162-1162
+--- FR v1.0
+La linéarisation de la dynamique de l'état autour du repos est
++++ FR CS6
+Le long d'un cycle de l'interface fixé, la linéarisation de la
+dynamique de l'état autour du repos est
+=== EN CS7a
+The linearization of the state dynamics around the rest state is
+
+@@ CS7b-E-1193 | FR v1.0 1193-1193 | FR CS6 1552-1552 | EN 1193-1193
+--- FR v1.0
+La matrice \(A_g(t)\) est périodique de période \(\Delta(g)\).
++++ FR CS6
+La matrice \(A_g(t)\) est périodique de période \(\Delta\), la période du cycle choisi.
+=== EN CS7a
+The matrix \(A_g(t)\) is periodic with period \(\Delta(g)\).
+
+@@ CS7b-E-1235 | FR v1.0 1235-1234 | FR CS6 1594-1603 | EN 1235-1234
+--- FR v1.0
++++ FR CS6
+L'indice \(g\) est une abréviation. La matrice \(A_g\), la matrice
+fondamentale \(\Phi_g\) et la monodromie \(\mathcal M_g\) sont attachées
+à un cycle de l'interface \((\Delta,\chi_\ast^-(\Delta))\) de paramètre
+\(g\), et \(\mathcal M_g\) se lit
+\(\mathcal M(\Delta,\chi_\ast^-(\Delta))\). L'unicité du cycle n'étant
+pas démontrée, cette notation présuppose une sélection d'un cycle pour
+chaque \(g\)~; aucune sélection canonique, ni continue en \(g\), n'est
+établie. Dans les calculs, le cycle est celui que fournit la résolution
+numérique.
+
+=== EN CS7a
+
+@@ CS7b-E-1251 | FR v1.0 1251-1250 | FR CS6 1620-1631 | EN 1251-1250
+--- FR v1.0
++++ FR CS6
+
+La valeur numérique de \(g_F\) (Annexe~\ref{annexe-num-objet}, section~\ref{annexe-num-floquet})
+est calculée selon un protocole de référence déclaré~: \(r_V=0{,}5\),
+\(w=0{,}98006\), cycle donné par l'équation de la période et monodromie
+\(R_V\Phi(\Delta)\). Sur une grille finie de valeurs de \(g\), un seul
+changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, avec un
+multiplicateur critique réel égal à \(+1\)~; ce constat n'exclut pas
+d'autres franchissements, et le rayon spectral calculé n'est pas
+monotone en \(g\) sur cette grille. L'existence d'un franchissement
+n'est ainsi établie que numériquement~; son unicité, sa localisation
+analytique et la monotonie du rayon spectral en \(g\) ne sont pas
+établies.
+=== EN CS7a
+
+@@ CS7b-E-1271 | FR v1.0 1271-1270 | FR CS6 1652-1663 | EN 1272-1271
+--- FR v1.0
++++ FR CS6
+
+Au repos \(x=v=0\), les composantes \((x,v)\) du champ sont nulles pour
+toute valeur de la trace, et la variation de la trace n'entre pas, au
+premier ordre, dans les équations de \((x,v)\). À trace gelée, ces
+équations valent exactement la partie linéaire \(A_g\) augmentée d'un
+reste \(\zeta(\tanh x-x)\) d'ordre supérieur. La réduction est donc
+triangulaire~: l'horaire des événements et la trace sont imposés par le
+cycle choisi, et les variables \((x,v)\) les subissent sans rétroagir.
+Que l'horaire soit fixé par \((\chi,p)\) indépendamment de \((x,v)\)
+est une hypothèse de modèle, non un théorème. Le modèle linéaire
+impulsif réduit est \(\dot y=A_g(t)y\) sur \([0,\Delta]\), recollé par
+\(y^+=R_Vy^-\) aux instants \(k\Delta\).
+=== EN CS7a
+
+@@ CS7b-E-1280 | FR v1.0 1280-1280 | FR CS6 1673-1826 | EN 1281-1281
+--- FR v1.0
+Tome II.
++++ FR CS6
+Tome~II.
+
+\subsection{Déterminant, critère de Schur--Jury et décroissance}
+\label{annexe-r2-monodromie-analytique}
+
+Les énoncés de cette sous-section portent sur le modèle linéaire
+impulsif réduit, pour une période \(\Delta>0\) et une charge
+pré-événement \(\chi^-\) données~: le profil de trace est
+\(\theta_\ast(t)=\theta_\infty^+e^{-\beta t}\) sur \([0,\Delta]\), avec
+\(\theta_\infty^+=\kappa_Q\chi^-/(1-e^{-\beta\Delta})\), et
+\(\mathcal M=R_V\Phi(\Delta)\). Ils valent en particulier pour un cycle de
+l'interface \((\Delta,\chi_\ast^-(\Delta))\), quel que soit le cycle
+choisi lorsque plusieurs existent~; aucune famille de monodromies indexée
+par \(g\) seul n'est introduite. Le frottement s'écrit
+\(\Gamma(\sqrt2\,|\theta_\ast|)=\gamma_0+\sqrt2\,\gamma_1|\theta_\ast|\),
+comme dans l'Annexe~\ref{annexe-reduction-homogene-paysage}, sans
+hypothèse de signe sur la trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-determinant-monodromie}{}
+Supposons \(\lambda\geq0\), \(\gamma_0>0\), \(\gamma_1\geq0\),
+\(0\leq r_V\leq1\) et \(\Delta>0\).
+\begin{enumerate}
+\item
+  \(\displaystyle
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\int_0^\Delta\Gamma\bigl(\sqrt2\,|\theta_\ast(t)|\bigr)\,\mathrm dt\Bigr)\),
+  et \(0\leq\det\mathcal M\leq r_Ve^{-\gamma_0\Delta}<1\).
+\item
+  Si \(\beta>0\), alors \(\beta\int_0^\Delta\theta_\ast(t)\,\mathrm dt
+  =\kappa_Q\chi^-\). Si de plus \(\kappa_Q\chi^-\geq0\),
+  \[
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\gamma_0\Delta-\frac{\sqrt2\,\gamma_1\kappa_Q\chi^-}{\beta}\Bigr).
+  \]
+  Sur un cycle de l'interface, les paramètres \(\lambda_\chi\),
+  \(\kappa_\chi\), \(\kappa_3\), \(\Theta\), \(w\) étant strictement
+  positifs, avec \(\kappa_Q\geq0\), \(g\geq0\) et \(r_\chi\geq0\), on a
+  \(\chi_\ast^-(\Delta)\geq0\), et cette forme s'applique.
+\item
+  \emph{Critère de Schur--Jury réduit.}
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) si et seulement si
+  \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\).
+\item
+  \emph{Multiplicateurs critiques.} Tout multiplicateur non réel est de
+  module strictement inférieur à \(1\). Un multiplicateur de module \(1\)
+  vaut \(+1\) ou \(-1\). Si tous les multiplicateurs sont de module
+  \(\leq1\) sans que \(\rho_{\mathrm{sp}}(\mathcal M)<1\), alors \(+1\)
+  ou \(-1\) est multiplicateur.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) La trace de \(A(t)\) vaut \(-\Gamma(\sqrt2\,|\theta_\ast(t)|)\), et
+\(t\mapsto A(t)\) est continue sur \([0,\Delta]\). La formule de Liouville
+donne
+\(\det\Phi(\Delta)=\exp\bigl(\int_0^\Delta\operatorname{tr}A\bigr)\), et
+\(\det R_V=r_V\). Comme
+\(\Gamma(\sqrt2\,|\theta|)\geq\gamma_0\) pour \(\gamma_1\geq0\), quel
+que soit le signe de \(\theta\), l'intégrale est au moins
+\(\gamma_0\Delta\)~; enfin \(r_V\leq1\) et \(e^{-\gamma_0\Delta}<1\).
+
+(2) On a
+\(\int_0^\Delta\theta_\ast=\theta_\infty^+(1-e^{-\beta\Delta})/\beta
+=\kappa_Q\chi^-/\beta\)~: c'est l'identité de bilan, déjà sous-jacente à
+la proposition~\ref{prop:E-trace-moyenne-R2}. Si \(\kappa_Q\chi^-\geq0\),
+le profil est positif, \(|\theta_\ast|=\theta_\ast\), et l'intégrale du
+frottement vaut \(\gamma_0\Delta+\sqrt2\,\gamma_1\kappa_Q\chi^-/\beta\).
+Sur un cycle, \(\chi^-=\chi_\ast^-(\Delta)\)~; pour \(g\geq0\) et
+\(r_\chi\geq0\), son numérateur est positif et son dénominateur
+strictement positif, donc \(\chi_\ast^-(\Delta)\geq0\).
+
+(3) Soit \(\mu^2-T\mu+D\) le polynôme caractéristique d'une matrice réelle
+\(2\times2\), de trace \(T\) et de déterminant \(D\). Ses deux racines
+sont de module \(<1\) si et seulement si \(|D|<1\) et \(|T|<1+D\). Si
+les racines sont non réelles, \(|\mu|^2=D\) et \(T^2<4D\), donc
+\(|T|<2\sqrt D\leq1+D\)~: la condition équivaut à \(D<1\). Si elles sont
+réelles, \((1-\mu_1)(1-\mu_2)=1-T+D\), \((1+\mu_1)(1+\mu_2)=1+T+D\) et
+\(\mu_1\mu_2=D\)~; ces trois quantités contrôlent la position des racines
+par rapport à \(1\) et à \(-1\), et \(|D|<1\) exclut que les deux
+racines soient du même côté extérieur. Ici
+\(0\leq\det\mathcal M<1\) d'après (1)~: la condition se réduit à
+\(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\). Aucune hypothèse de
+diagonalisabilité, ni d'inversibilité de \(R_V\), n'est utilisée.
+
+(4) Les multiplicateurs non réels sont conjugués, de module carré
+\(\det\mathcal M<1\). Un multiplicateur de module \(1\) est donc réel,
+égal à \(\pm1\). Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\) est faux, un
+multiplicateur est de module \(\geq1\)~; sous l'hypothèse faite, il est
+de module \(1\), donc égal à \(\pm1\). \hfill\(\square\)
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-decroissance-monodromie}{}
+Supposons \(\lambda\geq0\) et \(\Delta>0\).
+\begin{enumerate}
+\item
+  Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\), il existe \(C>0\) et
+  \(\omega>0\) tels que toute solution \(y\) du modèle linéaire
+  impulsif réduit vérifie, pour tout \(k\in\mathbb N\) et tout
+  \(s\in[0,\Delta]\),
+  \[
+  \|y_k(s)\|\leq Ce^{-\omega(k\Delta+s)}\|y_0(0)\|,
+  \]
+  où \(y_k(s)\) désigne l'état à l'instant physique \(k\Delta+s\) le long
+  de la \(k\)-ième période. Pour \(s=0\), c'est l'état post-saut en
+  \(k\Delta\)~; pour \(s=\Delta\), l'état pré-saut en \((k+1)\Delta\).
+\item
+  Si une racine \(\mu\) du polynôme caractéristique de \(\mathcal M\)
+  vérifie \(|\mu|>1\), il existe un état initial réel dont la suite des
+  états post-saut n'est pas bornée.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Démonstration.}
+(1) Si \(\rho_{\mathrm{sp}}(\mathcal M)<1\), il existe \(C_1>0\) et
+\(r\in(0,1)\) tels que \(\|\mathcal M^kz\|\leq C_1r^k\|z\|\). Par
+continuité de \(A\) sur \([0,\Delta]\) et Grönwall,
+\(\|\Phi(s)z\|\leq C_2\|z\|\) pour \(s\in[0,\Delta]\). Comme
+\(y_k(s)=\Phi(s)\mathcal M^ky_0(0)\), on obtient
+\(\|y_k(s)\|\leq C_1C_2r^k\|y_0(0)\|\). Avec
+\(\omega=-\log r/\Delta\) et \(C=C_1C_2e^{\omega\Delta}\), on a
+\(r^k=e^{-\omega k\Delta}\leq e^{\omega\Delta}e^{-\omega(k\Delta+s)}\).
+Les deux conventions, pré-saut et post-saut, relèvent du même énoncé.
+
+(2) Si \(\mu\) est réel, un vecteur propre réel \(z\) donne
+\(\|\mathcal M^kz\|=|\mu|^k\|z\|\). Sinon, la partie réelle ou la partie
+imaginaire d'un vecteur propre complexe fournit un état réel dont les
+itérés ne sont pas bornés. Les états post-saut sont les
+\(\mathcal M^kz\). \hfill\(\square\)
+
+\paragraph{Portée.}
+La formule de Liouville du point~1 et l'identité exacte du point~2 de la
+proposition~\ref{prop:E-determinant-monodromie} n'utilisent ni
+\(\gamma_0>0\), ni \(\gamma_1\geq0\), ni \(0\leq r_V\leq1\)~; ces
+hypothèses ne servent qu'à la borne \(\det\mathcal M<1\) et aux
+points~3 et~4. Le point~2 de la
+proposition~\ref{prop:E-decroissance-monodromie} est une instabilité du
+seul modèle linéaire impulsif réduit~: aucune instabilité non linéaire
+du repos périodique n'en est déduite.
+La contraction du déterminant n'établit pas la stabilité~:
+\(\det\mathcal M<1\) n'entraîne pas \(\rho_{\mathrm{sp}}(\mathcal M)<1\),
+puisqu'un multiplicateur réel peut être de module supérieur à \(1\) si
+l'autre est petit. La stabilité linéaire est caractérisée par le critère
+(3), qui reste à évaluer sur le cycle choisi~; la valeur de \(g_F\)
+ci-dessous provient de ce calcul numérique. La caractérisation des
+multiplicateurs critiques est ponctuelle~: elle décrit une monodromie
+donnée et n'est pas un théorème de bifurcation. Elle ne dit ni quel
+signe \(\pm1\) apparaît, ni s'il existe un franchissement du cercle
+unité lorsque \(g\) varie, ni où il a lieu. Ces énoncés ne portent que
+sur le modèle linéaire impulsif réduit~: ni la stabilité non linéaire du
+repos périodique, ni le noyau hybride complet, ni la saltation ne sont
+traités.
+=== EN CS7a
+Book II.
+
+@@ CS7b-E-1285 | FR v1.0 1285-1285 | FR CS6 1831-1833 | EN 1286-1286
+--- FR v1.0
+Le calcul numérique du multiplicateur dominant donne
++++ FR CS6
+Le calcul numérique du multiplicateur dominant, selon le protocole de
+référence de l'Annexe~\ref{annexe-num-objet}
+(section~\ref{annexe-num-floquet}), donne
+=== EN CS7a
+Numerical computation of the dominant multiplier gives
+
+@@ CS7b-E-1289 | FR v1.0 1289-1289 | FR CS6 1837-1837 | EN 1290-1290
+--- FR v1.0
+g_F=0{,}0763.
++++ FR CS6
+g_F\simeq0{,}0753.
+=== EN CS7a
+g_F=0.0763.
+
+@@ CS7b-E-1292 | FR v1.0 1292-1291 | FR CS6 1840-1843 | EN 1293-1292
+--- FR v1.0
++++ FR CS6
+
+La valeur historique \(0{,}0763\), reproduite, correspond à un calcul
+sans relaxation de la vitesse au Kairos (\(r_V=1\))~; sa provenance est
+documentée dans la même section.
+=== EN CS7a
+
+@@ CS7b-E-1296 | FR v1.0 1296-1297 | FR CS6 1848-1848 | EN 1297-1298
+--- FR v1.0
+Il est distinct de \(g_K\) :
+
++++ FR CS6
+Il est distinct de \(g_K\), et la comparaison numérique donne
+=== EN CS7a
+It is distinct from \(g_K\):
+
+
+@@ CS7b-E-1307 | FR v1.0 1307-1309 | FR CS6 1856-1861 | EN 1308-1310
+--- FR v1.0
+
+l'interface produit déjà des événements soutenus, mais le repos reste
+stable dans les variables \((x,v)\).
++++ FR CS6
+l'interface produit déjà des événements soutenus. Aux points de la
+grille examinée dans cet intervalle, le multiplicateur dominant calculé
+est inférieur à \(1\)~: le repos périodique y est linéairement stable
+dans les variables \((x,v)\), dans la réduction considérée. Ce constat
+ne vaut que pour ces points~; aucune stabilité n'est établie sur tout
+l'intervalle.
+=== EN CS7a
+
+the interface already produces sustained events, but the rest state remains
+stable in the variables \((x,v)\).
+
+@@ CS7b-E-1321 | FR v1.0 1321-1320 | FR CS6 1873-1877 | EN 1322-1321
+--- FR v1.0
++++ FR CS6
+
+Cette identité est un changement de variable exact~: elle découle de
+la réduction diagonale \(r_\ast=\sqrt2\,\theta_\ast\), le frottement et
+la raideur étant évalués en \(\sqrt2\,\theta\). Seul son emploi ci-dessous
+relève de l'approximation.
+=== EN CS7a
+
+@@ CS7b-E-1335 | FR v1.0 1335-1335 | FR CS6 1892-1892 | EN 1336-1336
+--- FR v1.0
+g_F^{qs}=0{,}0760.
++++ FR CS6
+g_F^{qs}\simeq0{,}0760.
+=== EN CS7a
+g_F^{qs}=0.0760.
+
+@@ CS7b-E-1339 | FR v1.0 1339-1339 | FR CS6 1896-1898 | EN 1340-1340
+--- FR v1.0
+L'écart relatif avec le calcul de Floquet est d'environ
++++ FR CS6
+Évalué avec les paramètres du protocole de référence de \(g_F\), ce
+seuil approché ne dépend pas de \(r_V\). L'écart relatif avec le calcul
+de Floquet est d'environ
+=== EN CS7a
+The relative discrepancy with the Floquet computation is about
+
+@@ CS7b-E-1342 | FR v1.0 1342-1342 | FR CS6 1901-1901 | EN 1343-1343
+--- FR v1.0
+0{,}4\,\%.
++++ FR CS6
+\frac{g_F^{qs}-g_F}{g_F}\simeq+1\,\%.
+=== EN CS7a
+0.4\,\%.
+
+@@ CS7b-E-1345 | FR v1.0 1345-1345 | FR CS6 1904-1905 | EN 1346-1346
+--- FR v1.0
+Cette proximité s'explique par la séparation des temps :
++++ FR CS6
+La séparation des temps n'en donne qu'une justification heuristique.
+Au seuil,
+=== EN CS7a
+This proximity is explained by the separation of time scales:
+
+@@ CS7b-E-1348 | FR v1.0 1348-1349 | FR CS6 1908-1909 | EN 1349-1350
+--- FR v1.0
+\Delta(g)
+\simeq3\text{ à }4,
++++ FR CS6
+\Delta(g_F)
+\simeq4{,}54,
+=== EN CS7a
+\Delta(g)
+\simeq3\text{ to }4,
+
+@@ CS7b-E-1356 | FR v1.0 1356-1356 | FR CS6 1916-1916 | EN 1357-1357
+--- FR v1.0
+\simeq8{,}3.
++++ FR CS6
+\simeq8{,}3 ;
+=== EN CS7a
+\simeq8.3.
+
+@@ CS7b-E-1359 | FR v1.0 1359-1360 | FR CS6 1919-1923 | EN 1360-1361
+--- FR v1.0
+La trace varie peu à l'échelle d'un cycle. La moyenne conserve donc
+l'information locale essentielle.
++++ FR CS6
+le rapport \(\beta\Delta\simeq0{,}55\) n'est pas petit. Sur un cycle, la
+trace varie d'un facteur \(e^{\beta\Delta}\simeq1{,}7\) et passe de part
+et d'autre de \(\theta_{\mathrm{ign}}\). La proximité de \(g_F^{qs}\) et
+de \(g_F\) est donc un constat numérique aux paramètres de référence~;
+aucune estimation analytique de l'erreur quasi-statique n'est établie.
+=== EN CS7a
+The trace varies little on the scale of one cycle. The mean therefore retains
+the essential local information.
+
+@@ CS7b-E-1385 | FR v1.0 1385-1386 | FR CS6 1948-1954 | EN 1386-1387
+--- FR v1.0
+signifie que le cycle périodique du repos est localement instable dans
+la réduction de Floquet.
++++ FR CS6
+signifie que le couplage dépasse la valeur numérique \(g_F\)
+(Annexe~\ref{annexe-num-objet}). Aux points de la grille examinée
+au-delà de \(g_F\), le multiplicateur dominant calculé dépasse \(1\).
+Aucune instabilité linéaire du repos périodique dans la réduction de
+Floquet n'en découle en général pour \(g>g_F\)~: ni l'unicité du
+franchissement, ni l'absence d'autres franchissements, ni la monotonie
+du rayon spectral en \(g\) ne sont établies.
+=== EN CS7a
+means that the periodic cycle of the rest state is locally unstable in
+the Floquet reduction.
+
+@@ CS7b-E-1491 | FR v1.0 1491-1491 | FR CS6 2058-2058 | EN 1492-1492
+--- FR v1.0
+g_{\mathrm{app}}^{R2}
++++ FR CS6
+g_{\mathrm{app}}^{R2}(x_0;\mathcal P)
+=== EN CS7a
+g_{\mathrm{app}}^{R2}
+
+@@ CS7b-E-1493 | FR v1.0 1493-1493 | FR CS6 2060-2062 | EN 1494-1494
+--- FR v1.0
+g_H^{R2}.
++++ FR CS6
+0{,}30
+<
+g_H^{R2},
+=== EN CS7a
+g_H^{R2}.
+
+@@ CS7b-E-1496 | FR v1.0 1496-1495 | FR CS6 2065-2066 | EN 1497-1496
+--- FR v1.0
++++ FR CS6
+la dernière inégalité ayant un sens si ce seuil existe. Cette chaîne est
+numérique~; l'ordre analytique des quatre seuils n'est pas établi.
+=== EN CS7a
+
+@@ CS7b-E-1510 | FR v1.0 1510-1510 | FR CS6 2081-2081 | EN 1511-1511
+--- FR v1.0
+0{,}03608
++++ FR CS6
+0{,}03607
+=== EN CS7a
+0.03608
+
+@@ CS7b-E-1516 | FR v1.0 1516-1516 | FR CS6 2087-2087 | EN 1517-1517
+--- FR v1.0
+0{,}0763
++++ FR CS6
+0{,}0753
+=== EN CS7a
+0.0763
+
+@@ CS7b-E-1537 | FR v1.0 1537-1537 | FR CS6 2108-2108 | EN 1538-1538
+--- FR v1.0
+g_F^{qs}=0{,}0760
++++ FR CS6
+g_F^{qs}\simeq0{,}0760
+=== EN CS7a
+g_F^{qs}=0.0760
+
+@@ CS7b-E-1540 | FR v1.0 1540-1540 | FR CS6 2111-2115 | EN 1541-1541
+--- FR v1.0
+est une approximation de \(g_F\), pas un objet supplémentaire.
++++ FR CS6
+est une approximation de \(g_F\), pas un objet supplémentaire. Les
+valeurs de \(g_{\mathrm{app}}^{R2}\) et la borne sur \(g_H^{R2}\)
+proviennent d'expériences historiques qui n'ont pas été recalculées
+sous le protocole de référence de \(g_F\)~; la chaîne ci-dessus compare
+donc des valeurs issues de protocoles différents.
+=== EN CS7a
+is an approximation of \(g_F\), not an additional object.
+
+@@ CS7b-E-1615 | FR v1.0 1615-1615 | FR CS6 2190-2193 | EN 1616-1616
+--- FR v1.0
+  l'absence d'hystérésis dans R1 minimal ;
++++ FR CS6
+  le transport dynamique local du seuil \(g_c^0\) pour le receveur
+  couplé, stabilité exponentielle locale et instabilité de part et
+  d'autre du seuil transporté, et le transport spectral de la condition
+  de Hopf (proposition~\ref{prop:E-transport-dynamique-R1})~;
+=== EN CS7a
+  the absence of hysteresis in minimal R1;
+
+@@ CS7b-E-1617 | FR v1.0 1617-1617 | FR CS6 2195-2195 | EN 1618-1618
+--- FR v1.0
+  les solutions explicites de \(\chi\) et \(p\) entre deux événements ;
++++ FR CS6
+  l'absence d'hystérésis dans R1 minimal~;
+=== EN CS7a
+  the explicit solutions for \(\chi\) and \(p\) between two events;
+
+@@ CS7b-E-1619 | FR v1.0 1619-1619 | FR CS6 2197-2197 | EN 1620-1620
+--- FR v1.0
+  la formule exacte de \(g_K\) ;
++++ FR CS6
+  les solutions explicites de \(\chi\) et \(p\) entre deux événements~;
+=== EN CS7a
+  the exact formula for \(g_K\);
+
+@@ CS7b-E-1621 | FR v1.0 1621-1621 | FR CS6 2199-2200 | EN 1622-1622
+--- FR v1.0
+  l'application de retour de \(\chi\) ;
++++ FR CS6
+  la formule exacte de \(g_K\) et ses trois caractérisations~: pression
+  asymptotique, premier passage, existence d'un cycle~;
+=== EN CS7a
+  the return map for \(\chi\);
+
+@@ CS7b-E-1623 | FR v1.0 1623-1623 | FR CS6 2202-2204 | EN 1624-1624
+--- FR v1.0
+  la caractérisation transcendante de \(\Delta\) ;
++++ FR CS6
+  pour \(g>g_K\), une suite infinie de premiers passages à instants
+  divergents depuis toute charge de \([0,\chi_\infty]\)
+  (proposition~\ref{prop:E-gK-premiers-passages})~;
+=== EN CS7a
+  the transcendental characterization of \(\Delta\);
+
+@@ CS7b-E-1625 | FR v1.0 1625-1625 | FR CS6 2206-2206 | EN 1626-1626
+--- FR v1.0
+  la carte affine de la trace ;
++++ FR CS6
+  l'application de retour de \(\chi\)~;
+=== EN CS7a
+  the affine trace map;
+
+@@ CS7b-E-1627 | FR v1.0 1627-1627 | FR CS6 2208-2208 | EN 1628-1628
+--- FR v1.0
+  la formule exacte de sa moyenne temporelle ;
++++ FR CS6
+  la caractérisation transcendante de \(\Delta\)~;
+=== EN CS7a
+  the exact formula for its time average;
+
+@@ CS7b-E-1629 | FR v1.0 1629-1629 | FR CS6 2210-2225 | EN 1630-1630
+--- FR v1.0
+  la construction de la matrice de monodromie réduite.
++++ FR CS6
+  l'existence d'un cycle de l'interface si et seulement si \(g>g_K\),
+  pour \(g\geq0\) (proposition~\ref{prop:E-existence-cycle-R2})~;
+\item
+  la carte affine de la trace~;
+\item
+  la formule exacte de sa moyenne temporelle et l'identité de bilan de
+  la trace~;
+\item
+  la construction de la matrice de monodromie réduite, la formule de son
+  déterminant, le critère de Schur--Jury réduit, la caractérisation
+  ponctuelle des multiplicateurs critiques
+  (proposition~\ref{prop:E-determinant-monodromie}), la décroissance
+  exponentielle en temps physique dans le régime
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) et l'instabilité linéaire lorsqu'un
+  multiplicateur est de module \(>1\)
+  (proposition~\ref{prop:E-decroissance-monodromie}).
+=== EN CS7a
+  the construction of the reduced monodromy matrix.
+
+@@ CS7b-E-1631 | FR v1.0 1631-1630 | FR CS6 2227-2231 | EN 1632-1631
+--- FR v1.0
++++ FR CS6
+
+Ces énoncés ne règlent aucune des questions ouvertes ci-dessous. En
+particulier, \(\det\mathcal M<1\) n'établit pas la stabilité, et la
+caractérisation des multiplicateurs critiques n'est pas un théorème de
+bifurcation.
+=== EN CS7a
+
+@@ CS7b-E-1638 | FR v1.0 1638-1638 | FR CS6 2239-2239 | EN 1639-1639
+--- FR v1.0
+g_F=0{,}0763,
++++ FR CS6
+g_F\simeq0{,}0753,
+=== EN CS7a
+g_F=0.0763,
+
+@@ CS7b-E-1642 | FR v1.0 1642-1642 | FR CS6 2243-2243 | EN 1643-1643
+--- FR v1.0
+g_F^{qs}=0{,}0760,
++++ FR CS6
+g_F^{qs}\simeq0{,}0760,
+=== EN CS7a
+g_F^{qs}=0.0760,
+
+@@ CS7b-E-1648 | FR v1.0 1648-1647 | FR CS6 2249-2282 | EN 1649-1648
+--- FR v1.0
++++ FR CS6
+\subsection{Questions ouvertes}
+
+Les questions suivantes sont ouvertes (\texttt{{[}OUVERT{]}})~; aucune
+n'est employée comme résultat établi.
+
+\begin{itemize}
+\item
+  l'unicité du cycle de l'interface pour \(g>g_K\)~: la multiplicité des
+  solutions de l'équation de période n'est pas exclue~;
+\item
+  l'attractivité du cycle de l'interface, constatée numériquement~;
+\item
+  la stabilité non linéaire du repos périodique~: seul le critère
+  linéaire \(\rho_{\mathrm{sp}}(\mathcal M_g)<1\) de la réduction
+  linéaire impulsive est traité~;
+\item
+  l'existence, l'unicité et la localisation d'un franchissement
+  spectral du cercle unité en \(g\)~; \(g_F\simeq0{,}0753\) est une
+  valeur numérique, localisée sur une grille finie~;
+\item
+  la monotonie du rayon spectral en \(g\), qui supposerait au préalable
+  une sélection continue de cycle~;
+\item
+  l'ordre analytique des quatre seuils
+  \(g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}\), établi seulement
+  numériquement.
+\end{itemize}
+
+Cinq propriétés restent distinctes~: l'existence d'un cycle de
+l'interface, son unicité, son attractivité, la sélection dynamique, au
+sens de la convergence effective des suites d'événements vers ce cycle,
+et la stabilité de Floquet du repos périodique qu'il porte. Aucune ne
+se déduit ici d'une autre.
+
+=== EN CS7a
+

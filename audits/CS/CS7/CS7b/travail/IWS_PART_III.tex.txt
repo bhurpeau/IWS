@@ -1,0 +1,31 @@
+@@ CS7b-PIII-726 | FR v1.0 726-726 | FR CS6 726-726 | EN 726-726
+--- FR v1.0
+Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine.
++++ FR CS6
+Cette proposition est un cas particulier du résultat de réduction au contenu survivant établi à l'Annexe~\ref{annexe-reduction-contenu-survivant}. Le Théorème~\ref{thm:H-contenu-survivant} isole les hypothèses sous lesquelles la réponse d'une sonde se factorise exactement par l'état qui survit à l'extinction et à la regraine. La linéarité sert au calcul de la mémoire finale par superposition (point~1) et à l'attribution des effets d'ordre à la récence (point~3)~; elle n'est pas nécessaire à la compression elle-même. Deux histoires qui conduisent à l'extinction exacte avec le même contenu, suivies d'une regraine commune, ont la même réponse à toute sonde de la classe déclarée, pour une lecture terminale ou pour la lecture ancrée d'une lecture de chemin compatible au suffixe, dès que la réponse depuis l'état regrainé éteint ne dépend pas des variables omises (Annexe~\ref{annexe-reduction-contenu-survivant}, Proposition~\ref{prop:H-compression-structurelle}). Cette compression est exacte~; elle ne s'étend pas d'elle-même à une extinction approchée.
+=== EN CS7a
+This proposition is a particular case of the reduction-to-surviving-content result established in Appendix~\ref{annexe-reduction-contenu-survivant}. Theorem~\ref{thm:H-contenu-survivant} isolates the assumptions under which the response of a probe factors exactly through the state that survives extinction and reseeding.
+
+@@ CS7b-PIII-805 | FR v1.0 805-804 | FR CS6 805-806 | EN 805-804
+--- FR v1.0
++++ FR CS6
+
+Dans ce tome, comme dans les Annexes~\ref{annexe-reduction-contenu-survivant} à~\ref{annexe-equivalence-presentation-plasticite}, $\theta$ désigne la phase intermédiaire du modèle canonique, que ces annexes appellent aussi horloge intermédiaire~: une variable dotée de sa propre échelle de temps, éteinte au repos, et non une paramétrisation monotone du temps ou de l'histoire. Elle partage sa notation avec la composante de trace $\theta$ du Tome~II et des Annexes~\ref{annexe-reduction-homogene-paysage} à~\ref{annexe-methodes-validations-numeriques}. L'identité des deux objets n'est pas établie dans ce volume~; la proximité de leurs échelles de temps ne suffit pas à l'établir, et tout rapprochement entre elles reste illustratif.
+=== EN CS7a
+
+@@ CS7b-PIII-1183 | FR v1.0 1183-1183 | FR CS6 1185-1185 | EN 1183-1183
+--- FR v1.0
+  de l'horloge interne $\theta$ ;
++++ FR CS6
+  de la phase intermédiaire $\theta$~;
+=== EN CS7a
+  the internal clock $\theta$;
+
+@@ CS7b-PIII-2275 | FR v1.0 2275-2275 | FR CS6 2277-2277 | EN 2275-2275
+--- FR v1.0
+La plasticité fournit une instance exacte de cette sous-détermination. Sous réalisabilité causale et markovienne, une présentation à loi plastique et une présentation à loi figée munie d'une coordonnée d'état supplémentaire peuvent produire les mêmes exécutions et les mêmes réponses. Leur équivalence est établie à l'Annexe~\ref{annexe-equivalence-presentation-plasticite} (Théorème~\ref{thm:K-equivalence-plasticite}).
++++ FR CS6
+La plasticité fournit une instance conditionnelle de cette sous-détermination. Sous réalisabilité causale et markovienne, une présentation à loi plastique et une présentation à loi figée munie d'une coordonnée d'état supplémentaire sont construites pour produire les mêmes exécutions~; cette identité dynamique des exécutions n'est pas démontrée et reste une obligation ouverte (Lemme~\ref{lem:K-identite-executions}). Lorsqu'elle est acquise, et pour des lectures qui ne dépendent que des exécutions, les deux présentations donnent les mêmes réponses~: cette équivalence observationnelle conditionnelle est établie à l'Annexe~\ref{annexe-equivalence-presentation-plasticite} (Théorème~\ref{thm:K-equivalence-plasticite}).
+=== EN CS7a
+Plasticity provides an exact instance of this underdetermination. Under causal and Markov realizability, a plastic-law presentation and a frozen-law presentation endowed with an additional state coordinate may produce the same executions and the same responses. Their equivalence is established in Appendix~\ref{annexe-equivalence-presentation-plasticite} (Theorem~\ref{thm:K-equivalence-plasticite}).
+

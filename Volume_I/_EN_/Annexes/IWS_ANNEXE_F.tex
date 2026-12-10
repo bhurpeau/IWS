@@ -120,7 +120,16 @@ w=\tanh(x_A)=0.98006>0.
 \]
 This value is the one measured on the source attractor used by the
 protocol; the expression \(x_A\simeq2.30\) is only a presentational
-rounding of it.
+rounding of it. This measurement is not archived in the reference
+repository, which notes that no exact root reproduces \(0.98006\)
+and assumes that it originates in the rounding \(x_A\simeq2.300\); neither
+origin is established. The scripts of the R2 cycle in this repository
+use another value,
+\(w=\tanh(2.2959)\simeq0.97993\). The difference, of the order of
+\(1.3\cdot10^{-4}\), modifies only the fifth decimal of \(g_K\):
+\(0.03607\) with \(0.98006\), the value retained for the consolidated
+results, \(0.03608\) with the value of the scripts, kept for the
+description of the historical experiments.
 
 \subsection*{Reference parameters}
 
@@ -234,7 +243,12 @@ The resistant branch of the continuous model R0 is defined by the residual
 F_g(x)=0.
 \]
 
-The numerical continuation follows the negative root issuing from the
+The local existence and uniqueness of this branch in a neighborhood of
+\(g_c\), as well as its slope, are proved
+(proposition~\ref{prop:D-bifurcation-transcritique}). The numerical
+continuation complements this local result: it extends the branch beyond
+the neighborhood where the result applies and checks its shape, without
+replacing it. It follows the negative root issuing from the
 transcritical bifurcation at
 
 \[
@@ -285,6 +299,15 @@ The localization retained is therefore
 \qquad
 \texttt{[PROP-NUM]}.
 \]
+
+This is the value of the historical sweep at which the largest real part
+vanishes to the displayed precision; it is kept as such. The
+root of the spectral condition, recomputed deterministically at the
+reference parameters, is \(0.12856\). Only the Hopf spectral condition is
+proved (section~\ref{annexe-resistance-hopf-condition}). The
+location of \(g_H\), the angular frequency and transversality are
+numerical; the first Lyapunov coefficient is not computed, and
+the nature of the bifurcation is not determined.
 
 The angular frequency at the crossing is approximately
 
@@ -362,8 +385,11 @@ g & T^\ast_{\text{predicted}} & T^\ast_{\text{measured}}\\
 \end{array}
 \]
 
-The relative discrepancy remains below \(0.5\,\%\) for the finite values
-tested. The resistance zone is correctly classified as
+The historical report of this computation indicates a relative discrepancy
+below \(0.5\,\%\) for the finite values tested; the
+corresponding raw data have not been found, and the values of the table,
+rounded to one decimal place, make it possible neither to verify nor
+to refute this bound. The resistance zone is correctly classified as
 non-appropriating, even when the duration tends to infinity.
 
 The predictor is not fitted to this table. It uses the exponential
@@ -404,18 +430,50 @@ It is not a universal structural threshold.
 For each value of \(g>g_K\), the event cycle of R2 is
 computed in two steps.
 
+The computation relies on a proved result and complements others that
+are not proved. For \(g\geq0\), \(0\leq r_\chi\leq1\) and \(r_P<1\),
+the interface at rest admits a cycle if and only if \(g>g_K\)
+(proposition~\ref{prop:E-existence-cycle-R2}): existence is
+analytical. The uniqueness of the cycle is not established. Its attractivity
+is observed only numerically, from the simulated initial states.
+The cycle used below is the one retained by the computation, and the
+period \(\Delta(g)\) is the corresponding value.
+
 \subsection{Period of the interface}
 
-The period \(\Delta(g)\) is the positive solution of the transcendental
+The period \(\Delta(g)\) is a positive solution of the transcendental
 equation
 
 \[
 p\left(\Delta;\chi_\ast^+(\Delta),r_P\Theta\right)=\Theta.
 \]
 
-A scalar solution provides \(\Delta\), then
+The existence of such a solution for \(g>g_K\) is proved; the
+multiplicity of the solutions is not excluded. Two methods were
+used. In the historical script, the period is not obtained by
+solving this equation: the interface at rest is simulated by an
+explicit Euler scheme with step \(0.002\), from the zero state and
+over \(400\) time units, and \(\Delta\) is the mean of the seven
+intervals separating the last eight Kairos events. The value retained is
+therefore the one reached by this simulation; it then provides
 \(\chi_\ast^-\), \(\chi_\ast^+\), \(\theta_\infty^+\) and
-\(\theta_\infty^-\).
+\(\theta_\infty^-\), and the table of the next section comes from it.
+In the reference protocol of the spectral computation
+(section~\ref{annexe-num-floquet}), the period is on the contrary obtained
+by solving the equation above: for each value of \(g\)
+examined, a single root was bracketed on a grid of step
+\(0.002\) in \(\Delta\), which does not prove uniqueness.
+
+\paragraph{Methodological remark.} At the values of \(g\) compared,
+between \(g_K\) and \(0.16\), the period simulated with step
+\(0.002\) is smaller than the root of the equation, by
+\(1.1\cdot10^{-3}\) to \(5.7\cdot10^{-3}\) depending on \(g\). At
+\(g=0.0763\), this difference goes from \(1.7\cdot10^{-3}\) to
+\(7\cdot10^{-4}\), then to \(2\cdot10^{-4}\), when the step is divided
+by two, then by four. This bias is a finding about these values and
+about this way of measuring the period; it is not presented as a
+general property of the Euler scheme or of R2. The detailed comparisons
+are archived with the validation computations.
 
 \subsection{Verification of the mean trace}
 
@@ -426,6 +484,12 @@ The analytical formula is
 =
 \frac{\kappa_Q\chi_\ast^-}{\beta\Delta}.
 \]
+
+It is proved on every admissible interface cycle, without
+assuming uniqueness or attractivity
+(proposition~\ref{prop:E-trace-moyenne-R2}). The predicted value is
+evaluated with the period and the load of the computed cycle; the agreement
+therefore concerns the measurement of the mean, not the formula.
 
 Four checks give:
 
@@ -474,11 +538,25 @@ The monodromy is
 \mathcal M_g=R_V\Phi_g(\Delta(g)).
 \]
 
-The dominant multiplier is
+The index \(g\) denotes the cycle retained by the computation for this value
+of \(g\): no selection of a cycle as a function of \(g\) is
+proved, and the monodromy depends on the chosen cycle. The dominant
+multiplier is
 
 \[
 \mu_{\max}(g)=\rho_{\mathrm{sp}}(\mathcal M_g).
 \]
+
+It describes the linear stability of the reduced periodic rest state carried by the
+cycle, not the attractivity of the interface cycle. Two analytical
+identities apply to every monodromy so computed, under the
+assumptions of proposition~\ref{prop:E-determinant-monodromie}, which
+the reference parameters satisfy: on a cycle,
+\(\det\mathcal M_g=r_V\exp(-\gamma_0\Delta-\sqrt2\,\gamma_1\kappa_Q\chi_\ast^-/\beta)<1\),
+and \(\mu_{\max}(g)<1\) if and only if
+\(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\). They make it possible
+to check the consistency of the computed monodromy; they do not
+determine \(g_F\).
 
 The threshold \(g_F\) is located by
 
@@ -486,13 +564,78 @@ The threshold \(g_F\) is located by
 \mu_{\max}(g_F)=1.
 \]
 
-The computation gives
+The reference protocol of the computation is as follows: \(r_V=0.5\)
+and \(w=0.98006\), values from the parameter table; interface cycle
+obtained by solving the period equation
+(section~\ref{annexe-num-cycle-r2}); exact periodic trace on this
+cycle; monodromy \(\mathcal M_g=R_V\Phi_g(\Delta(g))\), taken from an
+instant immediately following a Kairos event to the corresponding instant of the
+next cycle, the fundamental matrix being integrated by a
+fourth-order Runge--Kutta scheme. The computation gives
 
 \[
-\boxed{g_F=0.0763}
+\boxed{g_F\simeq0.0753}
 \qquad
 \texttt{[PROP-NUM]}.
 \]
+
+The computed value is \(0.07526\). It is close to the rounding
+limit at four decimals: the method variants examined
+(Euler scheme, simulated period) shift it by less than
+\(2\cdot10^{-5}\), and some of them lead to the rounding
+\(0.0752\).
+
+The threshold is located on a declared grid of the interval
+\([1.02\,g_K,0.16]\), with step \(5\cdot10^{-4}\). The sign of
+\(\mu_{\max}-1\) was checked at the endpoints; a single sign change
+was detected on the grid, between \(0.07480\) and \(0.07530\), then
+located by bisection in this interval. At this point, the
+critical multiplier is real and equals \(+1\). This finding concerns
+a finite grid: it does not exclude other crossings between the
+grid points or outside the interval examined, and establishes neither
+the uniqueness nor the analytical location of a crossing. At the grid
+points, \(\mu_{\max}<1\) below the bracketing interval and
+\(\mu_{\max}>1\) beyond it; no stability or instability is
+deduced from this between these points, nor in general.
+
+The computed spectral radius is not monotone in \(g\) on this
+grid: it decreases locally near \(g\simeq0.038\) and
+\(g\simeq0.045\), then, beyond a maximum close to \(1.49\)
+reached near \(g\simeq0.124\), up to \(g=0.16\), while remaining
+greater than \(1\). This non-monotonicity is a numerical observation
+on a grid, not a certified analytical counterexample.
+
+The two analytical identities recalled above are satisfied by
+the computed monodromy: the determinant agrees with its closed form to
+within \(10^{-13}\) in relative value, and the Schur--Jury criterion
+agrees with the spectral radius at all the checkpoints.
+
+\paragraph{Provenance note.} The historical value of the threshold is
+\(0.0763\). It was reproduced by identical re-execution of the
+historical script. This script computes the fundamental matrix by an
+explicit Euler scheme with step \(0.002\), over one period of the
+simulated cycle, with \(w=\tanh(2.2959)\), and without applying the matrix
+\(R_V\) at the Kairos event: its effective protocol corresponds to \(r_V=1\),
+whereas the parameter table declares \(r_V=0.5\). The historical
+computation is therefore reproduced, but it does not correspond to the
+declared reset; it is not a computational error. The gap between
+\(0.0763\) and \(0.0753\) comes overwhelmingly from the reset
+(about \(-1.0\cdot10^{-3}\)); the difference between the two values
+of \(w\) contributes weakly, about \(-1\cdot10^{-5}\), and
+the methods of computation of the period and of the fundamental matrix
+less than \(2\cdot10^{-5}\). The historical bisection assumed, without
+checking it, a sign change at the endpoints; the a posteriori check
+confirms it. In this historical protocol, the quasi-static
+criterion below gave \(0.0760\), that is, a relative discrepancy of
+about \(0.4\,\%\) from the historical threshold; this agreement holds only
+for \(r_V=1\).
+
+The existence, uniqueness and
+analytical location of a crossing in \(g\), as well as the
+monotonicity of \(\mu_{\max}\), are not proved
+(\S\,\ref{annexe-interfaces-limites}). At such a point, the
+critical multiplier equals \(+1\) or \(-1\); this pointwise finding
+is not a bifurcation theorem.
 
 The quasi-static criterion
 
@@ -503,20 +646,38 @@ The quasi-static criterion
 gives
 
 \[
-\boxed{g_F^{qs}=0.0760.}
+\boxed{g_F^{qs}\simeq0.0760.}
 \]
 
-The relative discrepancy is about \(0.4\,\%\). This number confirms that the
-mean of the trace captures almost the whole local mechanism,
-because the period of the cycle, about \(3\) to \(4\), is shorter
-than the forgetting time
+This value is evaluated with \(w=0.98006\), on the cycle obtained by
+solving the period equation; it depends on \(w\), but not on
+\(r_V\). The relative discrepancy \((g_F^{qs}-g_F)/g_F\) is about
+\(+1\,\%\): the quasi-static approximation overestimates the threshold.
+
+At the threshold, the period of the cycle is \(\Delta(g_F)\simeq4.54\), so
+that \(\beta\Delta\simeq0.55\): the period is not small
+compared with the forgetting time
 
 \[
 \frac{1}{\beta}\simeq8.3.
 \]
 
+Over one cycle, the trace varies by a factor
+\(e^{\beta\Delta}\simeq1.7\), from \(\theta_\ast^-\simeq0.198\) to
+\(\theta_\ast^+\simeq0.342\), on either side of
+\(\theta_{\mathrm{ign}}\simeq0.267\): the coefficient
+\(\zeta-m(\sqrt2\,\theta)\) of the linear matrix changes sign during
+each cycle. The separation of time scales therefore provides only a
+heuristic, and partial, justification of the quasi-static
+approximation. The discrepancy of about \(1\,\%\) is a numerical finding
+at the reference parameters; no analytical estimate of the quasi-static
+error is established.
+
 The symbol \(g_F^{qs}\) remains an approximation of \(g_F\), and not an
-additional threshold.
+additional threshold. In this criterion, the identity
+\(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) is an exact change
+of variable; only the replacement of the periodic trace by its
+mean \(\bar\theta\) is an approximation.
 
 \section{Ramp on the pulsed resistance}
 \label{annexe-num-rampe-resistance-pulsee}
@@ -1223,18 +1384,24 @@ g_c=0.0327
 for the continuous model, and
 
 \[
-g_F=0.0763
+g_F\simeq0.0753
 \]
 
-for the reduced R2 cycle.
+for the linear stability of the reduced periodic rest state carried by the
+retained R2 cycle, according to the reference protocol of
+section~\ref{annexe-num-floquet}.
 
 \subsection{Activity of the interface}
 
 \[
-g_K=0.03608
+g_K=0.03607
 \]
 
-marks the appearance of a sustained event activity.
+marks the appearance of a sustained event activity. This threshold
+is given by a closed formula, and its three characterizations
+(asymptotic pressure, repeated first passages, existence of a
+cycle) are proved (section~\ref{annexe-r2-cycle-fixe}); only its
+decimal value is numerical.
 
 \subsection{Basin crossing}
 
@@ -1252,13 +1419,22 @@ g_H^{R2}>0.30
 
 is an experimental bound, not a localized threshold.
 
-The correct hierarchy is
+The observed hierarchy is
 
 \[
 \boxed{
-g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}.
+g_K<g_F<g_{\mathrm{app}}^{R2}<0.30<g_H^{R2}
 }
+\qquad
+\texttt{[NUM]},
 \]
+
+the last inequality being meaningful only if \(g_H^{R2}\) exists. This
+chain is numerical: its analytical ordering remains open
+(\S\,\ref{annexe-interfaces-limites}). It moreover compares values
+taken from different protocols: \(g_{\mathrm{app}}^{R2}\) and the bound
+on \(g_H^{R2}\) come from historical experiments that have not been
+recomputed under the reference protocol of \(g_F\).
 
 \section{Sources of uncertainty}
 \label{annexe-num-incertitudes}
@@ -1296,8 +1472,13 @@ permit the following tests:
   \]
   and
   \[
-  p(\Delta)=\Theta;
+  p(\Delta)=\Theta,
   \]
+  as well as, for the monodromy, of the exact form of
+  \(\det\mathcal M_g\) and of the equivalence between
+  \(\mu_{\max}(g)<1\) and
+  \(|\operatorname{tr}\mathcal M_g|<1+\det\mathcal M_g\), with the
+  declared jump convention \(R_V\);
 \item conservation of the same perturbations in matched comparisons;
 \item export of the complete report in a structured format.
 \end{enumerate}
@@ -1323,6 +1504,16 @@ pathological quanta.
 \subsection{Breakdown of the pulsed resistance}
 
 The exact value of \(g_H^{R2}\), if it exists, is not known.
+
+\subsection{Interface cycle and periodic rest state}
+
+The open questions of R2 are those declared
+\texttt{{[}OPEN{]}} in Appendix~E (\S\,\ref{annexe-interfaces-limites}).
+They are the uniqueness and attractivity of the interface cycle, the
+nonlinear stability of the periodic rest state, the existence, uniqueness and
+location of a spectral crossing in \(g\), the monotonicity of the
+spectral radius and the analytical ordering of the thresholds. The computations of the
+present appendix shed light on them without settling them.
 
 \subsection{Memory of the partner}
 

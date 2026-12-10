@@ -1,0 +1,144 @@
+@@ CS7b-H-18 CONSERVE
+@@ CS7b-H-21 CONSERVE
+@@ CS7b-H-138 CONSERVE
+@@ CS7b-H-250
+The variables other than the content are fixed there at the reference
+$(y_0,0,0,0)$ of the reseeded state; under (E3), this definition depends on
+no other information about the history. It follows immediately that
+@@ CS7b-H-296
+is the appropriation set of the probe on the extinguished section.
+The reference attractor of this verdict is fixed by the protocol:
+every experiment starts from the extinguished state $(y_0,0,0,0,\mathbf s)$, and the
+readout is terminal in the sense of Appendix~G. Its
+@@ CS7b-H-362 CONSERVE
+@@ CS7b-H-407
+orientation, that is, up to exchanging the values $0$ and $1$,
+@@ CS7b-H-416
+This assumption is local: the same probe may have other
+switchings outside $J$. Only the behavior of
+$\IWSRespMap_{\mathcal P,\IWSRes}$ on the contents actually reached
+by the prefixed family matters: no global characterization of
+$\IWSRespMap_{\mathcal P,\IWSRes}$ is required.
+@@ CS7b-H-422
+\eqref{eq:annexe-H-omega-seuil}, the interval $J$ containing the contents
+$S_{\mathcal A}(s_0)$, $s_0\in I$, consider the prefixed response
+$f=\IWSRespMap_{\mathcal P,\IWSRes}\circ S_{\mathcal A}$ of the family
+$(X_0(s_0))_{s_0\in I}$. A parameter $b\in I$ is a \emph{switch
+point} if $f$ is constant on no neighborhood of $b$ relative to $I$
+(Corollary~\ref{cor:H-localisation-bascules}). If $S_{\mathcal A}$ is
+continuous at $b$ relative to $I$, then $b$ is a switch point if
+and only if
+@@ CS7b-H-429
+b+\delta_{\mathcal A}(b)=s^{\star},
+@@ CS7b-H-432
+and $b$ is an adherent point of $\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$.
+@@ CS7b-H-433
+$\delta_{\mathcal A}(s_0)=\delta$, and if $I$ is an interval, then
+$\delta$ is an invariant of the complete prefix, and $b\in I$ is a switch
+point if and only if the equation takes its historical form
+@@ CS7b-H-438
+b+\delta=s^{\star}
+@@ CS7b-H-441
+and $b$ is not the left endpoint of $I$.
+@@ CS7b-H-445
+$\IWSRespMap_{\mathcal P,\IWSRes}(S_{\mathcal A}(s_0))$. Exchanging the
+values $0$ and $1$ does not modify the switch points; one may therefore
+assume $f(u)=1$ if and only if $S_{\mathcal A}(u)\geq s^{\star}$,
+for $u\in I$. If $b$ is a switch point and $S_{\mathcal A}(b)\neq
+s^{\star}$, the continuity of $S_{\mathcal A}$ at $b$ provides a neighborhood
+of $b$ relative to $I$ on which $S_{\mathcal A}-s^{\star}$ keeps a
+strict sign, hence on which $f$ is constant: a contradiction. Thus
+$S_{\mathcal A}(b)=s^{\star}$ and $f(b)=1$; every neighborhood of $b$ relative
+to $I$ then contains a point $u$ where $f(u)=0$, that is,
+$S_{\mathcal A}(u)<s^{\star}$. Conversely, if
+$S_{\mathcal A}(b)=s^{\star}$ and if $b$ is an adherent point of
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}$, every neighborhood of $b$
+relative to $I$ contains a point where $f$ equals $0$, whereas $f(b)=1$;
+this implication does not use continuity. In the constant case,
+$S_{\mathcal A}(u)=u+\delta$ is continuous and, if $b+\delta=s^{\star}$,
+$\{u\in I\mid S_{\mathcal A}(u)<s^{\star}\}=\{u\in I\mid u<b\}$; when
+$I$ is an interval, $b$ is an adherent point of this set if and only if
+it is nonempty, that is, if $b$ is not the left endpoint of
+$I$. \hfill$\square$
+
+A solution of \eqref{eq:annexe-H-seuil-general} is therefore not
+necessarily a switch point: if $S_{\mathcal A}$ reaches
+$s^{\star}$ at $b$ without taking a smaller value near $b$,
+for example by tangency, the response remains constant. Without continuity of
+$S_{\mathcal A}$, a switch point may on the contrary be a solution
+of neither of the two equations, if $S_{\mathcal A}$ jumps over
+$s^{\star}$.
+@@ CS7b-H-545
+
+\paragraph{Compression under structural conditions.}
+The linearity assumption of the preceding class is not abandoned:
+it remains that of Proposition~\ref{prop:t3-compression-sous-critique}
+and provides the computation \eqref{eq:annexe-H-superposition} of the content. It
+is however not necessary for the implication
+\eqref{eq:annexe-H-compression-equivalence}, which holds under the following
+structural conditions alone.
+
+\resultstep{prop:H-compression-structurelle}
+\begin{encadre}[title={Proposition \theproposition{} --- Compression without linearity assumption}]
+Let there be two initial states $X_0$ and $X_0'$, two prefixes
+$\mathcal A_{\mathrm{act}}$ and $\mathcal A'_{\mathrm{act}}$, extinction
+delays included, a reseeding episode
+$\mathcal G$ and a declared class of admissible probes. Assume:
+\begin{enumerate}
+\item the reseeding satisfies (E1): it imposes $y_0$ and preserves the
+  variables $(p,\chi,\theta,\mathbf s)$;
+\item the state reached after $\mathcal A_{\mathrm{act}}$ from $X_0$, and
+  the one reached after $\mathcal A'_{\mathrm{act}}$ from $X_0'$, are
+  in the exact-extinction regime \eqref{eq:annexe-H-extinction};
+\item these two states have the same content $\mathbf s$;
+\item (E3) holds in the following form: for every probe of the declared
+  class and every content $\mathbf s$, the response from the extinguished
+  reseeded state $(y_0,0,0,0,\mathbf s)$ does not depend on the omitted
+  internal variables of the summary.
+\end{enumerate}
+Then, for every probe $\mathcal P$ of this class and a terminal
+readout,
+\[
+\mathcal R^{\IWSRes}_{X_0}
+(\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P)
+=
+\mathcal R^{\IWSRes}_{X_0'}
+(\mathcal A'_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P),
+\]
+and this response is that of the extinguished reseeded state
+$(y_0,0,0,0,\mathbf s)$, whatever the value of the omitted variables.
+For a suffix-compatible path readout, the same equality holds
+for the readout anchored on the segment produced by $\mathcal P$.
+\end{encadre}
+
+\paragraph{Proof.}
+By (E1) and exact extinction, reseeding brings the two executions
+to the states $(y_0,0,0,0,\mathbf s,o)$ and $(y_0,0,0,0,\mathbf s,o')$, where $o$
+and $o'$ denote the omitted variables, which may differ. For a
+terminal readout, the composition of the state transformations reduces the
+response to $\mathcal A_{\mathrm{act}}\cdot\mathcal G\cdot\mathcal P$ to the
+response to $\mathcal P$ from the reseeded state; for a suffix-compatible
+path readout, the transport identity
+\eqref{eq:annexe-G-identite-transport} does the same for the anchored
+readout. Condition~4 makes these two responses equal to that of
+$(y_0,0,0,0,\mathbf s)$. \hfill$\square$
+
+No linearity of the memory law, no subcriticality, no
+basin condition and no closure of the class of histories under
+continuation are used: these assumptions of the historical class
+serve to guarantee exact extinction and to compute $\mathbf s$, not to
+establish the compression. This is an \emph{exact} compression, which
+presupposes the exact extinction of the non-surviving variables. It says
+nothing under approximate extinction, which falls only under the conditional
+proposition~\ref{prop:H-extinction-approchee}. Condition~4 is a
+condition on the responses; it does not require the summary to be
+dynamically autonomous. Conversely, the dynamical autonomy of the summary
+is not required for observational sufficiency: a summary may
+determine the responses without determining the transitions on its own.
+@@ CS7b-H-777 CONSERVE
+@@ CS7b-H-784
+\paragraph{Instantiation.}
+Assumptions (E1) and (E3), the exactness of the extinction and the writing
+map are posited within the framework of this appendix; their verification
+in the canonical model is an open instantiation obligation.
+

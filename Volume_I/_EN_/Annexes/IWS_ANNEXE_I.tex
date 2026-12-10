@@ -155,8 +155,18 @@ the canonical model under $\mathcal G_{\mathrm{lin}}$, $ssc$ appears
 in no active equation: it is therefore inert and
 \eqref{eq:annexe-I-inertie} is satisfied. Under a law reading $ssc$,
 the summary would have to become $(p,\chi,\theta,s,ssc)$, or the proposition
-would cease to be applicable.
+would cease to be applicable. The factorization itself uses only
+(A3) and (A4); (A2) serves only to remain in the domain where (A4)
+applies, and the aligned invariance Lemma serves the interpretation of the
+coordinates, not the factorization.
 \end{encadre}
+
+Aligned invariance does not entail sufficiency. In a toy model
+with two paired channels $a,b$, a slow content $s$ and an omitted variable
+$c$, where the active episode adds $u+c$ to each channel, the symmetry that
+exchanges $a$ and $b$ is preserved, hence (A2) holds; but two aligned
+states with the same summary and different values of $c$ receive
+distinct responses to the same probe, and (A3) fails.
 
 \section{Aligned invariance lemma}
 \label{annexe-I-lemme-invariance}
@@ -197,12 +207,11 @@ neighborhood of $\mathcal M_{\mathrm{al}}$ is a distinct question.
 \resultstep{prop:I-etat-lent-aligne}
 \begin{encadre}[title={Proposition \theproposition{} --- Exact parameterization by the aligned slow state}]
 Under (A1)--(A4), for every admissible probe $\mathcal P$ and every
-resolution $\IWSRes$, there exists a unique map on the reachable
-domain
+resolution $\IWSRes$, there exists a map
 \[
-\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes,
 \]
-such that, for every reseeded aligned state with summary
+unique on the set of the summaries actually reached, such that, for every reseeded aligned state with summary
 $z=(p,\chi,\theta,s)$,
 \begin{equation}
 \label{eq:annexe-I-proposition}
@@ -235,9 +244,10 @@ $ssc_0$ and set
 By (A3), this definition does not depend on the choice of $ssc_0$. By (A1),
 the execution and its readout are unambiguous. Thus
 $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$ is well defined and every history
-that deposits the same $z$ receives the same response. Uniqueness on the reachable
-domain is immediate, since the value of the map is imposed there
-by the response of the system. \hfill$\square$
+that deposits the same $z$ receives the same response. Uniqueness on the set of
+summaries reached is immediate, since the value of the map is
+imposed there by the response of the system; outside this set, it is not
+determined. \hfill$\square$
 
 \section{Relation with the reduction to surviving content}
 \label{annexe-I-relation-H}
@@ -295,6 +305,16 @@ z\in Z
 \widehat\IWSRespMap_{\mathcal P,\IWSRes}(z)=1
 \right\}.
 \]
+For this binary readout, the reference attractor of the verdict is
+fixed by the protocol, as in Appendix~H: it is declared once
+and for all, independently of the reseeded state probed, and the readout is
+terminal in the sense of Appendix~G. This reference is not a
+universal attractor. Fixing it is a protocol convention,
+distinct from the existence of the attractor, from the non-emptiness of the
+\(\omega\)-limit sets and from their dynamical qualification as
+attractor, which are not established here. The general framework does not exclude
+other readouts, whose reference is not fixed; these are
+then not terminal.
 Its relative boundary in $Z$ is
 \begin{equation}
 \label{eq:annexe-I-Sigma}
@@ -309,23 +329,43 @@ variation, at the declared resolution, can modify the outcome.
 \begin{encadre}[title={Corollary \theproposition{} --- Localization of the switches of a history family}]
 Let $H:I\to Z$ be the map that associates with an initial parameter $a$ the slow
 state deposited by a complete history before the probe. Under the
-assumptions of Proposition~\ref{prop:I-etat-lent-aligne}, the switch points of the family
-are contained in
+assumptions of Proposition~\ref{prop:I-etat-lent-aligne}, the response of the family is
+$f=\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$; a parameter $a\in I$ is a
+\emph{switch point} of it if $f$ is constant on no neighborhood of $a$
+relative to $I$ (Corollary~\ref{cor:H-localisation-bascules}).
+\begin{enumerate}
+\item[\textnormal{(a)}]
+Every switch point $a$ at which $H$ is continuous, relative to $I$,
+belongs to
 \[
 H^{-1}(\IWSFront_{\mathcal P,\IWSRes}).
 \]
+\item[\textnormal{(b)}]
 If $H$ is continuous and the readout is locally constant on each
 component of $Z\setminus\IWSFront_{\mathcal P,\IWSRes}$, then every effective change of outcome occurs at such a preimage.
+\end{enumerate}
 \end{encadre}
 
 \paragraph{Proof.}
-The response of the family is
-$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. As long as $H(a)$ remains in
-a component where the map is locally constant, the outcome does not
-change. A switch therefore requires the history trajectory to meet the
-boundary. Under the additional assumptions, every effective passage
-from one response component to another crosses this boundary.
+(a) Let $a\in I$ be such that $H$ is continuous at $a$ relative to $I$ and
+$H(a)\notin\IWSFront_{\mathcal P,\IWSRes}$. The readout being binary,
+$H(a)$ belongs to the relative interior in $Z$ of
+$A_{\mathcal P,\IWSRes}$ or of its complement: there exists an open set $V$ of
+$Z$ containing $H(a)$ on which $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$
+is constant. By continuity of $H$ at $a$, there exists a neighborhood $U$ of
+$a$ relative to $I$ such that $H(U)\subseteq V$; $f$ is constant on $U$, and
+$a$ is not a switch point. Without continuity of $H$ at the point,
+the inclusion may be false: $H$ may jump from one response region to
+the other without meeting the boundary.
+
+(b) Under the additional assumptions, every effective passage from one
+response component to another crosses this boundary.
 \hfill$\square$
+
+In (b), the local constancy of the readout outside
+$\IWSFront_{\mathcal P,\IWSRes}$ is automatic, since this set
+is the boundary of the response region; only the
+continuity of $H$ and the connectedness of the interval $I$ are involved.
 
 The section studied in Appendix~H satisfies
 \[
@@ -334,11 +374,13 @@ The section studied in Appendix~H satisfies
 \IWSFront_{\mathcal P,\IWSRes}
 \cap Z_{\mathrm{ext}}
 \]
-when the intersection is transverse and no portion of the boundary
-contains the entire section. In general, the boundary of the
-restriction is to be understood relative to $Z_{\mathrm{ext}}$; it
-may differ from the mere intersection in case of tangency or of
-local coincidence.
+if and only if each point of this intersection is an adherent point, in
+$Z_{\mathrm{ext}}$, of both response regions restricted to
+$Z_{\mathrm{ext}}$ (two-sided accessibility). The boundary of the
+restriction, taken relative to $Z_{\mathrm{ext}}$, is always
+contained in the intersection; the two-sided accessibility condition,
+necessary and sufficient for equality, is not differential. It
+may fail in case of tangency or of local coincidence.
 
 \section{Activity of the slow coordinates}
 \label{annexe-I-activite}
@@ -364,11 +406,12 @@ The coordinate $z_i$ is active at the point $z$ when
 This notion depends on the point and on the ablation intervention chosen.
 
 \paragraph{Local activity.}
-The coordinate $z_i$ is locally active in a neighborhood of $z$ if there exists
-a neighborhood $U\ni z$ on which the response map does not factor
-through the projection forgetting $z_i$. Equivalently, in every
-sufficiently small neighborhood there exists a pair of points differing only in
-$z_i$ and giving distinct responses.
+The coordinate $z_i$ is locally active at $z$ if every neighborhood of
+$z$ contains a pair of points differing only in $z_i$ and giving
+distinct responses. Equivalently, there exists no neighborhood
+$U\ni z$ on which the response map, restricted to $U$, factors
+through the projection forgetting $z_i$: such a factorization exists
+exactly when $U$ contains no pair of this type.
 
 \paragraph{Global activity on a class.}
 For a declared class $D\subseteq Z$, the coordinate $z_i$ is globally
@@ -383,7 +426,14 @@ It is globally inactive on $D$ if no such pair exists.
 
 These three levels are not to be confused. A coordinate may be inactive
 at the point tested, active in a wider neighborhood, or be revealed
-only by another class of probes. For the summary tables of
+only by another class of probes. Two elementary witnesses, on
+$Z=\mathbb R^2$ with the coordinate $x$ and the ablation $x:=0$,
+show it. For the response $\mathbf 1[x\geq1]$, the coordinate $x$ is
+globally active on $\mathbb R^2$, but not locally at $(0,0)$:
+the response is constant on the neighborhood $\{x<1\}$. For the response
+$\mathbf 1[x\leq0]$, the ablation leaves $(0,0)$ fixed, so that $x$
+is not pointwise active there, whereas it is locally active there,
+through the pairs $(0,0)$, $(t,0)$ with small $t>0$. For the summary tables of
 Book III, the coding is: $0$ for no activity detected, $L$ for
 local activity, and $P+L$ when a pointwise activity by ablation is
 also observed.
@@ -486,7 +536,8 @@ in a larger space.
 For a readout bearing on the entire path, the mere equality of the
 terminal states does not suffice to compare complete histories. The
 factorization of this appendix concerns the response of the suffix probe
-from the reseeded state; its transport to a concatenated history
+from the reseeded state; its transport to a concatenated history,
+through the transport identity \eqref{eq:annexe-G-identite-transport},
 requires the suffix compatibility of Appendix~G.
 
 \paragraph{Approximate extinction.}
@@ -510,6 +561,14 @@ as in Proposition~\ref{prop:H-extinction-approchee}.
 A coordinate inactive at a coarse resolution may become active
 at a finer resolution. Sufficiency and activity are always
 relative to $(\mathfrak B,\IWSRes)$.
+
+\paragraph{Instantiation.}
+The results of this appendix are established under (A1)--(A4). The
+complete verification of (A3) in the canonical model, which the box
+on the Markov assumption motivates by the inertia of $ssc$, that of
+the invariance of the transitions under alignment and the exact connection with
+Appendix~H belong to instantiation; they remain
+open obligations.
 
 \section{Logical dependencies and uses}
 \label{annexe-I-dependances}

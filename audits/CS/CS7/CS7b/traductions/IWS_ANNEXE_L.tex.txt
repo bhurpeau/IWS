@@ -1,0 +1,191 @@
+@@ CS7b-L-4 CONSERVE
+@@ CS7b-L-8
+geometry, canonical relative to the declared data, carried by the
+question that traverses them all:
+\emph{what separation depth is associated with two systems?}
+@@ CS7b-L-15 CONSERVE
+@@ CS7b-L-22 CONSERVE
+@@ CS7b-L-166
+The gauge choice used here is
+@@ CS7b-L-172
+Another strictly decreasing gauge preserves the depth comparisons
+and the filtration, but not necessarily the topology: the
+ultrametric structure also depends on this choice.
+@@ CS7b-L-277
+\section{Admissible gauges, metric quotient and limiting cases}
+\label{annexe-L-jauges}
+
+An \emph{admissible gauge} is any strictly decreasing function
+\(\varphi:[0,+\infty]\to\mathbb R\) such that
+\(\varphi(+\infty)=0\); it then takes nonnegative values, and
+\(\varphi(r)=0\) if and only if \(r=+\infty\). No continuity
+is required. The gauge \(r\mapsto e^{-r}\) of
+section~\ref{annexe-L-distance} is a particular case.
+
+\resultstep{prop:L-jauges-filtration}
+\begin{encadre}[title={Proposition \theproposition{} --- Gauges, filtration and extreme depths}]
+Let \(\varphi\) be an admissible gauge.
+\begin{enumerate}
+\item[\textnormal{(i)}] The function
+  \(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) is a
+  pseudo-ultrametric on \(\mathfrak X\). For every
+  \(b\in[0,+\infty]\),
+  \(\varphi(\ell_{c,\mathfrak B,\IWSRes}(X,Y))\leq\varphi(b)\) if and
+  only if \(X\equiv_bY\). The metric quotient of \(\mathfrak X\),
+  obtained by identifying the points at zero distance, is in bijection
+  with \(\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}\) through
+  \([X]\mapsto[X]_{\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \(X\sim_{\mathfrak B,\IWSRes}Y\) if and only
+  if \(X\equiv_bY\) for every nonnegative real \(b\): the intersection of the
+  filtration \((\equiv_b)_{b\geq0}\) is the observation equivalence.
+\item[\textnormal{(iii)}] \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty\)
+  if and only if \(X\equiv_bY\) for every nonnegative real \(b\);
+  \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=0\) if and only if
+  \(X\not\equiv_bY\) for every \(b>0\).
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Proof.}
+(i) Strict decrease gives \(\varphi(a)\leq\varphi(b)\) if and
+only if \(a\geq b\).
+Proposition~\ref{prop:L-inegalite-ultrametrique} therefore gives the strong
+inequality for \(\varphi\circ\ell\), symmetry comes from that of the
+separators, and \(\varphi(\ell(X,X))=\varphi(+\infty)=0\). The same
+equivalence, with Corollary~\ref{cor:L-boules-budgets}, gives
+\(\varphi(\ell(X,Y))\leq\varphi(b)\) if and only if
+\(\ell(X,Y)\geq b\), that is, \(X\equiv_bY\). Two points are at
+zero distance if and only if \(\ell(X,Y)=+\infty\), that is,
+\(X\sim_{\mathfrak B,\IWSRes}Y\): the two quotients are formed of the
+same classes.
+
+(ii) The complexities being finite, \(\mathfrak B\) is the union of the
+strict budgets \(\mathfrak B_{<b}^{c}\), \(b\) real; two systems have
+the same responses on \(\mathfrak B\) if and only if they have them on
+each of these budgets.
+
+(iii) By Corollary~\ref{cor:L-boules-budgets},
+\(X\equiv_bY\) for every real \(b\) if and only if \(\ell(X,Y)\geq b\)
+for every \(b\), that is, \(\ell(X,Y)=+\infty\). Likewise,
+\(\ell(X,Y)=0\) if and only if \(\ell(X,Y)<b\) for every \(b>0\),
+that is, if and only if \(X\not\equiv_bY\) for every \(b>0\).
+\hfill\(\square\)
+
+\paragraph{Scope.}
+On the state space \(\mathfrak X\) itself,
+\(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) is only a
+pseudo-ultrametric: it vanishes between two distinct but
+observationally equivalent states. Only its descent to the observation
+quotient is an ultrametric.
+The assumptions on the gauge, strict decrease and
+\(\varphi(+\infty)=0\), are the only ones used; they are distinct
+from the conditions under which the infimum is attained, which the formulation by strict
+budgets avoids, and include no continuity. Two admissible
+gauges induce the same depth comparisons, the same
+closed balls, the radius \(\varphi(b)\) being indexed by the level \(b\),
+and the same filtration; they
+do not necessarily induce the same topology. Thus, for the gauge
+equal to \(1+e^{-r}\) at finite \(r\) and to \(0\) at \(+\infty\), two
+distinct classes are at distance at least \(1\), and the metric quotient is
+discrete; this observation concerns only this gauge. The bijection of (i)
+identifies sets of classes; it adds to the observation
+quotient no structure that is not transported by a declared
+gauge. A zero depth does not require the existence of a separating
+history of zero complexity: it suffices that separators of
+arbitrarily small complexity exist. These statements introduce neither an
+intrinsic geometry independent of \((\mathfrak B,\IWSRes,c,\varphi)\),
+nor a stratified structure, nor a new tree-like object.
+
+@@ CS7b-L-288
+\item the leaves are the final classes of the quotient;
+\item a node of height \(b\) represents a class of \(\equiv_b\);
+\item a bifurcation at height \(a\) marks the \emph{separation
+threshold} of the classes it distinguishes: their elements are
+equivalent for every strict budget \(\mathfrak B_{<b}^{c}\) with
+\(b\leq a\), and separated for \(b>a\) (Corollary~\ref{cor:L-boules-budgets}).
+@@ CS7b-L-293
+The separation threshold must not be confused with a minimal separating
+history: a separating history of complexity exactly
+\(a\) exists only if the infimum defining the depth is attained.
+This is the case, for example, when the set of separating histories
+of these classes is nonempty and the set of their complexities is
+well-founded, in particular when the complexities are natural
+numbers or finitely many. Without a separator, the depth is infinite and no
+history realizes it.
+@@ CS7b-L-315 CONSERVE
+@@ CS7b-L-331
+the relation \(\IWSRes_1\preceq\IWSRes_2\) being assumption (O3) of
+projection of the fine readout onto the coarse readout; it bears on
+the readouts, not on the values of the depths, which are compared
+directly in \([0,+\infty]\). Consequently,
+@@ CS7b-L-343
+depths without modifying the quotient at fixed budget. Only a pointwise
+comparison of the complexities orders the depths: if
+\(c(\mathcal H)\leq c'(\mathcal H)\) for every
+\(\mathcal H\in\mathfrak B\), then
+\(\ell_{c,\mathfrak B,\IWSRes}\leq\ell_{c',\mathfrak B,\IWSRes}\) and,
+for every admissible gauge, the distances are in the reverse order.
+Two non-nested budgets are compared through their
+union, which contains both; the strong inequality also holds for
+the depth defined from any declared equivalence relation
+between observations, in place of the equality of the responses.
+@@ CS7b-L-361
+\begin{enumerate}
+\item[\textnormal{(i)}] \emph{General result.} Every presentation
+equivalence that preserves the response maps preserves
+\(\ell_{c,\mathfrak B,\IWSRes}\), hence \(d_{c,\mathfrak B,\IWSRes}\). On
+the observation quotients, the induced map is an isometric
+injection; its surjectivity is not established.
+\item[\textnormal{(ii)}] \emph{Conditional application.} Under the
+conclusion of Lemma~\ref{lem:K-identite-executions}, which remains an
+open obligation, and under (P5), the two state--law presentations of
+Theorem~\ref{thm:K-equivalence-plasticite} induce, on the realizable
+domain, the same pseudo-distance, and the induced map on the
+classes of this domain is an isometric injection. Nothing is asserted
+outside this domain.
+\end{enumerate}
+@@ CS7b-L-369
+(i) Since the response maps are identical, the relations
+@@ CS7b-L-376
+coincide.
+@@ CS7b-L-378
+(ii) Under these assumptions, Theorem~\ref{thm:K-equivalence-plasticite}
+provides the equality of the response maps of the two presentations; (i)
+applies. This part is no more established than the conclusion of
+Lemma~\ref{lem:K-identite-executions}. \hfill\(\square\)
+
+The invariance is therefore immediate, but conceptually decisive: the
+@@ CS7b-L-405
+behavioral summary in the set-theoretic sense; when the budget is
+complete, it is the complete observation quotient, which coincides with the
+Nerode quotient when its equivalence is a congruence, in
+particular for a terminal readout: the class \([X]\) contains exactly
+@@ CS7b-L-410 CONSERVE
+@@ CS7b-L-417
+Consider the following example, constructed for illustration.
+The alphabet has a single episode, the complexity of a history is its
+number of episodes and the readout is binary. System \(c\) responds as soon
+as it has received at least one episode, system \(b\) as soon as it has received at
+least two, and system \(a\) never responds. Then
+@@ CS7b-L-437
+This example is a self-contained existence witness; it formalizes no
+triple of systems of the model and does not intervene in the proof of
+Proposition~\ref{prop:L-inegalite-ultrametrique}.
+@@ CS7b-L-446
+the same separated pairs and different depth orders. Four
+operations must be distinguished. A change of gauge, at fixed
+complexity, preserves the depth comparisons and the filtration, not
+necessarily the topology. A regraduation \(c'=g\circ c\), with
+\(g\) increasing, gives \(\ell_{c'}=g\circ\ell_c\) when \(g\) is
+continuous at the depth point and satisfies \(g(+\infty)=+\infty\), or
+when the infimum is attained, or else, in the absence of a separator,
+when \(g(+\infty)=+\infty\); monotonicity of \(g\) alone does not
+suffice. An arbitrary change of complexity makes it possible to compare the
+depths only if the complexities are comparable history by history
+on \(\mathfrak B\). Finally, a change of budget or of readout falls under
+the monotonicity of section~\ref{annexe-L-monotonie}.
+@@ CS7b-L-465
+If the response is a probability law rather than a value, the criterion of equality or of separation of the laws must be declared. The proof remains valid as soon as each system provides a determined response object and the declared non-separation criterion is an equivalence relation: one then reduces to equality in the quotient of the responses. A non-transitive tolerance criterion may violate the strong inequality. No probabilistic theory is introduced here.
+@@ CS7b-L-490 CONSERVE
+@@ CS7b-L-500 CONSERVE
+@@ CS7b-L-518
+The construction canonically determines an ultrametric geometry of the observational quotient, relative to the declared class of admissible histories, readout resolution, complexity and gauge. It does not postulate the existence of an intrinsic geometry independent of these choices. It is invariant under every change of presentation that preserves the executions, in particular under the plastic equivalence of Theorem~\ref{thm:K-equivalence-plasticite}, once the identity of the executions of Lemma~\ref{lem:K-identite-executions}, still open, is established. Book III can thus close on a single sentence: one interior is distinguished from another by a separation depth, the infimum of the complexities of histories capable of making their responses diverge.

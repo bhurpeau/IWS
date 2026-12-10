@@ -54,7 +54,9 @@ delays:
 where \(\mathcal D\) denotes the waiting generators. A delay is therefore
 a full operation of the protocol and not an absence of action:
 it lets the internal clocks evolve and may modify the later
-response of the system.
+response of the system. An active episode of zero strength is a letter
+distinct from the delay of the same duration: it induces the same state transition,
+but a distinct execution.
 
 A finite history is a word of the set
 \[
@@ -160,7 +162,7 @@ for all \(\mathcal H_0,\mathcal H\in\mathfrak B\),
 \[
 \mathcal H_0\cdot\mathcal H\in\mathfrak B.
 \]
-When \(\mathfrak B=\mathfrak M\), this closure is automatic. It is what makes it possible to turn response equivalence into a complete behavioral congruence.
+When \(\mathfrak B=\mathfrak M\), this closure is automatic. It is on the full class \(\mathfrak M\) that Proposition~\ref{prop:G-congruence-nerode} establishes the complete behavioral congruence: for response equivalence if the readout is terminal, for the anchored equivalence of section~\ref{annexe-histoires-transport} if the readout is a suffix-compatible path readout.
 
 The last two properties are distinct. Prefix closure makes it possible to go back into the past of an admitted history; closure under continuation makes it possible to extend a state reached without leaving the declared class.
 
@@ -196,7 +198,11 @@ For a history \(\mathcal H\), we write
 for the complete execution issuing from \(X\). It may contain the
 continuous trajectory, the event times, the pre- and post-jump states and
 the terminal state. The detail of this object depends on the model, but it is
-assumed to be determined by \(X\) and \(\mathcal H\).
+assumed to be determined by \(X\) and \(\mathcal H\). The execution is a
+segmented representation, episode by episode, and not the mere physical
+trajectory: two distinct segmented executions, for example
+that of an active episode and that of its subdivision into two
+consecutive episodes, may lead to the same terminal state.
 
 The composition of the state transformations is completed by the axiom of
 execution concatenation:
@@ -276,7 +282,11 @@ conditions.
   the dynamics it reads.
 \item[\textnormal{(O2$'$)}]
   Every terminal readout is invariant under admissible prolongation of
-  the relaxation after the declared terminal regime has been reached.
+  the relaxation after the declared terminal regime has been reached. This regime
+  is declared for each readout: for the basin readout, the whole state
+  space is suitable; for a readout of the state itself, the
+  autonomous equilibria form a sufficient regime, neither necessary nor
+  maximal.
 \item[\textnormal{(O3)}]
   If \(\IWSRes_2\) refines \(\IWSRes_1\), there exists a map
   \(\pi_{21}:\mathcal Y_{\IWSRes_2}\to\mathcal Y_{\IWSRes_1}\) such that the
@@ -292,7 +302,17 @@ conditions.
 
 The binary resolution used in several chapters is terminal:
 it reads only the basin reached, for example rest or
-appropriation, the reference attractor being fixed. The appropriation verdict of Book~II compares the attractor reached with the initial attractor; it is a terminal readout only if the latter is fixed, for example rest. A finer resolution may add to this outcome a
+appropriation, the reference attractor being fixed. The appropriation verdict of Book~II compares the attractor reached with the initial attractor; it is a terminal readout only if the latter is fixed, for example rest.
+This readout is a function of the terminal state reached in finite time;
+its value is asymptotic, since it designates the basin to which this state
+belongs, and it is relative to the declared reference set. Four
+properties must be distinguished: the existence of a global autonomous
+trajectory starting from the terminal state; the exclusion of a vacuous
+truth of the basin readout; the non-emptiness of the
+\(\omega\)-limit set; the qualification of this set as an attractor.
+Only the first two are established in general. The appropriation
+verdict keeps its condition on the initial basin and its
+reference; the present framework provides no effective verdict of it. A finer resolution may add to this outcome a
 suffix-compatible path readout, such as the number of Kairos events of the
 probe or a signature of its schedule.
 
@@ -341,11 +361,34 @@ resolution and separated at another.
 \begin{encadre}[title={Vocabulary}]
 Under a finite budget, we speak of an \emph{observation quotient}. The term
 \emph{Nerode quotient} is reserved for the complete class of
-admissible continuations, for which the equivalence becomes a
-behavioral congruence, when the readout is terminal or a suffix-compatible path readout (Proposition~\ref{prop:G-congruence-nerode}). The effective system of Book III is the
+admissible continuations, when the equivalence under consideration is a
+behavioral congruence there: the ordinary equivalence for a terminal readout, the anchored equivalence for a suffix-compatible path readout (Proposition~\ref{prop:G-congruence-nerode}). The ordinary quotient over all histories is, in general, the complete observation quotient. The effective system of Book~III is the
 ordered family of observation quotients, not an isolated finite
 quotient assumed definitive. Volume~II uses the term for an equivalence restricted to an opacity fiber, under the explicit condition of equality of the domains of admissible histories; this clause is not identified here with the executability of the histories of \(\mathfrak B\).
 \end{encadre}
+
+\paragraph{Example: basin readout on the rest manifold.}
+In the reduced forced system of
+Appendix~\ref{annexe-branche-resistante-appropriation}, take as
+episodes the active episodes of strength \(g\) and duration \(T\geq0\) and
+the delays, in accordance with section~\ref{annexe-resistance-solutions-forcees},
+with \(\lambda\geq0\). The rest manifold \(\{x=0,\ v=0\}\) is
+invariant under every finite history, whatever \(\beta\)
+(proposition~\ref{prop:D-repos-invariant}). Assume \(\beta>0\). From
+a rest state \((0,0,\theta_0)\), the autonomous trajectory remains at
+rest and \(\theta(t)=\theta_0e^{-\beta t}\to0\): its
+\(\omega\)-limit set is \(\{0\}\). For the terminal readout that indicates whether
+the autonomous \(\omega\)-limit set of the state reached is \(\{0\}\), the
+response is therefore ``yes'' for every history from every rest state,
+and any two rest states are equivalent relative to
+\((\mathfrak B,\IWSRes)\) for \emph{every} class \(\mathfrak B\).
+This equivalence is relative to the resolution: the terminal readout of
+the trace \(\theta\) separates two rest states with distinct traces from
+the empty history onward. The example establishes an inclusion of the rest manifold
+in a class, not a characterization of this class: states
+outside the manifold may belong to the same basin. The origin is not
+qualified as an attractor there; only the equality of the \(\omega\)-limit sets
+of the trajectories starting from the rest manifold is established.
 
 \section{Prefix transport}
 \label{annexe-histoires-transport}
@@ -353,6 +396,52 @@ quotient assumed definitive. Volume~II uses the term for an equivalence restrict
 The transport rests on the composition of states for terminal
 readouts and, for path readouts, on the concatenation of the
 executions together with suffix compatibility.
+
+\paragraph{Anchored equivalences.}
+Let \(\IWSRes\) be a path readout endowed with its anchored readout
+\(\omega_\IWSRes^{\mathrm{fin}}\). For \(X\in\mathfrak X\) and
+\(\mathcal H_0,\mathcal H\in\mathfrak M\), denote by
+\[
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\omega_\IWSRes^{\mathrm{fin}}\!\left(
+\operatorname{Exec}_{\mathcal H_0}(X)
+\frown
+\operatorname{Exec}_{\mathcal H}\!\left(\Phi_{\mathcal H_0}(X)\right)
+\right)
+\]
+the readout of the terminal segment produced by \(\mathcal H\) in
+the execution of \(\mathcal H_0\cdot\mathcal H\), cut at
+\(\mathcal H_0\) according to \eqref{eq:annexe-G-concatenation-executions}.
+Two systems \(X,Y\in\mathfrak X\) are \emph{anchored-equivalent at
+\(\mathcal H_0\)} on \(\mathfrak B\) if
+\begin{equation}
+\label{eq:annexe-G-equivalence-ancree}
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathcal H_0^{-1}\mathfrak B,
+\qquad
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_Y^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H).
+\end{equation}
+They are \emph{anchored-equivalent} on \(\mathfrak B\), which is written
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\), if they are so at every
+prefix \(\mathcal H_0\in\mathfrak M\), that is, for all the
+cuts \((\mathcal H_0,\mathcal H)\) of the histories of \(\mathfrak B\).
+Like \(\sim_{\mathfrak B,\IWSRes}\), these two relations are
+equalities of functions on a common domain, hence equivalence
+relations. They are distinct from the ordinary equivalence
+\eqref{eq:annexe-G-equivalence}; under suffix compatibility,
+the equivalence anchored at \(\varepsilon\) coincides with it, since
+\eqref{eq:annexe-G-compatibilite-suffixe} and
+\(\Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}\) give
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\varepsilon\cdot\mathcal H\,;\mathcal H)
+=\omega_\IWSRes\bigl(\operatorname{Exec}_{\mathcal H}(X)\bigr)
+=\mathcal R_X^\IWSRes(\mathcal H)\).
 
 \resultstep{lem:G-transport-prefixe}
 \paragraph{Lemma \theproposition{} --- prefix transport.}
@@ -382,18 +471,27 @@ and the identity reduces to
 \right).
 \]
 
-Consequently,
+Consequently, for a terminal readout,
 \begin{equation}
 \label{eq:annexe-G-transport}
 X\sim_{\mathfrak B,\IWSRes}Y
 \quad\Longrightarrow\quad
 \Phi_{\mathcal H_0}(X)
 \sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
-\Phi_{\mathcal H_0}(Y),
+\Phi_{\mathcal H_0}(Y).
 \end{equation}
-provided that, in the case of a path readout,
-the equivalence on \(\mathfrak B\) is defined with the same terminal
-anchoring convention for the prefixed histories.
+For a suffix-compatible path readout, the assumption
+\(X\sim_{\mathfrak B,\IWSRes}Y\) is replaced by the equivalence anchored
+at \(\mathcal H_0\) on \(\mathfrak B\):
+\[
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\]
+The ordinary equivalence does not suffice in general (remark following
+Proposition~\ref{prop:G-congruence-nerode}).
 
 \paragraph{Proof.}
 For a terminal readout, the composition convention gives
@@ -420,19 +518,26 @@ Suffix compatibility
 terminal segment with that of the execution of \(\mathcal H\) from
 \(\Phi_{\mathcal H_0}(X)\), which establishes the same identity.
 
-Now suppose \(X\sim_{\mathfrak B,\IWSRes}Y\), and take
-\(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). By definition,
-\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). The equality of the responses
-on this history, with the declared terminal convention, and then
-the preceding identity applied to \(X\) and to \(Y\), give
+Take \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\); by definition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). For a terminal
+readout, suppose \(X\sim_{\mathfrak B,\IWSRes}Y\): the equality of the
+responses on the history \(\mathcal H_0\cdot\mathcal H\), namely
+\(\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(X))
+=\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(Y))\), and then the identity
+preceding applied to \(X\) and to \(Y\), give
 \[
 \mathcal R_{\Phi_{\mathcal H_0}(X)}^\IWSRes(\mathcal H)
 =
 \mathcal R_{\Phi_{\mathcal H_0}(Y)}^\IWSRes(\mathcal H).
 \]
-Since this equality holds for every continuation of
-\(\mathcal H_0^{-1}\mathfrak B\),
-\eqref{eq:annexe-G-transport} is proved.
+For a suffix-compatible path readout, suppose
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\): the equality
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=\mathcal R_Y^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+and the identity \eqref{eq:annexe-G-identite-transport} applied to \(X\)
+and to \(Y\) give the same equality. Since the latter holds for every
+continuation of \(\mathcal H_0^{-1}\mathfrak B\), the two implications
+are proved.
 \hfill\(\square\)
 
 \paragraph{Scope.}
@@ -456,9 +561,11 @@ it naturally suffices that
 \mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B,
 \]
 that is, that every history of \(\mathfrak B\) remain admissible
-after \(\mathcal H_0\). This sufficient condition is not satisfied
-by most finite budgets; the implication may nevertheless hold
-for certain pairs through a coincidence of their responses.
+after \(\mathcal H_0\). This sufficient condition is not satisfied,
+for example, by the budget of the histories of at most one episode after a
+prefix of one episode: only the empty history then remains admissible.
+The implication may nevertheless hold for certain pairs through a coincidence
+of their responses.
 
 \section{Complete behavioral congruence}
 \label{annexe-histoires-nerode}
@@ -469,46 +576,194 @@ from its definition.
 
 \resultstep{prop:G-congruence-nerode}
 \paragraph{Proposition \theproposition{} --- Nerode congruence.}
-Let \(\IWSRes\) be a terminal readout or a suffix-compatible path
-readout. The relation
-\[
-X\sim_{\mathfrak M,\IWSRes}Y
-\quad\Longleftrightarrow\quad
-\forall\mathcal H\in\mathfrak M,
-\quad
-\mathcal R_X^\IWSRes(\mathcal H)
-=
-\mathcal R_Y^\IWSRes(\mathcal H)
-\]
-is a congruence for the action of the histories: for every
-\(\mathcal H_0\in\mathfrak M\),
-\begin{equation}
-\label{eq:annexe-G-nerode-congruence}
-X\sim_{\mathfrak M,\IWSRes}Y
-\quad\Longrightarrow\quad
-\Phi_{\mathcal H_0}(X)
-\sim_{\mathfrak M,\IWSRes}
-\Phi_{\mathcal H_0}(Y).
-\end{equation}
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  Let \(\IWSRes\) be a terminal readout. The relation
+  \[
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longleftrightarrow\quad
+  \forall\mathcal H\in\mathfrak M,
+  \quad
+  \mathcal R_X^\IWSRes(\mathcal H)
+  =
+  \mathcal R_Y^\IWSRes(\mathcal H)
+  \]
+  is a congruence for the action of histories: for every
+  \(\mathcal H_0\in\mathfrak M\),
+  \begin{equation}
+  \label{eq:annexe-G-nerode-congruence}
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_0}(X)
+  \sim_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_0}(Y).
+  \end{equation}
+\item[\textnormal{(ii)}]
+  Let \(\IWSRes\) be a suffix-compatible path readout.
+  The anchored equivalence \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) is
+  a congruence for the action of histories: for every
+  \(\mathcal H_1\in\mathfrak M\),
+  \[
+  X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_1}(X)
+  \sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_1}(Y),
+  \]
+  and it is contained in \(\sim_{\mathfrak M,\IWSRes}\).
+\end{enumerate}
+
+\paragraph{Remark.}
+For a path readout, \(\sim_{\mathfrak M,\IWSRes}\) is not a
+congruence in general. Consider four states \(x,y,x',y'\) and a single
+episode \(e\), with \(\Phi_e(x)=x'\), \(\Phi_e(y)=y'\), \(x'\) and \(y'\)
+fixed. The execution records, episode by episode, whether an event is
+produced, which happens from \(x\), \(y\) and \(x'\) but not from
+\(y'\); the readout is ``at least one event'', anchored on the terminal
+segment, hence suffix-compatible. Every nonempty history produces an
+event from \(x\) as from \(y\), and the empty history produces
+none: \(x\sim_{\mathfrak M,\IWSRes}y\). The history \(e\)
+on the other hand produces an event from \(x'\) and not from \(y'\):
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\).
 
 \paragraph{Proof.}
 Since \(\mathfrak M\) is the complete free monoid,
 \[
-\mathcal H_0^{-1}\mathfrak M=\mathfrak M.
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M
+\qquad\text{for every }\mathcal H_0\in\mathfrak M.
 \]
-The prefix transport lemma
+(i) The prefix transport lemma
 \eqref{eq:annexe-G-transport} then gives directly
 \eqref{eq:annexe-G-nerode-congruence}.
+
+(ii) Suppose \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) and
+let \(\mathcal H_1,\mathcal H_0,\mathcal H\in\mathfrak M\). The identity
+\eqref{eq:annexe-G-identite-transport}, applied to
+\(\Phi_{\mathcal H_1}(X)\) with the prefix \(\mathcal H_0\), then the
+composition convention \eqref{eq:annexe-G-composition}, then the same
+identity applied to \(X\) with the prefix
+\(\mathcal H_1\cdot\mathcal H_0\), give
+\[
+\mathcal R_{\Phi_{\mathcal H_1}(X)}^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_1\cdot\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_1\cdot\mathcal H_0\cdot\mathcal H\,;\mathcal H),
+\]
+and likewise for \(Y\). The anchored equivalence of \(X\) and \(Y\) at the prefix
+\(\mathcal H_1\cdot\mathcal H_0\) makes the right-hand sides equal; hence
+\(\Phi_{\mathcal H_1}(X)\) and \(\Phi_{\mathcal H_1}(Y)\) are
+anchored-equivalent at every prefix \(\mathcal H_0\). The inclusion follows from the
+coincidence of the equivalence anchored at \(\varepsilon\) with
+the ordinary equivalence (section~\ref{annexe-histoires-transport}).
 \hfill\(\square\)
 
 The quotient
 \[
 \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}
 \]
-is the complete behavioral quotient at the resolution \(\IWSRes\). Two
-distinct classes necessarily possess a separating history;
-two representatives of the same class remain indistinguishable after
-any prior history and under any admissible continuation.
+is the \emph{complete observation quotient} at the resolution
+\(\IWSRes\); two distinct classes necessarily possess a
+separating history. It is the \emph{complete behavioral quotient}
+when its equivalence is a congruence, which is always the case
+for a terminal readout. For a suffix-compatible path
+readout, the quotient
+\(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\) is the
+\emph{anchored complete behavioral quotient}; two of its distinct
+classes possess a separating cut
+\((\mathcal H_0,\mathcal H)\). In these last two cases, two
+representatives of the same class remain indistinguishable after any
+prior history and under any admissible continuation. The anchored
+quotient projects naturally onto the complete observation quotient,
+since \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) is contained in
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+\resultstep{prop:G-ancree-maximalite}
+\paragraph{Proposition \theproposition{} --- place of the anchored equivalence.}
+Let \(\IWSRes\) be a suffix-compatible path readout, on the
+full free monoid \(\mathfrak M\).
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  \emph{Maximality.} Every relation \(\approx\) on \(\mathfrak X\),
+  contained in \(\sim_{\mathfrak M,\IWSRes}\) and compatible with
+  the action of histories (\(X\approx Y\) entails
+  \(\Phi_{\mathcal H_1}(X)\approx\Phi_{\mathcal H_1}(Y)\) for every
+  \(\mathcal H_1\in\mathfrak M\)), is contained in
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\). The anchored equivalence is
+  therefore the largest congruence contained in
+  \(\sim_{\mathfrak M,\IWSRes}\).
+\item[\textnormal{(ii)}]
+  \emph{Coincidence.} The relations
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) and
+  \(\sim_{\mathfrak M,\IWSRes}\) coincide if and only if
+  \(\sim_{\mathfrak M,\IWSRes}\) is a congruence.
+\item[\textnormal{(iii)}]
+  \emph{Projection.} The map
+  \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\to
+  \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}\), which associates with the anchored
+  class of \(X\) its class \([X]_{\mathfrak M,\IWSRes}\), is well defined
+  and surjective; it is injective if and only if the two relations
+  coincide.
+\item[\textnormal{(iv)}]
+  \emph{Strict inclusion.} The inclusion
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\subseteq
+  \sim_{\mathfrak M,\IWSRes}\) is strict in general, and the projection
+  is then not injective.
+\end{enumerate}
+
+\paragraph{Proof.}
+By the identity \eqref{eq:annexe-G-identite-transport}, \(X\) and \(Y\)
+are anchored-equivalent at \(\mathcal H_0\) on \(\mathfrak M\) if and
+only if \(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y)\), since \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\).
+Thus \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) if and only if
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+for every \(\mathcal H_0\in\mathfrak M\).
+
+(i) If \(X\approx Y\), then
+\(\Phi_{\mathcal H_0}(X)\approx\Phi_{\mathcal H_0}(Y)\) for every
+\(\mathcal H_0\), hence
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\),
+and \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) by the preceding
+characterization. With proposition~\ref{prop:G-congruence-nerode}~(ii),
+the anchored equivalence is itself a congruence contained in
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+(ii) If the two relations coincide,
+\(\sim_{\mathfrak M,\IWSRes}\) is a congruence by
+proposition~\ref{prop:G-congruence-nerode}~(ii). Conversely, if
+\(\sim_{\mathfrak M,\IWSRes}\) is a congruence, (i) applied to
+\(\approx\,=\,\sim_{\mathfrak M,\IWSRes}\) gives the missing inclusion.
+
+(iii) The map is well defined by the inclusion of the relations, and
+surjective since every class \([X]_{\mathfrak M,\IWSRes}\) is the image of the anchored class
+of \(X\).
+It is injective if and only if \(X\sim_{\mathfrak M,\IWSRes}Y\)
+entails \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\).
+
+(iv) In the example of the preceding remark,
+\(x\sim_{\mathfrak M,\IWSRes}y\), but
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\); by the
+characterization, \(x\) and \(y\) are not anchored-equivalent, and their
+distinct anchored classes have the same image.
+\hfill\(\square\)
+
+The characterization used in the proof expresses the anchored
+equivalence as the intersection of the inverse images of
+\(\sim_{\mathfrak M,\IWSRes}\) under the transformations
+\(\Phi_{\mathcal H_0}\). On a class \(\mathfrak B\) closed under
+continuation (section~\ref{annexe-histoires-fermetures}), for which
+\(\mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B\) as soon as
+\(\mathcal H_0\in\mathfrak B\), prefix transport likewise gives
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak B,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+for \(\mathcal H_0\in\mathfrak B\), from the ordinary equivalence
+for a terminal readout, and from the equivalence anchored at
+\(\mathcal H_0\) for a suffix-compatible path readout. These
+statements define no new congruence operator: the three
+relations, ordinary equivalence, equivalence anchored at a fixed prefix,
+equivalence anchored at every cut, remain distinct.
 
 The availability of all the continuations is used exactly
 here. The other fundamental results of this appendix remain valid
@@ -583,14 +838,14 @@ the equivalence on an already declared class.
 For a fixed class \(\mathfrak B\) and a fixed resolution \(\IWSRes\), the
 relation \(\sim_{\mathfrak B,\IWSRes}\) depends on no complexity
 function \(c\). By contrast, the depth at which a pair is
-separated does depend on \(c\).
+separated may depend on \(c\).
 
-This independence is a property at fixed class. If the budget is
+This direct independence is a property at fixed class. If the budget is
 itself defined by the complexity, for example
 \(
 \mathfrak B_b^c=\{\mathcal H:c(\mathcal H)\leq b\}
 \), changing \(c\) may change \(\mathfrak B_b^c\), and hence the observation
-quotient. This change passes through the admissible class and not through
+quotient. This indirect dependence passes through the admissible class and not through
 the definition of the equivalence on a given class.
 
 \paragraph{Proof.}
@@ -617,8 +872,9 @@ For a non-equivalent pair, one may on the other hand define
  \mathcal R_Y^\IWSRes(\mathcal H)
 \right\}.
 \end{equation}
-This value changes when \(c\) changes, even if the set of
-separating histories remains the same. Separation therefore answers the
+This value may change when \(c\) changes, even if the set of
+separating histories remains the same; it does not necessarily
+change. Separation therefore answers the
 question \emph{do the systems differ within this protocol?}, whereas
 \(\ell\) answers the question \emph{at what depth does the chosen
 measure make this difference visible?}.
@@ -629,7 +885,10 @@ convention
 \[
 \ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty.
 \]
-The quantity \(\ell\) is thus always relative to the quadruple
+The infimum is not necessarily attained, and \(\ell\) may be zero
+for a separated pair, when separating histories of arbitrarily small
+complexity exist. This quantity must not be confused with the
+event depth of volume~II. The quantity \(\ell\) is thus always relative to the quadruple
 \((X,Y,\mathfrak B,\IWSRes)\), and then to the grading \(c\). It is not
 an absolute invariant of the pair of systems.
 
@@ -662,7 +921,8 @@ then
 \end{equation}
 Any increase in what one can make the system undergo or in what one
 can read may split equivalence classes, but cannot
-merge them.
+merge them. The inclusion is not strict in general: a split is
+possible, not guaranteed.
 
 \paragraph{Proof.}
 Let \(X,Y\in\mathfrak X\) be such that
@@ -712,6 +972,17 @@ and
 The first refinement acts by soliciting the system more; the
 second by reading one and the same solicitation more finely.
 
+For a fixed complexity \(c\), the separation depth
+\eqref{eq:annexe-G-longueur-separation} is antitone under the same
+assumptions: if \(\mathfrak B_1\subseteq\mathfrak B_2\) and
+\(\IWSRes_1\preceq\IWSRes_2\), then
+\(\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)\leq\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y)\),
+since every history of \(\mathfrak B_1\) that separates the pair at the
+resolution \(\IWSRes_1\) also separates it in \(\mathfrak B_2\) at the
+resolution \(\IWSRes_2\), and the infimum is taken over a larger
+set. This antitonicity says nothing about the effect of a change of
+\(c\).
+
 \section{Inverse system of the observation quotients}
 \label{annexe-histoires-systeme-inverse}
 
@@ -745,9 +1016,10 @@ definition \(q_{ji}([X])=[X]\) automatically gives
 \[
 q_{31}=q_{21}\circ q_{32}.
 \]
-Condition (O4) ensures, upstream, that the readout projections
-\(\pi_{ji}\) used to compare the resolutions are themselves
-coherent. The quotients therefore form an inverse system.
+The quotients therefore form an inverse system. This coherence follows
+from the mere inclusion of the equivalence relations; it does not depend
+on (O4), which concerns only the coherence of the readout projections
+\(\pi_{ji}\) used to compare the resolutions.
 
 An element of the inverse limit, when all the levels are formally
 considered, is a coherent family
@@ -758,11 +1030,21 @@ of classes such that each projection of a fine class returns the
 corresponding coarser class. This limit does not assume that
 the filtration stabilizes at a finite budget.
 
+Four objects must be distinguished: (1) the quotient of \(\mathfrak X\)
+by the intersection of the equivalences of the declared levels; (2) the image
+of the canonical map that sends \(X\) to the family of its
+classes, in bijection with (1); (3) the whole projective limit of the
+coherent families, which contains (2) without equality being established;
+(4) the complete behavioral quotient, whose equivalence coincides with
+that of (1), at fixed resolution, when the union of the declared budgets
+is \(\mathfrak M\).
+
 \begin{encadre}[title={The working object}]
 The working object of Book III is the inverse system of the observation
 quotients. A quotient at a fixed budget is a slice of it. The complete
 behavioral quotient is an ideal limit when all the
-continuations and the declared resolution are taken into account.
+continuations and the declared resolution are taken into account; this
+last expression is interpretive.
 \end{encadre}
 
 This formulation avoids two confusions. On the one hand, the absence of a
@@ -788,8 +1070,11 @@ Z_{\mathfrak B,\IWSRes}(Y)
 \quad\Longrightarrow\quad
 X\sim_{\mathfrak B,\IWSRes}Y.
 \end{equation}
-It does not hold automatically after enrichment of the budget or of
-the resolution. Proposition~\ref{prop:G-monotonie-observabilite} authorizes only the implication
+Sufficiency qualifies the summary relative to the level: \(Z\) is said
+to be sufficient for \((\mathfrak B,\IWSRes)\), the index of
+\(Z_{\mathfrak B,\IWSRes}\) recalling this level, which makes it possible to
+compare one and the same summary at several levels. Sufficiency does not hold
+automatically after enrichment of the budget or of the resolution. Proposition~\ref{prop:G-monotonie-observabilite} authorizes only the implication
 in the coarse direction: a summary sufficient at a fine level remains
 sufficient after projection to a less demanding level.
 
@@ -829,15 +1114,20 @@ Definition of
 \addlinespace
 Lemma~\ref{lem:G-transport-prefixe}
 & Minimal class
-& The result transports the equivalence to the class of continuations
+& The result transports the equivalence (anchored at \(\mathcal H_0\)
+  for a path readout) to the class of continuations
   \(\mathcal H_0^{-1}\mathfrak B\), without assuming that it coincides with
   \(\mathfrak B\). \\
 \addlinespace
 Proposition~\ref{prop:G-congruence-nerode}
-& Closure under continuation
-& It ensures
-  \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) and turns the
-  prefix transport into a congruence on the same class. \\
+& Full class \(\mathfrak M\); anchored equivalence for a path readout
+& It uses \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) for every
+  \(\mathcal H_0\). \\
+\addlinespace
+Proposition~\ref{prop:G-ancree-maximalite}
+& Full class \(\mathfrak M\); suffix-compatible path readout
+& It uses the same equality; on a class closed under
+  continuation, only the transport at the prefix of the class remains. \\
 \addlinespace
 Proposition~\ref{prop:G-monotonie-observabilite}
 & Ordered minimal classes
@@ -853,7 +1143,8 @@ Proposition~\ref{prop:G-c-independance-quotient}
 \end{center}
 
 Thus, among these results, only the complete congruence proposition
-requires closure under continuation. The threshold mechanisms, the
+and the proposition that situates the anchored equivalence require the full
+class \(\mathfrak M\). The threshold mechanisms, the
 reductions to a single probe and the boundaries constructed in the following
 chapters can be established in the explicitly declared minimal
 classes.
@@ -916,6 +1207,17 @@ Notation & Meaning \\
 & Equality of the responses of \(X\) and \(Y\) over all of
   \(\mathfrak B\), at the resolution \(\IWSRes\). \\
 \addlinespace
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+& Anchored readout of the terminal segment produced by \(\mathcal H\) in
+  the execution of \(\mathcal H_0\cdot\mathcal H\) (path readout). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)
+& Equivalence anchored at \(\mathcal H_0\): equality of the anchored readouts
+  for every \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\)
+& Equivalence anchored at every prefix \(\mathcal H_0\in\mathfrak M\). \\
+\addlinespace
 \([X]_{\mathfrak B,\IWSRes}\)
 & Observational equivalence class of \(X\). \\
 \addlinespace
@@ -944,14 +1246,17 @@ The framework can be summarized by the following implications:
 \text{prefix transport},
 \]
 \[
-\text{closure under continuation}
+\begin{gathered}
+\text{full class of continuations}
 \Longrightarrow
-\text{Nerode congruence},
+\text{Nerode congruence}\\
+\text{(ordinary: terminal readout; anchored: path readout)},
+\end{gathered}
 \]
 \[
 \text{richer budget or finer resolution}
 \Longrightarrow
-\text{finer quotient},
+\text{finer or equal quotient},
 \]
 \[
 \text{complexity measure}
@@ -966,3 +1271,10 @@ filtration. A summary is never sufficient absolutely, but for a
 declared pair \((\mathfrak B,\IWSRes)\). These formal precautions are
 what subsequently make it possible to speak rigorously of surviving content,
 of the slow state, of the appropriation boundary and of plasticity.
+
+This framework is abstract. Conditions (O1)--(O4), the object
+\(\operatorname{Exec}\), the reference attractor of the binary
+readouts and the pre- or post-jump readout convention are
+assumptions; their verification for a given model is an obligation
+of each instantiation. The complete hybrid instantiation of this framework
+on the network of Book~I is not undertaken in the present volume.

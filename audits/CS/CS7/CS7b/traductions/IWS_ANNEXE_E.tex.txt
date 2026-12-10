@@ -1,0 +1,756 @@
+@@ CS7b-E-137
+The equilibrium \(q_\infty(g)\) is the unique equilibrium of the dynamics of
+\(q\); it is globally attracting, every solution converging to it
+exponentially, with characteristic time
+@@ CS7b-E-303
+R1 transports the quasi-static threshold associated with \(g_\star^0\) by the
+preceding formula when
+@@ CS7b-E-311
+the threshold is inaccessible through a finite increase of \(g\):
+\(g_{\mathrm{eff}}^\infty(g)<g_\star^0\) for every \(g\geq0\), including
+in the equality case, where \(g_\star^0\) is reached only in the limit
+\(g\to\infty\).
+@@ CS7b-E-313
+
+This transport is quasi-static: it concerns the asymptotic effective
+coupling \(g_{\mathrm{eff}}^\infty\) at fixed \(g\), not the
+transient dynamics of the permeability.
+
+\paragraph{Local dynamic transport of the threshold \(g_c^0\).}
+The preceding transport concerns the interface alone. Consider
+now the coupled receiver: the state \((q,x,v,\theta)\) obeys the
+permeability law of section~\ref{annexe-r1-modele} and, for given
+\(q\), the reduced forced system of
+Appendix~\ref{annexe-branche-resistante-appropriation}
+(section~\ref{annexe-resistance-systeme}) taken at strength \(gq\),
+that is, with the continuous writing \(qgw\) instead of \(gw\). The
+subsystem in \(q\) is autonomous. Denote by \(g_c^0\) the threshold
+\(g_c=\beta\tau_{\mathrm{ign}}/(\sqrt2\,w)\) of
+section~\ref{annexe-resistance-gc}. The \emph{coupled rest state} is
+the state
+\[
+\Bigl(q_\infty(g),\,0,\,0,\,\frac{g_{\mathrm{eff}}^\infty(g)\,w}{\beta}\Bigr).
+\]
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-transport-dynamique-R1}{}
+Assume \(\rho>0\), \(\eta>0\), \(w>0\), \(g\geq0\), \(\lambda\geq0\),
+\(1<\zeta(1+\lambda)\), \(\zeta<1\) and \(\beta>0\). Then the coupled
+rest state is an equilibrium of the coupled receiver, and:
+\begin{enumerate}
+\item
+  if \(\gamma_0>0\), \(\gamma_1\geq0\) and
+  \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), the coupled rest state is locally
+  exponentially stable;
+\item
+  if \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), it is unstable.
+\end{enumerate}
+In particular, when \(\rho/(\eta w)>g_c^0\), the coupled rest state is
+locally exponentially stable for \(g<g_c^{R1}\) and unstable for
+\(g>g_c^{R1}\), where \(g_c^{R1}=\rho g_c^0/(\rho-\eta wg_c^0)\); when
+\(\rho/(\eta w)\leq g_c^0\), it is locally exponentially stable
+for every \(g\geq0\) (under \(\gamma_0>0\), \(\gamma_1\geq0\)).
+\end{quote}
+
+\paragraph{Proof.}
+\emph{Equilibria.} The equation of \(q\) depends only on \(q\); it
+vanishes exactly at \(q_\infty(g)\). For \(q=q_\infty(g)\),
+the strength received is \(gq_\infty(g)=g_{\mathrm{eff}}^\infty(g)\): the
+equilibria of the coupled receiver are exactly the
+\((q_\infty(g),z)\), where \(z\) is an equilibrium of the forced system of
+Appendix~\ref{annexe-branche-resistante-appropriation} at strength
+\(g_{\mathrm{eff}}^\infty(g)\). The rest state of the latter being
+\((0,0,g_{\mathrm{eff}}^\infty(g)w/\beta)\), the coupled rest state is an
+equilibrium.
+
+\emph{Jacobian.} Since \(\dot q\) does not depend on \((x,v,\theta)\),
+the Jacobian at the coupled rest state is block triangular:
+\[
+\begin{pmatrix}
+-a_R(g) & 0\\
+(0,\,0,\,gw)^{\top} & J_D
+\end{pmatrix},
+\]
+where \(J_D\) is the Jacobian of the forced system of
+Appendix~\ref{annexe-branche-resistante-appropriation} at its rest state, at strength
+\(g_{\mathrm{eff}}^\infty(g)\). Its spectrum is
+\(\{-a_R(g)\}\cup\operatorname{spec}J_D\), and \(-a_R(g)<0\): the
+permeability mode is always stable. By
+section~\ref{annexe-resistance-gc}, \(\operatorname{spec}J_D\) consists
+of \(-\beta\) and of the roots of
+\(s^2+\Gamma(r_0)s+m(r_0)-\zeta\), with
+\(r_0=\sqrt2\,g_{\mathrm{eff}}^\infty(g)w/\beta\). Under the assumptions
+made, \(\lambda>0\); \(m\) is therefore strictly decreasing on
+\([0,\infty)\), and \(m(\tau_{\mathrm{ign}})=\zeta\). Since \(r_0\geq0\),
+\(m(r_0)>\zeta\) if and only if \(r_0<\tau_{\mathrm{ign}}\),
+that is, \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), and
+\(m(r_0)<\zeta\) if and only if \(g_{\mathrm{eff}}^\infty(g)>g_c^0\).
+
+\emph{Stability.} If \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), \(\gamma_0>0\)
+and \(\gamma_1\geq0\), then \(\Gamma(r_0)>0\) and \(m(r_0)-\zeta>0\): all
+the eigenvalues have strictly negative real part. The coupled vector
+field is not of class \(C^1\) in general, because of the term
+\(|\theta|\) of the friction; it is however Fréchet differentiable
+at the coupled rest state, including for \(g=0\), where the trace at rest is
+zero. The linearization principle, which requires only this
+pointwise differentiability, gives local exponential stability.
+
+\emph{Instability.} If \(g_{\mathrm{eff}}^\infty(g)>g_c^0\), then
+\(m(r_0)-\zeta<0\) and the characteristic polynomial of the \((x,v)\) block
+has a strictly positive real root. Since
+\(g_{\mathrm{eff}}^\infty(g)>g_c^0>0\), the trace at rest is strictly
+positive; the vector field is of class \(C^1\) on a ball around the rest state,
+and an eigenvalue with strictly positive real part entails
+instability.
+
+\emph{Transported threshold.} The function \(g\mapsto g_{\mathrm{eff}}^\infty(g)\)
+is strictly increasing. When \(\rho>\eta wg_c^0\),
+\(g_{\mathrm{eff}}^\infty(g)<g_c^0\) if and only if \(g<g_c^{R1}\),
+and the reverse inequality holds if and only if \(g>g_c^{R1}\)
+(proposition~\ref{prop:E-transport-seuil-R1}). When
+\(\rho\leq\eta wg_c^0\), \(g_{\mathrm{eff}}^\infty(g)<g_c^0\) for every
+\(g\geq0\). \hfill\(\square\)
+
+\paragraph{Spectral transport of the Hopf condition.}
+The same triangular structure holds at every coupled equilibrium with
+strictly positive trace: such an equilibrium is written \((q_\infty(g),z)\), where
+\(z\) is an equilibrium of the forced system at strength
+\(g_{\mathrm{eff}}^\infty(g)\), and the spectrum of the coupled Jacobian is
+\(\{-a_R(g)\}\cup\operatorname{spec}J(z)\). A pair of purely imaginary
+eigenvalues of \(J(z)\), as characterized by the Hopf
+condition of section~\ref{annexe-resistance-hopf-condition}, is therefore
+a pair of eigenvalues of the coupled Jacobian, and
+conversely. Only this spectral condition is transported.
+
+\paragraph{Scope.}
+These statements concern the coupled receiver and not the interface alone;
+they complement the quasi-static transport without replacing it. Nothing is
+asserted at the critical threshold \(g_{\mathrm{eff}}^\infty(g)=g_c^0\). For
+Hopf, no bifurcation, no periodic orbit and no orbital stability
+are established. The basins of attraction, transient
+ignitions, appropriation and the absence of hysteresis of the complete coupled
+system are not treated; local asymptotic stability does not exclude
+the transient effects of the initial window
+(section~\ref{annexe-r1-fenetre-initiale}).
+@@ CS7b-E-418
+Under the assumptions of the model, \(\rho>0\), \(\eta>0\), \(g\geq0\), and
+for \(w>0\), one has \(a_R(g)=\rho+\eta gw>0\). For every initial value
+\(q_0\), the excess is therefore integrable on \((0,\infty)\), and its
+total integral is
+@@ CS7b-E-461
+unique equilibrium \(q_\infty(g)\), globally attracting, toward which
+every solution converges exponentially.
+@@ CS7b-E-465
+hysteresis of the interface itself: the uniqueness and attractivity of the
+equilibrium concern the \(q\) subsystem. They do not extend
+to the receiver forced by \(g_{\mathrm{eff}}^\infty(g)\), which may possess
+coexisting equilibria at the same value of \(g\); such a
+coexistence belongs to the dynamics of the receiver, not of the interface.
+@@ CS7b-E-722
+The first-passage time \(\Delta\in(0,\infty]\) is the smallest
+time \(t>0\) such that
+@@ CS7b-E-726
+p(t)=\Theta,
+@@ CS7b-E-728
+
+if there is one, and \(\Delta=\infty\) otherwise. When \(r_P<1\),
+\(p_0<\Theta\); the set of times \(t>0\) at which \(p(t)=\Theta\) is
+then, if nonempty, closed and bounded away from \(0\), so that its
+smallest element exists and is strictly positive. The next Kairos event
+occurs at time \(\Delta\) when the latter is finite; when
+\(\Delta=\infty\), no new event occurs. An absent
+passage time is never identified with a zero time.
+@@ CS7b-E-794
+g_K=0.03607.
+@@ CS7b-E-798
+This value corresponds to \(w=0.98006\), the parameterization of the reference
+protocol of Appendix~\ref{annexe-methodes-validations-numeriques}; the
+same formula gives \(0.03608\) with the value \(w=\tanh(2.2959)\)
+of the historical scripts.
+
+@@ CS7b-E-801
+
+\paragraph{Domain of the characterization.}
+This characterization is understood on the domain
+\[
+\{\,0\leq\chi\leq\chi_\infty,\ p<\Theta\,\}.
+\]
+The interval \([0,\chi_\infty]\) is invariant under the flow of \(\chi\)
+and under the jumps \(\chi\mapsto(1-r_\chi)\chi\), \(0\leq r_\chi\leq1\).
+For \(g\leq g_K\), \(\chi_0\leq\chi_\infty\) and \(p_0<\Theta\), the
+pressure satisfies
+\[
+p(t)\leq e^{-\kappa_3t}p_0+p_\infty\left(1-e^{-\kappa_3t}\right)<\Theta
+\qquad(t\geq0),
+\]
+and no first passage occurs. For \(g>g_K\), a finite first passage
+occurs from every \(p_0<\Theta\), whatever the initial load
+\(\chi_0\). The condition \(p<\Theta\) is not invariant under
+the uninterrupted flow when \(g>g_K\): the pressure reaches
+\(\Theta\), which triggers an event, after which
+\(p=r_P\Theta<\Theta\). When \(\chi_0>\chi_\infty\), nothing is
+asserted here about the number or the finiteness of the events, beyond
+this first passage.
+
+The event activity is said to be sustained when it comprises
+infinitely many events whose times diverge. This notion is
+distinct from the mere existence of a first passage from each
+post-event state: the present section establishes the latter, and its
+iteration, made possible by the invariance of \([0,\chi_\infty]\) and the
+return \(p=r_P\Theta<\Theta\) after each jump; the following
+proposition adds the divergence of the times.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-gK-premiers-passages}{}
+Assume \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\) and \(w>0\).
+\begin{enumerate}
+\item
+  \emph{Asymptotic pressure.} For every real \(g\),
+  \(p_\infty=\Theta\) if and only if \(g=g_K\), and
+  \(p_\infty>\Theta\) if and only if \(g>g_K\).
+\item
+  \emph{First passage.} Let \(p_0<\Theta\). If \(g>g_K\), the first
+  passage of \(p\) at the threshold \(\Theta\) from \((\chi_0,p_0)\) exists,
+  for every real load \(\chi_0\). If \(g\leq g_K\) and
+  \(\chi_0\leq\chi_\infty\), it does not exist.
+\item
+  \emph{Sequence of first passages.} Assume moreover \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\), \(g>g_K\) and \(\chi_0\in[0,\chi_\infty]\). There
+  exist sequences \((\chi_n)_{n\geq0}\) and \((\Delta_n)_{n\geq0}\)
+  such that \(\chi_n\in[0,\chi_\infty]\), \(\Delta_n\) is the
+  first-passage time from \((\chi_n,r_P\Theta)\),
+  \(\chi_{n+1}=(1-r_\chi)\chi(\Delta_n)\), where \(\chi(\cdot)\) starts
+  from \(\chi_n\), and
+  \[
+  \Delta_n\geq\frac{(1-r_P)\Theta}{c_\chi\chi_\infty}>0
+  \qquad(n\geq0).
+  \]
+  In particular, \(\sum_{k<n}\Delta_k\to+\infty\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Proof.}
+(1) One has \(p_\infty-\Theta=(c_\chi w/(\kappa_3\lambda_\chi))(g-g_K)\),
+with strictly positive coefficient.
+
+(2) If \(g>g_K\), the explicit solution of
+section~\ref{annexe-r2-solution-pression} tends to \(p_\infty>\Theta\),
+whatever \(\chi_0\); the set of \(t\geq0\) such that
+\(p(t)\geq\Theta\) is therefore nonempty, closed by continuity, and does not
+contain \(0\). Its smallest element \(\Delta\) is strictly
+positive, satisfies \(p(\Delta)=\Theta\) and \(p(t)<\Theta\) on
+\([0,\Delta)\). If \(g\leq g_K\) and \(\chi_0\leq\chi_\infty\), then
+\(\chi(t)\leq\chi_\infty\) for every \(t\geq0\), and the upper bound of the
+preceding paragraph gives \(p(t)<\Theta\) for every \(t\geq0\).
+
+(3) Since \(r_P<1\) and \(\Theta>0\), \(r_P\Theta<\Theta\); by (2),
+a first passage exists from every load. The sequences are defined by
+induction, choosing at each step the first passage, which is
+unique. The interval \([0,\chi_\infty]\) is invariant under the flow of
+\(\chi\) and under the jump \(\chi\mapsto(1-r_\chi)\chi\): all the
+loads \(\chi_n\) remain in it. On this domain, with \(p_0=r_P\Theta\geq0\),
+the pressure remains nonnegative and
+\(\dot p=c_\chi\chi-\kappa_3p\leq c_\chi\chi_\infty\); hence
+\(p(t)\leq r_P\Theta+c_\chi\chi_\infty t\). At \(t=\Delta_n\), one obtains
+\((1-r_P)\Theta\leq c_\chi\chi_\infty\Delta_n\). Finally
+\(c_\chi\chi_\infty>0\), since \(g>g_K>0\); the dwell times are
+uniformly bounded below and their sum diverges. \hfill\(\square\)
+
+\paragraph{Scope.}
+The proposition establishes, for the reduced model at rest, an infinite sequence
+of events whose times diverge: this is sustained activity in the
+preceding sense, obtained as a sequence of first passages. It does not
+recompose these first passages into a hybrid execution of the core,
+and the divergence of the times is proved by the uniform dwell time
+proper to this model, not deduced from a general theory. Nothing
+is asserted for \(\chi_0>\chi_\infty\) beyond the first passage, nor
+about the convergence of the sequence \((\chi_n)\) toward a cycle.
+@@ CS7b-E-818
+\(\Delta_n\in(0,\infty]\) until the next event is the time of
+first passage of
+@@ CS7b-E-822
+p(t;\chi_n^+,r_P\Theta)
+@@ CS7b-E-824
+
+at the threshold \(\Theta\).
+@@ CS7b-E-856
+This relation, defined at the loads \(\chi_n^+\) for which
+\(\Delta_n\) is finite, defines a scalar return map
+@@ CS7b-E-958
+This is a transcendental scalar equation in \(\Delta\). An
+interface cycle is the datum of a finite period \(\Delta\),
+first-passage time from the post-event state, which satisfies
+this equation, and of the associated load \(\chi_\ast^-(\Delta)\).
+Several solutions of the period equation are not excluded by the
+results established here.
+@@ CS7b-E-960
+\begin{quote}
+\resultheading{Proposition}{prop:E-existence-cycle-R2}{}
+Assume \(\lambda_\chi>0\), \(\kappa_\chi>0\), \(\kappa_3>0\),
+\(\Theta>0\), \(w>0\), \(0\leq r_\chi\leq1\) and \(r_P<1\).
+\begin{enumerate}
+\item
+  If \(g>g_K\), the interface admits a cycle: there exists \(\Delta>0\) such
+  that \(\Delta\) is the first-passage time from
+  \((\chi_\ast^+(\Delta),r_P\Theta)\) and that the load
+  \(\chi_\ast^-(\Delta)\) is reproduced after a jump and a flow of
+  duration \(\Delta\). The load \(\chi_\ast^+(\Delta)\) is then a fixed
+  point of the return map \(\mathcal R_g\).
+\item
+  For \(g\geq0\), the interface admits a cycle if and only if
+  \(g>g_K\).
+\end{enumerate}
+\end{quote}
+
+\paragraph{Proof.}
+\emph{Reduction to the period equation.} For \(\Delta>0\), the
+denominator \(1-(1-r_\chi)e^{-\lambda_\chi\Delta}\) is strictly
+positive, and the closure relation of the load has the unique solution
+\(\chi_\ast^-(\Delta)\). For \(g\geq0\), \(\chi_\ast^+(\Delta)\) and
+\(\chi_\ast^-(\Delta)\) belong to \([0,\chi_\infty]\). The
+\emph{period gap} is the function
+\(\Delta\mapsto p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)-\Theta\)
+on \((0,\infty)\). A period \(\Delta>0\) that annihilates the period gap
+is a first-passage time. Indeed, for an initial load
+\(\chi_0\leq\chi_\infty\), the load remains \(\leq\chi_\infty\) and
+\[
+\frac{\mathrm d}{\mathrm dt}\Bigl(e^{\kappa_3t}\dot p(t)\Bigr)
+=
+c_\chi e^{\kappa_3t}\bigl(gw-\lambda_\chi\chi(t)\bigr)\geq0 .
+\]
+Let \(t_1\in(0,\Delta]\) be the first time at which \(p\) reaches \(\Theta\),
+which exists since \(p(0)=r_P\Theta<\Theta=p(\Delta)\). By the mean value
+theorem, \(\dot p(s)>0\) at some point \(s\in(0,t_1)\); the
+quantity \(e^{\kappa_3t}\dot p(t)\) being nondecreasing, \(\dot p>0\) on
+\([s,\infty)\), and \(p\) is strictly increasing there. If one had
+\(t_1<\Delta\), one would have \(p(\Delta)>p(t_1)=\Theta\): hence
+\(t_1=\Delta\). Thus, for \(g\geq0\), the cycles are exactly the
+strictly positive zeros of the period gap, with the load
+\(\chi_\ast^-(\Delta)\).
+
+\emph{Existence for \(g>g_K\).} The period gap is continuous on
+\((0,\infty)\). Since \(\chi_\ast^+(\Delta)\in[0,\chi_\infty]\),
+\[
+r_P\Theta e^{-\kappa_3\Delta}
+\leq
+p\bigl(\Delta;\chi_\ast^+(\Delta),r_P\Theta\bigr)
+\leq
+r_P\Theta e^{-\kappa_3\Delta}+p_\infty\bigl(1-e^{-\kappa_3\Delta}\bigr),
+\]
+whence the period gap tends to \(-(1-r_P)\Theta<0\) as
+\(\Delta\to0^+\),
+uniformly in \(r_\chi\in[0,1]\). As \(\Delta\to\infty\), the mere
+bound \(|\chi_\ast^+(\Delta)-\chi_\infty|\leq\chi_\infty\) and the
+decay of the exponential terms of the solution, in both cases
+\(\kappa_3\neq\lambda_\chi\) and \(\kappa_3=\lambda_\chi\), give
+its convergence to \(p_\infty-\Theta>0\). The intermediate value
+theorem provides a zero \(\Delta>0\). The load
+\(\chi_\ast^+(\Delta)\) is fixed for \(\mathcal R_g\) by construction.
+
+\emph{Absence for \(0\leq g\leq g_K\).} A cycle would require a first
+passage from \((\chi_\ast^+(\Delta),r_P\Theta)\), with
+\(\chi_\ast^+(\Delta)\leq\chi_\infty\) and \(r_P\Theta<\Theta\);
+proposition~\ref{prop:E-gK-premiers-passages} excludes it.
+\hfill\(\square\)
+
+\paragraph{Scope.}
+The proposition establishes existence, not uniqueness: several zeros of
+the period gap are not excluded. It establishes neither the attractivity of the
+cycle, nor the convergence of the sequence of first passages of
+proposition~\ref{prop:E-gK-premiers-passages} toward a cycle, nor any
+canonical selection of a cycle, or selection continuous in \(g\). For the parameters
+studied and \(g>g_K\), numerical solution gives an interface
+cycle, attracting in the simulations. The uniqueness and attractivity
+of the cycle for every admissible value of the parameters are not
+proved here (\S\,\ref{annexe-interfaces-limites}).
+
+\paragraph{Three characterizations of \(g_K\).}
+The threshold \(g_K\), defined algebraically by \(p_\infty=\Theta\), thus admits
+three proved characterizations, each under its own assumptions:
+\begin{itemize}
+\item
+  \emph{asymptotic pressure threshold}: \(p_\infty>\Theta\) if and
+  only if \(g>g_K\), for every real \(g\)
+  (proposition~\ref{prop:E-gK-premiers-passages}, point~1);
+\item
+  \emph{threshold of event activity on the invariant domain}:
+  from \(p_0<\Theta\), a first passage exists for \(g>g_K\) and
+  every load, and does not exist for \(g\leq g_K\) and
+  \(\chi_0\leq\chi_\infty\); under \(0\leq r_P<1\),
+  \(0\leq r_\chi\leq1\) and \(\chi_0\in[0,\chi_\infty]\), the first
+  passages repeat at diverging times (same proposition,
+  points~2 and~3);
+\item
+  \emph{exact threshold of existence of a cycle}: for \(g\geq0\),
+  \(0\leq r_\chi\leq1\) and \(r_P<1\), a cycle exists if and only if
+  \(g>g_K\) (proposition~\ref{prop:E-existence-cycle-R2}).
+\end{itemize}
+Nothing is asserted for \(g<0\) beyond the first point, nor for
+\(\chi_0>\chi_\infty\) beyond the existence of the first passage. The
+value \(g_K=0.03607\) is only an evaluation of the formula at the
+reference parameters.
+
+The expression \emph{interface cycle} is reserved for the periodic
+orbit of the subsystem \((\chi,p)\), and the expression \emph{periodic
+rest state} for the solution \(x=v=0\) carried by this cycle. The attractivity
+of the former and the Floquet stability of the latter are two distinct
+properties.
+@@ CS7b-E-1100
+On every admissible interface cycle of R2, the trace being in stationary regime, without assuming uniqueness or attractivity of the cycle,
+@@ CS7b-E-1162
+Along a fixed interface cycle, the linearization of the
+state dynamics around the rest state is
+@@ CS7b-E-1193
+The matrix \(A_g(t)\) is periodic with period \(\Delta\), the period of the chosen cycle.
+@@ CS7b-E-1235
+The index \(g\) is an abbreviation. The matrix \(A_g\), the fundamental
+matrix \(\Phi_g\) and the monodromy \(\mathcal M_g\) are attached
+to an interface cycle \((\Delta,\chi_\ast^-(\Delta))\) of parameter
+\(g\), and \(\mathcal M_g\) reads
+\(\mathcal M(\Delta,\chi_\ast^-(\Delta))\). The uniqueness of the cycle not being
+proved, this notation presupposes a selection of a cycle for
+each \(g\); no canonical selection, nor any selection continuous in \(g\), is
+established. In the computations, the cycle is the one provided by numerical
+solution.
+
+@@ CS7b-E-1251
+
+The numerical value of \(g_F\) (Appendix~\ref{annexe-num-objet}, section~\ref{annexe-num-floquet})
+is computed according to a declared reference protocol: \(r_V=0.5\),
+\(w=0.98006\), cycle given by the period equation and monodromy
+\(R_V\Phi(\Delta)\). On a finite grid of values of \(g\), a single
+sign change of \(\rho_{\mathrm{sp}}-1\) was detected, with a real
+critical multiplier equal to \(+1\); this finding does not exclude
+other crossings, and the computed spectral radius is not
+monotone in \(g\) on this grid. The existence of a crossing
+is thus established only numerically; its uniqueness, its analytical
+location and the monotonicity of the spectral radius in \(g\) are not
+established.
+@@ CS7b-E-1271
+
+At the rest state \(x=v=0\), the \((x,v)\) components of the vector field vanish for
+every value of the trace, and the variation of the trace does not enter, at
+first order, into the equations of \((x,v)\). At frozen trace, these
+equations equal exactly the linear part \(A_g\) augmented by a
+higher-order remainder \(\zeta(\tanh x-x)\). The reduction is therefore
+triangular: the timing of the events and the trace are imposed by the
+chosen cycle, and the variables \((x,v)\) undergo them without feedback.
+That the timing is fixed by \((\chi,p)\) independently of \((x,v)\)
+is a modeling assumption, not a theorem. The reduced impulsive linear
+model is \(\dot y=A_g(t)y\) on \([0,\Delta]\), glued by
+\(y^+=R_Vy^-\) at the times \(k\Delta\).
+@@ CS7b-E-1280
+Book II.
+
+\subsection{Determinant, Schur--Jury criterion and decay}
+\label{annexe-r2-monodromie-analytique}
+
+The statements of this subsection concern the reduced impulsive linear
+model, for a given period \(\Delta>0\) and a given pre-event load
+\(\chi^-\): the trace profile is
+\(\theta_\ast(t)=\theta_\infty^+e^{-\beta t}\) on \([0,\Delta]\), with
+\(\theta_\infty^+=\kappa_Q\chi^-/(1-e^{-\beta\Delta})\), and
+\(\mathcal M=R_V\Phi(\Delta)\). They hold in particular for an interface
+cycle \((\Delta,\chi_\ast^-(\Delta))\), whatever the cycle
+chosen when several exist; no family of monodromies indexed
+by \(g\) alone is introduced. The friction is written
+\(\Gamma(\sqrt2\,|\theta_\ast|)=\gamma_0+\sqrt2\,\gamma_1|\theta_\ast|\),
+as in Appendix~\ref{annexe-reduction-homogene-paysage}, without any
+sign assumption on the trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-determinant-monodromie}{}
+Assume \(\lambda\geq0\), \(\gamma_0>0\), \(\gamma_1\geq0\),
+\(0\leq r_V\leq1\) and \(\Delta>0\).
+\begin{enumerate}
+\item
+  \(\displaystyle
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\int_0^\Delta\Gamma\bigl(\sqrt2\,|\theta_\ast(t)|\bigr)\,\mathrm dt\Bigr)\),
+  and \(0\leq\det\mathcal M\leq r_Ve^{-\gamma_0\Delta}<1\).
+\item
+  If \(\beta>0\), then \(\beta\int_0^\Delta\theta_\ast(t)\,\mathrm dt
+  =\kappa_Q\chi^-\). If moreover \(\kappa_Q\chi^-\geq0\),
+  \[
+  \det\mathcal M
+  =
+  r_V\exp\Bigl(-\gamma_0\Delta-\frac{\sqrt2\,\gamma_1\kappa_Q\chi^-}{\beta}\Bigr).
+  \]
+  On an interface cycle, the parameters \(\lambda_\chi\),
+  \(\kappa_\chi\), \(\kappa_3\), \(\Theta\), \(w\) being strictly
+  positive, with \(\kappa_Q\geq0\), \(g\geq0\) and \(r_\chi\geq0\), one has
+  \(\chi_\ast^-(\Delta)\geq0\), and this form applies.
+\item
+  \emph{Reduced Schur--Jury criterion.}
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) if and only if
+  \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\).
+\item
+  \emph{Critical multipliers.} Every non-real multiplier has
+  modulus strictly less than \(1\). A multiplier of modulus \(1\)
+  equals \(+1\) or \(-1\). If all the multipliers have modulus
+  \(\leq1\) without \(\rho_{\mathrm{sp}}(\mathcal M)<1\), then \(+1\)
+  or \(-1\) is a multiplier.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Proof.}
+(1) The trace of \(A(t)\) equals \(-\Gamma(\sqrt2\,|\theta_\ast(t)|)\), and
+\(t\mapsto A(t)\) is continuous on \([0,\Delta]\). Liouville's formula
+gives
+\(\det\Phi(\Delta)=\exp\bigl(\int_0^\Delta\operatorname{tr}A\bigr)\), and
+\(\det R_V=r_V\). Since
+\(\Gamma(\sqrt2\,|\theta|)\geq\gamma_0\) for \(\gamma_1\geq0\), whatever
+the sign of \(\theta\), the integral is at least
+\(\gamma_0\Delta\); finally \(r_V\leq1\) and \(e^{-\gamma_0\Delta}<1\).
+
+(2) One has
+\(\int_0^\Delta\theta_\ast=\theta_\infty^+(1-e^{-\beta\Delta})/\beta
+=\kappa_Q\chi^-/\beta\): this is the balance identity, already underlying
+proposition~\ref{prop:E-trace-moyenne-R2}. If \(\kappa_Q\chi^-\geq0\),
+the profile is nonnegative, \(|\theta_\ast|=\theta_\ast\), and the integral of the
+friction equals \(\gamma_0\Delta+\sqrt2\,\gamma_1\kappa_Q\chi^-/\beta\).
+On a cycle, \(\chi^-=\chi_\ast^-(\Delta)\); for \(g\geq0\) and
+\(r_\chi\geq0\), its numerator is nonnegative and its denominator
+strictly positive, hence \(\chi_\ast^-(\Delta)\geq0\).
+
+(3) Let \(\mu^2-T\mu+D\) be the characteristic polynomial of a real
+\(2\times2\) matrix, with trace \(T\) and determinant \(D\). Its two roots
+have modulus \(<1\) if and only if \(|D|<1\) and \(|T|<1+D\). If
+the roots are non-real, \(|\mu|^2=D\) and \(T^2<4D\), hence
+\(|T|<2\sqrt D\leq1+D\): the condition is equivalent to \(D<1\). If they are
+real, \((1-\mu_1)(1-\mu_2)=1-T+D\), \((1+\mu_1)(1+\mu_2)=1+T+D\) and
+\(\mu_1\mu_2=D\); these three quantities control the position of the roots
+relative to \(1\) and to \(-1\), and \(|D|<1\) excludes that both
+roots lie on the same outer side. Here
+\(0\leq\det\mathcal M<1\) by (1): the condition reduces to
+\(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\). No assumption of
+diagonalizability, nor of invertibility of \(R_V\), is used.
+
+(4) The non-real multipliers are conjugate, with squared modulus
+\(\det\mathcal M<1\). A multiplier of modulus \(1\) is therefore real,
+equal to \(\pm1\). If \(\rho_{\mathrm{sp}}(\mathcal M)<1\) is false, a
+multiplier has modulus \(\geq1\); under the assumption made, it has
+modulus \(1\), hence equals \(\pm1\). \hfill\(\square\)
+
+\begin{quote}
+\resultheading{Proposition}{prop:E-decroissance-monodromie}{}
+Assume \(\lambda\geq0\) and \(\Delta>0\).
+\begin{enumerate}
+\item
+  If \(\rho_{\mathrm{sp}}(\mathcal M)<1\), there exist \(C>0\) and
+  \(\omega>0\) such that every solution \(y\) of the reduced impulsive
+  linear model satisfies, for every \(k\in\mathbb N\) and every
+  \(s\in[0,\Delta]\),
+  \[
+  \|y_k(s)\|\leq Ce^{-\omega(k\Delta+s)}\|y_0(0)\|,
+  \]
+  where \(y_k(s)\) denotes the state at physical time \(k\Delta+s\) along
+  the \(k\)-th period. For \(s=0\), this is the post-jump state at
+  \(k\Delta\); for \(s=\Delta\), the pre-jump state at \((k+1)\Delta\).
+\item
+  If a root \(\mu\) of the characteristic polynomial of \(\mathcal M\)
+  satisfies \(|\mu|>1\), there exists a real initial state whose sequence of
+  post-jump states is unbounded.
+\end{enumerate}
+\end{quote}
+
+\paragraph{Proof.}
+(1) If \(\rho_{\mathrm{sp}}(\mathcal M)<1\), there exist \(C_1>0\) and
+\(r\in(0,1)\) such that \(\|\mathcal M^kz\|\leq C_1r^k\|z\|\). By
+continuity of \(A\) on \([0,\Delta]\) and Grönwall,
+\(\|\Phi(s)z\|\leq C_2\|z\|\) for \(s\in[0,\Delta]\). Since
+\(y_k(s)=\Phi(s)\mathcal M^ky_0(0)\), one obtains
+\(\|y_k(s)\|\leq C_1C_2r^k\|y_0(0)\|\). With
+\(\omega=-\log r/\Delta\) and \(C=C_1C_2e^{\omega\Delta}\), one has
+\(r^k=e^{-\omega k\Delta}\leq e^{\omega\Delta}e^{-\omega(k\Delta+s)}\).
+The two conventions, pre-jump and post-jump, fall under the same statement.
+
+(2) If \(\mu\) is real, a real eigenvector \(z\) gives
+\(\|\mathcal M^kz\|=|\mu|^k\|z\|\). Otherwise, the real part or the
+imaginary part of a complex eigenvector provides a real state whose
+iterates are unbounded. The post-jump states are the
+\(\mathcal M^kz\). \hfill\(\square\)
+
+\paragraph{Scope.}
+Liouville's formula of point~1 and the exact identity of point~2 of
+proposition~\ref{prop:E-determinant-monodromie} use neither
+\(\gamma_0>0\), nor \(\gamma_1\geq0\), nor \(0\leq r_V\leq1\); these
+assumptions serve only for the bound \(\det\mathcal M<1\) and for
+points~3 and~4. Point~2 of
+proposition~\ref{prop:E-decroissance-monodromie} is an instability of the
+reduced impulsive linear model alone: no nonlinear instability
+of the periodic rest state is deduced from it.
+The contraction of the determinant does not establish stability:
+\(\det\mathcal M<1\) does not entail \(\rho_{\mathrm{sp}}(\mathcal M)<1\),
+since a real multiplier may have modulus greater than \(1\) if
+the other is small. Linear stability is characterized by criterion
+(3), which remains to be evaluated on the chosen cycle; the value of \(g_F\)
+below comes from this numerical computation. The characterization of the
+critical multipliers is pointwise: it describes a given monodromy
+and is not a bifurcation theorem. It says neither which
+sign \(\pm1\) appears, nor whether there is a crossing of the unit
+circle as \(g\) varies, nor where it takes place. These statements concern only
+the reduced impulsive linear model: neither the nonlinear stability of the
+periodic rest state, nor the complete hybrid core, nor saltation are
+treated.
+@@ CS7b-E-1285
+Numerical computation of the dominant multiplier, according to the reference
+protocol of Appendix~\ref{annexe-num-objet}
+(section~\ref{annexe-num-floquet}), gives
+@@ CS7b-E-1289
+g_F\simeq0.0753.
+@@ CS7b-E-1292
+
+The historical value \(0.0763\), reproduced, corresponds to a computation
+without relaxation of the velocity at the Kairos event (\(r_V=1\)); its provenance is
+documented in the same section.
+@@ CS7b-E-1296
+It is distinct from \(g_K\), and the numerical comparison gives
+@@ CS7b-E-1307
+the interface already produces sustained events. At the points of the
+grid examined in this interval, the computed dominant multiplier
+is less than \(1\): the periodic rest state is linearly stable there
+in the variables \((x,v)\), in the reduction considered. This finding
+holds only for these points; no stability is established on the whole
+interval.
+@@ CS7b-E-1321
+
+This identity is an exact change of variable: it follows from
+the diagonal reduction \(r_\ast=\sqrt2\,\theta_\ast\), the friction and
+the stiffness being evaluated at \(\sqrt2\,\theta\). Only its use below
+is a matter of approximation.
+@@ CS7b-E-1335
+g_F^{qs}\simeq0.0760.
+@@ CS7b-E-1339
+Evaluated with the parameters of the reference protocol of \(g_F\), this
+approximate threshold does not depend on \(r_V\). The relative discrepancy with the
+Floquet computation is about
+@@ CS7b-E-1342
+\frac{g_F^{qs}-g_F}{g_F}\simeq+1\,\%.
+@@ CS7b-E-1345
+The separation of time scales gives only a heuristic justification of it.
+At the threshold,
+@@ CS7b-E-1348
+\Delta(g_F)
+\simeq4.54,
+@@ CS7b-E-1356
+\simeq8.3;
+@@ CS7b-E-1359
+the ratio \(\beta\Delta\simeq0.55\) is not small. Over one cycle, the
+trace varies by a factor \(e^{\beta\Delta}\simeq1.7\) and passes on
+either side of \(\theta_{\mathrm{ign}}\). The closeness of \(g_F^{qs}\) and
+of \(g_F\) is therefore a numerical finding at the reference parameters;
+no analytical estimate of the quasi-static error is established.
+@@ CS7b-E-1385
+means that the coupling exceeds the numerical value \(g_F\)
+(Appendix~\ref{annexe-num-objet}). At the points of the grid examined
+beyond \(g_F\), the computed dominant multiplier exceeds \(1\).
+No linear instability of the periodic rest state in the Floquet
+reduction follows in general for \(g>g_F\): neither the uniqueness of the
+crossing, nor the absence of other crossings, nor the monotonicity
+of the spectral radius in \(g\) are established.
+@@ CS7b-E-1491
+g_{\mathrm{app}}^{R2}(x_0;\mathcal P)
+@@ CS7b-E-1493
+0.30
+<
+g_H^{R2},
+@@ CS7b-E-1496
+the last inequality being meaningful if this threshold exists. This chain is
+numerical; the analytical ordering of the four thresholds is not established.
+@@ CS7b-E-1510
+0.03607
+@@ CS7b-E-1516
+0.0753
+@@ CS7b-E-1537
+g_F^{qs}\simeq0.0760
+@@ CS7b-E-1540
+is an approximation of \(g_F\), not an additional object. The
+values of \(g_{\mathrm{app}}^{R2}\) and the bound on \(g_H^{R2}\)
+come from historical experiments that have not been recomputed
+under the reference protocol of \(g_F\); the chain above therefore compares
+values taken from different protocols.
+@@ CS7b-E-1615
+  the local dynamic transport of the threshold \(g_c^0\) for the coupled
+  receiver, local exponential stability and instability on either
+  side of the transported threshold, and the spectral transport of the Hopf
+  condition (proposition~\ref{prop:E-transport-dynamique-R1});
+@@ CS7b-E-1617
+  the absence of hysteresis in minimal R1;
+@@ CS7b-E-1619
+  the explicit solutions for \(\chi\) and \(p\) between two events;
+@@ CS7b-E-1621
+  the exact formula for \(g_K\) and its three characterizations: asymptotic
+  pressure, first passage, existence of a cycle;
+@@ CS7b-E-1623
+  for \(g>g_K\), an infinite sequence of first passages at diverging
+  times from every load in \([0,\chi_\infty]\)
+  (proposition~\ref{prop:E-gK-premiers-passages});
+@@ CS7b-E-1625
+  the return map for \(\chi\);
+@@ CS7b-E-1627
+  the transcendental characterization of \(\Delta\);
+@@ CS7b-E-1629
+  the existence of an interface cycle if and only if \(g>g_K\),
+  for \(g\geq0\) (proposition~\ref{prop:E-existence-cycle-R2});
+\item
+  the affine trace map;
+\item
+  the exact formula for its time average and the balance identity of
+  the trace;
+\item
+  the construction of the reduced monodromy matrix, the formula for its
+  determinant, the reduced Schur--Jury criterion, the pointwise
+  characterization of the critical multipliers
+  (proposition~\ref{prop:E-determinant-monodromie}), the exponential
+  decay in physical time in the regime
+  \(\rho_{\mathrm{sp}}(\mathcal M)<1\) and the linear instability when a
+  multiplier has modulus \(>1\)
+  (proposition~\ref{prop:E-decroissance-monodromie}).
+@@ CS7b-E-1631
+
+These statements settle none of the open questions below. In
+particular, \(\det\mathcal M<1\) does not establish stability, and the
+characterization of the critical multipliers is not a bifurcation
+theorem.
+@@ CS7b-E-1638
+g_F\simeq0.0753,
+@@ CS7b-E-1642
+g_F^{qs}\simeq0.0760,
+@@ CS7b-E-1648
+\subsection{Open questions}
+
+The following questions are open (\texttt{{[}OPEN{]}}); none
+is used as an established result.
+
+\begin{itemize}
+\item
+  the uniqueness of the interface cycle for \(g>g_K\): the multiplicity of
+  the solutions of the period equation is not excluded;
+\item
+  the attractivity of the interface cycle, observed numerically;
+\item
+  the nonlinear stability of the periodic rest state: only the linear
+  criterion \(\rho_{\mathrm{sp}}(\mathcal M_g)<1\) of the impulsive linear
+  reduction is treated;
+\item
+  the existence, uniqueness and location of a spectral crossing
+  of the unit circle in \(g\); \(g_F\simeq0.0753\) is a
+  numerical value, located on a finite grid;
+\item
+  the monotonicity of the spectral radius in \(g\), which would first
+  require a continuous selection of a cycle;
+\item
+  the analytical ordering of the four thresholds
+  \(g_K<g_F<g_{\mathrm{app}}^{R2}<g_H^{R2}\), established only
+  numerically.
+\end{itemize}
+
+Five properties remain distinct: the existence of an interface
+cycle, its uniqueness, its attractivity, dynamical selection, in
+the sense of the effective convergence of the event sequences toward this cycle,
+and the Floquet stability of the periodic rest state it carries. None
+is deduced here from another.
+

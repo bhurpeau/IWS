@@ -1,0 +1,256 @@
+@@ CS7b-K-110 | FR v1.0 110-110 | FR CS6 110-110 | EN 110-110
+--- FR v1.0
+(P5) est l'axiome d'observation déjà utilisé dans les Appendices G et H.
++++ FR CS6
+(P5) est l'axiome d'observation déjà utilisé dans les Annexes~G et~H.
+=== EN CS7a
+(P5) is the observation axiom already used in Appendices G and H.
+
+@@ CS7b-K-140 | FR v1.0 140-140 | FR CS6 140-140 | EN 140-140
+--- FR v1.0
+\paragraph{Démonstration.}
++++ FR CS6
+\paragraph{Argument de correspondance --- obligation de preuve ouverte.}
+=== EN CS7a
+\paragraph{Proof.}
+
+@@ CS7b-K-160 | FR v1.0 160-160 | FR CS6 160-181 | EN 160-160
+--- FR v1.0
+l'exécution entière par exhaustion du temps. \hfill$\square$
++++ FR CS6
+l'exécution entière par exhaustion du temps.
+
+\paragraph{Statut.}
+Cet argument n'est pas une démonstration. Il suppose une sémantique
+hybride commune aux deux présentations (flot entre événements, prédicats
+d'événement et règles de mise à jour) dont l'instanciation dans le modèle
+hybride canonique n'est pas établie~; l'hypothèse (P4) paraît en outre
+supposer une partie de l'identité qu'il s'agit d'établir. Il reste à
+démontrer~: (a) que les deux présentations s'instancient dans une même
+sémantique hybride, avec unicité locale entre événements, mêmes instants
+et mêmes types d'événements~; (b) l'identité des exécutions à partir
+d'hypothèses qui ne la contiennent pas déjà. L'identité dynamique des
+exécutions entre les deux présentations reste donc une obligation
+ouverte (\texttt{{[}OUVERT{]}}). Le
+Théorème~\ref{thm:K-equivalence-plasticite} et le
+Corollaire~\ref{cor:K-invariance-frontiere} n'en utilisent que la
+conclusion, jointe à (P5)~: ils établissent une équivalence
+observationnelle conditionnelle (\texttt{{[}PROP-COND{]}}), non l'identité
+dynamique elle-même. Le choix canonique de l'identification des états des
+deux présentations, et des comparaisons d'exécutions qu'elle induit,
+n'est pas fixé non plus~; il reste une obligation ouverte, dont dépend la
+propriété d'homéomorphisme utilisée pour les frontières ambiantes.
+=== EN CS7a
+the entire execution by exhaustion of time. \hfill$\square$
+
+@@ CS7b-K-206 | FR v1.0 206-205 | FR CS6 227-234 | EN 206-205
+--- FR v1.0
++++ FR CS6
+La correspondance des exécutions utilisée ici n'est pas une comparaison
+fidèle. Une correspondance arbitraire entre les exécutions des deux
+présentations ne garantit, à elle seule, aucune richesse
+informationnelle~: une comparaison qui identifie toutes les exécutions
+la satisfait trivialement. Seule une comparaison injective relie les
+relations d'égalité entre exécutions dans les deux présentations~; elle
+relie des relations, non des objets de types différents.
+
+=== EN CS7a
+
+@@ CS7b-K-213 | FR v1.0 213-213 | FR CS6 242-242 | EN 213-213
+--- FR v1.0
+Soit $z_4=(p,\chi,\theta,s)$ le résumé lent de l'Appendice I et
++++ FR CS6
+Soit $z_4=(p,\chi,\theta,s)$ le résumé lent de l'Annexe~I et
+=== EN CS7a
+Let $z_4=(p,\chi,\theta,s)$ be the slow summary of Appendix I and
+
+@@ CS7b-K-234 | FR v1.0 234-235 | FR CS6 263-266 | EN 234-235
+--- FR v1.0
+En revanche, le Théorème~\ref{thm:K-equivalence-plasticite} montre qu'aucune expérience fondée sur
+les exécutions ne peut décider si cette coordonnée est décrite comme un
++++ FR CS6
+En revanche, sous la conclusion du Lemme~\ref{lem:K-identite-executions}
+et sous (P5), le Théorème~\ref{thm:K-equivalence-plasticite} montre
+qu'aucune propriété de la réponse restreinte à la classe commune
+$\mathfrak B$ ne peut décider si cette coordonnée est décrite comme un
+=== EN CS7a
+By contrast, Theorem~\ref{thm:K-equivalence-plasticite} shows that the support of plasticity is
+underdetermined by observation: no experiment founded on the executions can
+
+@@ CS7b-K-240 | FR v1.0 240-240 | FR CS6 271-271 | EN 241-241
+--- FR v1.0
+À $(\mathfrak B,\IWSRes)$ fixés, l'observation peut établir :
++++ FR CS6
+À $(\mathfrak B,\IWSRes)$ fixés~:
+=== EN CS7a
+At fixed $(\mathfrak B,\IWSRes)$, observation can establish:
+
+@@ CS7b-K-242 | FR v1.0 242-244 | FR CS6 273-282 | EN 243-245
+--- FR v1.0
+\item l'insuffisance d'un résumé déclaré ;
+\item l'activité décisionnelle d'une coordonnée supplémentaire ;
+\item éventuellement sa loi d'usage et son échelle de temps.
++++ FR CS6
+\item[\textnormal{(i)}] \emph{Volet structurel.} Une paire témoin comme
+ci-dessus établit l'insuffisance du résumé déclaré et l'activité
+décisionnelle d'une coordonnée supplémentaire.
+\item[\textnormal{(ii)}] \emph{Volet conditionnel.} Sous la conclusion du
+Lemme~\ref{lem:K-identite-executions}, qui reste une obligation ouverte,
+et sous (P5), l'observation ne peut pas établir, par une propriété de
+la réponse restreinte à la classe commune $\mathfrak B$, pour des
+lectures compatibles avec (P5), si cette coordonnée relève
+intrinsèquement de la loi ou de l'état. Cette indiscernabilité n'est pas
+étendue à toute expérience concevable.
+=== EN CS7a
+\item the insufficiency of a declared summary;
+\item the decisional activity of an additional coordinate;
+\item possibly its law of use and its time scale.
+
+@@ CS7b-K-246 | FR v1.0 246-247 | FR CS6 284-283 | EN 247-249 | NON NET
+--- FR v1.0
+Elle ne peut pas établir, à partir des seules exécutions, si cette
+coordonnée relève intrinsèquement de la loi ou de l'état.
++++ FR CS6
+=== EN CS7a
+It cannot determine, from the executions alone, whether this
+coordinate belongs intrinsically to the law or to the state: its ontological
+status is underdetermined.
+
+@@ CS7b-K-249 | FR v1.0 249-248 | FR CS6 285-298 | EN 251-250
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Démonstration.}
+(i) La paire témoin réfute la suffisance de $z_4$, donc la factorisation
+de la carte de réponse par la projection oubliant $\gamma$~; elle exhibe
+deux états de même $z_4$ et de réponses distinctes. (ii) Sous ces
+hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite} donne l'égalité
+des cartes de réponse des deux présentations sur $\mathfrak B$~: toute
+propriété de la réponse prend la même valeur dans l'une et l'autre. Ce
+volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill$\square$
+
+L'observation peut en outre, éventuellement, renseigner sur la loi
+d'usage et l'échelle de temps de cette coordonnée. Ce point est une
+interprétation~; il n'est pas établi par le corollaire.
+=== EN CS7a
+
+@@ CS7b-K-253 | FR v1.0 253-253 | FR CS6 303-303 | EN 255-255
+--- FR v1.0
+Sous les hypothèses de l'Appendice I appliquées à l'état augmenté, il
++++ FR CS6
+Sous les hypothèses de l'Annexe~I appliquées à l'état augmenté, il
+=== EN CS7a
+Under the assumptions of Appendix I applied to the augmented state, there
+
+@@ CS7b-K-301 | FR v1.0 301-300 | FR CS6 351-359 | EN 303-302
+--- FR v1.0
++++ FR CS6
+La proposition établit l'insuffisance de $\pi_4$ et l'activité
+observationnelle de $\gamma$. Elle n'établit ni le statut ontologique de
+$\gamma$, qui reste sous-déterminé
+(Corollaire~\ref{cor:K-horloge-ontologie}), ni une minimalité
+dimensionnelle~: aucune dimension minimale égale à cinq n'est démontrée.
+L'existence de la carte $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
+repose sur le raccord, conditionnel, avec les hypothèses de
+l'Annexe~I appliquées à l'état augmenté.
+
+=== EN CS7a
+
+@@ CS7b-K-334 | FR v1.0 334-334 | FR CS6 393-394 | EN 336-336
+--- FR v1.0
+Les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
++++ FR CS6
+Sous la conclusion du Lemme~\ref{lem:K-identite-executions} et sous
+(P5), les deux présentations du Théorème~\ref{thm:K-equivalence-plasticite} induisent le même ensemble
+=== EN CS7a
+The two presentations of Theorem~\ref{thm:K-equivalence-plasticite} induce the same appropriation
+
+@@ CS7b-K-339 | FR v1.0 339-339 | FR CS6 399-406 | EN 341-341
+--- FR v1.0
+\section{Décision de modélisation : frontière espèce/individu}
++++ FR CS6
+La portée topologique doit être précisée. L'égalité des frontières
+ambiantes suppose que l'identification des états des deux présentations
+soit un homéomorphisme et que la correspondance vaille sur tout l'espace.
+Pour les frontières relatives au domaine réalisable $D$, la
+correspondance sur $D$ suffit~; un homéomorphisme ambiant en est une
+condition suffisante.
+
+\section{Décision de modélisation~: frontière espèce/individu}
+=== EN CS7a
+\section{Modeling decision: the species/individual boundary}
+
+@@ CS7b-K-369 | FR v1.0 369-369 | FR CS6 436-436 | EN 370-370
+--- FR v1.0
+l'Appendice I.
++++ FR CS6
+l'Annexe~I.
+=== EN CS7a
+Appendix I.
+
+@@ CS7b-K-374 | FR v1.0 374-374 | FR CS6 441-441 | EN 375-375
+--- FR v1.0
+l'unicité d'un spectre minimal dépasse la portée du présent appendice.
++++ FR CS6
+l'unicité d'un spectre minimal dépasse la portée de la présente annexe.
+=== EN CS7a
+uniqueness of a minimal spectrum exceeds the scope of the present appendix.
+
+@@ CS7b-K-396 | FR v1.0 396-396 | FR CS6 463-463 | EN 397-397
+--- FR v1.0
+Cette validation numérique est un témoin du Corollaire~\ref{cor:K-horloge-ontologie} et de la
++++ FR CS6
+Cette validation numérique est un témoin du volet structurel (i) du Corollaire~\ref{cor:K-horloge-ontologie} et de la
+=== EN CS7a
+This numerical validation is a control for Corollary~\ref{cor:K-horloge-ontologie} and
+
+@@ CS7b-K-443 | FR v1.0 443-444 | FR CS6 510-511 | EN 444-445
+--- FR v1.0
+\item l'axiome d'observation et les équivalences de l'Appendice G ;
+\item la réduction au contenu survivant de l'Appendice H ;
++++ FR CS6
+\item l'axiome d'observation et les équivalences de l'Annexe~G~;
+\item la réduction au contenu survivant de l'Annexe~H~;
+=== EN CS7a
+\item the observation axiom and the equivalences of Appendix G;
+\item the reduction to surviving content of Appendix H;
+
+@@ CS7b-K-446 | FR v1.0 446-446 | FR CS6 513-513 | EN 447-447
+--- FR v1.0
+l'Appendice I ;
++++ FR CS6
+l'Annexe~I~;
+=== EN CS7a
+Appendix I;
+
+@@ CS7b-K-448 | FR v1.0 448-448 | FR CS6 515-515 | EN 449-449
+--- FR v1.0
+l'Appendice J.
++++ FR CS6
+l'Annexe~J.
+=== EN CS7a
+Appendix J.
+
+@@ CS7b-K-450 | FR v1.0 450-450 | FR CS6 517-517 | EN 451-451
+--- FR v1.0
+Elle prépare l'Appendice L : l'ultramétrique devra être formulée sur les
++++ FR CS6
+Elle prépare l'Annexe~L~: l'ultramétrique devra être formulée sur les
+=== EN CS7a
+It prepares Appendix L: the ultrametric will have to be formulated on the
+
+@@ CS7b-K-460 | FR v1.0 460-462 | FR CS6 527-529 | EN 461-463
+--- FR v1.0
+\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi.
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active et
+indécidable comme ontologie.
++++ FR CS6
+\item[Lemme~\ref{lem:K-identite-executions}.] Identité trajectorielle des deux présentations état--loi (obligation de preuve ouverte).
+\item[Corollaire~\ref{cor:K-horloge-ontologie}.] Plasticité détectable comme horloge active~;
+indécidable comme ontologie sous la conclusion du Lemme~\ref{lem:K-identite-executions} et (P5).
+=== EN CS7a
+\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two state--law presentations.
+\item[Corollary~\ref{cor:K-horloge-ontologie}.] Plasticity detectable as an active clock and
+ontologically underdetermined.
+

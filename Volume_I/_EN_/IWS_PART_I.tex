@@ -1,5 +1,6 @@
 \chapter*{Document status}\label{statut-document}
 \addcontentsline{toc}{chapter}{Document status}
+\markboth{\MakeUppercase{Document status}}{\MakeUppercase{Document status}}
 
 The first part presents the mathematical core adopted for IWS. It takes up \emph{Core Specification} 0.1 while incorporating the corrections of version 0.1.1. It does not retrace the succession of corrections: it presents directly the model that results from them.
 
@@ -33,6 +34,29 @@ When a status label is used in the body of the text or in the numerical summarie
   \texttt{{[}INTERP{]}}: interpretation of the result, distinct from its
   proof.
 \end{itemize}
+
+The table of statements applies this taxonomy to the numbered statements of the three Books and of the appendices. A statement is marked \texttt{{[}OPEN{]}} there when its proof has not been secured: the argument that accompanies it is then a sketch, and the statement is not used as an established result. A statement proved under the conclusion of an open statement, or under other explicit conditions that are not established in the volume, is marked \texttt{{[}PROP-COND{]}}; these conditions are indicated in the corresponding appendix or in the table.
+
+\paragraph{Certification note.}
+Part of the analytical results of the appendices has been formalized and verified in Lean~4~\cite{demoura2021lean4}, with the mathlib library~\cite{mathlib2020} and the LeanForControl library~\cite{leanforcontrol}. This formalization is gathered in the IWS-Lean repository~\cite{iwslean}, whose reference for the present volume is the documentation commit \texttt{19ce946}: Lean and mathlib \texttt{v4.36.0}, LeanForControl pinned at commit \texttt{21cb162}. Each certified scope is identified by a published tag, except that of Appendix~A, which is designated by its commit:
+
+\begin{itemize}
+\tightlist
+\item
+  Appendix~A, well-posedness of the hybrid system, on the concrete system: certification obtained under Lean and mathlib \texttt{v4.33.1} at commit \texttt{e1dcb10}, designated by a historical tag kept locally and not published, then re-audited under \texttt{v4.36.0} during the migration of the library, with the same result;
+\item
+  Appendices~B, C and~D, conditional boundedness, exact reductions and forced reduced system, on the concrete systems: \nolinkurl{annex-b-certified-v4.36.0}, \nolinkurl{annex-c-certified-v4.36.0}, \nolinkurl{annex-d-certified-v4.36.0};
+\item
+  Appendix~E, reduced interfaces R1 and R2: \nolinkurl{annex-e-reduced-interfaces-certified-v4.36.0};
+\item
+  Appendix~G, abstract framework, then scalar instantiation on the reduced system of Appendix~D: \nolinkurl{annex-g-abstract-certified-v4.36.0}, \nolinkurl{annex-g-scalar-instance-certified-v4.36.0};
+\item
+  Appendices~H to~K and Appendix~L, abstract layers under declared assumptions: \nolinkurl{annex-hijk-abstract-certified-v4.36.0}, \nolinkurl{annex-l-abstract-certified-v4.36.0}.
+\end{itemize}
+
+Appendix~F, devoted to the numerical protocols, is not the object of any certification. The certifications admit no axioms other than \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+Their scope is limited. A certification bears on the formal statements and on their declared assumptions; an abstract certification does not verify the canonical model. The formalized statements were checked against earlier states of the manuscript; the volume does not refer, statement by statement, to the formalization. The correspondences are documented in the certification files and in the correspondence tables of IWS-Lean, which cite the numbers of these earlier states; the number correspondence table established during the consolidation of the volume (\texttt{audits/CS/CS6/CS6\_correspondance\_numeros.csv}) links these numbers to the current numbers. The numerical results (\texttt{{[}PROP-NUM{]}}, \texttt{{[}NUM{]}}, \texttt{{[}CTRL{]}}), the interpretations and the open obligations flagged in the volume are not certified. The table of statements carries no indication of certification, and the completion of the certification programs does not amount to a proof of all the claims of the manuscript.
 
 \chapter{The question addressed}\label{t1-question-traitee}
 
@@ -490,7 +514,7 @@ restores the state toward the origin. This restoring term is anisotropic: it is 
 \zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)
 \]
 
-makes the dynamics depend on the mean neighborhood state. Saturation bounds this term by \(\zeta\sqrt d\).
+makes the dynamics depend on the mean neighborhood state. Saturation bounds the norm of this term by \(|\zeta|\sqrt d\).
 
 \subsection{External input}\label{t1-entree-exterieure}
 
@@ -708,7 +732,7 @@ There therefore exists a unique local solution between two events.
 Set
 
 \[
-B=\zeta\sqrt d+u_{\max}.
+B=|\zeta|\sqrt d+u_{\max}.
 \]
 
 Since \(\|M(\tau)\|\leq 1\),
@@ -860,7 +884,7 @@ The system in \((H,V)\) is then a network of damped oscillators subject to a bou
 \right],
 \]
 
-makes it possible to obtain an estimate of \emph{input-to-state stability} type\footnote{\emph{Input-to-state stability} is the standard term. It designates a stability for which the size of the state is controlled by the initial condition and by the size of the input.}\cite{sontag1989smooth}. The states remain bounded.
+makes it possible to obtain an estimate of \emph{input-to-state stability} type\footnote{\emph{Input-to-state stability} is the standard term. It designates a stability for which the size of the state is controlled by the initial condition and by the size of the input.}\cite{sontag1989smooth}. Along the flow, the state thus remains controlled by its initial value and by the size of the input. The jumps may, however, increase the energy; the boundedness of the complete hybrid system is the object of the conditional result of Appendix~\ref{annexe-energie-flots-sauts}, whose assumptions admit a nonzero forcing, but whose non-vacuity is established by a witness only in the absence of forcing.
 
 \section{The difficulty created by \texorpdfstring{\(M(\tau)\)}{M(tau)}}\label{t1-difficulte-creee-par-mtau}
 
@@ -938,7 +962,7 @@ We consider
 
 For a sufficiently small choice of \(\varepsilon>0\), \(\mathcal L\) is equivalent to \(\|H\|^2+\|V\|^2\).
 
-Under condition \((S)\), its evolution during the flow satisfies an estimate of the form
+Under condition \((S)\), and for \(\zeta\geq0\), so that \(B=|\zeta|\sqrt d+u_{\max}=\zeta\sqrt d+u_{\max}\) bounds the forcing \(\|f_i\|\), its evolution during the flow satisfies an estimate of the form
 
 \[
 \dot{\mathcal L}
@@ -1087,7 +1111,8 @@ the norm equivalences provide the bounds
 \]
 
 Between two jumps of the same node, its pressure must rise back from
-\(r_P\Theta\) to \(\Theta\). The continuous time required is therefore
+\(r_P\Theta\) to \(\Theta\). When the denominator below is
+strictly positive, the continuous time required is therefore
 at least
 
 \[
@@ -1105,22 +1130,33 @@ at least
 
 In every half-open window of length \(\delta(\widehat R)\), each
 node jumps at most once. There are therefore at most \(N\) jumps in
-such a window.
+such a window. When the denominator vanishes, no node jumps
+twice as long as \(\mathcal L\leq\widehat R\), and every window length
+is suitable; Appendix~\ref{annexe-energie-flots-sauts} formulates
+the argument for an arbitrary window \(T\) satisfying
+\(T\nu(\widehat R)\leq(1-r_P)\Theta\), without division.
 
-On every portion of this window, combining the flow estimate
-with the possible increases at the jumps gives
+This count already assumes \(\mathcal L\leq\widehat R\); it can
+therefore be invoked only by means of an induction on the successive jumps
+of the window, and not on a first crossing time. As long as
+\(c\leq N\) jumps have occurred in the window, combining the
+flow estimate with the possible increases at the jumps gives
 
 \[
 \mathcal L(t)
 \leq
+(1+q)^c(R+R_\infty)
+\leq
 r_J(R+R_\infty)
 =
-\widehat R.
+\widehat R;
 \]
 
-A first-crossing argument therefore shows that
-\(\mathcal L\) cannot exceed \(\widehat R\) inside the
-window.
+the preceding count, applied to the portion already traversed, then shows
+that the next jump concerns a node that has not yet jumped
+in the window, so that one still has \(c+1\leq N\). Thus
+\(\mathcal L\) remains below \(\widehat R\) throughout the window
+(Appendix~\ref{annexe-energie-flots-sauts}, section~\ref{annexe-energie-combinaison}).
 
 At the end of a complete window,
 
@@ -1133,23 +1169,18 @@ e^{-2a\delta(\widehat R)}R+R_\infty
 \right].
 \]
 
-It then suffices to impose
+It then suffices to impose condition \((Z_R^\sharp)\), the conjunction
+of the two inequalities
 
 \[
 \boxed{
 r_J e^{-2a\delta(\widehat R)}
 \leq
 \frac12
-}
-\]
-
-and
-
-\[
-\boxed{
+\qquad\text{and}\qquad
 R
 \geq
-2r_JC
+2r_JR_\infty
 =
 r_J\frac{b}{a}.
 }
@@ -1161,7 +1192,7 @@ In that case,
 \[
 \mathcal L_{\mathrm{next}}
 \leq
-\frac{R}{2}+r_JC
+\frac{R}{2}+r_JR_\infty
 \leq R.
 \]
 
@@ -1169,27 +1200,27 @@ The argument can be repeated over all successive windows.
 
 \begin{quote}
 \resultheading{Proposition}{prop:t1-bornitude-conditionnelle}{ \texttt{{[}PROP-COND{]}}}
-Under \((S)\) and \((Z_R^\sharp)\), every execution starting from
+Under \(\zeta\geq0\), \((S)\) and \((Z_R^\sharp)\), with \(\delta(\widehat R)\) defined (strictly positive denominator), or under the window form of this condition (Appendix~\ref{annexe-energie-flots-sauts}, Proposition~\ref{prop:B-bornitude-conditionnelle}), which covers the case of a vanishing denominator, every hybrid Carathéodory execution starting from an admissible initial state satisfying
 \(\mathcal L(0)\leq R\) satisfies
 
 \[
-\mathcal L(t)\leq \widehat R
+\mathcal L\leq \widehat R
 \]
 
-for all \(t\). The hybrid system is then globally bounded.
+at every point \((t,j)\) of its hybrid domain, intermediate states of a cascade of jumps included. The hybrid system is then globally bounded.
 \end{quote}
 
 \section{Limits of the proof}\label{t1-limite-de-la-preuve}
 
 The preceding conditions are sufficient and use non-optimized global constants. For the reference parameters of the two-dimensional reduction studied numerically, condition \((S)\) is not satisfied. Its large margin of failure must not, however, be interpreted as an indication of instability of the regime under consideration.
 
-A re-evaluation of the terms entering \((S)\) shows in fact that most of this gap comes from the uniform upper bounds used in its derivation: a global bound on the differential of \(M\), coercivity replaced by its uniform minimum, extreme bounds on the friction, and the absence of any correlation between these quantities, which all depend on \(s=\|\tau\|\). In the reduction \(d=2\), a pointwise localization of these terms brings the deficit of the same quadratic family down to the order of a few percent. This computation does not, however, constitute a proof of global boundedness: the function so optimized depends on \(s\), and the control of the hybrid system must in addition include the jumps.
+A re-evaluation of the terms entering \((S)\) shows in fact that most of this gap comes from the uniform upper bounds used in its derivation: a global bound on the differential of \(M\), coercivity replaced by its uniform minimum, extreme bounds on the friction, and the absence of any correlation between these quantities, which all depend on \(s=\|\tau\|\). In the reduction \(d=2\), a pointwise localization of these terms brings the deficit of the same quadratic family down to a factor of about \(1.027\), that is, an excess of the order of \(3\,\%\) (Appendix~\ref{annexe-energie-limites}). This computation does not, however, constitute a proof of global boundedness: the function so optimized depends on \(s\), and the control of the hybrid system must in addition include the jumps.
 
 The following distinction must therefore be maintained:
 \begin{itemize}
 \tightlist
 \item
-hybrid trajectories are proved globally bounded in an explicit region of parameter space, under the sufficient conditions \((S)\) and \((Z_R^\sharp)\);
+hybrid trajectories are proved globally bounded in an explicit region of parameter space, under the sufficient conditions \(\zeta\geq0\), \((S)\) and \((Z_R^\sharp)\);
 \item
 the global boundedness of the main regime studied numerically remains to be established, even if the failure of \((S)\) appears mainly linked to the conservatism of the present proof rather than to any instability brought to light.
 \end{itemize}
@@ -1223,7 +1254,7 @@ Y(t)
 \leq
 \bigl(Y(0)+B\bigr)e^t-B,
 \qquad
-B=\zeta\sqrt d+u_{\max}.
+B=|\zeta|\sqrt d+u_{\max}.
 \]
 
 This estimate remains valid along a hybrid execution. Indeed, at a jump, \(H\) does not change and the velocity of the selected node is multiplied by \(r_V<1\). A jump therefore cannot increase \(Y\).
@@ -1394,7 +1425,7 @@ At this stage, five points are established.
 \item
   The hybrid model is defined unambiguously for a given input.
 \item
-  The continuous dynamics possesses a unique solution in the sense of Carathéodory.
+  The continuous dynamics possesses a unique solution in the sense of Carathéodory; with \(r_P<1\), the jumps do not accumulate in finite time, and the hybrid execution is unique for every positive continuous time (Proposition~\ref{prop:t1-absence-zenon}).
 \item
   The graph remains simple and preserves its number of edges.
 \item

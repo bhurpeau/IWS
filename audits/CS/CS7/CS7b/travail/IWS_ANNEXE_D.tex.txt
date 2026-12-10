@@ -1,0 +1,210 @@
+@@ CS7b-D-581 | FR v1.0 581-583 | FR CS6 581-589 | EN 581-583
+--- FR v1.0
+La branche résistante naît en \(g=g_c\) par une bifurcation
+transcritique. Pour \(g>g_c\) proche du seuil, elle est
+antiparallèle à l'influence :
++++ FR CS6
+Supposons \(\lambda\geq0\), \(1/(1+\lambda)<\zeta<1\),
+\(\alpha,\beta,w>0\), et les conditions de friction \(\gamma_0>0\),
+\(\gamma_1\geq0\). La branche résistante naît en \(g=g_c\) par une
+bifurcation transcritique, au sens suivant~: au voisinage de
+\((0,g_c)\), les équilibres sont le repos et une unique branche
+régulière \(x_{\mathrm{res}}\), qui le croise en \(g=g_c\), et la
+stabilité linéarisée s'échange entre ces deux branches en \(g_c\).
+Pour \(g>g_c\) proche du seuil, la branche résistante est antiparallèle
+à l'influence~:
+=== EN CS7a
+The resistant branch is born at \(g=g_c\) through a transcritical
+bifurcation. For \(g>g_c\) close to the threshold, it is
+antiparallel to the influence:
+
+@@ CS7b-D-587 | FR v1.0 587-586 | FR CS6 593-595 | EN 587-586
+--- FR v1.0
++++ FR CS6
+L'existence, l'unicité et la pente de la branche n'utilisent pas les
+conditions de friction~; l'échange de stabilité les utilise. Aucune
+réduction à une variété centrale ni forme normale n'est mobilisée.
+=== EN CS7a
+
+@@ CS7b-D-1443 | FR v1.0 1443-1442 | FR CS6 1452-1541 | EN 1443-1442
+--- FR v1.0
++++ FR CS6
+
+\section{Solutions du système forcé et composition des expositions}
+\label{annexe-resistance-solutions-forcees}
+
+Les expositions et l'appropriation sont définies à partir des solutions
+du système forcé réduit de la section~\ref{annexe-resistance-systeme},
+pour une intensité constante. Notons \(u=gw\) ce forçage, \(z=(x,v,\theta)\)
+l'état, et \(r=\sqrt2\,|\theta|\), de sorte que
+\(\Gamma(r)=\gamma_0+\gamma_1 r\) et \(m(r)\) sont définis pour tout
+\(\theta\) réel.
+
+\begin{quote}
+\resultheading{Proposition}{prop:D-solutions-forcees}{}
+Supposons \(\lambda\geq0\). Les autres paramètres \(\gamma_0\),
+\(\gamma_1\), \(\alpha\), \(\beta\), \(\zeta\) et le forçage constant
+\(u\) sont des réels quelconques. Alors, pour tout état \(z\in\mathbb R^3\)
+et tout intervalle \([a,b]\), \(a\leq b\), le système forcé admet une
+solution issue de \(z\) à l'instant \(a\), définie sur \([a,b]\), et
+toute autre solution issue de \(z\) coïncide avec elle sur \([a,b]\). Il
+admet de même une unique solution sur \([a,+\infty)\).
+\end{quote}
+
+\paragraph{Démonstration.}
+\emph{Unicité.} Le champ est localement lipschitzien~: il est de classe
+\(C^1\) en dehors du terme \(\gamma_1\sqrt2\,|\theta|\,v\), qui est
+localement lipschitzien, et \(m\) est de classe \(C^1\) pour
+\(\lambda\geq0\). Le théorème de Cauchy--Lipschitz donne l'unicité.
+
+\emph{Borne a priori.} Soit \(z(\cdot)\) une solution sur \([a,b]\).
+Comme \(|\tanh|\leq1\),
+\(|\dot\theta|\leq|\beta|\,|\theta|+|\alpha|+|u|\), et le lemme de
+Grönwall borne \(|\theta|\) sur \([a,b]\) par une constante
+\(\Theta_{a,b}\) qui ne dépend que de \(|\theta(a)|\), de \(b-a\) et des
+paramètres. Pour \(\lambda\geq0\), \(0\leq m\leq1\)~; on en déduit
+\[
+\|\dot z\|
+\leq
+\bigl(3+|\gamma_0|+\sqrt2\,|\gamma_1|\,\Theta_{a,b}+|\beta|\bigr)\|z\|
++|\alpha|+|u|+|\zeta|,
+\]
+puis, par Grönwall, une borne \(M_{a,b}\) de \(\|z\|\) sur \([a,b]\) qui
+ne dépend que de \(\|z(a)\|\), de \(b-a\) et des paramètres. Ces deux
+estimations n'utilisent que des majorations coordonnée par coordonnée~;
+elles restent vraies, avec les mêmes constantes, pour le champ composé
+avec une troncature qui réduit chaque coordonnée en valeur absolue.
+
+\emph{Existence sur \([a,b]\).} Tronquons chaque coordonnée au niveau
+\(M_{a,b}+1\). Le champ tronqué est globalement lipschitzien et borné~;
+le théorème de Picard--Lindelöf fournit une solution tronquée sur
+\([a,b]\). La borne a priori s'applique à cette solution~: elle reste
+dans le cube où la troncature est l'identité, et c'est donc une solution
+du système forcé.
+
+\emph{Existence globale.} Les solutions sur \([a,a+n]\), \(n\in\mathbb N\),
+se recollent par unicité en une solution sur \([a,+\infty)\), unique
+pour la même raison. \hfill\(\square\)
+
+\paragraph{Composition.}
+Pour un épisode \(e\), actif d'intensité \(g\) et de durée \(T\geq0\), ou
+délai de durée \(T\), notons \(\Phi_e\), comme à
+l'Annexe~\ref{annexe-histoires-equivalences}, l'application qui associe à
+\(z\) l'état à l'instant \(T\) de la solution issue de \(z\), avec
+\(u=gw\) pour un épisode actif et \(u=0\) pour un délai. Par unicité, la
+solution issue de \(z\) sur une durée \(s+t\) se prolonge, à partir de
+l'état atteint à l'instant \(s\), par la solution issue de cet état~: deux
+épisodes successifs de même intensité, de durées \(s\) et \(t\), agissent
+comme un seul épisode de durée \(s+t\), et de même pour deux délais.
+Cette propriété porte sur le flot à forçage constant d'une seule
+intensité. Elle est distincte de la composition chronologique des
+épisodes, \(\Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}\)
+(équation~\eqref{eq:annexe-G-composition}), qui est une définition~:
+celle-ci est bien posée ici parce que chaque \(\Phi_e\) l'est, mais elle
+ne fusionne pas des épisodes d'intensités différentes et n'en permute
+pas l'ordre. Une
+exposition abrupte, où l'intensité vaut \(g\) sur \([0,T]\) avec
+\(T\geq0\), existe, est unique, et aboutit à \(\Phi_e(z_0)\) pour
+l'épisode actif \(e\) correspondant~: l'application
+\(\Phi_{g,\mathcal P}^T\) de la section suivante est bien définie pour
+ce protocole. Pour tout état \(z\), la solution autonome issue de \(z\)
+est unique et globale~; son ensemble \(\omega\)-limite \(\omega_0(z)\)
+est donc déterminé de façon unique.
+
+\paragraph{Limites.}
+La composition est algébrique. Ni la continuité de \(\Phi_e\) en
+l'état, ni la continuité conjointe en la durée de l'épisode et l'état, ni l'inversibilité ne
+sont établies ici. La borne a priori dépend de l'horizon~: elle ne
+fournit aucune borne uniforme, aucune dissipation et aucune convergence
+générale du semi-flot. Seules les expositions abruptes sont traitées.
+La non-vacuité de \(\omega_0(z)\) et sa qualification comme attracteur
+ne sont pas établies.
+=== EN CS7a
+
+@@ CS7b-D-1498 | FR v1.0 1498-1498 | FR CS6 1597-1606 | EN 1498-1498
+--- FR v1.0
+Elle exclut :
++++ FR CS6
+La notion d'attracteur autonome y reste une hypothèse. La définition
+suppose que les ensembles \(\omega\)-limites considérés sont non vides et
+qualifiés comme attracteurs~; ces deux propriétés ne sont pas établies en
+général. Seules le sont l'existence d'une trajectoire autonome globale
+issue de l'état atteint et l'exclusion d'une vérité par vacuité de la
+lecture du bassin (section~\ref{annexe-histoires-observation}). La
+définition ne fournit donc pas, à elle seule, de verdict effectif
+d'appropriation.
+
+Elle exclut~:
+=== EN CS7a
+It excludes:
+
+@@ CS7b-D-1770 | FR v1.0 1770-1771 | FR CS6 1878-1882 | EN 1770-1771
+--- FR v1.0
+L'écart relatif reste inférieur à \(0{,}5\,\%\) pour les valeurs
+finies testées.
++++ FR CS6
+Le compte rendu historique de ce calcul indique un écart relatif
+inférieur à \(0{,}5\,\%\) pour les valeurs finies testées~; les
+données brutes correspondantes n'ont pas été retrouvées, et les valeurs
+arrondies au dixième du tableau ne permettent ni de vérifier ni
+d'infirmer cette borne.
+=== EN CS7a
+The relative discrepancy remains below \(0.5\,\%\) for the finite values
+tested.
+
+@@ CS7b-D-1830 | FR v1.0 1830-1830 | FR CS6 1941-1954 | EN 1830-1830
+--- FR v1.0
+Considérons deux systèmes identiques, couplés symétriquement.
++++ FR CS6
+Considérons deux systèmes identiques, couplés symétriquement par la
+trace. Chacun obéit, sur sa diagonale interne, à la dynamique réduite de
+la section~\ref{annexe-resistance-systeme}, sans forçage extérieur, le
+terme \(gw\) étant remplacé par l'influence de l'autre système~:
+\[
+\dot x_A=v_A,
+\qquad
+\dot v_A=-\Gamma(r_A)v_A-m(r_A)x_A+\zeta\tanh x_A,
+\qquad
+\dot\theta_A=\alpha\tanh x_A+g\tanh x_B-\beta\theta_A,
+\]
+avec \(r_A=\sqrt2\,|\theta_A|\), et les mêmes équations en échangeant
+\(A\) et \(B\). Dans la suite, \(h\) désigne la position \(x\) de chaque
+système et \(\tau\) sa trace \(\theta\).
+=== EN CS7a
+Consider two identical systems, symmetrically coupled.
+
+@@ CS7b-D-2042 | FR v1.0 2042-2042 | FR CS6 2166-2168 | EN 2042-2042
+--- FR v1.0
+  condition algébrique de Hopf ;
++++ FR CS6
+  condition spectrale de Hopf~: si \(a_2a_1=a_0\) et \(a_1>0\), le
+  spectre contient \(\pm i\sqrt{a_1}\)~; la localisation \(g_H\), la
+  pulsation et la transversalité sont numériques~;
+=== EN CS7a
+  algebraic Hopf condition;
+
+@@ CS7b-D-2104 | FR v1.0 2104-2104 | FR CS6 2230-2232 | EN 2104-2104
+--- FR v1.0
+  la sous-criticité ou la sur-criticité de la bifurcation de Hopf ;
++++ FR CS6
+  l'existence d'une bifurcation de Hopf au sens complet (transversalité
+  démontrée, premier coefficient de Lyapunov), ni sa sous-criticité ou
+  sa sur-criticité~;
+=== EN CS7a
+  the subcriticality or supercriticality of the Hopf bifurcation;
+
+@@ CS7b-D-2129 | FR v1.0 2129-2129 | FR CS6 2257-2258 | EN 2124-2130 | NON NET
+--- FR v1.0
+branche perd finalement sa stabilité par Hopf, elle persiste comme
++++ FR CS6
+branche perd finalement sa stabilité, par un franchissement de signature
+spectrale de Hopf établi numériquement, elle persiste comme
+=== EN CS7a
+A continuous influence does not directly create a motion. It
+displaces the stability of the rest state. At the first threshold, a stable
+antiparallel branch appears and produces a resistance. An initial
+condition may leave its basin before the structural loss of stability of this
+branch: this is the capture threshold \(g_{\mathrm{ign}}\). When the
+branch finally loses its stability through Hopf, it persists as a
+configuration but can no longer retain the trajectory.
+

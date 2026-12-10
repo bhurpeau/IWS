@@ -1,0 +1,121 @@
+@@ CS7b-PII-208
+diagonal (Appendix~\ref{annexe-reduction-homogene-paysage},
+section~\ref{annexe-reduction-scalaire-tome-ii}). It does not describe the transverse perturbations, nor the
+@@ CS7b-PII-453
+transcritical bifurcation \citep{kuznetsov2004elements}, in the sense of
+the local structure of the equilibria and of the exchange of linearized
+stability, without center manifold or normal form
+(Proposition~\ref{prop:D-bifurcation-transcritique}).
+@@ CS7b-PII-456
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP{]}}} Assume \(\lambda\geq0\),
+\(1/(1+\lambda)<\zeta<1\) and \(\alpha,\beta,w>0\). In a neighborhood of
+\((x,g)=(0,g_c)\), the forced equilibria are the rest \(x=0\) and a
+unique regular branch of resistant equilibria \(x=x_{\mathrm{res}}(g)\),
+which crosses the origin at \(g=g_c\) with slope \(-w/\alpha\). It
+lies on the \(x<0\) side for \(g>g_c\) close to \(g_c\). This content is
+local; the numerical values of the coefficients of the following
+expansions, computed for the reference parameters, fall under
+\texttt{{[}PROP-NUM{]}}.
+@@ CS7b-PII-515
+This crossing has the spectral signature of a Hopf bifurcation. Only this signature is proved analytically: when \(a_2a_1=a_0\) with \(a_1>0\), the spectrum contains the pair \(\pm i\sqrt{a_1}\) (Appendix~\ref{annexe-branche-resistante-appropriation}). The location \(g_H\), the angular frequency \(\omega_H\) and transversality are established numerically; since the first Lyapunov coefficient has not yet been computed, the complete local nature of the bifurcation is not established \citep{kuznetsov2004elements}.
+@@ CS7b-PII-596
+is the threshold at which the resistant branch loses its stability. This
+value is that of the historical sweep; the root of the spectral
+condition, recomputed at the reference parameters, is \(0.12856\)
+(Appendix~\ref{annexe-methodes-validations-numeriques},
+section~\ref{annexe-num-continuation-resistance}). It does
+@@ CS7b-PII-657
+The notion of autonomous attractor remains an assumption here: the non-emptiness
+of the \(\omega\)-limit sets and their qualification as attractors
+are not established in general, and the definition does not provide, on its
+own, an effective verdict (sections~\ref{annexe-resistance-definition-appropriation}
+and~\ref{annexe-histoires-observation}).
+
+This definition excludes three situations:
+@@ CS7b-PII-771
+The historical report of this computation indicates a discrepancy below \(0.5\,\%\) for the values tested; the corresponding raw data have not been found, and the rounded values published make it possible neither to verify nor to refute this bound.
+@@ CS7b-PII-829
+Aligned coupling therefore enlarges, in this subspace, the domain
+of existence of the common active states; their stability is not
+examined by this computation.
+@@ CS7b-PII-959
+Otherwise, the threshold is unreachable: the saturation of
+\(g_{\mathrm{eff}}\) remains strictly below \(g_\star^0\) for every
+\(g\geq0\), including in the equality case \(\rho=\eta wg_\star^0\), where
+\(g_\star^0\) is reached only in the limit \(g\to\infty\).
+@@ CS7b-PII-979
+
+This transport is quasi-static. For the coupled receiver \((q,x,v,\theta)\), under the assumptions of the threshold \(g_c\) of Appendix~\ref{annexe-branche-resistante-appropriation}, the coupled rest is moreover locally exponentially stable when \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), that is, since \(\rho/(\eta w)>g_c^0\) here, when \(g<g_c^{R1}\), and unstable when \(g_{\mathrm{eff}}^\infty(g)>g_c^0\); the Hopf spectral condition is transported likewise. Nothing is asserted at the threshold itself, nor about the basins, nor about appropriation (Appendix~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
+@@ CS7b-PII-1012
+The minimal R1 law does not produce any hysteresis of the interface itself in the stationary regime: for each fixed value of \(g\), the dynamics of \(q\) possesses a unique equilibrium \(q_\infty(g)\), globally attracting, toward which every solution converges exponentially. This uniqueness concerns the \(q\) subsystem; the forced receiver may possess coexisting equilibria, which belong to its own dynamics.
+@@ CS7b-PII-1104
+the dynamics of \((\chi,p)\) is autonomous.
+@@ CS7b-PII-1106
+\begin{quote}
+\resultheading{Proposition}{prop:t2-existence-cycle}{ \texttt{{[}PROP{]}}} Assume \(0\leq r_\chi\leq1\), \(r_P<1\) and \(g\geq0\). The interface at rest admits a cycle, that is, a finite period \(\Delta>0\), first-passage time of the pressure at the threshold \(\Theta\) from the post-event state, which reproduces the load after a jump, if and only if \(g>g_K\).
+\end{quote}
+
+The proof is given in Appendix~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2}); it rests on the intermediate value theorem applied to the period equation. For \(g>g_K\), the events also repeat indefinitely, at diverging times, from every load in \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages}): sustained activity is thus established as a sequence of first passages in this reduced model, and not as a consequence of a general theory of hybrid executions. Existence entails neither the uniqueness nor the attractivity of the cycle, nor the convergence of the event sequences toward it, and no canonical selection of a cycle, or selection continuous in \(g\), is established. For the parameters studied and \(g>g_K\), numerical solution brings out an interface cycle, attracting in the simulations, of period \(\Delta(g)\). The uniqueness and attractivity of this cycle are not proved (Appendix~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+
+Between two Kairos events, \(\chi\) follows an exponential law. The next
+event occurs at the first passage of \(p\) at the threshold \(\Theta\), at a
+time \(\Delta\in(0,\infty]\); when this time is finite, the condition
+\(p=\Theta\) leads to a transcendental equation for \(\Delta\).
+@@ CS7b-PII-1156
+The predicted and measured values agree to within \(10^{-4}\) on
+three of the four strengths tested, and to within \(5\cdot10^{-4}\) on the
+weakest (Appendix~\ref{annexe-interfaces-r1-r2},
+section~\ref{annexe-r2-verification-moyenne}).
+@@ CS7b-PII-1161
+In the impulsive linear reduction considered, the timing of the events is fixed by a chosen interface cycle, a modeling assumption and not a theorem, and the linear dynamics of \((x,v)\) along this cycle is periodic. The linear stability of the periodic rest state is determined by the monodromy matrix, that is, by the linear evolution over one complete period; this matrix depends on the chosen cycle. Under \(\gamma_0>0\), \(\gamma_1\geq0\) and \(0\leq r_V\leq1\), its determinant satisfies \(0\leq\det\mathcal M<1\), which does not suffice to establish stability; stability is equivalent, in this reduction, to \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), and then entails an exponential decay in physical time (Appendix~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} and~\ref{prop:E-decroissance-monodromie}).
+@@ CS7b-PII-1163
+The periodic rest state loses its linear stability in this reduction when the dominant multiplier crosses the unit circle \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+The numerical computation gives
+@@ CS7b-PII-1168
+g_F\simeq0.0753.
+@@ CS7b-PII-1171
+This value is computed according to the reference protocol of Appendix~\ref{annexe-num-objet}: relaxation \(r_V=0.5\) of the velocity at the Kairos event and cycle given by the period equation. On the grid of values of \(g\) examined, a single sign change of \(\rho_{\mathrm{sp}}-1\) was detected, through a real multiplier equal to \(+1\). This numerical finding establishes neither the uniqueness of the crossing, nor the monotonicity of the spectral radius in \(g\), which is moreover not observed on this grid, nor the stability or instability of the periodic rest state on either side of \(g_F\). The historical value \(0.0763\), reproduced, corresponds to a computation without relaxation of the velocity at the Kairos event.
+
+@@ CS7b-PII-1172
+\[
+\bar\theta=\theta_{\mathrm{ign}},
+\]
+where \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) results from an exact change of variable and where only the replacement of the trace by its mean is approximate, gives
+@@ CS7b-PII-1174
+g_F^{qs}\simeq0.0760.
+@@ CS7b-PII-1177
+The discrepancy is about \(1\,\%\), the approximation overestimating the threshold. At the threshold, the period of the cycle, close to \(4.5\), is not small compared with the forgetting time \(1/\beta\simeq8.3\): the closeness of the two values is a numerical finding, which the separation of time scales justifies only heuristically, and not the result of an error estimate.
+@@ CS7b-PII-1207
+\(g_K\) & 0.03607 & onset of sustained event activity \\
+\(g_F\) & 0.0753 & loss of linear stability of the periodic rest state in the R2 reduction \\
+@@ CS7b-PII-1211
+\(g_H^{R2}\) & \(>0.30\) & no loss of stability of the pulsed resistance observed up to this bound; possible threshold not identified \\
+@@ CS7b-PII-1222
+This characterization holds on the domain \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\): for \(g\leq g_K\), no first passage occurs; for \(g>g_K\), a first passage occurs from every state below the threshold. An activity is said to be sustained when it comprises infinitely many events whose times diverge. The threshold \(g_K\) thus admits three proved characterizations, each under its own assumptions: threshold of the asymptotic pressure, threshold of existence of a first passage, repeated at diverging times from the invariant domain, and exact threshold of existence of an interface cycle (Appendix~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).
+
+The ordering
+\[
+g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0.30<g_H^{R2},
+\]
+the last inequality being meaningful only if this threshold exists, is numerical; it moreover compares \(g_F\), computed according to the reference protocol, with values taken from historical experiments that have not been recomputed under this protocol. Still open are the analytical ordering of the four thresholds, the uniqueness and attractivity of the interface cycle, the nonlinear stability of the periodic rest state, and the existence, uniqueness and location of a spectral crossing in \(g\) (Appendix~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+@@ CS7b-PII-1693
+
+Inhibition rests on the gap \(1/12<2/12\), that is, a single
+appropriating duration out of twelve values tested; it describes the result of this
+protocol and comes with no robustness estimate.
+@@ CS7b-PII-1771
+    This branch is born locally through a transcritical bifurcation: its local existence, its uniqueness and its slope are proved under the assumptions of Proposition~\ref{prop:t2-branche-resistante}, the local exchange of stability under these same assumptions and the friction conditions of the model, \(\gamma_0>0\) and \(\gamma_1\geq0\); it undergoes a Hopf-type loss of stability in the continuous model, established numerically (Proposition~\ref{prop:t2-rupture-hopf}).
+@@ CS7b-PII-1779
+  A writing at Kairos events creates an event cycle and separates event activity, linear stability of the periodic rest state and appropriation.
+@@ CS7b-PII-1790
+These twelve points do not have the same status. According to the table of statements,
+points~1, 2 and~6 are proved or follow from a definition;
+points~3, 4, 7 and~8 combine an analytical result with numerical locations
+or values; points~5 and~9 to~12 rest on declared numerical
+protocols. For point~8, the existence of a sustained event
+activity and that of an interface cycle if
+and only if \(g>g_K\), as well as the linear stability criterion of the
+periodic rest state in the reduction, are proved; the numerical
+location of the thresholds \(g_F\) and \(g_{\mathrm{app}}^{R2}\), the observed attractivity
+of the cycle and the appropriation results are numerical.
+

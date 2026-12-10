@@ -1,0 +1,730 @@
+@@ CS7b-G-57 | FR v1.0 57-57 | FR CS6 57-59 | EN 57-57
+--- FR v1.0
+ultérieure du système.
++++ FR CS6
+ultérieure du système. Un épisode actif d'intensité nulle est une lettre
+distincte du délai de même durée~: il induit la même transition d'état,
+mais une exécution distincte.
+=== EN CS7a
+response of the system.
+
+@@ CS7b-G-163 | FR v1.0 163-163 | FR CS6 165-165 | EN 163-163
+--- FR v1.0
+Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est elle qui permet de transformer l'équivalence en réponse en congruence comportementale complète.
++++ FR CS6
+Lorsque \(\mathfrak B=\mathfrak M\), cette stabilité est automatique. C'est sur la classe complète \(\mathfrak M\) que la Proposition~\ref{prop:G-congruence-nerode} établit la congruence comportementale complète~: pour l'équivalence en réponse si la lecture est terminale, pour l'équivalence ancrée de la section~\ref{annexe-histoires-transport} si la lecture est de chemin compatible au suffixe.
+=== EN CS7a
+When \(\mathfrak B=\mathfrak M\), this closure is automatic. It is what makes it possible to turn response equivalence into a complete behavioral congruence.
+
+@@ CS7b-G-199 | FR v1.0 199-199 | FR CS6 201-205 | EN 199-199
+--- FR v1.0
+supposé déterminé par \(X\) et \(\mathcal H\).
++++ FR CS6
+supposé déterminé par \(X\) et \(\mathcal H\). L'exécution est une
+représentation segmentée, épisode par épisode, et non la seule
+trajectoire physique~: deux exécutions segmentées distinctes, par exemple
+celle d'un épisode actif et celle de sa subdivision en deux épisodes
+consécutifs, peuvent conduire au même état terminal.
+=== EN CS7a
+assumed to be determined by \(X\) and \(\mathcal H\).
+
+@@ CS7b-G-279 | FR v1.0 279-279 | FR CS6 285-289 | EN 279-279
+--- FR v1.0
+  la relaxation après l'atteinte du régime terminal déclaré.
++++ FR CS6
+  la relaxation après l'atteinte du régime terminal déclaré. Ce régime
+  est déclaré pour chaque lecture~: pour la lecture du bassin, l'espace
+  d'état entier convient~; pour une lecture de l'état lui-même, les
+  équilibres autonomes forment un régime suffisant, ni nécessaire ni
+  maximal.
+=== EN CS7a
+  the relaxation after the declared terminal regime has been reached.
+
+@@ CS7b-G-295 | FR v1.0 295-295 | FR CS6 305-315 | EN 295-295
+--- FR v1.0
+appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial ; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos. Une résolution plus fine peut joindre à cette issue une
++++ FR CS6
+appropriation, l'attracteur de référence étant fixé. Le verdict d'appropriation du Tome~II compare l'attracteur atteint à l'attracteur initial~; il n'est une lecture terminale que si ce dernier est fixé, par exemple le repos.
+Cette lecture est une fonction de l'état terminal atteint en temps fini~;
+sa valeur est asymptotique, puisqu'elle désigne le bassin auquel cet état
+appartient, et elle est relative à l'ensemble de référence déclaré. Il
+faut distinguer quatre propriétés~: l'existence d'une trajectoire
+autonome globale issue de l'état terminal~; l'exclusion d'une vérité par
+vacuité de la lecture du bassin~; la non-vacuité de l'ensemble
+\(\omega\)-limite~; la qualification de cet ensemble comme attracteur.
+Seules les deux premières sont établies en général. Le verdict
+d'appropriation conserve sa condition sur le bassin initial et sa
+référence~; le présent cadre n'en fournit aucun verdict effectif. Une résolution plus fine peut joindre à cette issue une
+=== EN CS7a
+appropriation, the reference attractor being fixed. The appropriation verdict of Book~II compares the attractor reached with the initial attractor; it is a terminal readout only if the latter is fixed, for example rest. A finer resolution may add to this outcome a
+
+@@ CS7b-G-344 | FR v1.0 344-345 | FR CS6 364-365 | EN 344-345
+--- FR v1.0
+continuations admissibles, pour laquelle l'équivalence devient une
+congruence comportementale, lorsque la lecture est terminale ou de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le système effectif du Tome III est la
++++ FR CS6
+continuations admissibles, lorsque l'équivalence considérée y est une
+congruence comportementale~: l'équivalence ordinaire pour une lecture terminale, l'équivalence ancrée pour une lecture de chemin compatible au suffixe (Proposition~\ref{prop:G-congruence-nerode}). Le quotient ordinaire sur toutes les histoires est, en général, le quotient d'observation complet. Le système effectif du Tome~III est la
+=== EN CS7a
+admissible continuations, for which the equivalence becomes a
+behavioral congruence, when the readout is terminal or a suffix-compatible path readout (Proposition~\ref{prop:G-congruence-nerode}). The effective system of Book III is the
+
+@@ CS7b-G-349 | FR v1.0 349-348 | FR CS6 369-391 | EN 349-348
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Exemple~: lecture du bassin sur la variété de repos.}
+Dans le système forcé réduit de
+l'Annexe~\ref{annexe-branche-resistante-appropriation}, prenons pour
+épisodes les épisodes actifs d'intensité \(g\) et de durée \(T\geq0\) et
+les délais, conformément à la section~\ref{annexe-resistance-solutions-forcees},
+avec \(\lambda\geq0\). La variété de repos \(\{x=0,\ v=0\}\) est
+invariante par toute histoire finie, quel que soit \(\beta\)
+(proposition~\ref{prop:D-repos-invariant}). Supposons \(\beta>0\). Depuis
+un état de repos \((0,0,\theta_0)\), la trajectoire autonome reste au
+repos et \(\theta(t)=\theta_0e^{-\beta t}\to0\)~: son ensemble
+\(\omega\)-limite est \(\{0\}\). Pour la lecture terminale qui indique si
+l'ensemble \(\omega\)-limite autonome de l'état atteint est \(\{0\}\), la
+réponse vaut donc « oui » pour toute histoire depuis tout état de repos,
+et deux états de repos quelconques sont équivalents relativement à
+\((\mathfrak B,\IWSRes)\) pour \emph{toute} classe \(\mathfrak B\).
+Cette équivalence est relative à la résolution~: la lecture terminale de
+la trace \(\theta\) sépare deux états de repos de traces distinctes dès
+l'histoire vide. L'exemple établit une inclusion de la variété de repos
+dans une classe, non une caractérisation de cette classe~: des états
+hors de la variété peuvent relever du même bassin. L'origine n'y est pas
+qualifiée d'attracteur~; seule l'égalité des ensembles \(\omega\)-limites
+des trajectoires issues de la variété de repos est établie.
+=== EN CS7a
+
+@@ CS7b-G-356 | FR v1.0 356-355 | FR CS6 399-444 | EN 356-355
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Équivalences ancrées.}
+Soit \(\IWSRes\) une lecture de chemin munie de sa lecture ancrée
+\(\omega_\IWSRes^{\mathrm{fin}}\). Pour \(X\in\mathfrak X\) et
+\(\mathcal H_0,\mathcal H\in\mathfrak M\), on note
+\[
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\omega_\IWSRes^{\mathrm{fin}}\!\left(
+\operatorname{Exec}_{\mathcal H_0}(X)
+\frown
+\operatorname{Exec}_{\mathcal H}\!\left(\Phi_{\mathcal H_0}(X)\right)
+\right)
+\]
+la lecture du segment terminal produit par \(\mathcal H\) dans
+l'exécution de \(\mathcal H_0\cdot\mathcal H\), découpée en
+\(\mathcal H_0\) selon \eqref{eq:annexe-G-concatenation-executions}.
+Deux systèmes \(X,Y\in\mathfrak X\) sont \emph{équivalents ancrés en
+\(\mathcal H_0\)} sur \(\mathfrak B\) si
+\begin{equation}
+\label{eq:annexe-G-equivalence-ancree}
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathcal H_0^{-1}\mathfrak B,
+\qquad
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_Y^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H).
+\end{equation}
+Ils sont \emph{équivalents ancrés} sur \(\mathfrak B\), ce que l'on note
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\), s'ils le sont en tout
+préfixe \(\mathcal H_0\in\mathfrak M\), c'est-à-dire pour toutes les
+coupes \((\mathcal H_0,\mathcal H)\) des histoires de \(\mathfrak B\).
+Comme \(\sim_{\mathfrak B,\IWSRes}\), ces deux relations sont des
+égalités de fonctions sur un même domaine, donc des relations
+d'équivalence. Elles sont distinctes de l'équivalence ordinaire
+\eqref{eq:annexe-G-equivalence}~; sous la compatibilité au suffixe,
+l'équivalence ancrée en \(\varepsilon\) coïncide avec elle, puisque
+\eqref{eq:annexe-G-compatibilite-suffixe} et
+\(\Phi_\varepsilon=\operatorname{Id}_{\mathfrak X}\) donnent
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\varepsilon\cdot\mathcal H\,;\mathcal H)
+=\omega_\IWSRes\bigl(\operatorname{Exec}_{\mathcal H}(X)\bigr)
+=\mathcal R_X^\IWSRes(\mathcal H)\).
+=== EN CS7a
+
+@@ CS7b-G-385 | FR v1.0 385-385 | FR CS6 474-474 | EN 385-385
+--- FR v1.0
+Par conséquent,
++++ FR CS6
+Par conséquent, pour une lecture terminale,
+=== EN CS7a
+Consequently,
+
+@@ CS7b-G-392 | FR v1.0 392-392 | FR CS6 481-481 | EN 392-392
+--- FR v1.0
+\Phi_{\mathcal H_0}(Y),
++++ FR CS6
+\Phi_{\mathcal H_0}(Y).
+=== EN CS7a
+\Phi_{\mathcal H_0}(Y),
+
+@@ CS7b-G-394 | FR v1.0 394-396 | FR CS6 483-494 | EN 394-396
+--- FR v1.0
+à condition que, lorsqu'il s'agit d'une lecture de chemin,
+l'équivalence sur \(\mathfrak B\) soit définie avec la même convention
+d'ancrage terminal pour les histoires préfixées.
++++ FR CS6
+Pour une lecture de chemin compatible au suffixe, l'hypothèse
+\(X\sim_{\mathfrak B,\IWSRes}Y\) est remplacée par l'équivalence ancrée
+en \(\mathcal H_0\) sur \(\mathfrak B\)~:
+\[
+X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathcal H_0^{-1}\mathfrak B,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\]
+L'équivalence ordinaire ne suffit pas en général (remarque suivant la
+Proposition~\ref{prop:G-congruence-nerode}).
+=== EN CS7a
+provided that, in the case of a path readout,
+the equivalence on \(\mathfrak B\) is defined with the same terminal
+anchoring convention for the prefixed histories.
+
+@@ CS7b-G-423 | FR v1.0 423-427 | FR CS6 521-527 | EN 423-427
+--- FR v1.0
+Supposons maintenant \(X\sim_{\mathfrak B,\IWSRes}Y\), et prenons
+\(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). Par définition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). L'égalité des réponses
+sur cette histoire, avec la convention terminale déclarée, puis
+l'identité précédente appliquée à \(X\) et à \(Y\), donnent
++++ FR CS6
+Prenons \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\)~; par définition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). Pour une lecture
+terminale, supposons \(X\sim_{\mathfrak B,\IWSRes}Y\)~: l'égalité des
+réponses sur l'histoire \(\mathcal H_0\cdot\mathcal H\), soit
+\(\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(X))
+=\tau_\IWSRes(\Phi_{\mathcal H_0\cdot\mathcal H}(Y))\), puis l'identité
+précédente appliquée à \(X\) et à \(Y\), donnent
+=== EN CS7a
+Now suppose \(X\sim_{\mathfrak B,\IWSRes}Y\), and take
+\(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). By definition,
+\(\mathcal H_0\cdot\mathcal H\in\mathfrak B\). The equality of the responses
+on this history, with the declared terminal convention, and then
+the preceding identity applied to \(X\) and to \(Y\), give
+
+@@ CS7b-G-433 | FR v1.0 433-435 | FR CS6 533-540 | EN 433-435
+--- FR v1.0
+Cette égalité valant pour toute continuation de
+\(\mathcal H_0^{-1}\mathfrak B\),
+\eqref{eq:annexe-G-transport} est démontrée.
++++ FR CS6
+Pour une lecture de chemin compatible au suffixe, supposons
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)~: l'égalité
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=\mathcal R_Y^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+et l'identité \eqref{eq:annexe-G-identite-transport} appliquée à \(X\)
+et à \(Y\) donnent la même égalité. Celle-ci valant pour toute
+continuation de \(\mathcal H_0^{-1}\mathfrak B\), les deux implications
+sont démontrées.
+=== EN CS7a
+Since this equality holds for every continuation of
+\(\mathcal H_0^{-1}\mathfrak B\),
+\eqref{eq:annexe-G-transport} is proved.
+
+@@ CS7b-G-459 | FR v1.0 459-461 | FR CS6 564-568 | EN 459-461
+--- FR v1.0
+après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite
+par la plupart des budgets finis ; l'implication peut néanmoins tenir
+pour certaines paires par coïncidence de leurs réponses.
++++ FR CS6
+après \(\mathcal H_0\). Cette condition suffisante n'est pas satisfaite,
+par exemple, par le budget des histoires d'au plus un épisode après un
+préfixe d'un épisode~: seule l'histoire vide reste alors admissible.
+L'implication peut néanmoins tenir pour certaines paires par coïncidence
+de leurs réponses.
+=== EN CS7a
+after \(\mathcal H_0\). This sufficient condition is not satisfied
+by most finite budgets; the implication may nevertheless hold
+for certain pairs through a coincidence of their responses.
+
+@@ CS7b-G-472 | FR v1.0 472-492 | FR CS6 579-627 | EN 472-492
+--- FR v1.0
+Soit \(\IWSRes\) une lecture terminale ou une lecture de chemin compatible
+au suffixe. La relation
+\[
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathfrak M,
+\quad
+\mathcal R_X^\IWSRes(\mathcal H)
+=
+\mathcal R_Y^\IWSRes(\mathcal H)
+\]
+est une congruence pour l'action des histoires : pour tout
+\(\mathcal H_0\in\mathfrak M\),
+\begin{equation}
+\label{eq:annexe-G-nerode-congruence}
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\end{equation}
++++ FR CS6
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  Soit \(\IWSRes\) une lecture terminale. La relation
+  \[
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longleftrightarrow\quad
+  \forall\mathcal H\in\mathfrak M,
+  \quad
+  \mathcal R_X^\IWSRes(\mathcal H)
+  =
+  \mathcal R_Y^\IWSRes(\mathcal H)
+  \]
+  est une congruence pour l'action des histoires~: pour tout
+  \(\mathcal H_0\in\mathfrak M\),
+  \begin{equation}
+  \label{eq:annexe-G-nerode-congruence}
+  X\sim_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_0}(X)
+  \sim_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_0}(Y).
+  \end{equation}
+\item[\textnormal{(ii)}]
+  Soit \(\IWSRes\) une lecture de chemin compatible au suffixe.
+  L'équivalence ancrée \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est
+  une congruence pour l'action des histoires~: pour tout
+  \(\mathcal H_1\in\mathfrak M\),
+  \[
+  X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y
+  \quad\Longrightarrow\quad
+  \Phi_{\mathcal H_1}(X)
+  \sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}
+  \Phi_{\mathcal H_1}(Y),
+  \]
+  et elle est contenue dans \(\sim_{\mathfrak M,\IWSRes}\).
+\end{enumerate}
+
+\paragraph{Remarque.}
+Pour une lecture de chemin, \(\sim_{\mathfrak M,\IWSRes}\) n'est pas une
+congruence en général. Soient quatre états \(x,y,x',y'\) et un épisode
+unique \(e\), avec \(\Phi_e(x)=x'\), \(\Phi_e(y)=y'\), \(x'\) et \(y'\)
+fixes. L'exécution enregistre, épisode par épisode, si un événement est
+produit, ce qui a lieu depuis \(x\), \(y\) et \(x'\) mais non depuis
+\(y'\)~; la lecture est « au moins un événement », ancrée sur le segment
+terminal, donc compatible au suffixe. Toute histoire non vide produit un
+événement depuis \(x\) comme depuis \(y\), et l'histoire vide n'en
+produit aucun~: \(x\sim_{\mathfrak M,\IWSRes}y\). L'histoire \(e\)
+produit en revanche un événement depuis \(x'\) et non depuis \(y'\)~:
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\).
+=== EN CS7a
+Let \(\IWSRes\) be a terminal readout or a suffix-compatible path
+readout. The relation
+\[
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longleftrightarrow\quad
+\forall\mathcal H\in\mathfrak M,
+\quad
+\mathcal R_X^\IWSRes(\mathcal H)
+=
+\mathcal R_Y^\IWSRes(\mathcal H)
+\]
+is a congruence for the action of the histories: for every
+\(\mathcal H_0\in\mathfrak M\),
+\begin{equation}
+\label{eq:annexe-G-nerode-congruence}
+X\sim_{\mathfrak M,\IWSRes}Y
+\quad\Longrightarrow\quad
+\Phi_{\mathcal H_0}(X)
+\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y).
+\end{equation}
+
+@@ CS7b-G-497 | FR v1.0 497-497 | FR CS6 632-633 | EN 497-497
+--- FR v1.0
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M.
++++ FR CS6
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M
+\qquad\text{pour tout }\mathcal H_0\in\mathfrak M.
+=== EN CS7a
+\mathcal H_0^{-1}\mathfrak M=\mathfrak M.
+
+@@ CS7b-G-499 | FR v1.0 499-499 | FR CS6 635-635 | EN 499-499
+--- FR v1.0
+Le lemme de transport par préfixe
++++ FR CS6
+(i) Le lemme de transport par préfixe
+=== EN CS7a
+The prefix transport lemma
+
+@@ CS7b-G-502 | FR v1.0 502-501 | FR CS6 638-660 | EN 502-501
+--- FR v1.0
++++ FR CS6
+
+(ii) Supposons \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) et
+soient \(\mathcal H_1,\mathcal H_0,\mathcal H\in\mathfrak M\). L'identité
+\eqref{eq:annexe-G-identite-transport}, appliquée à
+\(\Phi_{\mathcal H_1}(X)\) avec le préfixe \(\mathcal H_0\), puis la
+convention de composition \eqref{eq:annexe-G-composition}, puis la même
+identité appliquée à \(X\) avec le préfixe
+\(\mathcal H_1\cdot\mathcal H_0\), donnent
+\[
+\mathcal R_{\Phi_{\mathcal H_1}(X)}^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_0\cdot\mathcal H\,;\mathcal H)
+=
+\mathcal R_{\Phi_{\mathcal H_1\cdot\mathcal H_0}(X)}^\IWSRes(\mathcal H)
+=
+\mathcal R_X^{\IWSRes,\mathrm{fin}}
+  (\mathcal H_1\cdot\mathcal H_0\cdot\mathcal H\,;\mathcal H),
+\]
+et de même pour \(Y\). L'équivalence ancrée de \(X\) et \(Y\) au préfixe
+\(\mathcal H_1\cdot\mathcal H_0\) rend égaux les membres de droite~; donc
+\(\Phi_{\mathcal H_1}(X)\) et \(\Phi_{\mathcal H_1}(Y)\) sont équivalents
+ancrés en tout préfixe \(\mathcal H_0\). L'inclusion résulte de la
+coïncidence de l'équivalence ancrée en \(\varepsilon\) avec
+l'équivalence ordinaire (section~\ref{annexe-histoires-transport}).
+=== EN CS7a
+
+@@ CS7b-G-508 | FR v1.0 508-511 | FR CS6 667-766 | EN 508-511
+--- FR v1.0
+est le quotient comportemental complet à la résolution \(\IWSRes\). Deux
+classes distinctes possèdent nécessairement une histoire séparatrice ;
+deux représentants d'une même classe restent indiscernables après
+toute histoire préalable et sous toute continuation admissible.
++++ FR CS6
+est le \emph{quotient d'observation complet} à la résolution
+\(\IWSRes\)~; deux classes distinctes possèdent nécessairement une
+histoire séparatrice. Il est le \emph{quotient comportemental complet}
+lorsque son équivalence est une congruence, ce qui est toujours le cas
+pour une lecture terminale. Pour une lecture de chemin compatible au
+suffixe, le quotient
+\(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\) est le
+\emph{quotient comportemental complet ancré}~; deux de ses classes
+distinctes possèdent une coupe séparatrice
+\((\mathcal H_0,\mathcal H)\). Dans ces deux derniers cas, deux
+représentants d'une même classe restent indiscernables après toute
+histoire préalable et sous toute continuation admissible. Le quotient
+ancré se projette naturellement sur le quotient d'observation complet,
+puisque \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) est contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+\resultstep{prop:G-ancree-maximalite}
+\paragraph{Proposition \theproposition{} --- place de l'équivalence ancrée.}
+Soit \(\IWSRes\) une lecture de chemin compatible au suffixe, sur le
+monoïde libre complet \(\mathfrak M\).
+\begin{enumerate}
+\item[\textnormal{(i)}]
+  \emph{Maximalité.} Toute relation \(\approx\) sur \(\mathfrak X\),
+  contenue dans \(\sim_{\mathfrak M,\IWSRes}\) et compatible avec
+  l'action des histoires (\(X\approx Y\) entraîne
+  \(\Phi_{\mathcal H_1}(X)\approx\Phi_{\mathcal H_1}(Y)\) pour tout
+  \(\mathcal H_1\in\mathfrak M\)), est contenue dans
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\). L'équivalence ancrée est
+  donc la plus grande congruence contenue dans
+  \(\sim_{\mathfrak M,\IWSRes}\).
+\item[\textnormal{(ii)}]
+  \emph{Coïncidence.} Les relations
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\) et
+  \(\sim_{\mathfrak M,\IWSRes}\) coïncident si et seulement si
+  \(\sim_{\mathfrak M,\IWSRes}\) est une congruence.
+\item[\textnormal{(iii)}]
+  \emph{Projection.} L'application
+  \(\mathfrak X/{\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}}\to
+  \mathfrak X/{\sim_{\mathfrak M,\IWSRes}}\), qui associe à la classe
+  ancrée de \(X\) sa classe \([X]_{\mathfrak M,\IWSRes}\), est bien définie
+  et surjective~; elle est injective si et seulement si les deux relations
+  coïncident.
+\item[\textnormal{(iv)}]
+  \emph{Inclusion stricte.} L'inclusion
+  \(\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}\subseteq
+  \sim_{\mathfrak M,\IWSRes}\) est stricte en général, et la projection
+  n'est alors pas injective.
+\end{enumerate}
+
+\paragraph{Démonstration.}
+Par l'identité \eqref{eq:annexe-G-identite-transport}, \(X\) et \(Y\)
+sont équivalents ancrés en \(\mathcal H_0\) sur \(\mathfrak M\) si et
+seulement si \(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}
+\Phi_{\mathcal H_0}(Y)\), puisque \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\).
+Ainsi \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) si et seulement si
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour tout \(\mathcal H_0\in\mathfrak M\).
+
+(i) Si \(X\approx Y\), alors
+\(\Phi_{\mathcal H_0}(X)\approx\Phi_{\mathcal H_0}(Y)\) pour tout
+\(\mathcal H_0\), donc
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak M,\IWSRes}\Phi_{\mathcal H_0}(Y)\),
+et \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\) par la caractérisation
+précédente. Avec la proposition~\ref{prop:G-congruence-nerode}~(ii),
+l'équivalence ancrée est elle-même une congruence contenue dans
+\(\sim_{\mathfrak M,\IWSRes}\).
+
+(ii) Si les deux relations coïncident,
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence par la
+proposition~\ref{prop:G-congruence-nerode}~(ii). Réciproquement, si
+\(\sim_{\mathfrak M,\IWSRes}\) est une congruence, (i) appliqué à
+\(\approx\,=\,\sim_{\mathfrak M,\IWSRes}\) donne l'inclusion manquante.
+
+(iii) L'application est bien définie par l'inclusion des relations, et
+surjective puisque toute classe \([X]_{\mathfrak M,\IWSRes}\) est l'image de la classe ancrée
+de \(X\).
+Elle est injective si et seulement si \(X\sim_{\mathfrak M,\IWSRes}Y\)
+entraîne \(X\sim^{\mathrm{anc}}_{\mathfrak M,\IWSRes}Y\).
+
+(iv) Dans l'exemple de la remarque précédente,
+\(x\sim_{\mathfrak M,\IWSRes}y\), mais
+\(\Phi_e(x)\not\sim_{\mathfrak M,\IWSRes}\Phi_e(y)\)~; par la
+caractérisation, \(x\) et \(y\) ne sont pas équivalents ancrés, et leurs
+classes ancrées distinctes ont la même image.
+\hfill\(\square\)
+
+La caractérisation utilisée dans la démonstration exprime l'équivalence
+ancrée comme l'intersection des images réciproques de
+\(\sim_{\mathfrak M,\IWSRes}\) par les transformations
+\(\Phi_{\mathcal H_0}\). Sur une classe \(\mathfrak B\) stable par
+continuation (section~\ref{annexe-histoires-fermetures}), pour laquelle
+\(\mathfrak B\subseteq\mathcal H_0^{-1}\mathfrak B\) dès que
+\(\mathcal H_0\in\mathfrak B\), le transport par préfixe donne de même
+\(\Phi_{\mathcal H_0}(X)\sim_{\mathfrak B,\IWSRes}\Phi_{\mathcal H_0}(Y)\)
+pour \(\mathcal H_0\in\mathfrak B\), à partir de l'équivalence ordinaire
+pour une lecture terminale, et de l'équivalence ancrée en
+\(\mathcal H_0\) pour une lecture de chemin compatible au suffixe. Ces
+énoncés ne définissent aucun opérateur de congruence nouveau~: les trois
+relations, équivalence ordinaire, équivalence ancrée en un préfixe fixé,
+équivalence ancrée en toutes les coupes, restent distinctes.
+=== EN CS7a
+is the complete behavioral quotient at the resolution \(\IWSRes\). Two
+distinct classes necessarily possess a separating history;
+two representatives of the same class remain indistinguishable after
+any prior history and under any admissible continuation.
+
+@@ CS7b-G-586 | FR v1.0 586-586 | FR CS6 841-841 | EN 586-586
+--- FR v1.0
+séparée dépend de \(c\).
++++ FR CS6
+séparée peut dépendre de \(c\).
+=== EN CS7a
+separated does depend on \(c\).
+
+@@ CS7b-G-588 | FR v1.0 588-588 | FR CS6 843-843 | EN 588-588
+--- FR v1.0
+Cette indépendance est une propriété à classe fixée. Si le budget est
++++ FR CS6
+Cette indépendance directe est une propriété à classe fixée. Si le budget est
+=== EN CS7a
+This independence is a property at fixed class. If the budget is
+
+@@ CS7b-G-593 | FR v1.0 593-594 | FR CS6 848-849 | EN 593-594
+--- FR v1.0
+d'observation. Ce changement passe par la classe admissible et non par
+la définition de l'équivalence sur une classe donnée.
++++ FR CS6
+d'observation. Cette dépendance indirecte passe par la classe admissible
+et non par la définition de l'équivalence sur une classe donnée.
+=== EN CS7a
+quotient. This change passes through the admissible class and not through
+the definition of the equivalence on a given class.
+
+@@ CS7b-G-620 | FR v1.0 620-622 | FR CS6 875-878 | EN 620-622
+--- FR v1.0
+Cette valeur change lorsque \(c\) change, même si l'ensemble des
+histoires séparatrices reste identique. La séparation répond donc à la
+question \emph{les systèmes diffèrent-ils dans ce protocole ?}, tandis
++++ FR CS6
+Cette valeur peut changer lorsque \(c\) change, même si l'ensemble des
+histoires séparatrices reste identique~; elle ne change pas
+nécessairement. La séparation répond donc à la
+question \emph{les systèmes diffèrent-ils dans ce protocole~?}, tandis
+=== EN CS7a
+This value changes when \(c\) changes, even if the set of
+separating histories remains the same. Separation therefore answers the
+question \emph{do the systems differ within this protocol?}, whereas
+
+@@ CS7b-G-632 | FR v1.0 632-632 | FR CS6 888-891 | EN 632-632
+--- FR v1.0
+La quantité \(\ell\) est ainsi toujours relative au quadruplet
++++ FR CS6
+L'infimum n'est pas nécessairement atteint, et \(\ell\) peut être nulle
+pour une paire séparée, lorsque des histoires séparatrices de complexité
+arbitrairement petite existent. Cette quantité ne doit pas être confondue avec la
+profondeur événementielle du volume~II. La quantité \(\ell\) est ainsi toujours relative au quadruplet
+=== EN CS7a
+The quantity \(\ell\) is thus always relative to the quadruple
+
+@@ CS7b-G-665 | FR v1.0 665-665 | FR CS6 924-925 | EN 665-665
+--- FR v1.0
+fusionner.
++++ FR CS6
+fusionner. L'inclusion n'est pas stricte en général~: une scission est
+possible, non garantie.
+=== EN CS7a
+merge them.
+
+@@ CS7b-G-714 | FR v1.0 714-713 | FR CS6 974-984 | EN 714-713
+--- FR v1.0
++++ FR CS6
+
+Pour une complexité \(c\) fixée, la profondeur de séparation
+\eqref{eq:annexe-G-longueur-separation} est antitone sous les mêmes
+hypothèses~: si \(\mathfrak B_1\subseteq\mathfrak B_2\) et
+\(\IWSRes_1\preceq\IWSRes_2\), alors
+\(\ell_{c,\mathfrak B_2,\IWSRes_2}(X,Y)\leq\ell_{c,\mathfrak B_1,\IWSRes_1}(X,Y)\),
+car toute histoire de \(\mathfrak B_1\) qui sépare la paire à la
+résolution \(\IWSRes_1\) la sépare aussi dans \(\mathfrak B_2\) à la
+résolution \(\IWSRes_2\), et l'infimum est pris sur un ensemble plus
+grand. Cette antitonie ne dit rien de l'effet d'un changement de
+\(c\).
+=== EN CS7a
+
+@@ CS7b-G-748 | FR v1.0 748-750 | FR CS6 1019-1022 | EN 748-750
+--- FR v1.0
+La condition (O4) assure, en amont, que les projections de lecture
+\(\pi_{ji}\) utilisées pour comparer les résolutions sont elles-mêmes
+cohérentes. Les quotients forment donc un système inverse.
++++ FR CS6
+Les quotients forment donc un système inverse. Cette cohérence découle
+de la seule inclusion des relations d'équivalence~; elle ne dépend pas
+de (O4), qui concerne seulement la cohérence des projections de lecture
+\(\pi_{ji}\) utilisées pour comparer les résolutions.
+=== EN CS7a
+Condition (O4) ensures, upstream, that the readout projections
+\(\pi_{ji}\) used to compare the resolutions are themselves
+coherent. The quotients therefore form an inverse system.
+
+@@ CS7b-G-761 | FR v1.0 761-760 | FR CS6 1033-1041 | EN 761-760
+--- FR v1.0
++++ FR CS6
+Quatre objets doivent être distingués~: (1) le quotient de \(\mathfrak X\)
+par l'intersection des équivalences des niveaux déclarés~; (2) l'image
+de l'application canonique qui envoie \(X\) sur la famille de ses
+classes, en bijection avec (1)~; (3) la limite projective entière des
+familles cohérentes, qui contient (2) sans que l'égalité soit établie~;
+(4) le quotient comportemental complet, dont l'équivalence coïncide avec
+celle de (1), à résolution fixée, lorsque la réunion des budgets déclarés
+est \(\mathfrak M\).
+
+=== EN CS7a
+
+@@ CS7b-G-765 | FR v1.0 765-765 | FR CS6 1046-1047 | EN 765-765
+--- FR v1.0
+continuations et la résolution déclarée sont prises en compte.
++++ FR CS6
+continuations et la résolution déclarée sont prises en compte~; cette
+dernière expression est interprétative.
+=== EN CS7a
+continuations and the declared resolution are taken into account.
+
+@@ CS7b-G-791 | FR v1.0 791-793 | FR CS6 1073-1078 | EN 791-793
+--- FR v1.0
+Elle ne vaut pas automatiquement après enrichissement du budget ou de
+la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
+dans le sens grossier : un résumé suffisant à un niveau fin reste
++++ FR CS6
+La suffisance qualifie le résumé relativement au niveau~: on dit que
+\(Z\) est suffisant pour \((\mathfrak B,\IWSRes)\), l'indice de
+\(Z_{\mathfrak B,\IWSRes}\) rappelant ce niveau, ce qui permet de
+comparer un même résumé à plusieurs niveaux. La suffisance ne vaut pas
+automatiquement après enrichissement du budget ou de la résolution. La proposition~\ref{prop:G-monotonie-observabilite} autorise seulement l'implication
+dans le sens grossier~: un résumé suffisant à un niveau fin reste
+=== EN CS7a
+It does not hold automatically after enrichment of the budget or of
+the resolution. Proposition~\ref{prop:G-monotonie-observabilite} authorizes only the implication
+in the coarse direction: a summary sufficient at a fine level remains
+
+@@ CS7b-G-832 | FR v1.0 832-832 | FR CS6 1117-1118 | EN 832-832
+--- FR v1.0
+& Le résultat transporte l'équivalence vers la classe de continuations
++++ FR CS6
+& Le résultat transporte l'équivalence (ancrée en \(\mathcal H_0\)
+  pour une lecture de chemin) vers la classe de continuations
+=== EN CS7a
+& The result transports the equivalence to the class of continuations
+
+@@ CS7b-G-837 | FR v1.0 837-840 | FR CS6 1123-1130 | EN 837-840
+--- FR v1.0
+& Stabilité par continuation
+& Elle assure
+  \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) et transforme le
+  transport par préfixe en congruence sur la même classe. \\
++++ FR CS6
+& Classe complète \(\mathfrak M\)~; équivalence ancrée pour une lecture de chemin
+& Elle utilise \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) pour tout
+  \(\mathcal H_0\). \\
+\addlinespace
+Proposition~\ref{prop:G-ancree-maximalite}
+& Classe complète \(\mathfrak M\)~; lecture de chemin compatible au suffixe
+& Elle utilise la même égalité~; sur une classe stable par
+  continuation, seul le transport au préfixe de la classe subsiste. \\
+=== EN CS7a
+& Closure under continuation
+& It ensures
+  \(\mathcal H_0^{-1}\mathfrak M=\mathfrak M\) and turns the
+  prefix transport into a congruence on the same class. \\
+
+@@ CS7b-G-855 | FR v1.0 855-856 | FR CS6 1145-1147 | EN 855-856
+--- FR v1.0
+Ainsi, parmi ces résultats, seule la proposition de congruence complète
+requiert la stabilité par continuation. Les mécanismes de seuil, les
++++ FR CS6
+Ainsi, parmi ces résultats, seules la proposition de congruence complète
+et la proposition qui situe l'équivalence ancrée requièrent la classe
+complète \(\mathfrak M\). Les mécanismes de seuil, les
+=== EN CS7a
+Thus, among these results, only the complete congruence proposition
+requires closure under continuation. The threshold mechanisms, the
+
+@@ CS7b-G-919 | FR v1.0 919-918 | FR CS6 1210-1220 | EN 919-918
+--- FR v1.0
++++ FR CS6
+\(\mathcal R_X^{\IWSRes,\mathrm{fin}}(\mathcal H_0\cdot\mathcal H\,;\mathcal H)\)
+& Lecture ancrée du segment terminal produit par \(\mathcal H\) dans
+  l'exécution de \(\mathcal H_0\cdot\mathcal H\) (lecture de chemin). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}(\mathcal H_0)}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en \(\mathcal H_0\)~: égalité des lectures ancrées
+  pour toute \(\mathcal H\in\mathcal H_0^{-1}\mathfrak B\). \\
+\addlinespace
+\(X\sim^{\mathrm{anc}}_{\mathfrak B,\IWSRes}Y\)
+& Équivalence ancrée en tout préfixe \(\mathcal H_0\in\mathfrak M\). \\
+\addlinespace
+=== EN CS7a
+
+@@ CS7b-G-947 | FR v1.0 947-947 | FR CS6 1249-1250 | EN 947-947
+--- FR v1.0
+\text{stabilité par continuation}
++++ FR CS6
+\begin{gathered}
+\text{classe complète des continuations}
+=== EN CS7a
+\text{closure under continuation}
+
+@@ CS7b-G-949 | FR v1.0 949-949 | FR CS6 1252-1254 | EN 949-949
+--- FR v1.0
+\text{congruence de Nerode},
++++ FR CS6
+\text{congruence de Nerode}\\
+\text{(ordinaire : lecture terminale ; ancrée : lecture de chemin)},
+\end{gathered}
+=== EN CS7a
+\text{Nerode congruence},
+
+@@ CS7b-G-954 | FR v1.0 954-954 | FR CS6 1259-1259 | EN 954-954
+--- FR v1.0
+\text{quotient plus fin},
++++ FR CS6
+\text{quotient plus fin ou égal},
+=== EN CS7a
+\text{finer quotient},
+
+@@ CS7b-G-970 | FR v1.0 970-969 | FR CS6 1275-1281 | EN 970-969
+--- FR v1.0
++++ FR CS6
+Ce cadre est abstrait. Les conditions (O1)--(O4), l'objet
+\(\operatorname{Exec}\), l'attracteur de référence des lectures
+binaires et la convention de lecture pré- ou post-saut sont des
+hypothèses~; leur vérification pour un modèle donné est une obligation
+de chaque instanciation. L'instanciation hybride complète de ce cadre
+sur le réseau du Tome~I n'est pas entreprise dans le présent volume.
+
+=== EN CS7a
+

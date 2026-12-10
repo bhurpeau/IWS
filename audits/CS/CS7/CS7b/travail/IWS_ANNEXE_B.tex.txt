@@ -1,0 +1,491 @@
+@@ CS7b-B-55 | FR v1.0 55-55 | FR CS6 55-56 | EN 54-54
+--- FR v1.0
+Comme \(\tanh\) est bornée et \(\|u_i(t)\|\leq u_{\max}\),
++++ FR CS6
+On suppose \(\zeta\geq0\). Comme chaque composante de \(\tanh\) est
+bornée par \(1\) et \(\|u_i(t)\|\leq u_{\max}\),
+=== EN CS7a
+Since \(\tanh\) is bounded and \(\|u_i(t)\|\leq u_{\max}\),
+
+@@ CS7b-B-65 | FR v1.0 65-65 | FR CS6 66-66 | EN 64-64
+--- FR v1.0
+Les bornes déjà établies sur la trace donnent
++++ FR CS6
+L'encadrement
+=== EN CS7a
+The bounds already established on the trace give
+
+@@ CS7b-B-72 | FR v1.0 72-71 | FR CS6 73-74 | EN 71-70
+--- FR v1.0
++++ FR CS6
+vaut pour toute valeur de la trace (Annexe~A). Les bornes établies sur la
+trace donnent en outre
+=== EN CS7a
+
+@@ CS7b-B-108 | FR v1.0 108-107 | FR CS6 111-116 | EN 107-106
+--- FR v1.0
++++ FR CS6
+Ce choix de \(\bar\tau\) réalise les deux hypothèses initiales
+\(\|\tau_i(t_0)\|\leq\bar\tau\) et \(\alpha\sqrt d/\beta\leq\bar\tau\),
+dont découle la borne \(\|\tau_i\|\leq\bar\tau\) en tout point du domaine
+hybride, la trace étant inchangée aux sauts. Seules \(\bar\Gamma\) et
+\(\mu\) dépendent de \(\bar\tau\). Cette borne de trace ne dépend pas de
+la bornitude énergétique établie ci-dessous.
+=== EN CS7a
+
+@@ CS7b-B-423 | FR v1.0 423-422 | FR CS6 431-466 | EN 421-420
+--- FR v1.0
++++ FR CS6
+
+\paragraph{Statut algébrique de \((S)\).}
+Posons \(D=1+\bar\Gamma^2/m_0\), avec \(m_0>0\), ce qui a lieu pour
+\(\lambda\geq0\). La condition \((S)\) équivaut à l'existence d'un
+\(\varepsilon\) dans l'intervalle précédent. En effet, cet intervalle
+est non vide si et seulement si
+\[
+\frac{2\mu}{3m_0}<\frac{\gamma_0}{2D}
+\iff
+4D\mu<3m_0\gamma_0
+\iff
+\mu<\frac{3m_0\gamma_0}{4D},
+\]
+les dénominateurs étant strictement positifs~; si \((S)\) est vraie, le
+milieu de l'intervalle convient. Cette équivalence est algébrique~: elle
+porte sur la non-vacuité de l'intervalle des \(\varepsilon\) admissibles,
+et non sur la bornitude~; \((S)\) n'est pas une condition nécessaire de
+bornitude.
+
+Lorsque \(0<\gamma_0\leq\bar\Gamma\), ce qui est le cas puisque
+\(\bar\Gamma=\gamma_0+\gamma_1\bar\tau\), la borne supérieure de cet
+intervalle implique déjà la contrainte \(\varepsilon<\sqrt{m_0}/2\) de la
+section précédente~: par l'inégalité arithmético-géométrique,
+\[
+2D\sqrt{m_0}
+=
+2\sqrt{m_0}+\frac{2\bar\Gamma^2}{\sqrt{m_0}}
+\geq
+4\bar\Gamma
+>
+2\gamma_0,
+\qquad\text{donc}\qquad
+\frac{\gamma_0}{2D}<\frac{\sqrt{m_0}}{2}.
+\]
+La clause \(\varepsilon<\sqrt{m_0}/2\) est donc redondante, mais
+correcte.
+=== EN CS7a
+
+@@ CS7b-B-761 | FR v1.0 761-761 | FR CS6 805-812 | EN 758-758
+--- FR v1.0
+Le temps continu nécessaire est au moins
++++ FR CS6
+Si ce nœud saute aux instants \(t_j<t_k\), la portion considérée
+contenant \([t_j,t_k]\), on a donc, sans division,
+
+\[
+(1-r_P)\Theta\leq\nu(K)\,(t_k-t_j).
+\]
+
+Soit \(T>0\) une durée telle que
+=== EN CS7a
+The continuous time required is at least
+
+@@ CS7b-B-765 | FR v1.0 765-767 | FR CS6 816-816 | EN 762-764
+--- FR v1.0
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)}
++++ FR CS6
+T\,\nu(K)\leq(1-r_P)\Theta
+=== EN CS7a
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)}
+
+@@ CS7b-B-771 | FR v1.0 771-773 | FR CS6 820-839 | EN 768-770
+--- FR v1.0
+Dans toute fenêtre semi-ouverte de temps continu
+\([t,t+\delta(K))\), chaque nœud saute au plus une fois. Il y a donc au
+plus \(N\) sauts dans une telle fenêtre.
++++ FR CS6
+Dans toute fenêtre semi-ouverte de temps continu \([t,t+T)\), chaque nœud
+saute au plus une fois~: deux sauts du même nœud dans la fenêtre
+vérifieraient \(t_k-t_j<T\), donc
+\((1-r_P)\Theta\leq\nu(K)(t_k-t_j)<(1-r_P)\Theta\) si \(\nu(K)>0\), et
+\((1-r_P)\Theta\leq0\) si \(\nu(K)=0\), ce qui est exclu puisque
+\(r_P<1\) et \(\Theta>0\). Il y a donc au plus \(N\) sauts dans une telle
+fenêtre.
+
+Lorsque \(\nu(K)>0\), la plus grande durée admissible est
+
+\[
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)} .
+\]
+
+Lorsque \(\nu(K)=0\), ce qui arrive si \(\kappa_1=\kappa_2=0\), toute
+durée \(T>0\) convient~: aucun nœud ne saute deux fois tant que
+\(\mathcal L\leq K\). La quantité \(\delta(K)\) n'est définie que dans le
+premier cas.
+=== EN CS7a
+In every half-open window of continuous time
+\([t,t+\delta(K))\), each node jumps at most once. There are therefore at
+most \(N\) jumps in such a window.
+
+@@ CS7b-B-831 | FR v1.0 831-831 | FR CS6 897-897 | EN 828-828
+--- FR v1.0
+\mathcal L(0)\leq R.
++++ FR CS6
+\mathcal L(0)\leq R,
+=== EN CS7a
+\mathcal L(0)\leq R.
+
+@@ CS7b-B-834 | FR v1.0 834-836 | FR CS6 900-904 | EN 831-833
+--- FR v1.0
+Tant que \(\mathcal L\leq\widehat R\), une fenêtre de longueur
+\(\delta(\widehat R)\) contient au plus \(N\) sauts. Sur toute portion
+d'une telle fenêtre,
++++ FR CS6
+l'instant initial étant pris égal à \(t_0=0\), et fixons une durée \(T>0\) telle que
+\(T\,\nu(\widehat R)\leq(1-r_P)\Theta\)~; si \(\nu(\widehat R)>0\), on
+peut prendre \(T=\delta(\widehat R)\). On découpe le temps continu en
+fenêtres semi-ouvertes \(W_n=[nT,(n+1)T)\)~; un saut ayant lieu à
+l'instant \(nT\) appartient à \(W_n\). Pour \(s\geq0\), posons
+=== EN CS7a
+As long as \(\mathcal L\leq\widehat R\), a window of length
+\(\delta(\widehat R)\) contains at most \(N\) jumps. On every portion
+of such a window,
+
+@@ CS7b-B-839 | FR v1.0 839-839 | FR CS6 907-909 | EN 836-836
+--- FR v1.0
+\mathcal L(t)
++++ FR CS6
+F_s(R)
+=
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+=== EN CS7a
+\mathcal L(t)
+
+@@ CS7b-B-841 | FR v1.0 841-843 | FR CS6 911-911 | EN 838-840
+--- FR v1.0
+r_J\bigl(R+R_\infty\bigr)
+=
+\widehat R.
++++ FR CS6
+R+R_\infty .
+=== EN CS7a
+r_J\bigl(R+R_\infty\bigr)
+=
+\widehat R.
+
+@@ CS7b-B-846 | FR v1.0 846-848 | FR CS6 914-916 | EN 843-845
+--- FR v1.0
+Un argument de premier franchissement montre donc que
+\(\mathcal L\) ne peut pas dépasser \(\widehat R\) à l'intérieur de la
+fenêtre.
++++ FR CS6
+Supposons \(\mathcal L\leq R\) à l'instant \(nT\), avant les sauts
+de cet instant. On montre qu'en tout point de l'exécution appartenant à
+\(W_n\), états intermédiaires d'une cascade compris,
+=== EN CS7a
+A first-crossing argument therefore shows that
+\(\mathcal L\) cannot exceed \(\widehat R\) inside the
+window.
+
+@@ CS7b-B-850 | FR v1.0 850-850 | FR CS6 918-945 | EN 847-847
+--- FR v1.0
+À l'extrémité d'une fenêtre complète,
++++ FR CS6
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-nT}(R),
+\qquad
+c\leq N,
+\]
+
+où \(c\) est le nombre de sauts déjà effectués dans \(W_n\). Le
+raisonnement procède par récurrence sur les sauts successifs de la
+fenêtre, et non sur un premier instant de franchissement. L'inégalité
+vaut au début de la fenêtre, avec \(c=0\). Pendant une phase de flot,
+l'estimation affine exacte de la section~\ref{annexe-energie-entree-bornee}
+la préserve, puisque
+\(e^{-2a\Delta}F_s(R)+R_\infty(1-e^{-2a\Delta})=F_{s+\Delta}(R)\) et
+\((1+q)^c\geq1\). Supposons-la établie jusqu'à l'état pré-saut du
+\((c+1)\)-ième saut de \(W_n\), avec \(c\leq N\). Alors
+\(\mathcal L\leq r_J(R+R_\infty)=\widehat R\) sur toute la portion de
+\(W_n\) déjà parcourue~; la section~\ref{annexe-energie-temps-sejour},
+appliquée avec \(K=\widehat R\), montre qu'aucun nœud n'a sauté deux
+fois sur cette portion, de durée inférieure à \(T\).
+Les \(c+1\) sauts portent donc sur des nœuds distincts, et
+\(c+1\leq N\). La borne \(\mathcal L^+\leq(1+q)\mathcal L^-\) donne
+alors l'inégalité après ce saut, avec \(c+1\) sauts. Ainsi
+\(\mathcal L\leq\widehat R\) dans toute la fenêtre \(W_n\).
+
+À l'extrémité d'une fenêtre complète, avant les sauts de l'instant
+\((n+1)T\),
+=== EN CS7a
+At the end of a complete window,
+
+@@ CS7b-B-857 | FR v1.0 857-857 | FR CS6 952-952 | EN 854-854
+--- FR v1.0
+e^{-2a\delta(\widehat R)}R+R_\infty
++++ FR CS6
+e^{-2aT}R+R_\infty
+=== EN CS7a
+e^{-2a\delta(\widehat R)}R+R_\infty
+
+@@ CS7b-B-862 | FR v1.0 862-864 | FR CS6 957-959 | EN 859-861
+--- FR v1.0
+choix de \(R\), puis \(\delta(\widehat R)\) s'en déduit. La condition
+suivante est donc une contrainte sur les paramètres vérifiée a
+posteriori, et non une équation implicite en \(R\).
++++ FR CS6
+choix de \(R\), puis \(\nu(\widehat R)\) et les durées \(T\) admissibles
+s'en déduisent. La condition suivante est donc une contrainte sur les
+paramètres vérifiée a posteriori, et non une équation implicite en \(R\).
+=== EN CS7a
+choice of \(R\), and \(\delta(\widehat R)\) is then deduced from it. The following
+condition is therefore a constraint on the parameters verified a
+posteriori, and not an implicit equation in \(R\).
+
+@@ CS7b-B-866 | FR v1.0 866-866 | FR CS6 961-968 | EN 863-863
+--- FR v1.0
+Il suffit alors d'imposer
++++ FR CS6
+Il suffit alors que la fenêtre vérifie
+\[
+r_Je^{-2aT}\leq\frac12
+\qquad\text{et}\qquad
+R\geq2r_JR_\infty .
+\]
+Lorsque \(\nu(\widehat R)>0\), le choix \(T=\delta(\widehat R)\) conduit
+à la condition \((Z_R^\sharp)\), conjonction des deux inégalités
+=== EN CS7a
+It then suffices to impose
+
+@@ CS7b-B-874 | FR v1.0 874-880 | FR CS6 976-976 | EN 871-877
+--- FR v1.0
+}
+\]
+
+et
+
+\[
+\boxed{
++++ FR CS6
+\qquad\text{et}\qquad
+=== EN CS7a
+}
+\]
+
+and
+
+\[
+\boxed{
+
+@@ CS7b-B-883 | FR v1.0 883-883 | FR CS6 979-979 | EN 880-880
+--- FR v1.0
+2r_JC
++++ FR CS6
+2r_JR_\infty
+=== EN CS7a
+2r_JC
+
+@@ CS7b-B-890 | FR v1.0 890-890 | FR CS6 986-999 | EN 887-887
+--- FR v1.0
+Dans ce cas,
++++ FR CS6
+On distingue deux cas.
+\begin{itemize}
+\item
+  Lorsque \(\nu(\widehat R)>0\), la contrainte de séjour borne \(T\) par
+  \(\delta(\widehat R)\), et le choix \(T=\delta(\widehat R)\) conduit à
+  \((Z_R^\sharp)\).
+\item
+  Lorsque \(\nu(\widehat R)=0\), la contrainte de séjour
+  \(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) ne limite pas \(T\). Comme
+  \(a>0\), l'inégalité \(r_Je^{-2aT}\leq\frac12\) est satisfaite pour
+  \(T\) assez grand~: l'existence d'une fenêtre admissible se réduit
+  alors à la condition \(R\geq2r_JR_\infty\). La condition exponentielle
+  reste exigée pour la fenêtre \(T>0\) effectivement choisie.
+\end{itemize} Dans tous les cas,
+=== EN CS7a
+In that case,
+
+@@ CS7b-B-897 | FR v1.0 897-897 | FR CS6 1006-1006 | EN 894-894
+--- FR v1.0
+r_JC
++++ FR CS6
+r_JR_\infty
+=== EN CS7a
+r_JC
+
+@@ CS7b-B-901 | FR v1.0 901-901 | FR CS6 1010-1012 | EN 898-898
+--- FR v1.0
+L'argument peut être répété sur toutes les fenêtres successives.
++++ FR CS6
+L'argument peut être répété~: par récurrence sur \(n\),
+\(\mathcal L\leq R\) au début de chaque fenêtre et
+\(\mathcal L\leq\widehat R\) dans chacune d'elles.
+=== EN CS7a
+The argument can be repeated over all successive windows.
+
+@@ CS7b-B-908 | FR v1.0 908-908 | FR CS6 1019-1020 | EN 905-905
+--- FR v1.0
+Supposons la condition \((S)\). Choisissons
++++ FR CS6
+Supposons les hypothèses de l'Annexe~A (\(\Theta>0\), \(0\leq r_P<1\),
+\(0\leq r_V\leq1\)), \(\zeta\geq0\) et la condition \((S)\). Choisissons
+=== EN CS7a
+Assume condition \((S)\). Choose
+
+@@ CS7b-B-910 | FR v1.0 910-912 | FR CS6 1022-1027 | EN 907-909
+--- FR v1.0
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R\) et
+\(\widehat R\) comme précédemment. Si
+\(\mathcal L(0)\leq R\) et si \((Z_R^\sharp)\) est satisfaite, alors
++++ FR CS6
+définissons \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+et \(\widehat R\) comme précédemment. Considérons l'exécution hybride de
+Carathéodory de l'Annexe~A issue d'un état initial \(x_0\) vérifiant
+\(0\leq P_i\leq\Theta\) et \(\mathcal L(x_0)\leq R\), la borne de trace
+\(\bar\tau\) étant définie à partir de \(x_0\) comme plus haut. S'il existe une
+durée \(T>0\) telle que
+=== EN CS7a
+define \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R\) and
+\(\widehat R\) as previously. If
+\(\mathcal L(0)\leq R\) and if \((Z_R^\sharp)\) is satisfied, then
+
+@@ CS7b-B-914 | FR v1.0 914-914 | FR CS6 1029-1033 | EN 911-911
+--- FR v1.0
+\mathcal L(t)\leq\widehat R
++++ FR CS6
+T\,\nu(\widehat R)\leq(1-r_P)\Theta,
+\qquad
+r_Je^{-2aT}\leq\frac12,
+\qquad
+R\geq2r_JR_\infty,
+=== EN CS7a
+\mathcal L(t)\leq\widehat R
+
+@@ CS7b-B-916 | FR v1.0 916-917 | FR CS6 1035-1044 | EN 913-914
+--- FR v1.0
+pour tout temps continu \(t\). Les variables \(H_i\) et \(V_i\)
+restent donc bornées le long de toute l'exécution hybride.
++++ FR CS6
+en particulier si \(\nu(\widehat R)>0\) et si \((Z_R^\sharp)\) est
+satisfaite, c'est-à-dire si \(r_Je^{-2a\delta(\widehat R)}\leq\frac12\)
+et \(R\geq2r_JR_\infty\), alors
+\[
+\mathcal L\leq\widehat R
+\]
+en tout point \((t,j)\) du domaine hybride de l'exécution, \(t\geq t_0\),
+états intermédiaires d'une cascade de sauts compris. Les variables
+\(H_i\) et \(V_i\) restent donc bornées le long de toute l'exécution
+hybride.
+=== EN CS7a
+for all continuous time \(t\). The variables \(H_i\) and \(V_i\)
+therefore remain bounded along the whole hybrid execution.
+
+@@ CS7b-B-954 | FR v1.0 954-953 | FR CS6 1081-1145 | EN 951-950
+--- FR v1.0
++++ FR CS6
+\section{Non-vacuité des conditions suffisantes}
+\label{annexe-energie-non-vacuite}
+
+Les conditions de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+ne sont pas vides~: elles sont toutes satisfaites dans un régime
+particulier, sans forçage et sans dépendance de \(M\) envers la trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-temoin-non-vacuite}{}
+Soient \(N\geq1\) et \(d\geq1\). Prenons
+\[
+\lambda=0,\quad \gamma_0=1,\quad \gamma_1=0,\quad \alpha=\beta=1,\quad
+\zeta=0,\quad u_{\max}=0,
+\]
+\[
+\kappa_1=\kappa_2=\kappa_3=1,\quad r_P=r_V=\frac12,\quad
+\varepsilon=\frac18,
+\]
+l'entrée étant nulle. Pour tout état initial \(x_0\) de trace nulle et
+de pressions \(P_i(x_0)\geq0\), les variables \(H_i\) et \(V_i\) étant
+quelconques, il existe \(R>0\), \(T>0\) et \(\Theta>0\) tels que
+\(\nu(\widehat R)>0\), que \(P_i(x_0)\leq\Theta\) pour tout \(i\), et que
+toutes les hypothèses de la Proposition~\ref{prop:B-bornitude-conditionnelle}
+soient satisfaites pour la fenêtre \(T\). En particulier, l'exécution
+hybride de Carathéodory issue de \(x_0\), définie pour tout
+\(t\geq t_0\), vérifie \(\mathcal L\leq\widehat R\) en tout point de son
+domaine hybride.
+\end{quote}
+
+\paragraph{Démonstration.}
+Pour \(\lambda=0\), \(m_0=1\) et \(L_M(0)=0\), donc \(\mu=0\)~; comme
+\(\gamma_1=0\), \(\bar\Gamma=1\) et \(D=2\). L'intervalle des
+\(\varepsilon\) admissibles est \((0,1/4)\), qui contient \(1/8\)~;
+\((S)\) est satisfaite, \(c^{-}=3/4>0\) et \(a>0\). La trace initiale
+étant nulle, \(\bar\tau=\max\{0,\alpha\sqrt d/\beta\}=\sqrt d\), et les
+hypothèses initiales de trace sont satisfaites. Sans forçage,
+\(B=0\), donc \(b=0\) et \(R_\infty=0\).
+
+Posons \(R=\mathcal L(x_0)+1>0\)~; alors \(\mathcal L(x_0)\leq R\) et
+\(R\geq2r_JR_\infty=0\). Comme \(\widehat R=r_JR>0\) et
+\(\kappa_1=1\), \(\nu(\widehat R)>0\). Puisque \(r_J=(1+q)^N\geq1\),
+posons
+\[
+T=\frac{\log(2r_J)}{2a}>0,
+\qquad\text{de sorte que}\qquad
+r_Je^{-2aT}=\frac12 .
+\]
+Posons enfin
+\(\Theta=2T\nu(\widehat R)+\sum_iP_i(x_0)+1>0\). Alors
+\(P_i(x_0)\leq\Theta\) et
+\((1-r_P)\Theta=\Theta/2>T\nu(\widehat R)\). Les trois conditions de
+fenêtre sont satisfaites, et la Proposition~\ref{prop:B-bornitude-conditionnelle},
+avec l'existence de l'exécution établie à l'Annexe~A, donne la
+conclusion. \hfill\(\square\)
+
+\paragraph{Portée.}
+Ce témoin établit la non-vacuité des conditions suffisantes dans un
+régime particulier~: \(\lambda=0\), sans forçage (\(B=0\),
+\(R_\infty=0\)), trace initiale nulle. Les paramètres \(R\), \(T\) et
+\(\Theta\) sont choisis après l'état initial. Trois notions restent
+distinctes~: la satisfaction des hypothèses, établie ici~; l'existence
+d'une exécution bornée, établie ici~; l'occurrence effective de sauts,
+qui n'est pas établie. Rien n'est conclu pour \(\lambda=2\), ni pour un
+forçage \(B>0\).
+
+=== EN CS7a
+
+@@ CS7b-B-961 | FR v1.0 961-961 | FR CS6 1153-1153 | EN 958-958
+--- FR v1.0
+(Z_R^\sharp).
++++ FR CS6
+(Z_R^\sharp),
+=== EN CS7a
+(Z_R^\sharp).
+
+@@ CS7b-B-963 | FR v1.0 963-962 | FR CS6 1155-1155 | EN 960-959
+--- FR v1.0
++++ FR CS6
+cette dernière sous sa forme à fenêtre lorsque \(\nu(\widehat R)=0\).
+=== EN CS7a
+
+@@ CS7b-B-996 | FR v1.0 996-997 | FR CS6 1189-1190 | EN 993-994
+--- FR v1.0
+\text{contrôle global démontré sous }(S)\land(Z_R^\sharp),
+\quad
++++ FR CS6
+\begin{array}{c}
+\text{contrôle global démontré sous }\zeta\geq0,\ (S)\land(Z_R^\sharp),\\
+=== EN CS7a
+\text{global control proved under }(S)\land(Z_R^\sharp),
+\quad
+
+@@ CS7b-B-999 | FR v1.0 999-998 | FR CS6 1192-1192 | EN 996-995
+--- FR v1.0
++++ FR CS6
+\end{array}
+=== EN CS7a
+

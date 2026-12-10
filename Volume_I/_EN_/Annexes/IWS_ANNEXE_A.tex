@@ -729,7 +729,7 @@ set. It therefore remains to exclude a finite-time blow-up.
 Set
 
 \[
-B=\zeta\sqrt d+u_{\max}.
+B=|\zeta|\sqrt d+u_{\max}.
 \]
 
 For an absolutely continuous function, the norm is absolutely
@@ -776,7 +776,8 @@ When \(V_i\neq0\),
 \]
 
 Since \(\Gamma\geq0\), \(\|M(\tau_i)\|_{\mathrm{op}}\leq1\) and
-\(\|\tanh(\cdot)\|_2\leq\sqrt d\),
+\(\|\tanh(\cdot)\|_2\leq\sqrt d\), the coupling term is bounded by
+\(|\zeta|\sqrt d\), whatever the sign of \(\zeta\), and
 
 \[
 D^+\|V_i\|_2
@@ -1161,6 +1162,15 @@ We can now assemble the results.
   Between two jumps, no component can blow up in finite time.
 \end{enumerate}
 
+Here a \emph{hybrid execution} is a sequence of flow segments,
+each absolutely continuous and satisfying the equations almost everywhere
+in the sense of Carathéodory, separated by the jumps defined above.
+Uniqueness concerns this class: the mere condition of satisfying the
+equations almost everywhere, without absolute continuity, does not suffice,
+since functions of Cantor type could then comply with it. An initial
+condition is \emph{admissible} if it satisfies \(0\leq P_i\leq\Theta\)
+for all \(i\).
+
 \begin{quote}
 \resultheading{Proposition}{prop:A-execution-hybride-unique}{}
 For every admissible initial condition and every measurable
@@ -1170,7 +1180,10 @@ for all positive continuous time.
 
 Uniqueness is understood with respect to the deterministic conventions adopted:
 priority of the jump on \(C\cap D\), choice of the smallest index and
-tie-breaking of the similarities by index.
+tie-breaking of the similarities by index. The semantics outside the admissible
+domain is not treated: the triggering conditions \(P_i=\Theta\) and
+\(P_i\geq\Theta\) coincide only when
+\(P_i\leq\Theta\).
 
 \section{Scope and limits}
 \label{annexe-existence-limites}

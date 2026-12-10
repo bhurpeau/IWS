@@ -1,0 +1,15 @@
+@@ CS7b-C-446
+% Short running title for this section only (typography, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Non-zero components: same amplitude}\global\let\sectionmark\IWSsectionmarkorig}
+@@ CS7b-C-835
+This threshold is a \emph{frozen-trace} statement, at fixed \(r\): for
+\(r<\tau_{\mathrm{ign}}\), the preceding linear block is asymptotically
+stable; for \(r>\tau_{\mathrm{ign}}\), it admits an eigenvalue with
+strictly positive real part. It does not describe, on its own, a
+bifurcation of the complete system, in which the trace evolves.
+
+@@ CS7b-C-842
+% Short running title for this section only (typography, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Global extinction without action on the restoring term}\global\let\sectionmark\IWSsectionmarkorig}

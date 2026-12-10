@@ -1,0 +1,27 @@
+@@ CS7b-C-446 | FR v1.0 446-445 | FR CS6 446-448 | EN 446-445
+--- FR v1.0
++++ FR CS6
+% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Composantes non nulles~: même amplitude}\global\let\sectionmark\IWSsectionmarkorig}
+=== EN CS7a
+
+@@ CS7b-C-835 | FR v1.0 835-834 | FR CS6 838-843 | EN 835-834
+--- FR v1.0
++++ FR CS6
+Ce seuil est un énoncé \emph{à trace gelée}, à \(r\) fixé~: pour
+\(r<\tau_{\mathrm{ign}}\), le bloc linéaire précédent est asymptotiquement
+stable~; pour \(r>\tau_{\mathrm{ign}}\), il admet une valeur propre de
+partie réelle strictement positive. Il ne décrit pas, à lui seul, une
+bifurcation du système complet, dans lequel la trace évolue.
+
+=== EN CS7a
+
+@@ CS7b-C-842 | FR v1.0 842-841 | FR CS6 851-853 | EN 842-841
+--- FR v1.0
++++ FR CS6
+% Titre courant abrégé pour cette seule section (typographie, CS2).
+\global\let\IWSsectionmarkorig\sectionmark
+\gdef\sectionmark#1{\IWSsectionmarkorig{Extinction globale sans action sur le rappel}\global\let\sectionmark\IWSsectionmarkorig}
+=== EN CS7a
+

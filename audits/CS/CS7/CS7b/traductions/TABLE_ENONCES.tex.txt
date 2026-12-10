@@ -1,0 +1,47 @@
+@@ CS7b-T-23
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Global existence of the flow between events & Prop.~\ref{prop:A-existence-unicite-locale}--\ref{prop:A-non-explosion-flot} \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Global boundedness under $\zeta\geq0$, $(S)$ and a window condition (in particular $(Z_R^\sharp)$ if $\nu>0$) & Prop.~\ref{prop:B-bornitude-conditionnelle} \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence of finite-time jump accumulation & Prop.~\ref{prop:A-absence-zenon}--\ref{prop:A-execution-hybride-unique} \\
+@@ CS7b-T-28
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance of exact rest & Prop.~\ref{prop:D-repos-invariant} \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP{]}} & Resistant branch issuing from $g_c$ (local existence and uniqueness, slope; numerical values: \texttt{{[}PROP-NUM{]}}) & Prop.~\ref{prop:D-bifurcation-transcritique} \\
+@@ CS7b-T-31
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation defined by change of autonomous basin & Def.~\ref{def:D-appropriation} \\
+\ref{prop:t2-existence-cycle} & \texttt{{[}PROP{]}} & Existence of an R2 interface cycle if and only if $g>g_K$ (neither uniqueness nor attractivity) & App. E (interface cycle) \\
+@@ CS7b-T-33
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression of subcritical histories & Cor.~\ref{cor:H-compression-sous-critique} \\
+@@ CS7b-T-40
+\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Conditional boundedness of the hybrid execution & A.3 + $\zeta\geq0$ + $(S)$ + window $T$ (in particular $(Z_R^\sharp)$ if $\nu>0$) \\
+\ref{prop:B-temoin-non-vacuite} & \texttt{{[}PROP{]}} & Non-vacuity of the sufficient conditions: witness at $\lambda=0$, $\gamma_1=0$, $u_{\max}=0$ (nothing for $\lambda=2$ or $B>0$) & B.1 + condition $(S)$ and window conditions \\
+@@ CS7b-T-48
+\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Transcritical bifurcation at $g_c$ (local structure; exchange of linearized stability under $\gamma_0>0$, $\gamma_1\geq0$) & D.1 + local expansion \\
+\ref{prop:D-solutions-forcees} & \texttt{{[}PROP{]}} & Existence and uniqueness of the forced solutions on every finite horizon and on $[a,+\infty)$ ($\lambda\geq0$) & two-dimensional reduction + Grönwall \\
+@@ CS7b-T-51
+\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport of the quasi-static threshold by R1 & core threshold + R1 law \\
+\ref{prop:E-transport-dynamique-R1} & \texttt{{[}PROP{]}} & Local dynamic transport of $g_c$ by R1 for the coupled receiver (stability, instability; nothing at the threshold) & App. D (threshold $g_c$) + R1 law \\
+\ref{prop:E-gK-premiers-passages} & \texttt{{[}PROP{]}} & Characterizations of $g_K$ by pressure and by first passage; sequence of first passages at diverging times & explicit R2 solutions \\
+\ref{prop:E-existence-cycle-R2} & \texttt{{[}PROP{]}} & Existence of an interface cycle if and only if $g>g_K$ ($g\geq0$); neither uniqueness nor attractivity & E.3 + intermediate values \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Mean trace over an R2 interface cycle & R2 return map \\
+\ref{prop:E-determinant-monodromie} & \texttt{{[}PROP{]}} & Determinant of the reduced monodromy, Schur--Jury criterion, critical multipliers ($\det\mathcal M<1$ is not stability) & E.5 + Liouville formula \\
+\ref{prop:E-decroissance-monodromie} & \texttt{{[}PROP{]}} & Exponential decay before and after the jump under $\rho_{\mathrm{sp}}(\mathcal M)<1$; linear instability & E.6 \\
+@@ CS7b-T-54
+\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Prefix transport of the equivalence (anchored at \(\mathcal H_0\): path readout) & definitions of the histories \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Nerode congruence (ordinary: terminal readout; anchored: path readout) & G.1 \\
+\ref{prop:G-ancree-maximalite} & \texttt{{[}PROP{]}} & Maximality of the anchored equivalence, coincidence, projection, strict inclusion & G.1--G.2 \\
+@@ CS7b-T-61
+\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Threshold equation (characterization of the switches, \(S_{\mathcal A}\) continuous at the point) & H.1--H.2 \\
+@@ CS7b-T-63
+\ref{prop:H-compression-structurelle} & \texttt{{[}PROP{]}} & Exact compression without linearity assumption & H.1 + E1, exact extinction, E3 on the class of probes \\
+@@ CS7b-T-69
+\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localization of the history switches (\(H\) continuous at the point for (a)) & I.2 \\
+@@ CS7b-T-72
+\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Fold and seam of the boundary & cellwise factorization + continuity of $g_C$ on the relative interior \\
+@@ CS7b-T-76
+\ref{lem:K-identite-executions} & \texttt{{[}OPEN{]}} & Identity of the executions (open dynamical obligation; correspondence argument) & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP-COND{]}} & State--law presentation equivalence for plasticity (observational, conditional) & conclusion of K.1 + P5 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}}; part (ii): \texttt{{[}PROP-COND{]}} & Detectable as a clock (i), ontologically underdetermined (ii, conditional on K.1) & separation criterion; (ii): K.2 \\
+@@ CS7b-T-80
+\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP-COND{]}} & Invariance of the complete boundary & K.2 \\
+@@ CS7b-T-86
+\ref{prop:L-jauges-filtration} & \texttt{{[}PROP{]}} & Admissible gauges, metric quotient, intersection of the filtration, zero and infinite depths & L.2 + L.4 \\
+\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}}; case K: \texttt{{[}PROP-COND{]}} & Invariance under renaming (case K conditional on K.2) & L.1--L.2 \\

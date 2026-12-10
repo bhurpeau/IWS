@@ -1,0 +1,376 @@
+@@ CS7b-L-4 | FR v1.0 4-5 | FR CS6 4-4 | EN 4-5
+--- FR v1.0
+Cette annexe ferme la grammaire formelle du Tome III. Les Appendices G à
+K ont successivement défini les histoires admissibles, la réduction au
++++ FR CS6
+Cette annexe ferme la grammaire formelle du Tome~III. Les Annexes~G à~K ont successivement défini les histoires admissibles, la réduction au
+=== EN CS7a
+This appendix closes the formal grammar of Book III. Appendices G to
+K have successively defined the admissible histories, the reduction to
+
+@@ CS7b-L-8 | FR v1.0 8-9 | FR CS6 7-9 | EN 8-9
+--- FR v1.0
+géométrie canonique portée par la question qui les traverse toutes :
+\emph{quelle profondeur de séparabilité associer à deux systèmes ?}
++++ FR CS6
+géométrie, canonique relativement aux données déclarées, portée par la
+question qui les traverse toutes~:
+\emph{quelle profondeur de séparabilité associer à deux systèmes~?}
+=== EN CS7a
+canonical geometry carried by the question that traverses them all:
+\emph{what separation depth is associated with two systems?}
+
+@@ CS7b-L-15 | FR v1.0 15-15 | FR CS6 15-15 | EN 15-15
+--- FR v1.0
+déjà introduite dans l'Appendice G. Sa transformation décroissante
++++ FR CS6
+déjà introduite dans l'Annexe~G. Sa transformation décroissante
+=== EN CS7a
+already introduced in Appendix G. Its decreasing transformation
+
+@@ CS7b-L-22 | FR v1.0 22-24 | FR CS6 22-24 | EN 22-24
+--- FR v1.0
+\item un domaine déclaré de réalisations \(\mathfrak X\) (Appendice~G), par exemple des systèmes ou des conditions initiales ;
+\item une classe déclarée d'histoires \(\mathfrak B\) ;
+\item une résolution d'observation \(\IWSRes\) ;
++++ FR CS6
+\item un domaine déclaré de réalisations \(\mathfrak X\) (Annexe~G), par exemple des systèmes ou des conditions initiales~;
+\item une classe déclarée d'histoires \(\mathfrak B\)~;
+\item une résolution d'observation \(\IWSRes\)~;
+=== EN CS7a
+\item a declared domain of realizations \(\mathfrak X\) (Appendix~G), for example systems or initial conditions;
+\item a declared class of histories \(\mathfrak B\);
+\item an observation resolution \(\IWSRes\);
+
+@@ CS7b-L-166 | FR v1.0 166-166 | FR CS6 166-166 | EN 166-166
+--- FR v1.0
+Le choix canonique utilisé ici est
++++ FR CS6
+Le choix de jauge utilisé ici est
+=== EN CS7a
+The canonical choice used here is
+
+@@ CS7b-L-172 | FR v1.0 172-171 | FR CS6 172-174 | EN 172-171
+--- FR v1.0
++++ FR CS6
+Une autre jauge strictement décroissante préserve les comparaisons de
+profondeur et la filtration, mais non nécessairement la topologie~: la
+structure ultramétrique dépend aussi de ce choix.
+=== EN CS7a
+
+@@ CS7b-L-277 | FR v1.0 277-276 | FR CS6 280-362 | EN 277-276
+--- FR v1.0
++++ FR CS6
+\section{Jauges admissibles, quotient métrique et cas limites}
+\label{annexe-L-jauges}
+
+On appelle \emph{jauge admissible} toute fonction
+\(\varphi:[0,+\infty]\to\mathbb R\) strictement décroissante telle que
+\(\varphi(+\infty)=0\)~; elle est alors à valeurs positives, et
+\(\varphi(r)=0\) si et seulement si \(r=+\infty\). Aucune continuité
+n'est requise. La jauge \(r\mapsto e^{-r}\) de la
+section~\ref{annexe-L-distance} en est un cas particulier.
+
+\resultstep{prop:L-jauges-filtration}
+\begin{encadre}[title={Proposition \theproposition{} --- Jauges, filtration et profondeurs extrêmes}]
+Soit \(\varphi\) une jauge admissible.
+\begin{enumerate}
+\item[\textnormal{(i)}] La fonction
+  \(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) est une
+  pseudo-ultramétrique sur \(\mathfrak X\). Pour tout
+  \(b\in[0,+\infty]\),
+  \(\varphi(\ell_{c,\mathfrak B,\IWSRes}(X,Y))\leq\varphi(b)\) si et
+  seulement si \(X\equiv_bY\). Le quotient métrique de \(\mathfrak X\),
+  obtenu en identifiant les points à distance nulle, est en bijection
+  avec \(\mathfrak X/\!\sim_{\mathfrak B,\IWSRes}\) par
+  \([X]\mapsto[X]_{\mathfrak B,\IWSRes}\).
+\item[\textnormal{(ii)}] \(X\sim_{\mathfrak B,\IWSRes}Y\) si et seulement
+  si \(X\equiv_bY\) pour tout \(b\) réel positif~: l'intersection de la
+  filtration \((\equiv_b)_{b\geq0}\) est l'équivalence d'observation.
+\item[\textnormal{(iii)}] \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=+\infty\)
+  si et seulement si \(X\equiv_bY\) pour tout \(b\) réel positif~;
+  \(\ell_{c,\mathfrak B,\IWSRes}(X,Y)=0\) si et seulement si
+  \(X\not\equiv_bY\) pour tout \(b>0\).
+\end{enumerate}
+\end{encadre}
+
+\paragraph{Démonstration.}
+(i) La stricte décroissance donne \(\varphi(a)\leq\varphi(b)\) si et
+seulement si \(a\geq b\). La
+Proposition~\ref{prop:L-inegalite-ultrametrique} donne donc l'inégalité
+forte pour \(\varphi\circ\ell\), la symétrie vient de celle des
+séparateurs, et \(\varphi(\ell(X,X))=\varphi(+\infty)=0\). La même
+équivalence, avec le Corollaire~\ref{cor:L-boules-budgets}, donne
+\(\varphi(\ell(X,Y))\leq\varphi(b)\) si et seulement si
+\(\ell(X,Y)\geq b\), c'est-à-dire \(X\equiv_bY\). Deux points sont à
+distance nulle si et seulement si \(\ell(X,Y)=+\infty\), c'est-à-dire
+\(X\sim_{\mathfrak B,\IWSRes}Y\)~: les deux quotients sont formés des
+mêmes classes.
+
+(ii) Les complexités étant finies, \(\mathfrak B\) est la réunion des
+budgets stricts \(\mathfrak B_{<b}^{c}\), \(b\) réel~; deux systèmes ont
+les mêmes réponses sur \(\mathfrak B\) si et seulement s'ils les ont sur
+chacun de ces budgets.
+
+(iii) D'après le Corollaire~\ref{cor:L-boules-budgets},
+\(X\equiv_bY\) pour tout \(b\) réel si et seulement si \(\ell(X,Y)\geq b\)
+pour tout \(b\), soit \(\ell(X,Y)=+\infty\). De même,
+\(\ell(X,Y)=0\) si et seulement si \(\ell(X,Y)<b\) pour tout \(b>0\),
+c'est-à-dire si et seulement si \(X\not\equiv_bY\) pour tout \(b>0\).
+\hfill\(\square\)
+
+\paragraph{Portée.}
+Sur l'espace des états \(\mathfrak X\) lui-même,
+\(\varphi\circ\ell_{c,\mathfrak B,\IWSRes}\) n'est qu'une
+pseudo-ultramétrique~: elle s'annule entre deux états distincts mais
+observationnellement équivalents. Seule sa descente au quotient
+d'observation est une ultramétrique.
+Les hypothèses sur la jauge, stricte décroissance et
+\(\varphi(+\infty)=0\), sont les seules utilisées~; elles se distinguent
+des conditions d'atteinte de l'infimum, que la formulation par budgets
+stricts évite, et ne comprennent aucune continuité. Deux jauges
+admissibles induisent les mêmes comparaisons de profondeur, les mêmes
+boules fermées, le rayon \(\varphi(b)\) étant repéré par le niveau \(b\),
+et la même filtration~; elles
+n'induisent pas nécessairement la même topologie. Ainsi, pour la jauge
+qui vaut \(1+e^{-r}\) en \(r\) fini et \(0\) en \(+\infty\), deux classes
+distinctes sont à distance au moins \(1\), et le quotient métrique est
+discret~; ce constat ne porte que sur cette jauge. La bijection de (i)
+identifie des ensembles de classes~; elle n'ajoute au quotient
+d'observation aucune structure qui ne soit transportée par une jauge
+déclarée. Une profondeur nulle n'exige pas l'existence d'une histoire
+séparatrice de complexité nulle~: il suffit que des séparatrices de
+complexité arbitrairement petite existent. Ces énoncés n'introduisent ni
+géométrie intrinsèque indépendante de \((\mathfrak B,\IWSRes,c,\varphi)\),
+ni structure stratifiée, ni objet arborescent nouveau.
+
+=== EN CS7a
+
+@@ CS7b-L-288 | FR v1.0 288-291 | FR CS6 374-379 | EN 288-291
+--- FR v1.0
+\item les feuilles sont les classes finales du quotient ;
+\item un nœud de hauteur \(b\) représente une classe de \(\equiv_b\) ;
+\item une bifurcation marque l'apparition d'une histoire séparatrice de
+complexité correspondante.
++++ FR CS6
+\item les feuilles sont les classes finales du quotient~;
+\item un nœud de hauteur \(b\) représente une classe de \(\equiv_b\)~;
+\item une bifurcation à la hauteur \(a\) marque le \emph{seuil de
+séparation} des classes qu'elle distingue~: leurs éléments sont
+équivalents pour tout budget strict \(\mathfrak B_{<b}^{c}\) avec
+\(b\leq a\), et séparés pour \(b>a\) (Corollaire~\ref{cor:L-boules-budgets}).
+=== EN CS7a
+\item the leaves are the final classes of the quotient;
+\item a node of height \(b\) represents a class of \(\equiv_b\);
+\item a bifurcation marks the appearance of a separating history of
+corresponding complexity.
+
+@@ CS7b-L-293 | FR v1.0 293-292 | FR CS6 381-388 | EN 293-292
+--- FR v1.0
++++ FR CS6
+Le seuil de séparation ne doit pas être confondu avec une histoire
+séparatrice minimale~: une histoire séparatrice de complexité exactement
+\(a\) n'existe que si l'infimum définissant la profondeur est atteint.
+C'est le cas, par exemple, lorsque l'ensemble des histoires séparatrices
+de ces classes est non vide et que l'ensemble de leurs complexités est
+bien fondé, en particulier lorsque les complexités sont des entiers
+naturels ou en nombre fini. Sans séparatrice, la profondeur est infinie et aucune
+histoire ne la réalise.
+=== EN CS7a
+
+@@ CS7b-L-315 | FR v1.0 315-315 | FR CS6 411-411 | EN 315-315
+--- FR v1.0
+Par la Proposition~\ref{prop:G-monotonie-observabilite} de l'Appendice G,
++++ FR CS6
+Par la Proposition~\ref{prop:G-monotonie-observabilite} de l'Annexe~G,
+=== EN CS7a
+By Proposition~\ref{prop:G-monotonie-observabilite} of Appendix G,
+
+@@ CS7b-L-331 | FR v1.0 331-332 | FR CS6 427-430 | EN 331-332
+--- FR v1.0
+avec la convention que la comparaison porte sur les mêmes lectures
+après projection de \(\IWSRes_2\) vers \(\IWSRes_1\). Par conséquent,
++++ FR CS6
+la relation \(\IWSRes_1\preceq\IWSRes_2\) étant l'hypothèse (O3) de
+projection de la lecture fine vers la lecture grossière~; elle porte sur
+les lectures, non sur les valeurs des profondeurs, qui se comparent
+directement dans \([0,+\infty]\). Par conséquent,
+=== EN CS7a
+with the convention that the comparison bears on the same readouts
+after projection of \(\IWSRes_2\) onto \(\IWSRes_1\). Consequently,
+
+@@ CS7b-L-343 | FR v1.0 343-343 | FR CS6 441-450 | EN 343-343
+--- FR v1.0
+profondeurs sans modifier le quotient à budget fixé.
++++ FR CS6
+profondeurs sans modifier le quotient à budget fixé. Seule une comparaison
+ponctuelle des complexités ordonne les profondeurs~: si
+\(c(\mathcal H)\leq c'(\mathcal H)\) pour toute
+\(\mathcal H\in\mathfrak B\), alors
+\(\ell_{c,\mathfrak B,\IWSRes}\leq\ell_{c',\mathfrak B,\IWSRes}\) et,
+pour toute jauge admissible, les distances sont dans l'ordre inverse.
+Deux budgets non emboîtés se comparent par l'intermédiaire de leur
+réunion, qui les contient tous deux~; l'inégalité forte vaut aussi pour
+la profondeur définie à partir de toute relation d'équivalence déclarée
+entre observations, à la place de l'égalité des réponses.
+=== EN CS7a
+depths without modifying the quotient at fixed budget.
+
+@@ CS7b-L-361 | FR v1.0 361-365 | FR CS6 468-481 | EN 361-365
+--- FR v1.0
+Toute équivalence de présentation qui conserve les cartes de réponse
+conserve \(\ell_{c,\mathfrak B,\IWSRes}\), donc
+\(d_{c,\mathfrak B,\IWSRes}\). En particulier, les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent la même ultramétrique sur leurs classes
+correspondantes.
++++ FR CS6
+\begin{enumerate}
+\item[\textnormal{(i)}] \emph{Résultat général.} Toute équivalence de
+présentation qui conserve les cartes de réponse conserve
+\(\ell_{c,\mathfrak B,\IWSRes}\), donc \(d_{c,\mathfrak B,\IWSRes}\). Sur
+les quotients d'observation, l'application induite est une injection
+isométrique~; sa surjectivité n'est pas établie.
+\item[\textnormal{(ii)}] \emph{Application conditionnelle.} Sous la
+conclusion du Lemme~\ref{lem:K-identite-executions}, qui reste une
+obligation ouverte, et sous (P5), les deux présentations état--loi du
+Théorème~\ref{thm:K-equivalence-plasticite} induisent, sur le domaine
+réalisable, la même pseudo-distance, et l'application induite sur les
+classes de ce domaine est une injection isométrique. Rien n'est affirmé
+hors de ce domaine.
+\end{enumerate}
+=== EN CS7a
+Every presentation equivalence that preserves the response maps
+preserves \(\ell_{c,\mathfrak B,\IWSRes}\), hence
+\(d_{c,\mathfrak B,\IWSRes}\). In particular, the two state--law presentations of
+Theorem~\ref{thm:K-equivalence-plasticite} induce the same ultrametric on their
+corresponding classes.
+
+@@ CS7b-L-369 | FR v1.0 369-369 | FR CS6 485-485 | EN 369-369
+--- FR v1.0
+Les cartes de réponse étant identiques, les relations
++++ FR CS6
+(i) Les cartes de réponse étant identiques, les relations
+=== EN CS7a
+Since the response maps are identical, the relations
+
+@@ CS7b-L-376 | FR v1.0 376-376 | FR CS6 492-492 | EN 377-377
+--- FR v1.0
+coïncident. \hfill\(\square\)
++++ FR CS6
+coïncident.
+=== EN CS7a
+coincide. \hfill\(\square\)
+
+@@ CS7b-L-378 | FR v1.0 378-378 | FR CS6 494-499 | EN 379-379
+--- FR v1.0
+L'invariance est donc immédiate, mais conceptuellement décisive : la
++++ FR CS6
+(ii) Sous ces hypothèses, le Théorème~\ref{thm:K-equivalence-plasticite}
+fournit l'égalité des cartes de réponse des deux présentations~; (i)
+s'applique. Ce volet n'est pas plus établi que la conclusion du
+Lemme~\ref{lem:K-identite-executions}. \hfill\(\square\)
+
+L'invariance est donc immédiate, mais conceptuellement décisive~: la
+=== EN CS7a
+The invariance is therefore immediate, but conceptually decisive: the
+
+@@ CS7b-L-405 | FR v1.0 405-406 | FR CS6 526-529 | EN 406-407
+--- FR v1.0
+comportemental minimal au sens ensembliste ; il coïncide avec le
+quotient de Nerode lorsque le budget est complet : la classe \([X]\) contient exactement
++++ FR CS6
+comportemental minimal au sens ensembliste~; lorsque le budget est
+complet, c'est le quotient d'observation complet, qui coïncide avec le
+quotient de Nerode lorsque son équivalence est une congruence, en
+particulier pour une lecture terminale~: la classe \([X]\) contient exactement
+=== EN CS7a
+behavioral summary in the set-theoretic sense; it coincides with the
+Nerode quotient when the budget is complete: the class \([X]\) contains exactly
+
+@@ CS7b-L-410 | FR v1.0 410-410 | FR CS6 533-533 | EN 411-411
+--- FR v1.0
+Appendices H, I et K donnent des conditions supplémentaires sous
++++ FR CS6
+Annexes~H, I et~K donnent des conditions supplémentaires sous
+=== EN CS7a
+H, I and K give additional conditions under
+
+@@ CS7b-L-417 | FR v1.0 417-418 | FR CS6 540-544 | EN 418-419
+--- FR v1.0
+Pour le triplet de cet exemple, avec la complexité égale au nombre
+d'épisodes,
++++ FR CS6
+Considérons l'exemple suivant, construit pour l'illustration.
+L'alphabet comporte un seul épisode, la complexité d'une histoire est son
+nombre d'épisodes et la lecture est binaire. Le système \(c\) répond dès
+qu'il a reçu au moins un épisode, le système \(b\) dès qu'il en a reçu au
+moins deux, et le système \(a\) ne répond jamais. Alors
+=== EN CS7a
+For the triple of this example, with the complexity equal to the number
+of episodes,
+
+@@ CS7b-L-437 | FR v1.0 437-438 | FR CS6 563-565 | EN 438-439
+--- FR v1.0
+Cet exemple valide une instance finie ; il n'intervient pas dans la
+preuve de la Proposition~\ref{prop:L-inegalite-ultrametrique}.
++++ FR CS6
+Cet exemple est un témoin d'existence autonome~; il ne formalise aucun
+triplet de systèmes du modèle et n'intervient pas dans la preuve de la
+Proposition~\ref{prop:L-inegalite-ultrametrique}.
+=== EN CS7a
+This example validates a finite instance; it does not intervene in the
+proof of Proposition~\ref{prop:L-inegalite-ultrametrique}.
+
+@@ CS7b-L-446 | FR v1.0 446-447 | FR CS6 573-584 | EN 447-448
+--- FR v1.0
+le même quotient et des dendrogrammes métriquement différents. Elles ne
+sont comparables que si une transformation monotone déclarée les relie.
++++ FR CS6
+les mêmes paires séparées et des ordres de profondeur différents. Quatre
+opérations doivent être distinguées. Un changement de jauge, à complexité
+fixée, préserve les comparaisons de profondeur et la filtration, non
+nécessairement la topologie. Une regraduation \(c'=g\circ c\), avec
+\(g\) croissante, donne \(\ell_{c'}=g\circ\ell_c\) lorsque \(g\) est
+continue au point de profondeur et vérifie \(g(+\infty)=+\infty\), ou
+lorsque l'infimum est atteint, ou encore, en l'absence de séparateur,
+lorsque \(g(+\infty)=+\infty\)~; la seule monotonie de \(g\) ne suffit
+pas. Un changement quelconque de complexité ne permet de comparer les
+profondeurs que si les complexités se comparent histoire par histoire
+sur \(\mathfrak B\). Enfin, un changement de budget ou de lecture relève
+de la monotonie de la section~\ref{annexe-L-monotonie}.
+=== EN CS7a
+the same quotient and metrically different dendrograms. They are
+comparable only if a declared monotone transformation relates them.
+
+@@ CS7b-L-465 | FR v1.0 465-465 | FR CS6 602-602 | EN 466-466
+--- FR v1.0
+Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que l'égalité de ces objets est transitive.
++++ FR CS6
+Si la réponse est une loi de probabilité plutôt qu'une valeur, il faut déclarer le critère d'égalité ou de séparation des lois. La preuve reste valide dès que chaque système fournit un objet de réponse déterminé et que le critère de non-séparation déclaré est une relation d'équivalence~: on se ramène alors à l'égalité dans le quotient des réponses. Un critère de tolérance non transitif peut violer l'inégalité forte. Aucune théorie probabiliste n'est introduite ici.
+=== EN CS7a
+If the response is a probability law rather than a value, the criterion of equality or of separation of the laws must be declared. The proof remains valid as soon as each system provides a determined response object and the equality of these objects is transitive.
+
+@@ CS7b-L-490 | FR v1.0 490-490 | FR CS6 627-627 | EN 491-491
+--- FR v1.0
+La flèche vers L n'est toutefois pas une dépendance de preuve à toutes les étapes : la Proposition~\ref{prop:L-inegalite-ultrametrique} ne requiert que les cartes de réponse définies en G. Les Appendices H à K expliquent quels objets concrets peuvent porter ces cartes et pourquoi leur géométrie est stable sous les réductions et rebaptêmes admissibles.
++++ FR CS6
+La flèche vers L n'est toutefois pas une dépendance de preuve à toutes les étapes~: la Proposition~\ref{prop:L-inegalite-ultrametrique} ne requiert que les cartes de réponse définies en G. Les Annexes~H à~K expliquent quels objets concrets peuvent porter ces cartes et pourquoi leur géométrie est stable sous les réductions et rebaptêmes admissibles.
+=== EN CS7a
+The arrow toward L is not, however, a proof dependency at every stage: Proposition~\ref{prop:L-inegalite-ultrametrique} requires only the response maps defined in G. Appendices H to K explain which concrete objects can carry these maps and why their geometry is stable under the admissible reductions and renamings.
+
+@@ CS7b-L-500 | FR v1.0 500-500 | FR CS6 637-637 | EN 501-501
+--- FR v1.0
+\(\mathfrak X\) & réalisations comparées (domaine déclaré, Appendice~G) \\
++++ FR CS6
+\(\mathfrak X\) & réalisations comparées (domaine déclaré, Annexe~G) \\
+=== EN CS7a
+\(\mathfrak X\) & compared realizations (declared domain, Appendix~G) \\
+
+@@ CS7b-L-518 | FR v1.0 518-518 | FR CS6 655-655 | EN 519-519
+--- FR v1.0
+Cette géométrie est relative à l'observateur, mais non arbitraire. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}. Le Tome III peut ainsi se refermer sur une phrase unique : un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
++++ FR CS6
+La construction détermine canoniquement une géométrie ultramétrique du quotient observationnel, relativement à la classe d'histoires admissibles, à la résolution de lecture, à la complexité et à la jauge déclarées. Elle ne postule pas l'existence d'une géométrie intrinsèque indépendante de ces choix. Elle est invariante sous tout changement de présentation qui conserve les exécutions, notamment sous l'équivalence plastique du Théorème~\ref{thm:K-equivalence-plasticite}, dès lors que l'identité des exécutions du Lemme~\ref{lem:K-identite-executions}, encore ouverte, est acquise. Le Tome~III peut ainsi se refermer sur une phrase unique~: un intérieur se distingue d'un autre par une profondeur de séparabilité, l'infimum des complexités des histoires capables de faire diverger leurs réponses.
+=== EN CS7a
+This geometry is relative to the observer, but not arbitrary. It is invariant under every change of presentation that preserves the executions, in particular under the plastic equivalence of Theorem~\ref{thm:K-equivalence-plasticite}. Book III can thus close on a single sentence: one interior is distinguished from another by a separation depth, the infimum of the complexities of histories capable of making their responses diverge.
+

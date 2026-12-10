@@ -1,0 +1,20 @@
+@@ CS7b-A-732
+B=|\zeta|\sqrt d+u_{\max}.
+@@ CS7b-A-779
+\(\|\tanh(\cdot)\|_2\leq\sqrt d\), the coupling term is bounded by
+\(|\zeta|\sqrt d\), whatever the sign of \(\zeta\), and
+@@ CS7b-A-1164
+Here a \emph{hybrid execution} is a sequence of flow segments,
+each absolutely continuous and satisfying the equations almost everywhere
+in the sense of Carathéodory, separated by the jumps defined above.
+Uniqueness concerns this class: the mere condition of satisfying the
+equations almost everywhere, without absolute continuity, does not suffice,
+since functions of Cantor type could then comply with it. An initial
+condition is \emph{admissible} if it satisfies \(0\leq P_i\leq\Theta\)
+for all \(i\).
+
+@@ CS7b-A-1173
+tie-breaking of the similarities by index. The semantics outside the admissible
+domain is not treated: the triggering conditions \(P_i=\Theta\) and
+\(P_i\geq\Theta\) coincide only when
+\(P_i\leq\Theta\).

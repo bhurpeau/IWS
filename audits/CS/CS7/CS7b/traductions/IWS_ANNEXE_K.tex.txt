@@ -1,0 +1,105 @@
+@@ CS7b-K-110 CONSERVE
+@@ CS7b-K-140
+\paragraph{Correspondence argument --- open proof obligation.}
+@@ CS7b-K-160
+the entire execution by exhaustion of time.
+
+\paragraph{Status.}
+This argument is not a proof. It presupposes a hybrid semantics
+common to the two presentations (flow between events, event
+predicates and update rules) whose instantiation in the canonical hybrid
+model is not established; assumption (P4) moreover seems to
+presuppose part of the identity that is to be established. It remains to
+prove: (a) that the two presentations are instantiated in one and the same
+hybrid semantics, with local uniqueness between events, the same times
+and the same types of events; (b) the identity of the executions from
+assumptions that do not already contain it. The dynamical identity of the
+executions between the two presentations therefore remains an open
+obligation (\texttt{{[}OPEN{]}}).
+Theorem~\ref{thm:K-equivalence-plasticite} and
+Corollary~\ref{cor:K-invariance-frontiere} use only its
+conclusion, together with (P5): they establish a conditional observational
+equivalence (\texttt{{[}PROP-COND{]}}), not the dynamical identity
+itself. The canonical choice of the identification of the states of the
+two presentations, and of the comparisons of executions it induces,
+is not fixed either; it remains an open obligation, on which the
+homeomorphism property used for the ambient boundaries depends.
+@@ CS7b-K-206
+The correspondence of executions used here is not a faithful
+comparison. An arbitrary correspondence between the executions of the two
+presentations guarantees, by itself, no informational
+richness: a comparison that identifies all the executions
+satisfies it trivially. Only an injective comparison links the
+equality relations between executions in the two presentations; it
+links relations, not objects of different types.
+
+@@ CS7b-K-213 CONSERVE
+@@ CS7b-K-234 PLAGE 234-236
+By contrast, under the conclusion of Lemma~\ref{lem:K-identite-executions}
+and under (P5), Theorem~\ref{thm:K-equivalence-plasticite} shows
+that no property of the response restricted to the common class
+$\mathfrak B$ can decide whether this coordinate is described as a plastic parameter of the
+@@ CS7b-K-240
+At fixed $(\mathfrak B,\IWSRes)$:
+@@ CS7b-K-242
+\item[\textnormal{(i)}] \emph{Structural part.} A witness pair as
+above establishes the insufficiency of the declared summary and the
+decisional activity of an additional coordinate.
+\item[\textnormal{(ii)}] \emph{Conditional part.} Under the conclusion of
+Lemma~\ref{lem:K-identite-executions}, which remains an open obligation,
+and under (P5), observation cannot establish, by a property of
+the response restricted to the common class $\mathfrak B$, for
+readouts compatible with (P5), whether this coordinate belongs
+intrinsically to the law or to the state. This indistinguishability is not
+extended to every conceivable experiment.
+@@ CS7b-K-246
+@@ CS7b-K-249
+
+\paragraph{Proof.}
+(i) The witness pair refutes the sufficiency of $z_4$, hence the factorization
+of the response map through the projection forgetting $\gamma$; it exhibits
+two states with the same $z_4$ and distinct responses. (ii) Under these
+assumptions, Theorem~\ref{thm:K-equivalence-plasticite} gives the equality
+of the response maps of the two presentations on $\mathfrak B$: every
+property of the response takes the same value in both. This
+part is no more established than the conclusion of
+Lemma~\ref{lem:K-identite-executions}. \hfill$\square$
+
+Observation may moreover, possibly, inform about the law
+of use and the time scale of this coordinate. This point is an
+interpretation; it is not established by the corollary.
+@@ CS7b-K-253 CONSERVE
+@@ CS7b-K-301
+The proposition establishes the insufficiency of $\pi_4$ and the
+observational activity of $\gamma$. It establishes neither the ontological status of
+$\gamma$, which remains underdetermined
+(Corollary~\ref{cor:K-horloge-ontologie}), nor a dimensional
+minimality: no minimal dimension equal to five is proved.
+The existence of the map $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
+rests on the connection, which is conditional, with the assumptions of
+Appendix~I applied to the augmented state.
+
+@@ CS7b-K-334
+Under the conclusion of Lemma~\ref{lem:K-identite-executions} and under
+(P5), the two presentations of Theorem~\ref{thm:K-equivalence-plasticite} induce the same appropriation
+@@ CS7b-K-339
+The topological scope must be made precise. The equality of the ambient
+boundaries presupposes that the identification of the states of the two presentations
+is a homeomorphism and that the correspondence holds on the whole space.
+For the boundaries relative to the realizable domain $D$, the
+correspondence on $D$ suffices; an ambient homeomorphism is a
+sufficient condition for it.
+
+\section{Modeling decision: the species/individual boundary}
+@@ CS7b-K-369 CONSERVE
+@@ CS7b-K-374 CONSERVE
+@@ CS7b-K-396
+This numerical validation is a control for the structural part (i) of Corollary~\ref{cor:K-horloge-ontologie} and
+@@ CS7b-K-443 CONSERVE
+@@ CS7b-K-446 CONSERVE
+@@ CS7b-K-448 CONSERVE
+@@ CS7b-K-450 CONSERVE
+@@ CS7b-K-460
+\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two state--law presentations (open proof obligation).
+\item[Corollary~\ref{cor:K-horloge-ontologie}.] Plasticity detectable as an active clock;
+ontologically underdetermined under the conclusion of Lemma~\ref{lem:K-identite-executions} and (P5).

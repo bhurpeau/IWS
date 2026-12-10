@@ -1,0 +1,154 @@
+@@ CS7b-D-581
+Assume \(\lambda\geq0\), \(1/(1+\lambda)<\zeta<1\),
+\(\alpha,\beta,w>0\), and the friction conditions \(\gamma_0>0\),
+\(\gamma_1\geq0\). The resistant branch is born at \(g=g_c\) through a
+transcritical bifurcation, in the following sense: in a neighborhood of
+\((0,g_c)\), the equilibria are the rest state and a unique regular
+branch \(x_{\mathrm{res}}\), which crosses it at \(g=g_c\), and the
+linearized stability is exchanged between these two branches at \(g_c\).
+For \(g>g_c\) close to the threshold, the resistant branch is antiparallel
+to the influence:
+@@ CS7b-D-587
+The existence, uniqueness and slope of the branch do not use the
+friction conditions; the exchange of stability uses them. No
+reduction to a center manifold and no normal form is involved.
+@@ CS7b-D-1443
+
+\section{Solutions of the forced system and composition of exposures}
+\label{annexe-resistance-solutions-forcees}
+
+Exposures and appropriation are defined from the solutions
+of the reduced forced system of section~\ref{annexe-resistance-systeme},
+for a constant strength. Denote by \(u=gw\) this forcing, by \(z=(x,v,\theta)\)
+the state, and set \(r=\sqrt2\,|\theta|\), so that
+\(\Gamma(r)=\gamma_0+\gamma_1 r\) and \(m(r)\) are defined for every real
+\(\theta\).
+
+\begin{quote}
+\resultheading{Proposition}{prop:D-solutions-forcees}{}
+Assume \(\lambda\geq0\). The other parameters \(\gamma_0\),
+\(\gamma_1\), \(\alpha\), \(\beta\), \(\zeta\) and the constant forcing
+\(u\) are arbitrary reals. Then, for every state \(z\in\mathbb R^3\)
+and every interval \([a,b]\), \(a\leq b\), the forced system admits a
+solution starting from \(z\) at time \(a\), defined on \([a,b]\), and
+every other solution starting from \(z\) coincides with it on \([a,b]\). It
+likewise admits a unique solution on \([a,+\infty)\).
+\end{quote}
+
+\paragraph{Proof.}
+\emph{Uniqueness.} The vector field is locally Lipschitz: it is of class
+\(C^1\) apart from the term \(\gamma_1\sqrt2\,|\theta|\,v\), which is
+locally Lipschitz, and \(m\) is of class \(C^1\) for
+\(\lambda\geq0\). The Cauchy--Lipschitz theorem gives uniqueness.
+
+\emph{A priori bound.} Let \(z(\cdot)\) be a solution on \([a,b]\).
+Since \(|\tanh|\leq1\),
+\(|\dot\theta|\leq|\beta|\,|\theta|+|\alpha|+|u|\), and Grönwall's
+lemma bounds \(|\theta|\) on \([a,b]\) by a constant
+\(\Theta_{a,b}\) that depends only on \(|\theta(a)|\), on \(b-a\) and on the
+parameters. For \(\lambda\geq0\), \(0\leq m\leq1\); one deduces
+\[
+\|\dot z\|
+\leq
+\bigl(3+|\gamma_0|+\sqrt2\,|\gamma_1|\,\Theta_{a,b}+|\beta|\bigr)\|z\|
++|\alpha|+|u|+|\zeta|,
+\]
+then, by Grönwall, a bound \(M_{a,b}\) on \(\|z\|\) on \([a,b]\) that
+depends only on \(\|z(a)\|\), on \(b-a\) and on the parameters. These two
+estimates use only coordinatewise upper bounds; they
+remain true, with the same constants, for the vector field composed
+with a truncation that reduces each coordinate in absolute value.
+
+\emph{Existence on \([a,b]\).} Truncate each coordinate at the level
+\(M_{a,b}+1\). The truncated vector field is globally Lipschitz and bounded;
+the Picard--Lindelöf theorem provides a truncated solution on
+\([a,b]\). The a priori bound applies to this solution: it remains
+in the cube where the truncation is the identity, and it is therefore a solution
+of the forced system.
+
+\emph{Global existence.} The solutions on \([a,a+n]\), \(n\in\mathbb N\),
+glue together by uniqueness into a solution on \([a,+\infty)\), unique
+for the same reason. \hfill\(\square\)
+
+\paragraph{Composition.}
+For an episode \(e\), active with strength \(g\) and duration \(T\geq0\), or
+a delay of duration \(T\), denote by \(\Phi_e\), as in
+Appendix~\ref{annexe-histoires-equivalences}, the map that associates with
+\(z\) the state at time \(T\) of the solution starting from \(z\), with
+\(u=gw\) for an active episode and \(u=0\) for a delay. By uniqueness, the
+solution starting from \(z\) over a duration \(s+t\) is continued, from
+the state reached at time \(s\), by the solution starting from that state: two
+successive episodes of the same strength, of durations \(s\) and \(t\), act
+as a single episode of duration \(s+t\), and likewise for two delays.
+This property concerns the constant-forcing flow of a single
+strength. It is distinct from the chronological composition of
+episodes, \(\Phi_{\mathcal H}=\Phi_{e_n}\circ\cdots\circ\Phi_{e_1}\)
+(equation~\eqref{eq:annexe-G-composition}), which is a definition:
+the latter is well posed here because each \(\Phi_e\) is, but it
+does not merge episodes of different strengths and does not permute
+their order. An
+abrupt exposure, in which the strength equals \(g\) on \([0,T]\) with
+\(T\geq0\), exists, is unique, and ends at \(\Phi_e(z_0)\) for
+the corresponding active episode \(e\): the map
+\(\Phi_{g,\mathcal P}^T\) of the next section is well defined for
+this protocol. For every state \(z\), the autonomous solution starting from \(z\)
+is unique and global; its \(\omega\)-limit set \(\omega_0(z)\)
+is therefore uniquely determined.
+
+\paragraph{Limits.}
+The composition is algebraic. Neither the continuity of \(\Phi_e\) in
+the state, nor the joint continuity in the duration of the episode and the state, nor invertibility are
+established here. The a priori bound depends on the horizon: it provides
+no uniform bound, no dissipation and no general convergence
+of the semiflow. Only abrupt exposures are treated.
+The non-emptiness of \(\omega_0(z)\) and its qualification as an attractor
+are not established.
+@@ CS7b-D-1498
+The notion of autonomous attractor remains an assumption there. The definition
+assumes that the \(\omega\)-limit sets under consideration are nonempty and
+qualified as attractors; these two properties are not established in
+general. Only the existence of a global autonomous trajectory
+starting from the state reached, and the exclusion of a vacuous truth of the
+basin readout, are established (section~\ref{annexe-histoires-observation}). The
+definition therefore does not provide, on its own, an effective verdict
+of appropriation.
+
+It excludes:
+@@ CS7b-D-1770
+The historical report of this computation indicates a relative discrepancy
+below \(0.5\,\%\) for the finite values tested; the
+corresponding raw data have not been found, and the values of the table,
+rounded to one decimal place, make it possible neither to verify nor
+to refute this bound.
+@@ CS7b-D-1830
+Consider two identical systems, symmetrically coupled through the
+trace. Each obeys, on its internal diagonal, the reduced dynamics of
+section~\ref{annexe-resistance-systeme}, without external forcing, the
+term \(gw\) being replaced by the influence of the other system:
+\[
+\dot x_A=v_A,
+\qquad
+\dot v_A=-\Gamma(r_A)v_A-m(r_A)x_A+\zeta\tanh x_A,
+\qquad
+\dot\theta_A=\alpha\tanh x_A+g\tanh x_B-\beta\theta_A,
+\]
+with \(r_A=\sqrt2\,|\theta_A|\), and the same equations with \(A\) and
+\(B\) exchanged. In what follows, \(h\) denotes the position \(x\) of each
+system and \(\tau\) its trace \(\theta\).
+@@ CS7b-D-2042
+  Hopf spectral condition: if \(a_2a_1=a_0\) and \(a_1>0\), the
+  spectrum contains \(\pm i\sqrt{a_1}\); the location \(g_H\), the
+  angular frequency and transversality are numerical;
+@@ CS7b-D-2104
+  the existence of a Hopf bifurcation in the complete sense (proved
+  transversality, first Lyapunov coefficient), nor its subcriticality or
+  supercriticality;
+@@ CS7b-D-2129
+A continuous influence does not directly create a motion. It
+displaces the stability of the rest state. At the first threshold, a stable
+antiparallel branch appears and produces a resistance. An initial
+condition may leave its basin before the structural loss of stability of this
+branch: this is the capture threshold \(g_{\mathrm{ign}}\). When the
+branch finally loses its stability, through a crossing with a Hopf spectral
+signature established numerically, it persists as a
+configuration but can no longer retain the trajectory.

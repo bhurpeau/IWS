@@ -1,0 +1,149 @@
+@@ CS7b-T-23 | FR v1.0 23-25 | FR CS6 23-25 | EN 23-25
+--- FR v1.0
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Existence globale du flot entre événements & Ann. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $(S)$ et $(Z_R^\sharp)$ & Ann. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence d'accumulation de sauts en temps fini & Ann. A.3--A.4 \\
++++ FR CS6
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Existence globale du flot entre événements & Prop.~\ref{prop:A-existence-unicite-locale}--\ref{prop:A-non-explosion-flot} \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude globale sous $\zeta\geq0$, $(S)$ et une condition de fenêtre (en particulier $(Z_R^\sharp)$ si $\nu>0$) & Prop.~\ref{prop:B-bornitude-conditionnelle} \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence d'accumulation de sauts en temps fini & Prop.~\ref{prop:A-absence-zenon}--\ref{prop:A-execution-hybride-unique} \\
+=== EN CS7a
+\ref{prop:t1-existence-flot} & \texttt{{[}PROP{]}} & Global existence of the flow between events & App. A.1--A.2 \\
+\ref{prop:t1-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Global boundedness under $(S)$ and $(Z_R^\sharp)$ & App. B.1 \\
+\ref{prop:t1-absence-zenon} & \texttt{{[}PROP{]}} & Absence of finite-time jump accumulation & App. A.3--A.4 \\
+
+@@ CS7b-T-28 | FR v1.0 28-29 | FR CS6 28-29 | EN 28-29
+--- FR v1.0
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance du repos exact & Ann. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Branche résistante issue de $g_c$ & Ann. D.2 + calculs numériques \\
++++ FR CS6
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance du repos exact & Prop.~\ref{prop:D-repos-invariant} \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP{]}} & Branche résistante issue de $g_c$ (existence et unicité locales, pente ; valeurs numériques : \texttt{{[}PROP-NUM{]}}) & Prop.~\ref{prop:D-bifurcation-transcritique} \\
+=== EN CS7a
+\ref{prop:t2-repos-invariant} & \texttt{{[}PROP{]}} & Invariance of exact rest & App. D.1 \\
+\ref{prop:t2-branche-resistante} & \texttt{{[}PROP-NUM{]}} & Resistant branch issuing from $g_c$ & App. D.2 + numerical computations \\
+
+@@ CS7b-T-31 | FR v1.0 31-31 | FR CS6 31-32 | EN 31-31
+--- FR v1.0
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Ann. D.3 \\
++++ FR CS6
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation définie par changement de bassin autonome & Déf.~\ref{def:D-appropriation} \\
+\ref{prop:t2-existence-cycle} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface R2 si et seulement si $g>g_K$ (ni unicité ni attractivité) & Ann. E (cycle de l'interface) \\
+=== EN CS7a
+\ref{def:t2-appropriation} & \texttt{{[}DEF{]}} & Appropriation defined by change of autonomous basin & App. D.3 \\
+
+@@ CS7b-T-33 | FR v1.0 33-33 | FR CS6 34-34 | EN 33-33
+--- FR v1.0
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression des histoires sous-critiques & Ann. H.4 \\
++++ FR CS6
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression des histoires sous-critiques & Cor.~\ref{cor:H-compression-sous-critique} \\
+=== EN CS7a
+\ref{prop:t3-compression-sous-critique} & \texttt{{[}PROP{]}} & Compression of subcritical histories & App. H.4 \\
+
+@@ CS7b-T-40 | FR v1.0 40-40 | FR CS6 41-42 | EN 40-40
+--- FR v1.0
+\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $(S)$ + $(Z_R^\sharp)$ \\
++++ FR CS6
+\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Bornitude conditionnelle de l'exécution hybride & A.3 + $\zeta\geq0$ + $(S)$ + fenêtre $T$ (en particulier $(Z_R^\sharp)$ si $\nu>0$) \\
+\ref{prop:B-temoin-non-vacuite} & \texttt{{[}PROP{]}} & Non-vacuité des conditions suffisantes : témoin à $\lambda=0$, $\gamma_1=0$, $u_{\max}=0$ (rien pour $\lambda=2$ ni $B>0$) & B.1 + conditions $(S)$ et de fenêtre \\
+=== EN CS7a
+\ref{prop:B-bornitude-conditionnelle} & \texttt{{[}PROP-COND{]}} & Conditional boundedness of the hybrid execution & A.3 + $(S)$ + $(Z_R^\sharp)$ \\
+
+@@ CS7b-T-48 | FR v1.0 48-48 | FR CS6 50-51 | EN 48-48
+--- FR v1.0
+\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Bifurcation transcritique à $g_c$ & D.1 + développement local \\
++++ FR CS6
+\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Bifurcation transcritique à $g_c$ (structure locale ; échange de stabilité linéarisée sous $\gamma_0>0$, $\gamma_1\geq0$) & D.1 + développement local \\
+\ref{prop:D-solutions-forcees} & \texttt{{[}PROP{]}} & Existence et unicité des solutions forcées sur tout horizon fini et sur $[a,+\infty)$ ($\lambda\geq0$) & réduction bidimensionnelle + Grönwall \\
+=== EN CS7a
+\ref{prop:D-bifurcation-transcritique} & \texttt{{[}PROP{]}} & Transcritical bifurcation at $g_c$ & D.1 + local expansion \\
+
+@@ CS7b-T-51 | FR v1.0 51-52 | FR CS6 54-60 | EN 51-52
+--- FR v1.0
+\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport d'un seuil par R1 & seuil du noyau + loi R1 \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Trace moyenne du cycle stationnaire R2 & application de retour R2 \\
++++ FR CS6
+\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport du seuil quasi-statique par R1 & seuil du noyau + loi R1 \\
+\ref{prop:E-transport-dynamique-R1} & \texttt{{[}PROP{]}} & Transport dynamique local de $g_c$ par R1 pour le receveur couplé (stabilité, instabilité ; rien au seuil) & Ann. D (seuil $g_c$) + loi R1 \\
+\ref{prop:E-gK-premiers-passages} & \texttt{{[}PROP{]}} & Caractérisations de $g_K$ par la pression et le premier passage ; suite de premiers passages à instants divergents & solutions explicites R2 \\
+\ref{prop:E-existence-cycle-R2} & \texttt{{[}PROP{]}} & Existence d'un cycle de l'interface si et seulement si $g>g_K$ ($g\geq0$) ; ni unicité ni attractivité & E.3 + valeurs intermédiaires \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Trace moyenne sur un cycle de l'interface R2 & application de retour R2 \\
+\ref{prop:E-determinant-monodromie} & \texttt{{[}PROP{]}} & Déterminant de la monodromie réduite, critère de Schur--Jury, multiplicateurs critiques ($\det\mathcal M<1$ n'est pas la stabilité) & E.5 + formule de Liouville \\
+\ref{prop:E-decroissance-monodromie} & \texttt{{[}PROP{]}} & Décroissance exponentielle pré- et post-saut sous $\rho_{\mathrm{sp}}(\mathcal M)<1$ ; instabilité linéaire & E.6 \\
+=== EN CS7a
+\ref{prop:E-transport-seuil-R1} & \texttt{{[}PROP{]}} & Transport of a threshold by R1 & core threshold + R1 law \\
+\ref{prop:E-trace-moyenne-R2} & \texttt{{[}PROP{]}} & Mean trace of the stationary R2 cycle & R2 return map \\
+
+@@ CS7b-T-54 | FR v1.0 54-55 | FR CS6 62-64 | EN 54-55
+--- FR v1.0
+\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Transport de l'équivalence par préfixe & définitions des histoires \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Congruence de Nerode & G.1 \\
++++ FR CS6
+\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Transport de l'équivalence par préfixe (ancrée en \(\mathcal H_0\) : lecture de chemin) & définitions des histoires \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Congruence de Nerode (ordinaire : lecture terminale ; ancrée : lecture de chemin) & G.1 \\
+\ref{prop:G-ancree-maximalite} & \texttt{{[}PROP{]}} & Maximalité de l'équivalence ancrée, coïncidence, projection, inclusion stricte & G.1--G.2 \\
+=== EN CS7a
+\ref{lem:G-transport-prefixe} & \texttt{{[}PROP{]}} & Prefix transport of the equivalence & definitions of the histories \\
+\ref{prop:G-congruence-nerode} & \texttt{{[}PROP{]}} & Nerode congruence & G.1 \\
+
+@@ CS7b-T-61 | FR v1.0 61-61 | FR CS6 70-70 | EN 61-61
+--- FR v1.0
+\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Équation de seuil & H.1--H.2 \\
++++ FR CS6
+\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Équation de seuil (caractérisation des bascules, \(S_{\mathcal A}\) continue au point) & H.1--H.2 \\
+=== EN CS7a
+\ref{cor:H-equation-seuil} & \texttt{{[}PROP{]}} & Threshold equation & H.1--H.2 \\
+
+@@ CS7b-T-63 | FR v1.0 63-62 | FR CS6 72-72 | EN 63-62
+--- FR v1.0
++++ FR CS6
+\ref{prop:H-compression-structurelle} & \texttt{{[}PROP{]}} & Compression exacte sans hypothèse de linéarité & H.1 + E1, extinction exacte, E3 sur la classe de sondes \\
+=== EN CS7a
+
+@@ CS7b-T-69 | FR v1.0 69-69 | FR CS6 79-79 | EN 69-69
+--- FR v1.0
+\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localisation des bascules historiques & I.2 \\
++++ FR CS6
+\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localisation des bascules historiques (\(H\) continue au point pour (a)) & I.2 \\
+=== EN CS7a
+\ref{cor:I-localisation-bascules} & \texttt{{[}PROP{]}} & Localization of the history switches & I.2 \\
+
+@@ CS7b-T-72 | FR v1.0 72-72 | FR CS6 82-82 | EN 72-72
+--- FR v1.0
+\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Pli et couture de la frontière & factorisation cellulaire + régularité \\
++++ FR CS6
+\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Pli et couture de la frontière & factorisation cellulaire + continuité de $g_C$ sur l'intérieur relatif \\
+=== EN CS7a
+\ref{prop:J-pli-couture} & \texttt{{[}PROP{]}} & Fold and seam of the boundary & cellwise factorization + regularity \\
+
+@@ CS7b-T-76 | FR v1.0 76-78 | FR CS6 86-88 | EN 76-78
+--- FR v1.0
+\ref{lem:K-identite-executions} & \texttt{{[}PROP{]}} & Identité des exécutions & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & Équivalence de présentations état--loi de la plasticité & K.1 + P1--P6 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} & Détectable comme horloge, indécidable comme ontologie & K.2 \\
++++ FR CS6
+\ref{lem:K-identite-executions} & \texttt{{[}OUVERT{]}} & Identité des exécutions (obligation dynamique ouverte ; argument de correspondance) & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP-COND{]}} & Équivalence de présentations état--loi de la plasticité (observationnelle, conditionnelle) & conclusion de K.1 + P5 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} ; volet (ii) : \texttt{{[}PROP-COND{]}} & Détectable comme horloge (i), indécidable comme ontologie (ii, conditionnel à K.1) & critère de séparation ; (ii) : K.2 \\
+=== EN CS7a
+\ref{lem:K-identite-executions} & \texttt{{[}PROP{]}} & Identity of the executions & P1--P4 + P6 \\
+\ref{thm:K-equivalence-plasticite} & \texttt{{[}PROP{]}} & State--law presentation equivalence for plasticity & K.1 + P1--P6 \\
+\ref{cor:K-horloge-ontologie} & \texttt{{[}PROP{]}} & Detectable as an active clock, ontologically underdetermined & K.2 \\
+
+@@ CS7b-T-80 | FR v1.0 80-80 | FR CS6 90-90 | EN 80-80
+--- FR v1.0
+\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP{]}} & Invariance de la frontière complète & K.2 \\
++++ FR CS6
+\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP-COND{]}} & Invariance de la frontière complète & K.2 \\
+=== EN CS7a
+\ref{cor:K-invariance-frontiere} & \texttt{{[}PROP{]}} & Invariance of the complete boundary & K.2 \\
+
+@@ CS7b-T-86 | FR v1.0 86-86 | FR CS6 96-97 | EN 86-86
+--- FR v1.0
+\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} & Invariance par rebaptême & L.1--L.2 \\
++++ FR CS6
+\ref{prop:L-jauges-filtration} & \texttt{{[}PROP{]}} & Jauges admissibles, quotient métrique, intersection de la filtration, profondeurs nulle et infinie & L.2 + L.4 \\
+\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} ; cas K : \texttt{{[}PROP-COND{]}} & Invariance par rebaptême (cas K conditionnel à K.2) & L.1--L.2 \\
+=== EN CS7a
+\ref{cor:L-invariance-rebapteme} & \texttt{{[}PROP{]}} & Invariance under renaming & L.1--L.2 \\
+

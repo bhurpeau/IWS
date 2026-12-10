@@ -1,0 +1,113 @@
+@@ CS7b-I-5 CONSERVE
+@@ CS7b-I-39 CONSERVE
+@@ CS7b-I-115 CONSERVE
+@@ CS7b-I-158
+would cease to be applicable. The factorization itself uses only
+(A3) and (A4); (A2) serves only to remain in the domain where (A4)
+applies, and the aligned invariance Lemma serves the interpretation of the
+coordinates, not the factorization.
+@@ CS7b-I-160
+
+Aligned invariance does not entail sufficiency. In a toy model
+with two paired channels $a,b$, a slow content $s$ and an omitted variable
+$c$, where the active episode adds $u+c$ to each channel, the symmetry that
+exchanges $a$ and $b$ is preserved, hence (A2) holds; but two aligned
+states with the same summary and different values of $c$ receive
+distinct responses to the same probe, and (A3) fails.
+@@ CS7b-I-200
+resolution $\IWSRes$, there exists a map
+@@ CS7b-I-203
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes,
+@@ CS7b-I-205
+unique on the set of the summaries actually reached, such that, for every reseeded aligned state with summary
+@@ CS7b-I-238
+that deposits the same $z$ receives the same response. Uniqueness on the set of
+summaries reached is immediate, since the value of the map is
+imposed there by the response of the system; outside this set, it is not
+determined. \hfill$\square$
+@@ CS7b-I-251 CONSERVE
+@@ CS7b-I-278 CONSERVE
+@@ CS7b-I-298
+For this binary readout, the reference attractor of the verdict is
+fixed by the protocol, as in Appendix~H: it is declared once
+and for all, independently of the reseeded state probed, and the readout is
+terminal in the sense of Appendix~G. This reference is not a
+universal attractor. Fixing it is a protocol convention,
+distinct from the existence of the attractor, from the non-emptiness of the
+\(\omega\)-limit sets and from their dynamical qualification as
+attractor, which are not established here. The general framework does not exclude
+other readouts, whose reference is not fixed; these are
+then not terminal.
+@@ CS7b-I-312
+assumptions of Proposition~\ref{prop:I-etat-lent-aligne}, the response of the family is
+$f=\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$; a parameter $a\in I$ is a
+\emph{switch point} of it if $f$ is constant on no neighborhood of $a$
+relative to $I$ (Corollary~\ref{cor:H-localisation-bascules}).
+\begin{enumerate}
+\item[\textnormal{(a)}]
+Every switch point $a$ at which $H$ is continuous, relative to $I$,
+belongs to
+@@ CS7b-I-317
+\item[\textnormal{(b)}]
+@@ CS7b-I-319
+\end{enumerate}
+@@ CS7b-I-322
+(a) Let $a\in I$ be such that $H$ is continuous at $a$ relative to $I$ and
+$H(a)\notin\IWSFront_{\mathcal P,\IWSRes}$. The readout being binary,
+$H(a)$ belongs to the relative interior in $Z$ of
+$A_{\mathcal P,\IWSRes}$ or of its complement: there exists an open set $V$ of
+$Z$ containing $H(a)$ on which $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$
+is constant. By continuity of $H$ at $a$, there exists a neighborhood $U$ of
+$a$ relative to $I$ such that $H(U)\subseteq V$; $f$ is constant on $U$, and
+$a$ is not a switch point. Without continuity of $H$ at the point,
+the inclusion may be false: $H$ may jump from one response region to
+the other without meeting the boundary.
+
+(b) Under the additional assumptions, every effective passage from one
+response component to another crosses this boundary.
+@@ CS7b-I-330
+In (b), the local constancy of the readout outside
+$\IWSFront_{\mathcal P,\IWSRes}$ is automatic, since this set
+is the boundary of the response region; only the
+continuity of $H$ and the connectedness of the interval $I$ are involved.
+
+The section studied in Appendix~H satisfies
+@@ CS7b-I-337
+if and only if each point of this intersection is an adherent point, in
+$Z_{\mathrm{ext}}$, of both response regions restricted to
+$Z_{\mathrm{ext}}$ (two-sided accessibility). The boundary of the
+restriction, taken relative to $Z_{\mathrm{ext}}$, is always
+contained in the intersection; the two-sided accessibility condition,
+necessary and sufficient for equality, is not differential. It
+may fail in case of tangency or of local coincidence.
+@@ CS7b-I-367
+The coordinate $z_i$ is locally active at $z$ if every neighborhood of
+$z$ contains a pair of points differing only in $z_i$ and giving
+distinct responses. Equivalently, there exists no neighborhood
+$U\ni z$ on which the response map, restricted to $U$, factors
+through the projection forgetting $z_i$: such a factorization exists
+exactly when $U$ contains no pair of this type.
+@@ CS7b-I-386
+only by another class of probes. Two elementary witnesses, on
+$Z=\mathbb R^2$ with the coordinate $x$ and the ablation $x:=0$,
+show it. For the response $\mathbf 1[x\geq1]$, the coordinate $x$ is
+globally active on $\mathbb R^2$, but not locally at $(0,0)$:
+the response is constant on the neighborhood $\{x<1\}$. For the response
+$\mathbf 1[x\leq0]$, the ablation leaves $(0,0)$ fixed, so that $x$
+is not pointwise active there, whereas it is locally active there,
+through the pairs $(0,0)$, $(t,0)$ with small $t>0$. For the summary tables of
+Book III, the coding is: $0$ for no activity detected, $L$ for
+@@ CS7b-I-489
+from the reseeded state; its transport to a concatenated history,
+through the transport identity \eqref{eq:annexe-G-identite-transport},
+requires the suffix compatibility of Appendix~G.
+@@ CS7b-I-514
+\paragraph{Instantiation.}
+The results of this appendix are established under (A1)--(A4). The
+complete verification of (A3) in the canonical model, which the box
+on the Markov assumption motivates by the inertia of $ssc$, that of
+the invariance of the transitions under alignment and the exact connection with
+Appendix~H belong to instantiation; they remain
+open obligations.
+
+@@ CS7b-I-554 CONSERVE

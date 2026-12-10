@@ -1,0 +1,38 @@
+@@ CS7b-R-135
+@inproceedings{demoura2021lean4,
+  author    = {de Moura, Leonardo and Ullrich, Sebastian},
+  title     = {The {Lean}~4 Theorem Prover and Programming Language},
+  booktitle = {Automated Deduction -- {CADE} 28},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {12699},
+  pages     = {625--635},
+  year      = {2021},
+  publisher = {Springer},
+  address   = {Cham},
+  doi       = {10.1007/978-3-030-79876-5_37}
+}
+
+@inproceedings{mathlib2020,
+  author    = {{The mathlib Community}},
+  title     = {The {Lean} Mathematical Library},
+  booktitle = {Proceedings of the 9th {ACM} {SIGPLAN} International Conference on Certified Programs and Proofs ({CPP} 2020)},
+  pages     = {367--381},
+  year      = {2020},
+  publisher = {ACM},
+  address   = {New York},
+  doi       = {10.1145/3372885.3373824}
+}
+
+@misc{leanforcontrol,
+  title        = {{LeanForControl}},
+  howpublished = {\url{https://github.com/AnandGokhale/LeanForControl}, commit \texttt{21cb162}},
+  note         = {Lean~4 library for control theory, pinned dependency of {IWS-Lean}}
+}
+
+@misc{iwslean,
+  title        = {{IWS-Lean}: {Lean}~4 formalization of the mathematical appendices of volume~{I} of {IWS}},
+  howpublished = {\url{https://github.com/bhurpeau/iws-lean}, documentation commit \texttt{19ce946}},
+  note         = {Lean and mathlib \texttt{v4.36.0}; scopes identified by the certification tags \texttt{annex-*-certified-*}},
+  year         = {2026}
+}
+

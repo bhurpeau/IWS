@@ -137,7 +137,7 @@ after the canonical identification of the internal variable $\gamma$ with the
 additional coordinate of the augmented state.
 \end{encadre}
 
-\paragraph{Proof.}
+\paragraph{Correspondence argument --- open proof obligation.}
 Between two events, the two presentations satisfy by construction
 the same coupled system
 \[
@@ -157,7 +157,28 @@ are then identical:
 \]
 By (P6), an induction on the events encountered on any compact
 interval gives the identity of the execution on that interval, and then on
-the entire execution by exhaustion of time. \hfill$\square$
+the entire execution by exhaustion of time.
+
+\paragraph{Status.}
+This argument is not a proof. It presupposes a hybrid semantics
+common to the two presentations (flow between events, event
+predicates and update rules) whose instantiation in the canonical hybrid
+model is not established; assumption (P4) moreover seems to
+presuppose part of the identity that is to be established. It remains to
+prove: (a) that the two presentations are instantiated in one and the same
+hybrid semantics, with local uniqueness between events, the same times
+and the same types of events; (b) the identity of the executions from
+assumptions that do not already contain it. The dynamical identity of the
+executions between the two presentations therefore remains an open
+obligation (\texttt{{[}OPEN{]}}).
+Theorem~\ref{thm:K-equivalence-plasticite} and
+Corollary~\ref{cor:K-invariance-frontiere} use only its
+conclusion, together with (P5): they establish a conditional observational
+equivalence (\texttt{{[}PROP-COND{]}}), not the dynamical identity
+itself. The canonical choice of the identification of the states of the
+two presentations, and of the comparisons of executions it induces,
+is not fixed either; it remains an open obligation, on which the
+homeomorphism property used for the ambient boundaries depends.
 
 \section{State--law presentation equivalence theorem}
 \label{annexe-K-theoreme}
@@ -203,6 +224,14 @@ requires only that it can be included in a realizable causal and
 Markov state and that the observation bear on the executions.
 \end{encadre}
 
+The correspondence of executions used here is not a faithful
+comparison. An arbitrary correspondence between the executions of the two
+presentations guarantees, by itself, no informational
+richness: a comparison that identifies all the executions
+satisfies it trivially. Only an injective comparison links the
+equality relations between executions in the two presentations; it
+links relations, not objects of different types.
+
 \section{Detection of plasticity and underdetermination of its support}
 \label{annexe-K-detection}
 
@@ -231,23 +260,42 @@ and a probe $\mathcal P$ for which
 \]
 Then $z_4$ is not a sufficient summary for this family and this
 resolution. The experiment detects the activity of a missing coordinate.
-By contrast, Theorem~\ref{thm:K-equivalence-plasticite} shows that the support of plasticity is
-underdetermined by observation: no experiment founded on the executions can
-determine whether this coordinate is described as a plastic parameter of the
+By contrast, under the conclusion of Lemma~\ref{lem:K-identite-executions}
+and under (P5), Theorem~\ref{thm:K-equivalence-plasticite} shows
+that no property of the response restricted to the common class
+$\mathfrak B$ can decide whether this coordinate is described as a plastic parameter of the
 law or as a state variable.
 
 \resultstep{cor:K-horloge-ontologie}
-\begin{encadre}[title={Corollary \theproposition{} --- Detectable as an active clock, ontologically underdetermined}]
-At fixed $(\mathfrak B,\IWSRes)$, observation can establish:
+\begin{encadre}[title={Corollary \theproposition{} --- Detectable as a clock, ontologically undecidable}]
+At fixed $(\mathfrak B,\IWSRes)$:
 \begin{enumerate}
-\item the insufficiency of a declared summary;
-\item the decisional activity of an additional coordinate;
-\item possibly its law of use and its time scale.
+\item[\textnormal{(i)}] \emph{Structural part.} A witness pair as
+above establishes the insufficiency of the declared summary and the
+decisional activity of an additional coordinate.
+\item[\textnormal{(ii)}] \emph{Conditional part.} Under the conclusion of
+Lemma~\ref{lem:K-identite-executions}, which remains an open obligation,
+and under (P5), observation cannot establish, by a property of
+the response restricted to the common class $\mathfrak B$, for
+readouts compatible with (P5), whether this coordinate belongs
+intrinsically to the law or to the state. This indistinguishability is not
+extended to every conceivable experiment.
 \end{enumerate}
-It cannot determine, from the executions alone, whether this
-coordinate belongs intrinsically to the law or to the state: its ontological
-status is underdetermined.
 \end{encadre}
+
+\paragraph{Proof.}
+(i) The witness pair refutes the sufficiency of $z_4$, hence the factorization
+of the response map through the projection forgetting $\gamma$; it exhibits
+two states with the same $z_4$ and distinct responses. (ii) Under these
+assumptions, Theorem~\ref{thm:K-equivalence-plasticite} gives the equality
+of the response maps of the two presentations on $\mathfrak B$: every
+property of the response takes the same value in both. This
+part is no more established than the conclusion of
+Lemma~\ref{lem:K-identite-executions}. \hfill$\square$
+
+Observation may moreover, possibly, inform about the law
+of use and the time scale of this coordinate. This point is an
+interpretation; it is not established by the corollary.
 
 \section{Closure of the extended summary}
 \label{annexe-K-fermeture}
@@ -300,6 +348,15 @@ If such a map existed, the two states would have the same image because
 they have the same projection under $\pi_4$, in contradiction with the
 observed outcomes. \hfill$\square$
 
+The proposition establishes the insufficiency of $\pi_4$ and the
+observational activity of $\gamma$. It establishes neither the ontological status of
+$\gamma$, which remains underdetermined
+(Corollary~\ref{cor:K-horloge-ontologie}), nor a dimensional
+minimality: no minimal dimension equal to five is proved.
+The existence of the map $\widehat\IWSRespMap^{(5)}_{\mathcal P,\IWSRes}$
+rests on the connection, which is conditional, with the assumptions of
+Appendix~I applied to the augmented state.
+
 \section{Response boundaries under plastic-law presentation}
 \label{annexe-K-frontieres}
 
@@ -333,10 +390,18 @@ side of the law.
 
 \resultstep{cor:K-invariance-frontiere}
 \begin{encadre}[title={Corollary \theproposition{} --- Invariance of the complete boundary}]
-The two presentations of Theorem~\ref{thm:K-equivalence-plasticite} induce the same appropriation
+Under the conclusion of Lemma~\ref{lem:K-identite-executions} and under
+(P5), the two presentations of Theorem~\ref{thm:K-equivalence-plasticite} induce the same appropriation
 set and the same boundary in the augmented state $Z_5$. What
 changes is only the way of naming the coordinate $\gamma$.
 \end{encadre}
+
+The topological scope must be made precise. The equality of the ambient
+boundaries presupposes that the identification of the states of the two presentations
+is a homeomorphism and that the correspondence holds on the whole space.
+For the boundaries relative to the realizable domain $D$, the
+correspondence on $D$ suffices; an ambient homeomorphism is a
+sufficient condition for it.
 
 \section{Modeling decision: the species/individual boundary}
 \label{annexe-K-espece-individu}
@@ -394,7 +459,7 @@ $\gamma$. A subsequent difference of probe map establishes that
 $z_4$ no longer closes the behavior, whereas injecting
 $z_5=(p,\chi,\theta,s,\gamma)$ reproduces the response.
 
-This numerical validation is a control for Corollary~\ref{cor:K-horloge-ontologie} and
+This numerical validation is a control for the structural part (i) of Corollary~\ref{cor:K-horloge-ontologie} and
 Proposition~\ref{prop:K-cinquieme-coordonnee}. It does not enter into the proof of Theorem~\ref{thm:K-equivalence-plasticite},
 which rests solely on the identity of the executions.
 
@@ -458,9 +523,9 @@ renamings established here.
 \begin{description}
 \item[Theorem~\ref{thm:K-equivalence-plasticite}.] State--law presentation equivalence for plasticity under
 causal and Markov realizability.
-\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two state--law presentations.
-\item[Corollary~\ref{cor:K-horloge-ontologie}.] Plasticity detectable as an active clock and
-ontologically underdetermined.
+\item[Lemma~\ref{lem:K-identite-executions}.] Trajectory identity of the two state--law presentations (open proof obligation).
+\item[Corollary~\ref{cor:K-horloge-ontologie}.] Plasticity detectable as an active clock;
+ontologically undecidable under the conclusion of Lemma~\ref{lem:K-identite-executions} and (P5).
 \item[Proposition~\ref{prop:K-cinquieme-coordonnee}.] Criterion of necessity of an additional
 coordinate.
 \item[Corollary~\ref{cor:K-invariance-frontiere}.] Invariance of the appropriation set and of the
@@ -478,7 +543,7 @@ a causal Markov state and define a minimal invariant active-clock spectrum.
 Plasticity possesses two statuses that must be maintained simultaneously.
 It is observable when it renders a state summary insufficient and
 modifies the future responses at equal reduced state. But its location
-between law and state is underdetermined by observation as soon as the two
+between law and state is not observable as soon as the two
 presentations produce the same executions. The result does not dissolve
 plasticity: it displaces its empirical content toward what resists
 renaming, namely the necessary active coordinates, their time

@@ -1,0 +1,313 @@
+@@ CS7b-PII-208 | FR v1.0 208-208 | FR CS6 208-209 | EN 208-208
+--- FR v1.0
+diagonale. Elle ne décrit pas les perturbations transverses ni les
++++ FR CS6
+diagonale (Annexe~\ref{annexe-reduction-homogene-paysage},
+section~\ref{annexe-reduction-scalaire-tome-ii}). Elle ne décrit pas les perturbations transverses ni les
+=== EN CS7a
+diagonal. It does not describe the transverse perturbations, nor the
+
+@@ CS7b-PII-453 | FR v1.0 453-453 | FR CS6 454-457 | EN 453-453
+--- FR v1.0
+une bifurcation transcritique \citep{kuznetsov2004elements}.
++++ FR CS6
+une bifurcation transcritique \citep{kuznetsov2004elements}, au sens de
+la structure locale des équilibres et de l'échange de stabilité
+linéarisée, sans variété centrale ni forme normale
+(Proposition~\ref{prop:D-bifurcation-transcritique}).
+=== EN CS7a
+transcritical bifurcation \citep{kuznetsov2004elements}.
+
+@@ CS7b-PII-456 | FR v1.0 456-458 | FR CS6 460-468 | EN 456-458
+--- FR v1.0
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP-NUM{]}}} Une branche d'équilibres
+résistants traverse l'origine en \(g=g_c\). Elle se situe du côté
+\(x<0\) pour \(g>g_c\).
++++ FR CS6
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP{]}}} Supposons \(\lambda\geq0\),
+\(1/(1+\lambda)<\zeta<1\) et \(\alpha,\beta,w>0\). Au voisinage de
+\((x,g)=(0,g_c)\), les équilibres forcés sont le repos \(x=0\) et une
+unique branche régulière d'équilibres résistants \(x=x_{\mathrm{res}}(g)\),
+qui traverse l'origine en \(g=g_c\) avec la pente \(-w/\alpha\). Elle se
+situe du côté \(x<0\) pour \(g>g_c\) voisin de \(g_c\). Ce contenu est
+local~; les valeurs numériques des coefficients des développements
+suivants, calculées pour les paramètres de référence, relèvent de
+\texttt{{[}PROP-NUM{]}}.
+=== EN CS7a
+\resultheading{Proposition}{prop:t2-branche-resistante}{ \texttt{{[}PROP-NUM{]}}} A branch of resistant
+equilibria crosses the origin at \(g=g_c\). It lies on the
+\(x<0\) side for \(g>g_c\).
+
+@@ CS7b-PII-515 | FR v1.0 515-515 | FR CS6 525-525 | EN 515-515
+--- FR v1.0
+Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. La transversalité est vérifiée numériquement ; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
++++ FR CS6
+Ce franchissement possède la signature spectrale d'une bifurcation de Hopf. Seule cette signature est démontrée analytiquement~: lorsque \(a_2a_1=a_0\) avec \(a_1>0\), le spectre contient la paire \(\pm i\sqrt{a_1}\) (Annexe~\ref{annexe-branche-resistante-appropriation}). La localisation \(g_H\), la pulsation \(\omega_H\) et la transversalité sont établies numériquement~; le premier coefficient de Lyapunov n'étant pas encore calculé, la nature locale complète de la bifurcation n'est pas établie \citep{kuznetsov2004elements}.
+=== EN CS7a
+This crossing has the spectral signature of a Hopf bifurcation. Transversality is verified numerically; since the first Lyapunov coefficient has not yet been computed, the complete local nature of the bifurcation is not established \citep{kuznetsov2004elements}.
+
+@@ CS7b-PII-596 | FR v1.0 596-596 | FR CS6 606-610 | EN 596-596
+--- FR v1.0
+est le seuil auquel la branche résistante perd sa stabilité. Il ne
++++ FR CS6
+est le seuil auquel la branche résistante perd sa stabilité. Cette
+valeur est celle du balayage historique~; la racine de la condition
+spectrale, recalculée aux paramètres de référence, vaut \(0{,}12856\)
+(Annexe~\ref{annexe-methodes-validations-numeriques},
+section~\ref{annexe-num-continuation-resistance}). Il ne
+=== EN CS7a
+is the threshold at which the resistant branch loses its stability. It does
+
+@@ CS7b-PII-657 | FR v1.0 657-657 | FR CS6 671-677 | EN 657-657
+--- FR v1.0
+Cette définition exclut trois situations :
++++ FR CS6
+La notion d'attracteur autonome reste ici une hypothèse~: la non-vacuité
+des ensembles \(\omega\)-limites et leur qualification comme attracteurs
+ne sont pas établies en général, et la définition ne fournit pas, à elle
+seule, de verdict effectif (sections~\ref{annexe-resistance-definition-appropriation}
+et~\ref{annexe-histoires-observation}).
+
+Cette définition exclut trois situations~:
+=== EN CS7a
+This definition excludes three situations:
+
+@@ CS7b-PII-771 | FR v1.0 771-771 | FR CS6 791-791 | EN 771-771
+--- FR v1.0
+L'écart reste inférieur à \(0{,}5\,\%\) pour les valeurs testées.
++++ FR CS6
+Le compte rendu historique de ce calcul indique un écart inférieur à \(0{,}5\,\%\) pour les valeurs testées~; les données brutes correspondantes n'ont pas été retrouvées, et les valeurs arrondies publiées ne permettent ni de vérifier ni d'infirmer cette borne.
+=== EN CS7a
+The discrepancy remains below \(0.5\,\%\) for the values tested.
+
+@@ CS7b-PII-829 | FR v1.0 829-830 | FR CS6 849-851 | EN 829-830
+--- FR v1.0
+Le couplage aligné stabilise donc les états actifs communs dans ce
+sous-espace.
++++ FR CS6
+Le couplage aligné élargit donc, dans ce sous-espace, le domaine
+d'existence des états actifs communs~; leur stabilité n'est pas
+examinée par ce calcul.
+=== EN CS7a
+Aligned coupling therefore stabilizes the common active states in this
+subspace.
+
+@@ CS7b-PII-959 | FR v1.0 959-960 | FR CS6 980-983 | EN 959-960
+--- FR v1.0
+Dans le cas contraire, le seuil est inaccessible : la saturation de
+\(g_{\mathrm{eff}}\) reste sous \(g_\star^0\).
++++ FR CS6
+Dans le cas contraire, le seuil est inaccessible~: la saturation de
+\(g_{\mathrm{eff}}\) reste strictement sous \(g_\star^0\) pour tout
+\(g\geq0\), y compris dans le cas d'égalité \(\rho=\eta wg_\star^0\), où
+\(g_\star^0\) n'est atteint qu'à la limite \(g\to\infty\).
+=== EN CS7a
+Otherwise, the threshold is unreachable: the saturation of
+\(g_{\mathrm{eff}}\) remains below \(g_\star^0\).
+
+@@ CS7b-PII-979 | FR v1.0 979-978 | FR CS6 1002-1003 | EN 979-978
+--- FR v1.0
++++ FR CS6
+
+Ce transport est quasi-statique. Pour le receveur couplé \((q,x,v,\theta)\), sous les hypothèses du seuil \(g_c\) de l'Annexe~\ref{annexe-branche-resistante-appropriation}, le repos couplé est en outre localement exponentiellement stable lorsque \(g_{\mathrm{eff}}^\infty(g)<g_c^0\), soit, puisque \(\rho/(\eta w)>g_c^0\) ici, \(g<g_c^{R1}\), et instable lorsque \(g_{\mathrm{eff}}^\infty(g)>g_c^0\)~; la condition spectrale de Hopf se transporte de même. Rien n'est affirmé au seuil lui-même, ni sur les bassins, ni sur l'appropriation (Annexe~\ref{annexe-interfaces-r1-r2}, proposition~\ref{prop:E-transport-dynamique-R1}).
+=== EN CS7a
+
+@@ CS7b-PII-1012 | FR v1.0 1012-1012 | FR CS6 1037-1037 | EN 1012-1012
+--- FR v1.0
+La loi R1 minimale ne produit pas d'hystérésis propre en régime stationnaire : pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un unique équilibre \(q_\infty(g)\), globalement stable.
++++ FR CS6
+La loi R1 minimale ne produit pas d'hystérésis propre de l'interface en régime stationnaire~: pour chaque valeur fixée de \(g\), la dynamique de \(q\) possède un équilibre unique \(q_\infty(g)\), globalement attractif, vers lequel toute solution converge exponentiellement. Cette unicité porte sur le sous-système \(q\)~; le receveur forcé peut posséder des équilibres coexistants, qui relèvent de sa propre dynamique.
+=== EN CS7a
+The minimal R1 law does not produce any hysteresis of its own in the stationary regime: for each fixed value of \(g\), the dynamics of \(q\) possesses a unique equilibrium \(q_\infty(g)\), globally stable.
+
+@@ CS7b-PII-1104 | FR v1.0 1104-1104 | FR CS6 1129-1129 | EN 1104-1104
+--- FR v1.0
+la dynamique de \((\chi,p)\) est autonome. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle attractif d'événements de période \(\Delta(g).\)
++++ FR CS6
+la dynamique de \((\chi,p)\) est autonome.
+=== EN CS7a
+the dynamics of \((\chi,p)\) is autonomous. For the parameters studied and \(g>g_K\), numerical solution brings out an attracting cycle of events of period \(\Delta(g).\)
+
+@@ CS7b-PII-1106 | FR v1.0 1106-1108 | FR CS6 1131-1140 | EN 1106-1108
+--- FR v1.0
+Entre deux Kairos, \(\chi\) suit une loi exponentielle. La condition
+\(p=\Theta\) qui définit le prochain événement conduit à une équation
+transcendante pour \(\Delta\).
++++ FR CS6
+\begin{quote}
+\resultheading{Proposition}{prop:t2-existence-cycle}{ \texttt{{[}PROP{]}}} Supposons \(0\leq r_\chi\leq1\), \(r_P<1\) et \(g\geq0\). L'interface au repos admet un cycle, c'est-à-dire une période finie \(\Delta>0\), temps de premier passage de la pression au seuil \(\Theta\) depuis l'état post-événement, qui reproduit la charge après un saut, si et seulement si \(g>g_K\).
+\end{quote}
+
+La démonstration figure à l'Annexe~\ref{annexe-interfaces-r1-r2} (proposition~\ref{prop:E-existence-cycle-R2})~; elle repose sur le théorème des valeurs intermédiaires appliqué à l'équation de la période. Pour \(g>g_K\), les événements se répètent aussi indéfiniment, à instants divergents, depuis toute charge de \([0,\chi_\infty]\) (proposition~\ref{prop:E-gK-premiers-passages})~: l'activité soutenue est ainsi établie comme suite de premiers passages dans ce modèle réduit, et non comme conséquence d'une théorie générale des exécutions hybrides. L'existence n'entraîne ni l'unicité, ni l'attractivité du cycle, ni la convergence des suites d'événements vers lui, et aucune sélection canonique ou continue en \(g\) d'un cycle n'est établie. Pour les paramètres étudiés et \(g>g_K\), la résolution numérique met en évidence un cycle de l'interface, attractif dans les simulations, de période \(\Delta(g)\). L'unicité et l'attractivité de ce cycle ne sont pas démontrées (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+
+Entre deux Kairos, \(\chi\) suit une loi exponentielle. Le prochain
+événement a lieu au premier passage de \(p\) au seuil \(\Theta\), à un
+temps \(\Delta\in(0,\infty]\)~; lorsque ce temps est fini, la condition
+\(p=\Theta\) conduit à une équation transcendante pour \(\Delta\).
+=== EN CS7a
+Between two Kairos events, \(\chi\) follows an exponential law. The condition
+\(p=\Theta\) defining the next event leads to a transcendental
+equation for \(\Delta\).
+
+@@ CS7b-PII-1156 | FR v1.0 1156-1157 | FR CS6 1188-1191 | EN 1156-1157
+--- FR v1.0
+Les valeurs prédites et mesurées concordent à environ \(10^{-4}\) sur
+les quatre intensités testées.
++++ FR CS6
+Les valeurs prédites et mesurées concordent à \(10^{-4}\) près sur
+trois des quatre intensités testées, et à \(5\cdot10^{-4}\) près sur la
+plus faible (Annexe~\ref{annexe-interfaces-r1-r2},
+section~\ref{annexe-r2-verification-moyenne}).
+=== EN CS7a
+The predicted and measured values agree to about \(10^{-4}\) over
+the four strengths tested.
+
+@@ CS7b-PII-1161 | FR v1.0 1161-1161 | FR CS6 1195-1195 | EN 1161-1161
+--- FR v1.0
+Dans la réduction R2 considérée, la dynamique linéaire de \((x,v)\) sur le cycle est périodique. Sa stabilité est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète.
++++ FR CS6
+Dans la réduction linéaire impulsive considérée, l'horaire des événements est fixé par un cycle de l'interface choisi, hypothèse de modèle et non théorème, et la dynamique linéaire de \((x,v)\) le long de ce cycle est périodique. La stabilité linéaire du repos périodique est déterminée par la matrice de monodromie, c'est-à-dire par l'évolution linéaire sur une période complète~; cette matrice dépend du cycle choisi. Sous \(\gamma_0>0\), \(\gamma_1\geq0\) et \(0\leq r_V\leq1\), son déterminant vérifie \(0\leq\det\mathcal M<1\), ce qui ne suffit pas à établir la stabilité~; celle-ci équivaut, dans cette réduction, à \(|\operatorname{tr}\mathcal M|<1+\det\mathcal M\), et entraîne alors une décroissance exponentielle en temps physique (Annexe~\ref{annexe-interfaces-r1-r2}, propositions~\ref{prop:E-determinant-monodromie} et~\ref{prop:E-decroissance-monodromie}).
+=== EN CS7a
+In the R2 reduction considered, the linear dynamics of \((x,v)\) on the cycle is periodic. Its stability is determined by the monodromy matrix, that is, by the linear evolution over one complete period.
+
+@@ CS7b-PII-1163 | FR v1.0 1163-1165 | FR CS6 1197-1198 | EN 1163-1165
+--- FR v1.0
+Le cycle réduit perd sa stabilité lorsque son multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+
+Le calcul donne
++++ FR CS6
+Le repos périodique perd sa stabilité linéaire dans cette réduction lorsque le multiplicateur dominant traverse le cercle unité \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+Le calcul numérique donne
+=== EN CS7a
+The reduced cycle loses its stability when its dominant multiplier crosses the unit circle \citep{goebel2012hybrid, lakshmikantham1989impulsive}.
+
+The computation gives
+
+@@ CS7b-PII-1168 | FR v1.0 1168-1168 | FR CS6 1201-1201 | EN 1168-1168
+--- FR v1.0
+g_F=0{,}0763.
++++ FR CS6
+g_F\simeq0{,}0753.
+=== EN CS7a
+g_F=0.0763.
+
+@@ CS7b-PII-1171 | FR v1.0 1171-1170 | FR CS6 1204-1205 | EN 1171-1170
+--- FR v1.0
++++ FR CS6
+Cette valeur est calculée selon le protocole de référence de l'Annexe~\ref{annexe-num-objet}~: relaxation \(r_V=0{,}5\) de la vitesse au Kairos et cycle donné par l'équation de la période. Sur la grille de valeurs de \(g\) examinée, un seul changement de signe de \(\rho_{\mathrm{sp}}-1\) a été détecté, par un multiplicateur réel égal à \(+1\). Ce constat numérique n'établit ni l'unicité du franchissement, ni la monotonie du rayon spectral en \(g\), qui n'est d'ailleurs pas observée sur cette grille, ni la stabilité ou l'instabilité du repos périodique de part et d'autre de \(g_F\). La valeur historique \(0{,}0763\), reproduite, correspond à un calcul sans relaxation de la vitesse au Kairos.
+
+=== EN CS7a
+
+@@ CS7b-PII-1172 | FR v1.0 1172-1171 | FR CS6 1207-1210 | EN 1172-1171
+--- FR v1.0
++++ FR CS6
+\[
+\bar\theta=\theta_{\mathrm{ign}},
+\]
+où \(\theta_{\mathrm{ign}}=\tau_{\mathrm{ign}}/\sqrt2\) résulte d'un changement de variable exact et où seul le remplacement de la trace par sa moyenne est approché, donne
+=== EN CS7a
+
+@@ CS7b-PII-1174 | FR v1.0 1174-1174 | FR CS6 1213-1213 | EN 1174-1174
+--- FR v1.0
+\bar\theta=\theta_{\mathrm{ign}}
++++ FR CS6
+g_F^{qs}\simeq0{,}0760.
+=== EN CS7a
+\bar\theta=\theta_{\mathrm{ign}}
+
+@@ CS7b-PII-1177 | FR v1.0 1177-1185 | FR CS6 1216-1216 | EN 1177-1185
+--- FR v1.0
+donne
+
+\[
+g_F^{qs}=0{,}0760.
+\]
+
+L'écart est de \(0{,}4\,\%\). Le cycle événementiel est suffisamment
+rapide devant l'évolution de la trace pour que le modèle continu moyenné
+reste une bonne approximation locale.
++++ FR CS6
+L'écart est d'environ \(1\,\%\), l'approximation surestimant le seuil. Au seuil, la période du cycle, voisine de \(4{,}5\), n'est pas petite devant le temps d'oubli \(1/\beta\simeq8{,}3\)~: la proximité des deux valeurs est un constat numérique, que la séparation des temps ne justifie qu'heuristiquement, et non le résultat d'une estimation de l'erreur.
+=== EN CS7a
+gives
+
+\[
+g_F^{qs}=0.0760.
+\]
+
+The discrepancy is \(0.4\,\%\). The event cycle is fast enough
+relative to the evolution of the trace for the averaged continuous model
+to remain a good local approximation.
+
+@@ CS7b-PII-1207 | FR v1.0 1207-1208 | FR CS6 1238-1239 | EN 1207-1208
+--- FR v1.0
+\(g_K\) & 0,03608 & apparition d'une activité événementielle soutenue \\
+\(g_F\) & 0,0763 & perte de stabilité locale du cycle R2 réduit \\
++++ FR CS6
+\(g_K\) & 0,03607 & apparition d'une activité événementielle soutenue \\
+\(g_F\) & 0,0753 & perte de stabilité linéaire du repos périodique dans la réduction R2 \\
+=== EN CS7a
+\(g_K\) & 0.03608 & onset of sustained event activity \\
+\(g_F\) & 0.0763 & local stability loss of the reduced R2 cycle \\
+
+@@ CS7b-PII-1211 | FR v1.0 1211-1211 | FR CS6 1242-1242 | EN 1211-1211
+--- FR v1.0
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne \\ & non observée jusqu'à 0,30 & seuil éventuel non identifié \\
++++ FR CS6
+\(g_H^{R2}\) & \(>0{,}30\) & aucune perte de stabilité de la résistance pulsée observée jusqu'à cette borne~; seuil éventuel non identifié \\
+=== EN CS7a
+\(g_H^{R2}\) & \(>0.30\) & no loss of stability of the pulsed resistance observed up to this bound \\ & not observed up to 0.30 & possible threshold not identified \\
+
+@@ CS7b-PII-1222 | FR v1.0 1222-1221 | FR CS6 1253-1259 | EN 1222-1221
+--- FR v1.0
++++ FR CS6
+Cette caractérisation vaut sur le domaine \(0\leq\chi\leq\chi_\infty\), \(p<\Theta\)~: pour \(g\leq g_K\), aucun premier passage n'a lieu~; pour \(g>g_K\), un premier passage a lieu depuis tout état sous le seuil. Une activité est dite soutenue lorsqu'elle comporte une infinité d'événements dont les instants divergent. Le seuil \(g_K\) admet ainsi trois caractérisations démontrées, chacune sous ses hypothèses~: seuil de la pression asymptotique, seuil d'existence d'un premier passage, répété à instants divergents depuis le domaine invariant, et seuil exact d'existence d'un cycle de l'interface (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-r2-cycle-fixe}).
+
+L'ordre
+\[
+g_K<g_F<g_{\mathrm{app}}^{R2}(x_0;\mathcal P)<0{,}30<g_H^{R2},
+\]
+la dernière inégalité n'ayant de sens que si ce seuil existe, est numérique~; elle compare en outre \(g_F\), calculé selon le protocole de référence, à des valeurs issues d'expériences historiques qui n'ont pas été recalculées sous ce protocole. Restent ouverts l'ordre analytique des quatre seuils, l'unicité et l'attractivité du cycle de l'interface, la stabilité non linéaire du repos périodique, ainsi que l'existence, l'unicité et la localisation d'un franchissement spectral en \(g\) (Annexe~\ref{annexe-interfaces-r1-r2}, section~\ref{annexe-interfaces-limites}).
+=== EN CS7a
+
+@@ CS7b-PII-1693 | FR v1.0 1693-1692 | FR CS6 1731-1734 | EN 1692-1691
+--- FR v1.0
++++ FR CS6
+
+L'inhibition repose sur l'écart \(1/12<2/12\), soit une seule durée
+appropriante sur douze valeurs testées~; elle décrit le résultat de ce
+protocole et n'est assortie d'aucune estimation de robustesse.
+=== EN CS7a
+
+@@ CS7b-PII-1771 | FR v1.0 1771-1771 | FR CS6 1813-1813 | EN 1770-1770
+--- FR v1.0
+    Cette branche naît par une bifurcation transcritique et connaît une rupture de stabilité de type Hopf dans le modèle continu.
++++ FR CS6
+    Cette branche naît localement par une bifurcation transcritique~: son existence locale, son unicité et sa pente sont démontrées sous les hypothèses de la Proposition~\ref{prop:t2-branche-resistante}, l'échange local de stabilité sous ces mêmes hypothèses et les conditions de friction du modèle, \(\gamma_0>0\) et \(\gamma_1\geq0\)~; elle connaît une rupture de stabilité de type Hopf dans le modèle continu, établie numériquement (Proposition~\ref{prop:t2-rupture-hopf}).
+=== EN CS7a
+    This branch is born through a transcritical bifurcation and undergoes a Hopf-type loss of stability in the continuous model.
+
+@@ CS7b-PII-1779 | FR v1.0 1779-1779 | FR CS6 1821-1821 | EN 1778-1778
+--- FR v1.0
+  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité locale et appropriation.
++++ FR CS6
+  Une écriture aux Kairos crée un cycle événementiel et sépare activité événementielle, stabilité linéaire du repos périodique et appropriation.
+=== EN CS7a
+  A writing at Kairos events creates an event cycle and separates event activity, local stability and appropriation.
+
+@@ CS7b-PII-1790 | FR v1.0 1790-1789 | FR CS6 1832-1842 | EN 1789-1788
+--- FR v1.0
++++ FR CS6
+Ces douze points n'ont pas le même statut. Selon la table des énoncés,
+les points~1, 2 et~6 sont démontrés ou relèvent d'une définition~; les
+points~3, 4, 7 et~8 associent un résultat analytique à des localisations
+ou à des valeurs numériques~; les points~5 et~9 à~12 reposent sur des
+protocoles numériques déclarés. Pour le point~8, l'existence d'une
+activité événementielle soutenue et celle d'un cycle de l'interface si
+et seulement si \(g>g_K\), ainsi que le critère de stabilité linéaire du
+repos périodique dans la réduction, sont démontrées~; la localisation
+numérique des seuils \(g_F\) et \(g_{\mathrm{app}}^{R2}\), l'attractivité
+observée du cycle et les résultats d'appropriation sont numériques.
+
+=== EN CS7a
+

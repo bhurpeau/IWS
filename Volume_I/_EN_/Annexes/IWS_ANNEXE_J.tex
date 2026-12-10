@@ -102,7 +102,8 @@ K_\kappa
 =
 D_{\mathrm r}\setminus\bigcup_k C_k.
 \end{equation}
-It contains the points where the signature is not locally constant.
+It is exactly the set of points where the signature is not
+locally constant, and it is closed in $D_{\mathrm r}$.
 It may comprise surfaces of event change, corners,
 multiple intersections or more singular sets.
 
@@ -193,24 +194,33 @@ describe the possible junction between distinct cellwise pieces.
 Suppose:
 \begin{enumerate}
 \item the execution is deterministic on $D_{\mathrm r}$;
-\item the signature $\kappa$ is locally constant outside $K_\kappa$;
+\item the signature $\kappa$ is locally constant outside $K_\kappa$,
+which definition \eqref{eq:annexe-J-K} ensures;
 \item on each hybrid cell $C$, a factorization
 $\widehat\IWSRespMap_\IWSRes|_C=L_C\circ E_C$ holds;
-\item for the local level-set description, there is a continuous pre-binary
-observable $g_C$ with no sign plateau in the neighborhood considered.
+\item for the local level-set description, there is a pre-binary
+observable $g_C$ giving the outcome by its sign on $C$ and continuous on the relative
+interior $C^\circ=\operatorname{int}_{D_{\mathrm r}}C$.
 \end{enumerate}
 Then:
 \begin{enumerate}
-\item in the interior of a cell, the boundary is entirely
-determined by the continuous deformation of the execution of fixed type;
-locally,
+\item in the relative interior $C^\circ$ of a cell, the boundary is
+entirely determined by the continuous deformation of the execution of fixed
+type;
 \[
-\IWSFront\cap C=\partial_C\{g_C>0\},
+\IWSFront\cap C^\circ=\partial_{C^\circ}\{g_C>0\}
+=\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ},
 \]
-and, if $g_C$ is of class $C^1$ and zero is a regular value,
+where the closure is taken in $C^\circ$; one has
 \[
-\IWSFront\cap C=\{g_C=0\};
+\IWSFront\cap C^\circ=\{q\in C^\circ\mid g_C(q)=0\}
 \]
+if and only if every zero of $g_C$ in $C^\circ$ is an adherent point, in
+$C^\circ$, of $\{g_C>0\}$. This condition is satisfied in particular if,
+at each zero $q$ of $g_C$ in $C^\circ$, $D_{\mathrm r}$ contains a
+neighborhood of $q$ in the ambient space and $g_C$ is differentiable at
+$q$, with nonzero differential; regularity alone, without this
+neighborhood condition, does not suffice on a relative domain;
 \item every outcome transition along a continuous path that remains in
 one and the same cell is of type C;
 \item if $\kappa\circ\gamma$ is not locally constant at the switch
@@ -218,8 +228,10 @@ point $t_*$, the transition is of type K; the membership
 $\gamma(t_*)\in K_\kappa$ is necessary, but not sufficient. If the
 transition is simultaneously carried by the closure of a cellwise fold,
 it is mixed;
-\item boundary pieces coming from cells of different
-signatures can be joined only through their closure on
+\item if $C$ and $C'$ are two cells of different signatures,
+$\overline C\cap\overline{C'}\subseteq K_\kappa$, the closures being
+taken in $D_{\mathrm r}$; the boundary pieces coming from these
+two cells can therefore be joined only at points of
 $K_\kappa$.
 \end{enumerate}
 \end{encadre}
@@ -227,11 +239,29 @@ $K_\kappa$.
 \paragraph{Proof.}
 In a cell $C$, $\kappa$ is constant. Every variation of the
 response there therefore comes from the variation of $E_C(q)$ and of its readout by
-$L_C$, not from a change of order or type of the events. For a
-continuous pre-binary observable, the relative boundary of the
-positive set is contained in the zero level set; in the absence of a sign
-plateau, it is locally equal to it. If zero is a regular value,
-the implicit function theorem gives a local hypersurface.
+$L_C$, not from a change of order or type of the events. Since
+$C^\circ$ is open in $D_{\mathrm r}$, the trace on $C^\circ$ of the
+relative boundary of $A$ is the boundary, relative to $C^\circ$, of
+$A\cap C^\circ=\{g_C>0\}$. This set is open in $C^\circ$ by
+continuity of $g_C$; its boundary is therefore its closure minus
+itself, and this closure is contained in $\{g_C\geq0\}$. One obtains
+$\{g_C=0\}\cap\overline{\{g_C>0\}}^{\,C^\circ}$, which coincides with the
+zero level set exactly when each zero is an adherent point of the
+positive set. If, at a zero $q$, $D_{\mathrm r}$ contains an ambient neighborhood
+of $q$ and $\mathrm dg_C(q)\neq0$, choose $v$ such that
+$\mathrm dg_C(q)v>0$. Since $C^\circ$ is open in $D_{\mathrm r}$
+and $D_{\mathrm r}$ contains an ambient neighborhood of $q$, $C^\circ$
+itself contains an ambient neighborhood of $q$; for small $t>0$,
+$q+tv\in C^\circ$ and
+$g_C(q+tv)=t\,\mathrm dg_C(q)v+o(t)>0$, hence $q$ is an adherent point of
+$\{g_C>0\}$. Without the neighborhood condition, the cell may contain
+only the negative side: for $D_{\mathrm r}=\{y\leq0\}$, constant $\kappa$
+and $g_C=y$, one has $\mathrm dg_C\neq0$ but $\IWSFront\cap C^\circ=\varnothing$,
+whereas the zero level set meets $C^\circ$ along the line $y=0$. If
+zero is a regular value of an observable of class $C^1$ on an
+ambient open set, the implicit function theorem moreover gives a
+local hypersurface; this regularity is not used by the preceding
+set equalities.
 
 Consider next a continuous path $\gamma:[a,b]\to D_{\mathrm r}$. If a switch
 point $t_*$ has a neighborhood sent into a single cell, the
@@ -242,10 +272,15 @@ type K. The converse is false: a path may touch or run along
 $K_\kappa$ while keeping a constant signature. If the point is
 also carried by the closure of a cellwise switching level set, the two
 mechanisms coexist and the transition is mixed.
-Finally, two distinct cells do not meet in their interiors;
-every junction between their relative boundaries therefore passes through their
-closures, contained in the complement of the interiors, hence on
-$K_\kappa$. \hfill$\square$
+Finally, let $C$ and $C'$ be two cells of different signatures $k$ and
+$k'$, and $q$ a point common to their closures. If $q\notin K_\kappa$,
+it belongs to one of the open sets $C_j$ of $D_{\mathrm r}$ defined
+above, on which the signature constantly equals $j$; this neighborhood of $q$
+meets $C$ and $C'$, since $q$ is an adherent point of both, whence $j=k$ and
+$j=k'$, which is impossible. Hence $\overline C\cap\overline{C'}\subseteq K_\kappa$,
+and every junction between the boundary pieces coming from these two
+cells takes place at points of $K_\kappa$. The closure of a cell is not, however, contained in
+the complement of the interiors: it contains the cell itself. \hfill$\square$
 
 \section{Transitions along a one-dimensional family}
 \label{annexe-J-chemins}
@@ -263,6 +298,19 @@ constant at $t_*$.
 locus and to the closure of a cellwise fold that already changes the
 sign of the observable.
 \end{description}
+
+An effective switch is in particular a switch point in the sense of
+Appendix~H: the response is constant on no neighborhood of it. The
+converse is false, and the statements established for switch points
+hold a fortiori for effective switches. Types C and K form
+a partition of the switches; the mixed character is transverse to them.
+The membership of a point simultaneously in $K_\kappa$, in the boundary and in
+the closure of a fold does not by itself entail any transition. Likewise, a seam
+is not a transition: for the signature $\kappa=\mathbf 1[y\geq0]$ of the plane, the
+locus $K_\kappa$ is the line $\{y=0\}$, and the path $t\mapsto(t,0)$
+remains on it without $\kappa$ changing value along this path. Seam, response boundary and effective
+transition are three distinct properties; the four combinations of
+seam and boundary are realized by elementary examples.
 
 This classification is local to the path and to the declared signature.
 It is not an absolute property of a parameter. One and the same coordinate
@@ -448,7 +496,8 @@ stable formulation.
 
 \paragraph{Integral-history readouts.}
 If the response reads the entire history, the cellwise factorization must
-bear on the complete segmented execution. Prefix transport
+bear on the complete segmented execution. Prefix transport,
+that is, the transport identity \eqref{eq:annexe-G-identite-transport},
 requires the suffix compatibility of Appendix~G.
 
 \paragraph{Change of law.}
@@ -456,6 +505,13 @@ A plastic law may modify at once the maps $E_C$, the level sets
 $g_C$ and the locus $K_\kappa$. Comparing two laws therefore requires distinguishing
 a boundary displacement at fixed signature from a recomposition of the
 partition itself.
+
+\paragraph{Instantiation.}
+The signature $\kappa$, the cells, the domain $D_{\mathrm r}$, the
+observables $g_C$, the cellwise factorization, the continuity of the
+paths and ambient accessibility are declared data here; their
+construction in the canonical model is an open instantiation
+obligation.
 
 \section{Dependencies and opening toward plasticity}
 \label{annexe-J-dependances}

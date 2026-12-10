@@ -1,0 +1,42 @@
+@@ CS7b-A-732 | FR v1.0 732-732 | FR CS6 732-732 | EN 732-732
+--- FR v1.0
+B=\zeta\sqrt d+u_{\max}.
++++ FR CS6
+B=|\zeta|\sqrt d+u_{\max}.
+=== EN CS7a
+B=\zeta\sqrt d+u_{\max}.
+
+@@ CS7b-A-779 | FR v1.0 779-779 | FR CS6 779-780 | EN 779-779
+--- FR v1.0
+\(\|\tanh(\cdot)\|_2\leq\sqrt d\),
++++ FR CS6
+\(\|\tanh(\cdot)\|_2\leq\sqrt d\), le terme de couplage est majoré par
+\(|\zeta|\sqrt d\), quel que soit le signe de \(\zeta\), et
+=== EN CS7a
+\(\|\tanh(\cdot)\|_2\leq\sqrt d\),
+
+@@ CS7b-A-1164 | FR v1.0 1164-1163 | FR CS6 1165-1173 | EN 1164-1163
+--- FR v1.0
++++ FR CS6
+On appelle ici \emph{exécution hybride} une suite de segments de flot,
+chacun absolument continu et satisfaisant les équations presque partout
+au sens de Carathéodory, séparés par les sauts définis ci-dessus.
+L'unicité porte sur cette classe~: la seule condition de satisfaire les
+équations presque partout, sans continuité absolue, ne suffit pas, des
+fonctions de type Cantor pouvant alors s'y conformer. Une condition
+initiale est \emph{admissible} si elle vérifie \(0\leq P_i\leq\Theta\)
+pour tout \(i\).
+
+=== EN CS7a
+
+@@ CS7b-A-1173 | FR v1.0 1173-1173 | FR CS6 1183-1186 | EN 1173-1173
+--- FR v1.0
+départage des similarités par l'indice.
++++ FR CS6
+départage des similarités par l'indice. La sémantique hors du domaine
+admissible n'est pas traitée~: les conditions \(P_i=\Theta\) et
+\(P_i\geq\Theta\) de déclenchement ne coïncident que lorsque
+\(P_i\leq\Theta\).
+=== EN CS7a
+tie-breaking of the similarities by index.
+

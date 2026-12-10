@@ -1,0 +1,83 @@
+@@ CS7b-PI-3
+\markboth{\MakeUppercase{Document status}}{\MakeUppercase{Document status}}
+@@ CS7b-PI-36
+
+The table of statements applies this taxonomy to the numbered statements of the three Books and of the appendices. A statement is marked \texttt{{[}OPEN{]}} there when its proof has not been secured: the argument that accompanies it is then a sketch, and the statement is not used as an established result. A statement proved under the conclusion of an open statement, or under other explicit conditions that are not established in the volume, is marked \texttt{{[}PROP-COND{]}}; these conditions are indicated in the corresponding appendix or in the table.
+
+\paragraph{Certification note.}
+Part of the analytical results of the appendices has been formalized and verified in Lean~4~\cite{demoura2021lean4}, with the mathlib library~\cite{mathlib2020} and the LeanForControl library~\cite{leanforcontrol}. This formalization is gathered in the IWS-Lean repository~\cite{iwslean}, whose reference for the present volume is the documentation commit \texttt{19ce946}: Lean and mathlib \texttt{v4.36.0}, LeanForControl pinned at commit \texttt{21cb162}. Each certified scope is identified by a published tag, except that of Appendix~A, which is designated by its commit:
+
+\begin{itemize}
+\tightlist
+\item
+  Appendix~A, well-posedness of the hybrid system, on the concrete system: certification obtained under Lean and mathlib \texttt{v4.33.1} at commit \texttt{e1dcb10}, designated by a historical tag kept locally and not published, then re-audited under \texttt{v4.36.0} during the migration of the library, with the same result;
+\item
+  Appendices~B, C and~D, conditional boundedness, exact reductions and forced reduced system, on the concrete systems: \nolinkurl{annex-b-certified-v4.36.0}, \nolinkurl{annex-c-certified-v4.36.0}, \nolinkurl{annex-d-certified-v4.36.0};
+\item
+  Appendix~E, reduced interfaces R1 and R2: \nolinkurl{annex-e-reduced-interfaces-certified-v4.36.0};
+\item
+  Appendix~G, abstract framework, then scalar instantiation on the reduced system of Appendix~D: \nolinkurl{annex-g-abstract-certified-v4.36.0}, \nolinkurl{annex-g-scalar-instance-certified-v4.36.0};
+\item
+  Appendices~H to~K and Appendix~L, abstract layers under declared assumptions: \nolinkurl{annex-hijk-abstract-certified-v4.36.0}, \nolinkurl{annex-l-abstract-certified-v4.36.0}.
+\end{itemize}
+
+Appendix~F, devoted to the numerical protocols, is not the object of any certification. The certifications admit no axioms other than \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+Their scope is limited. A certification bears on the formal statements and on their declared assumptions; an abstract certification does not verify the canonical model. The formalized statements were checked against earlier states of the manuscript; the volume does not refer, statement by statement, to the formalization. The correspondences are documented in the certification files and in the correspondence tables of IWS-Lean, which cite the numbers of these earlier states; the number correspondence table established during the consolidation of the volume (\texttt{audits/CS/CS6/CS6\_correspondance\_numeros.csv}) links these numbers to the current numbers. The numerical results (\texttt{{[}PROP-NUM{]}}, \texttt{{[}NUM{]}}, \texttt{{[}CTRL{]}}), the interpretations and the open obligations flagged in the volume are not certified. The table of statements carries no indication of certification, and the completion of the certification programs does not amount to a proof of all the claims of the manuscript.
+@@ CS7b-PI-493
+makes the dynamics depend on the mean neighborhood state. Saturation bounds the norm of this term by \(|\zeta|\sqrt d\).
+@@ CS7b-PI-712
+B=|\zeta|\sqrt d+u_{\max}.
+@@ CS7b-PI-864
+makes it possible to obtain an estimate of \emph{input-to-state stability} type\footnote{\emph{Input-to-state stability} is the standard term. It designates a stability for which the size of the state is controlled by the initial condition and by the size of the input.}\cite{sontag1989smooth}. Along the flow, the state thus remains controlled by its initial value and by the size of the input. The jumps may, however, increase the energy; the boundedness of the complete hybrid system is the object of the conditional result of Appendix~\ref{annexe-energie-flots-sauts}, whose assumptions admit a nonzero forcing, but whose non-vacuity is established by a witness only in the absence of forcing.
+@@ CS7b-PI-942
+Under condition \((S)\), and for \(\zeta\geq0\), so that \(B=|\zeta|\sqrt d+u_{\max}=\zeta\sqrt d+u_{\max}\) bounds the forcing \(\|f_i\|\), its evolution during the flow satisfies an estimate of the form
+@@ CS7b-PI-1091
+\(r_P\Theta\) to \(\Theta\). When the denominator below is
+strictly positive, the continuous time required is therefore
+@@ CS7b-PI-1109
+such a window. When the denominator vanishes, no node jumps
+twice as long as \(\mathcal L\leq\widehat R\), and every window length
+is suitable; Appendix~\ref{annexe-energie-flots-sauts} formulates
+the argument for an arbitrary window \(T\) satisfying
+\(T\nu(\widehat R)\leq(1-r_P)\Theta\), without division.
+@@ CS7b-PI-1111
+This count already assumes \(\mathcal L\leq\widehat R\); it can
+therefore be invoked only by means of an induction on the successive jumps
+of the window, and not on a first crossing time. As long as
+\(c\leq N\) jumps have occurred in the window, combining the
+flow estimate with the possible increases at the jumps gives
+@@ CS7b-PI-1117
+(1+q)^c(R+R_\infty)
+\leq
+@@ CS7b-PI-1119
+\widehat R;
+@@ CS7b-PI-1122
+the preceding count, applied to the portion already traversed, then shows
+that the next jump concerns a node that has not yet jumped
+in the window, so that one still has \(c+1\leq N\). Thus
+\(\mathcal L\) remains below \(\widehat R\) throughout the window
+(Appendix~\ref{annexe-energie-flots-sauts}, section~\ref{annexe-energie-combinaison}).
+@@ CS7b-PI-1137
+It then suffices to impose condition \((Z_R^\sharp)\), the conjunction
+of the two inequalities
+@@ CS7b-PI-1144
+\qquad\text{and}\qquad
+@@ CS7b-PI-1153
+2r_JR_\infty
+@@ CS7b-PI-1165
+\frac{R}{2}+r_JR_\infty
+@@ CS7b-PI-1173
+Under \(\zeta\geq0\), \((S)\) and \((Z_R^\sharp)\), with \(\delta(\widehat R)\) defined (strictly positive denominator), or under the window form of this condition (Appendix~\ref{annexe-energie-flots-sauts}, Proposition~\ref{prop:B-bornitude-conditionnelle}), which covers the case of a vanishing denominator, every hybrid Carathéodory execution starting from an admissible initial state satisfying
+@@ CS7b-PI-1177
+\mathcal L\leq \widehat R
+@@ CS7b-PI-1180
+at every point \((t,j)\) of its hybrid domain, intermediate states of a cascade of jumps included. The hybrid system is then globally bounded.
+@@ CS7b-PI-1187
+A re-evaluation of the terms entering \((S)\) shows in fact that most of this gap comes from the uniform upper bounds used in its derivation: a global bound on the differential of \(M\), coercivity replaced by its uniform minimum, extreme bounds on the friction, and the absence of any correlation between these quantities, which all depend on \(s=\|\tau\|\). In the reduction \(d=2\), a pointwise localization of these terms brings the deficit of the same quadratic family down to a factor of about \(1.027\), that is, an excess of the order of \(3\,\%\) (Appendix~\ref{annexe-energie-limites}). This computation does not, however, constitute a proof of global boundedness: the function so optimized depends on \(s\), and the control of the hybrid system must in addition include the jumps.
+@@ CS7b-PI-1193
+hybrid trajectories are proved globally bounded in an explicit region of parameter space, under the sufficient conditions \(\zeta\geq0\), \((S)\) and \((Z_R^\sharp)\);
+@@ CS7b-PI-1227
+B=|\zeta|\sqrt d+u_{\max}.
+@@ CS7b-PI-1398
+  The continuous dynamics possesses a unique solution in the sense of Carathéodory; with \(r_P<1\), the jumps do not accumulate in finite time, and the hybrid execution is unique for every positive continuous time (Proposition~\ref{prop:t1-absence-zenon}).

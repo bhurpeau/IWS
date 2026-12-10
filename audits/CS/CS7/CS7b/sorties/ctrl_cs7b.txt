@@ -1,0 +1,61 @@
+C1 couverture : 259 entrées avec statut ; hunks de traduction 356, rattachés au journal FR 356, au journal EN 356 ; lignes CS7a conservées 590 : True
+fichier                              FR     EN   concord.   blocs longueur marqueurs
+main.tex                            326    310        307       4        0         3
+IWS_PART_I.tex                     1459   1458       1456       3        0         5
+IWS_PART_II.tex                    1860   1859       1859       1        0         4
+IWS_PART_III.tex                   2413   2413       2410       2        0        10
+TABLE_ENONCES.tex                    88     88         88       0        0         1
+IWS_TOME_I_II_REFERENCES.bib        134    134        134       0        0         0
+Annexes/IWS_ANNEXE_A.tex           1190   1190       1188       1        0         1
+Annexes/IWS_ANNEXE_B.tex           1001    998        996       3        0         3
+Annexes/IWS_ANNEXE_C.tex           1953   1953       1951       3        0         2
+Annexes/IWS_ANNEXE_D.tex           2133   2133       2126       1        0         2
+Annexes/IWS_ANNEXE_E.tex           1686   1687       1686       1        0         2
+Annexes/IWS_ANNEXE_F.tex           1386   1386       1377       1        0         4
+Annexes/IWS_ANNEXE_G.tex            968    968        966       1        0         2
+Annexes/IWS_ANNEXE_H.tex            913    913        912       1        0        11
+Annexes/IWS_ANNEXE_I.tex            581    581        581       0        0         2
+Annexes/IWS_ANNEXE_J.tex            520    520        520       0        0         0
+Annexes/IWS_ANNEXE_K.tex            485    485        482       5        0         2
+Annexes/IWS_ANNEXE_L.tex            518    519        518       0        0         1
+catégories : {'marqueur': 55, 'texte_suppression': 8, 'texte_insertion': 5, 'math': 10, 'ordre': 2, 'insertion': 1, 'suppression': 1}
+fichier                              FR     EN   concord.   blocs longueur marqueurs
+main.tex                            329    313        310       4        0         2
+IWS_PART_I.tex                     1490   1489       1487       3        0         5
+IWS_PART_II.tex                    1913   1912       1912       1        0         6
+IWS_PART_III.tex                   2415   2415       2412       2        0        10
+TABLE_ENONCES.tex                    99     99         99       0        0         1
+IWS_TOME_I_II_REFERENCES.bib        170    170          0       0        0         0
+Annexes/IWS_ANNEXE_A.tex           1203   1203       1201       1        0         1
+Annexes/IWS_ANNEXE_B.tex           1195   1193       1190       3        0         4
+Annexes/IWS_ANNEXE_C.tex           1965   1965       1963       3        0         2
+Annexes/IWS_ANNEXE_D.tex           2262   2262       2252       2        0         4
+Annexes/IWS_ANNEXE_E.tex           2321   2325       2319       2        0         7
+Annexes/IWS_ANNEXE_F.tex           1577   1577       1566       3        0         9
+Annexes/IWS_ANNEXE_G.tex           1280   1280       1276       2        0         3
+Annexes/IWS_ANNEXE_H.tex           1023   1022       1020       3        0        12
+Annexes/IWS_ANNEXE_I.tex            640    640        640       0        0         1
+Annexes/IWS_ANNEXE_J.tex            576    576        576       0        0         0
+Annexes/IWS_ANNEXE_K.tex            552    550        549       3        0         2
+Annexes/IWS_ANNEXE_L.tex            655    657        655       1        0         2
+catégories : {'marqueur': 71, 'texte_suppression': 9, 'texte_insertion': 4, 'math': 13, 'ordre': 5, 'insertion': 1, 'suppression': 1}
+C2 squelettes : blocs non concordants FR 461e28e / EN : 33 (référence CS7a : 27) ; nouveaux : 9 ; disparus : 3
+   nouveau : ('Annexes/IWS_ANNEXE_D.tex', 'ordre', 'FR seul : [] | EN seul : []')
+   nouveau : ('Annexes/IWS_ANNEXE_D.tex', 'math', 'FR seul : ["M:L\'influencecontinuenecréepasdirectementunmouvement.Elle", \'M:antiparallèlestableapparaîtetproduitunerésistance.Unecondition\', "M:branche:c\'estleseuildecapture\\\\(g_{\\\\mathrm{ign}}\\\\).Lorsquela", \'M:brancheperdfinalementsastabilité,parunfranchissementdesignature\', \'M:configurationmaisnepeutplusretenirlatrajectoire.\', \'M:déplacelastabilitédurepos.Aupremierseuil,unebranche\', \'M:initialepeutquittersonbassinavantlarupturestructurelledecette\', \'M:spectraledeHopfétablinumériquement,ellepersistecomme\'] | EN seul : [\'M:Acontinuousinfluencedoesnotdirectlycreateamotion.It\', \'M:antiparallelbranchappearsandproducesaresistance.Aninitial\', \'M:branch:thisisthecapturethreshold\\\\(g_{\\\\mathrm{ign}}\\\\).Whenthe\', \'M:branchfinallylosesitsstability,throughacrossingwithaHopfspectral\', \'M:conditionmayleaveitsbasinbeforethestructurallossofstabilityofthis\', \'M:configurationbutcannolongerretainthetrajectory.\', \'M:displacesthestabilityofthereststate.Atthefirstthreshold,astable\', \'M:signatureestablishednumerically,itpersistsasa\']')
+   nouveau : ('Annexes/IWS_ANNEXE_E.tex', 'ordre', "FR seul : ['T'] | EN seul : []")
+   nouveau : ('Annexes/IWS_ANNEXE_F.tex', 'math', "FR seul : ['M:4'] | EN seul : ['T']")
+   nouveau : ('Annexes/IWS_ANNEXE_F.tex', 'math', "FR seul : ['M:[1.02g_K;0.16]'] | EN seul : ['M:[1.02g_K,0.16]']")
+   nouveau : ('Annexes/IWS_ANNEXE_G.tex', 'ordre', "FR seul : ['T'] | EN seul : []")
+   nouveau : ('Annexes/IWS_ANNEXE_H.tex', 'math', "FR seul : ['M:,lacontinuitéde', 'M:en'] | EN seul : ['M:,thecontinuityof', 'M:at']")
+   nouveau : ('Annexes/IWS_ANNEXE_H.tex', 'texte_suppression', "FR seul : ['T'] | EN seul : []")
+   nouveau : ('Annexes/IWS_ANNEXE_L.tex', 'texte_insertion', "FR seul : [] | EN seul : ['T']")
+   disparu : ('Annexes/IWS_ANNEXE_D.tex', 'math', 'FR seul : ["M:L\'influencecontinuenecréepasdirectementunmouvement.Elle", \'M:antiparallèlestableapparaîtetproduitunerésistance.Unecondition\', "M:branche:c\'estleseuildecapture\\\\(g_{\\\\mathrm{ign}}\\\\).Lorsquela", \'M:brancheperdfinalementsastabilitéparHopf,ellepersistecomme\', \'M:configurationmaisnepeutplusretenirlatrajectoire.\', \'M:déplacelastabilitédurepos.Aupremierseuil,unebranche\', \'M:initialepeutquittersonbassinavantlarupturestructurelledecette\'] | EN seul : [\'M:Acontinuousinfluencedoesnotdirectlycreateamotion.It\', \'M:antiparallelbranchappearsandproducesaresistance.Aninitial\', \'M:branch:thisisthecapturethreshold\\\\(g_{\\\\mathrm{ign}}\\\\).Whenthe\', \'M:branchfinallylosesitsstabilitythroughHopf,itpersistsasa\', \'M:conditionmayleaveitsbasinbeforethestructurallossofstabilityofthis\', \'M:configurationbutcannolongerretainthetrajectory.\', \'M:displacesthestabilityofthereststate.Atthefirstthreshold,astable\']')
+   disparu : ('Annexes/IWS_ANNEXE_K.tex', 'texte_insertion', "FR seul : [] | EN seul : ['T']")
+C3 renvois : 0 fichiers en écart
+C4 valeurs : 1 fichiers en écart
+   IWS_PART_II.tex : FR seul {} ; EN seul {'0.10': 2, '0.05': 1, '0.08': 1, '31.6': 1, '31.7': 1, '24.8': 3, '0.15': 1, '17.8': 1, '17.9': 1, '0.20': 2, '14.9': 1, '15.0': 2, '0.30': 2, '12.2': 1, '12.3': 2, '88.9': 1, '32.1': 1, '26.2': 1, '0.03607': 1, '0.0753': 1, '0.1632': 1}
+C5 statuts : 0 fichiers en écart
+C6 macros : 0 fichiers en écart
+   paquet iws-notations.sty identique à 461e28e : True
+C7 intégrité : modifications hors _EN_ : aucune ; tags inchangés : True
+bilan : conforme (C2 et C4 : écarts listés, à justifier)

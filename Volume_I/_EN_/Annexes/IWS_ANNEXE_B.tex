@@ -51,7 +51,8 @@ f_i(t)
 \zeta\,\tanh\!\bigl((\widetilde A H)_i\bigr)+u_i(t).
 \]
 
-Since \(\tanh\) is bounded and \(\|u_i(t)\|\leq u_{\max}\),
+Assume \(\zeta\geq0\). Since each component of \(\tanh\) is
+bounded by \(1\) and \(\|u_i(t)\|\leq u_{\max}\),
 
 \[
 \|f_i(t)\|
@@ -61,13 +62,15 @@ B,
 B:=\zeta\sqrt d+u_{\max}.
 \]
 
-The bounds already established on the trace give
+The bracketing
 
 \[
 m_0I_d\preceq M(\tau_i)\preceq I_d,
 \qquad
 m_0=\frac{1}{1+\lambda},
 \]
+holds for every value of the trace (Appendix~A). The bounds established on the
+trace moreover give
 
 \[
 \gamma_0
@@ -104,6 +107,12 @@ and
 L_M(\lambda)
 \bigl(\alpha\sqrt d+\beta\bar\tau\bigr).
 \]
+This choice of \(\bar\tau\) realizes the two initial assumptions
+\(\|\tau_i(t_0)\|\leq\bar\tau\) and \(\alpha\sqrt d/\beta\leq\bar\tau\),
+from which follows the bound \(\|\tau_i\|\leq\bar\tau\) at every point of the hybrid
+domain, the trace being unchanged at the jumps. Only \(\bar\Gamma\) and
+\(\mu\) depend on \(\bar\tau\). This trace bound does not depend on
+the energy boundedness established below.
 
 \section{The two functionals}\label{annexe-energie-deux-fonctionnelles}
 
@@ -418,6 +427,42 @@ This condition is sufficient, not necessary. The constants used here are uniform
 \[
 A_V\geq\frac{\gamma_0}{2}.
 \]
+
+\paragraph{Algebraic status of \((S)\).}
+Set \(D=1+\bar\Gamma^2/m_0\), with \(m_0>0\), which holds for
+\(\lambda\geq0\). Condition \((S)\) is equivalent to the existence of an
+\(\varepsilon\) in the preceding interval. Indeed, this interval
+is nonempty if and only if
+\[
+\frac{2\mu}{3m_0}<\frac{\gamma_0}{2D}
+\iff
+4D\mu<3m_0\gamma_0
+\iff
+\mu<\frac{3m_0\gamma_0}{4D},
+\]
+the denominators being strictly positive; if \((S)\) holds, the
+midpoint of the interval is suitable. This equivalence is algebraic: it
+concerns the non-emptiness of the interval of admissible \(\varepsilon\),
+and not boundedness; \((S)\) is not a necessary condition for
+boundedness.
+
+When \(0<\gamma_0\leq\bar\Gamma\), which is the case since
+\(\bar\Gamma=\gamma_0+\gamma_1\bar\tau\), the upper bound of this
+interval already implies the constraint \(\varepsilon<\sqrt{m_0}/2\) of the
+preceding section: by the arithmetic--geometric mean inequality,
+\[
+2D\sqrt{m_0}
+=
+2\sqrt{m_0}+\frac{2\bar\Gamma^2}{\sqrt{m_0}}
+\geq
+4\bar\Gamma
+>
+2\gamma_0,
+\qquad\text{hence}\qquad
+\frac{\gamma_0}{2D}<\frac{\sqrt{m_0}}{2}.
+\]
+The clause \(\varepsilon<\sqrt{m_0}/2\) is therefore redundant, but
+correct.
 
 \section{Absorption of the bounded input}
 \label{annexe-energie-entree-bornee}
@@ -755,19 +800,41 @@ least
 (1-r_P)\Theta.
 \]
 
-The continuous time required is at least
+If this node jumps at times \(t_j<t_k\), the portion considered
+containing \([t_j,t_k]\), one therefore has, without division,
+
+\[
+(1-r_P)\Theta\leq\nu(K)\,(t_k-t_j).
+\]
+
+Let \(T>0\) be a duration such that
 
 \[
 \boxed{
-\delta(K)
-=
-\frac{(1-r_P)\Theta}{\nu(K)}
+T\,\nu(K)\leq(1-r_P)\Theta
 }.
 \]
 
-In every half-open window of continuous time
-\([t,t+\delta(K))\), each node jumps at most once. There are therefore at
-most \(N\) jumps in such a window.
+In every half-open window of continuous time \([t,t+T)\), each node
+jumps at most once: two jumps of the same node in the window
+would satisfy \(t_k-t_j<T\), hence
+\((1-r_P)\Theta\leq\nu(K)(t_k-t_j)<(1-r_P)\Theta\) if \(\nu(K)>0\), and
+\((1-r_P)\Theta\leq0\) if \(\nu(K)=0\), which is excluded since
+\(r_P<1\) and \(\Theta>0\). There are therefore at most \(N\) jumps in such a
+window.
+
+When \(\nu(K)>0\), the largest admissible duration is
+
+\[
+\delta(K)
+=
+\frac{(1-r_P)\Theta}{\nu(K)} .
+\]
+
+When \(\nu(K)=0\), which happens if \(\kappa_1=\kappa_2=0\), every
+duration \(T>0\) is suitable: no node jumps twice as long as
+\(\mathcal L\leq K\). The quantity \(\delta(K)\) is defined only in the
+first case.
 
 \section{Combining flow and jumps}
 \label{annexe-energie-combinaison}
@@ -825,42 +892,78 @@ r_J(R+R_\infty)
 Suppose
 
 \[
-\mathcal L(0)\leq R.
+\mathcal L(0)\leq R,
 \]
 
-As long as \(\mathcal L\leq\widehat R\), a window of length
-\(\delta(\widehat R)\) contains at most \(N\) jumps. On every portion
-of such a window,
+the initial time being taken equal to \(t_0=0\), and fix a duration \(T>0\) such that
+\(T\,\nu(\widehat R)\leq(1-r_P)\Theta\); if \(\nu(\widehat R)>0\), one
+may take \(T=\delta(\widehat R)\). Continuous time is cut into
+half-open windows \(W_n=[nT,(n+1)T)\); a jump occurring at
+time \(nT\) belongs to \(W_n\). For \(s\geq0\), set
 
 \[
-\mathcal L(t)
-\leq
-r_J\bigl(R+R_\infty\bigr)
+F_s(R)
 =
-\widehat R.
+e^{-2as}R+R_\infty\bigl(1-e^{-2as}\bigr)
+\leq
+R+R_\infty .
 \]
 
-A first-crossing argument therefore shows that
-\(\mathcal L\) cannot exceed \(\widehat R\) inside the
-window.
+Assume \(\mathcal L\leq R\) at time \(nT\), before the jumps
+of that time. We show that at every point of the execution belonging to
+\(W_n\), intermediate states of a cascade included,
 
-At the end of a complete window,
+\[
+\mathcal L
+\leq
+(1+q)^c\,F_{t-nT}(R),
+\qquad
+c\leq N,
+\]
+
+where \(c\) is the number of jumps already performed in \(W_n\). The
+reasoning proceeds by induction on the successive jumps of the
+window, and not on a first crossing time. The inequality
+holds at the beginning of the window, with \(c=0\). During a flow phase,
+the exact affine estimate of section~\ref{annexe-energie-entree-bornee}
+preserves it, since
+\(e^{-2a\Delta}F_s(R)+R_\infty(1-e^{-2a\Delta})=F_{s+\Delta}(R)\) and
+\((1+q)^c\geq1\). Assume it established up to the pre-jump state of the
+\((c+1)\)-th jump of \(W_n\), with \(c\leq N\). Then
+\(\mathcal L\leq r_J(R+R_\infty)=\widehat R\) on the whole portion of
+\(W_n\) already traversed; section~\ref{annexe-energie-temps-sejour},
+applied with \(K=\widehat R\), shows that no node has jumped twice
+on this portion, of duration less than \(T\).
+The \(c+1\) jumps therefore concern distinct nodes, and
+\(c+1\leq N\). The bound \(\mathcal L^+\leq(1+q)\mathcal L^-\) then gives
+the inequality after this jump, with \(c+1\) jumps. Thus
+\(\mathcal L\leq\widehat R\) throughout the window \(W_n\).
+
+At the end of a complete window, before the jumps of time
+\((n+1)T\),
 
 \[
 \mathcal L_{\text{next}}
 \leq
 r_J
 \left[
-e^{-2a\delta(\widehat R)}R+R_\infty
+e^{-2aT}R+R_\infty
 \right].
 \]
 
 The quantity \(\widehat R=r_J(R+R_\infty)\) is determined first by the
-choice of \(R\), and \(\delta(\widehat R)\) is then deduced from it. The following
-condition is therefore a constraint on the parameters verified a
-posteriori, and not an implicit equation in \(R\).
+choice of \(R\), and \(\nu(\widehat R)\) and the admissible durations \(T\)
+are then deduced from it. The following condition is therefore a constraint on the
+parameters verified a posteriori, and not an implicit equation in \(R\).
 
-It then suffices to impose
+It then suffices that the window satisfy
+\[
+r_Je^{-2aT}\leq\frac12
+\qquad\text{and}\qquad
+R\geq2r_JR_\infty .
+\]
+When \(\nu(\widehat R)>0\), the choice \(T=\delta(\widehat R)\) leads
+to condition \((Z_R^\sharp)\), the conjunction of the two inequalities
 
 \[
 \boxed{
@@ -868,50 +971,75 @@ r_J
 e^{-2a\delta(\widehat R)}
 \leq
 \frac12
-}
-\]
-
-and
-
-\[
-\boxed{
+\qquad\text{and}\qquad
 R
 \geq
-2r_JC
+2r_JR_\infty
 =
 r_J\frac{b}{a}
 }.
 \tag{$Z_R^\sharp$}
 \]
 
-In that case,
+Two cases are distinguished.
+\begin{itemize}
+\item
+  When \(\nu(\widehat R)>0\), the dwell constraint bounds \(T\) by
+  \(\delta(\widehat R)\), and the choice \(T=\delta(\widehat R)\) leads to
+  \((Z_R^\sharp)\).
+\item
+  When \(\nu(\widehat R)=0\), the dwell constraint
+  \(T\,\nu(\widehat R)\leq(1-r_P)\Theta\) does not limit \(T\). Since
+  \(a>0\), the inequality \(r_Je^{-2aT}\leq\frac12\) is satisfied for
+  \(T\) large enough: the existence of an admissible window then reduces
+  to the condition \(R\geq2r_JR_\infty\). The exponential condition
+  remains required for the window \(T>0\) actually chosen.
+\end{itemize} In all cases,
 
 \[
 \mathcal L_{\text{next}}
 \leq
 \frac{R}{2}
 +
-r_JC
+r_JR_\infty
 \leq R.
 \]
 
-The argument can be repeated over all successive windows.
+The argument can be repeated: by induction on \(n\),
+\(\mathcal L\leq R\) at the beginning of each window and
+\(\mathcal L\leq\widehat R\) in each of them.
 
 \section{Final result}
 \label{annexe-energie-resultat-final}
 
 \begin{quote}
 \resultheading{Proposition}{prop:B-bornitude-conditionnelle}{}
-Assume condition \((S)\). Choose
+Assume the assumptions of Appendix~A (\(\Theta>0\), \(0\leq r_P<1\),
+\(0\leq r_V\leq1\)), \(\zeta\geq0\) and condition \((S)\). Choose
 \(\varepsilon<\sqrt{m_0}/2\) in the interval indicated above, and
-define \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R\) and
-\(\widehat R\) as previously. If
-\(\mathcal L(0)\leq R\) and if \((Z_R^\sharp)\) is satisfied, then
+define \(a\), \(b\), \(c^{-}\), \(q\), \(r_J\), \(R_\infty\), \(R\)
+and \(\widehat R\) as previously. Consider the hybrid Carathéodory
+execution of Appendix~A starting from an initial state \(x_0\) satisfying
+\(0\leq P_i\leq\Theta\) and \(\mathcal L(x_0)\leq R\), the trace bound
+\(\bar\tau\) being defined from \(x_0\) as above. If there exists a
+duration \(T>0\) such that
 \[
-\mathcal L(t)\leq\widehat R
+T\,\nu(\widehat R)\leq(1-r_P)\Theta,
+\qquad
+r_Je^{-2aT}\leq\frac12,
+\qquad
+R\geq2r_JR_\infty,
 \]
-for all continuous time \(t\). The variables \(H_i\) and \(V_i\)
-therefore remain bounded along the whole hybrid execution.
+in particular if \(\nu(\widehat R)>0\) and if \((Z_R^\sharp)\) is
+satisfied, that is, if \(r_Je^{-2a\delta(\widehat R)}\leq\frac12\)
+and \(R\geq2r_JR_\infty\), then
+\[
+\mathcal L\leq\widehat R
+\]
+at every point \((t,j)\) of the hybrid domain of the execution, \(t\geq t_0\),
+intermediate states of a cascade of jumps included. The variables
+\(H_i\) and \(V_i\) therefore remain bounded along the whole hybrid
+execution.
 \end{quote}
 
 Indeed,
@@ -948,6 +1076,71 @@ The result required by the manuscript remains the same: the trajectories
 remain in a bounded set under explicit sufficient
 conditions. The global bound is \(\widehat R\), and not \(R\).
 
+\section{Non-vacuity of the sufficient conditions}
+\label{annexe-energie-non-vacuite}
+
+The conditions of Proposition~\ref{prop:B-bornitude-conditionnelle}
+are not vacuous: they are all satisfied in a particular
+regime, without forcing and without dependence of \(M\) on the trace.
+
+\begin{quote}
+\resultheading{Proposition}{prop:B-temoin-non-vacuite}{}
+Let \(N\geq1\) and \(d\geq1\). Take
+\[
+\lambda=0,\quad \gamma_0=1,\quad \gamma_1=0,\quad \alpha=\beta=1,\quad
+\zeta=0,\quad u_{\max}=0,
+\]
+\[
+\kappa_1=\kappa_2=\kappa_3=1,\quad r_P=r_V=\frac12,\quad
+\varepsilon=\frac18,
+\]
+the input being zero. For every initial state \(x_0\) with zero trace and
+with pressures \(P_i(x_0)\geq0\), the variables \(H_i\) and \(V_i\) being
+arbitrary, there exist \(R>0\), \(T>0\) and \(\Theta>0\) such that
+\(\nu(\widehat R)>0\), that \(P_i(x_0)\leq\Theta\) for all \(i\), and that
+all the assumptions of Proposition~\ref{prop:B-bornitude-conditionnelle}
+are satisfied for the window \(T\). In particular, the hybrid
+Carathéodory execution starting from \(x_0\), defined for all
+\(t\geq t_0\), satisfies \(\mathcal L\leq\widehat R\) at every point of its
+hybrid domain.
+\end{quote}
+
+\paragraph{Proof.}
+For \(\lambda=0\), \(m_0=1\) and \(L_M(0)=0\), hence \(\mu=0\); since
+\(\gamma_1=0\), \(\bar\Gamma=1\) and \(D=2\). The interval of admissible
+\(\varepsilon\) is \((0,1/4)\), which contains \(1/8\);
+\((S)\) is satisfied, \(c^{-}=3/4>0\) and \(a>0\). The initial trace
+being zero, \(\bar\tau=\max\{0,\alpha\sqrt d/\beta\}=\sqrt d\), and the
+initial trace assumptions are satisfied. Without forcing,
+\(B=0\), hence \(b=0\) and \(R_\infty=0\).
+
+Set \(R=\mathcal L(x_0)+1>0\); then \(\mathcal L(x_0)\leq R\) and
+\(R\geq2r_JR_\infty=0\). Since \(\widehat R=r_JR>0\) and
+\(\kappa_1=1\), \(\nu(\widehat R)>0\). Since \(r_J=(1+q)^N\geq1\),
+set
+\[
+T=\frac{\log(2r_J)}{2a}>0,
+\qquad\text{so that}\qquad
+r_Je^{-2aT}=\frac12 .
+\]
+Finally set
+\(\Theta=2T\nu(\widehat R)+\sum_iP_i(x_0)+1>0\). Then
+\(P_i(x_0)\leq\Theta\) and
+\((1-r_P)\Theta=\Theta/2>T\nu(\widehat R)\). The three window
+conditions are satisfied, and Proposition~\ref{prop:B-bornitude-conditionnelle},
+together with the existence of the execution established in Appendix~A, gives the
+conclusion. \hfill\(\square\)
+
+\paragraph{Scope.}
+This witness establishes the non-vacuity of the sufficient conditions in a
+particular regime: \(\lambda=0\), without forcing (\(B=0\),
+\(R_\infty=0\)), zero initial trace. The parameters \(R\), \(T\) and
+\(\Theta\) are chosen after the initial state. Three notions remain
+distinct: the satisfaction of the assumptions, established here; the existence
+of a bounded execution, established here; the actual occurrence of jumps,
+which is not established. Nothing is concluded for \(\lambda=2\), nor for a
+forcing \(B>0\).
+
 \section{Scope and limits}\label{annexe-energie-limites}
 
 The proof rests on two sufficient conditions:
@@ -955,8 +1148,9 @@ The proof rests on two sufficient conditions:
 \[
 (S)
 \qquad\text{and}\qquad
-(Z_R^\sharp).
+(Z_R^\sharp),
 \]
+the latter in its window form when \(\nu(\widehat R)=0\).
 
 They are conservative for several reasons:
 
@@ -990,9 +1184,10 @@ The result established therefore remains:
 
 $$
 \boxed{
-\text{global control proved under }(S)\land(Z_R^\sharp),
-\quad
+\begin{array}{c}
+\text{global control proved under }\zeta\geq0,\ (S)\land(Z_R^\sharp),\\
 \text{open question in the main regime}.
+\end{array}
 }
 $$
 

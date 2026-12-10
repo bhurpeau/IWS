@@ -1,0 +1,285 @@
+@@ CS7b-I-5 | FR v1.0 5-5 | FR CS6 5-5 | EN 5-5
+--- FR v1.0
+à une sonde déclarée. Elle prolonge l'Appendice~H : celui-ci traitait la
++++ FR CS6
+à une sonde déclarée. Elle prolonge l'Annexe~H~: celle-ci traitait la
+=== EN CS7a
+to a declared probe. It extends Appendix~H: the latter treated the
+
+@@ CS7b-I-39 | FR v1.0 39-39 | FR CS6 39-39 | EN 39-39
+--- FR v1.0
+La réduction de l'Appendice~H est la restriction de cette carte à la
++++ FR CS6
+La réduction de l'Annexe~H est la restriction de cette carte à la
+=== EN CS7a
+The reduction of Appendix~H is the restriction of this map to the
+
+@@ CS7b-I-115 | FR v1.0 115-115 | FR CS6 115-115 | EN 115-115
+--- FR v1.0
+l'Appendice~G. La réponse est
++++ FR CS6
+l'Annexe~G. La réponse est
+=== EN CS7a
+Appendix~G. The response is
+
+@@ CS7b-I-158 | FR v1.0 158-158 | FR CS6 158-161 | EN 158-158
+--- FR v1.0
+cesserait d'être applicable.
++++ FR CS6
+cesserait d'être applicable. La factorisation elle-même n'utilise que
+(A3) et (A4)~; (A2) sert seulement à rester dans le domaine où (A4)
+s'applique, et le Lemme d'invariance alignée sert à l'interprétation des
+coordonnées, non à la factorisation.
+=== EN CS7a
+would cease to be applicable.
+
+@@ CS7b-I-160 | FR v1.0 160-159 | FR CS6 163-169 | EN 160-159
+--- FR v1.0
++++ FR CS6
+
+L'invariance alignée n'entraîne pas la suffisance. Dans un modèle jouet
+à deux canaux appariés $a,b$, un contenu lent $s$ et une variable omise
+$c$, où l'épisode actif ajoute $u+c$ à chaque canal, la symétrie qui
+échange $a$ et $b$ est préservée, donc (A2) vaut~; mais deux états
+alignés de même résumé et de valeurs de $c$ différentes reçoivent des
+réponses distinctes à une même sonde, et (A3) est en défaut.
+=== EN CS7a
+
+@@ CS7b-I-200 | FR v1.0 200-201 | FR CS6 210-210 | EN 200-201
+--- FR v1.0
+résolution $\IWSRes$, il existe une application unique sur le domaine
+atteignable
++++ FR CS6
+résolution $\IWSRes$, il existe une application
+=== EN CS7a
+resolution $\IWSRes$, there exists a unique map on the reachable
+domain
+
+@@ CS7b-I-203 | FR v1.0 203-203 | FR CS6 212-212 | EN 203-203
+--- FR v1.0
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
++++ FR CS6
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes,
+=== EN CS7a
+\widehat\IWSRespMap_{\mathcal P,\IWSRes}:Z\longrightarrow\mathcal Y_\IWSRes
+
+@@ CS7b-I-205 | FR v1.0 205-205 | FR CS6 214-214 | EN 205-205
+--- FR v1.0
+telle que, pour tout état aligné regrainé de résumé
++++ FR CS6
+unique sur l'ensemble des résumés effectivement atteints, telle que, pour tout état aligné regrainé de résumé
+=== EN CS7a
+such that, for every reseeded aligned state with summary
+
+@@ CS7b-I-238 | FR v1.0 238-240 | FR CS6 247-250 | EN 238-240
+--- FR v1.0
+qui dépose le même $z$ reçoit la même réponse. L'unicité sur le domaine
+atteignable est immédiate, puisque la valeur de la carte y est imposée
+par la réponse du système. \hfill$\square$
++++ FR CS6
+qui dépose le même $z$ reçoit la même réponse. L'unicité sur l'ensemble des
+résumés atteints est immédiate, puisque la valeur de la carte y est
+imposée par la réponse du système~; hors de cet ensemble, elle n'est pas
+déterminée. \hfill$\square$
+=== EN CS7a
+that deposits the same $z$ receives the same response. Uniqueness on the reachable
+domain is immediate, since the value of the map is imposed there
+by the response of the system. \hfill$\square$
+
+@@ CS7b-I-251 | FR v1.0 251-251 | FR CS6 261-261 | EN 251-251
+--- FR v1.0
+La carte nue de l'Appendice~H est la restriction de la carte lente :
++++ FR CS6
+La carte nue de l'Annexe~H est la restriction de la carte lente~:
+=== EN CS7a
+The bare map of Appendix~H is the restriction of the slow map:
+
+@@ CS7b-I-278 | FR v1.0 278-278 | FR CS6 288-288 | EN 278-278
+--- FR v1.0
+$z_5=(p,\chi,\theta,s,\gamma)$ étudié dans l'Appendice~\ref{annexe-equivalence-presentation-plasticite}.
++++ FR CS6
+$z_5=(p,\chi,\theta,s,\gamma)$ étudié dans l'Annexe~\ref{annexe-equivalence-presentation-plasticite}.
+=== EN CS7a
+$z_5=(p,\chi,\theta,s,\gamma)$ studied in Appendix~\ref{annexe-equivalence-presentation-plasticite}.
+
+@@ CS7b-I-298 | FR v1.0 298-297 | FR CS6 308-317 | EN 298-297
+--- FR v1.0
++++ FR CS6
+Pour cette lecture binaire, l'attracteur de référence du verdict est
+fixé par le protocole, comme à l'Annexe~H~: il est déclaré une fois
+pour toutes, indépendamment de l'état regrainé sondé, et la lecture est
+terminale au sens de l'Annexe~G. Cette référence n'est pas un
+attracteur universel. Sa fixation est une convention de protocole,
+distincte de l'existence de l'attracteur, de la non-vacuité des
+ensembles \(\omega\)-limites et de leur qualification dynamique comme
+attracteur, qui ne sont pas établies ici. Le cadre général n'exclut pas
+d'autres lectures, dont la référence n'est pas fixée~; elles ne sont
+alors pas terminales.
+=== EN CS7a
+
+@@ CS7b-I-312 | FR v1.0 312-313 | FR CS6 332-339 | EN 312-313
+--- FR v1.0
+hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, les points de bascule de la famille
+sont contenus dans
++++ FR CS6
+hypothèses de la Proposition~\ref{prop:I-etat-lent-aligne}, la réponse de la famille est
+$f=\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$~; un paramètre $a\in I$ en est un
+\emph{point de bascule} si $f$ n'est constante sur aucun voisinage de $a$
+relatif à $I$ (Corollaire~\ref{cor:H-localisation-bascules}).
+\begin{enumerate}
+\item[\textnormal{(a)}]
+Tout point de bascule $a$ en lequel $H$ est continue, relativement à $I$,
+appartient à
+=== EN CS7a
+assumptions of Proposition~\ref{prop:I-etat-lent-aligne}, the switch points of the family
+are contained in
+
+@@ CS7b-I-317 | FR v1.0 317-316 | FR CS6 343-343 | EN 317-316
+--- FR v1.0
++++ FR CS6
+\item[\textnormal{(b)}]
+=== EN CS7a
+
+@@ CS7b-I-319 | FR v1.0 319-318 | FR CS6 346-346 | EN 319-318
+--- FR v1.0
++++ FR CS6
+\end{enumerate}
+=== EN CS7a
+
+@@ CS7b-I-322 | FR v1.0 322-327 | FR CS6 350-362 | EN 322-327
+--- FR v1.0
+La réponse de la famille est
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. Tant que $H(a)$ demeure dans
+une composante où la carte est localement constante, l'issue ne change
+pas. Une bascule exige donc que la trajectoire historique rencontre la
+frontière. Sous les hypothèses additionnelles, tout passage effectif
+d'une composante de réponse à une autre traverse cette frontière.
++++ FR CS6
+(a) Soit $a\in I$ tel que $H$ soit continue en $a$ relativement à $I$ et
+$H(a)\notin\IWSFront_{\mathcal P,\IWSRes}$. La lecture étant binaire,
+$H(a)$ appartient à l'intérieur relatif dans $Z$ de
+$A_{\mathcal P,\IWSRes}$ ou de son complément~: il existe un ouvert $V$ de
+$Z$ contenant $H(a)$ sur lequel $\widehat\IWSRespMap_{\mathcal P,\IWSRes}$
+est constante. Par continuité de $H$ en $a$, il existe un voisinage $U$ de
+$a$ relatif à $I$ tel que $H(U)\subseteq V$~; $f$ est constante sur $U$, et
+$a$ n'est pas un point de bascule. Sans continuité de $H$ au point,
+l'inclusion peut être fausse~: $H$ peut sauter d'une région de réponse à
+l'autre sans rencontrer la frontière.
+
+(b) Sous les hypothèses additionnelles, tout passage effectif d'une
+composante de réponse à une autre traverse cette frontière.
+=== EN CS7a
+The response of the family is
+$\widehat\IWSRespMap_{\mathcal P,\IWSRes}\circ H$. As long as $H(a)$ remains in
+a component where the map is locally constant, the outcome does not
+change. A switch therefore requires the history trajectory to meet the
+boundary. Under the additional assumptions, every effective passage
+from one response component to another crosses this boundary.
+
+@@ CS7b-I-330 | FR v1.0 330-330 | FR CS6 365-370 | EN 330-330
+--- FR v1.0
+La section étudiée dans l'Appendice~H vérifie
++++ FR CS6
+Dans (b), la constance locale de la lecture hors de
+$\IWSFront_{\mathcal P,\IWSRes}$ est automatique, puisque cet ensemble
+est la frontière de la région de réponse~; seules interviennent la
+continuité de $H$ et la connexité de l'intervalle $I$.
+
+La section étudiée dans l'Annexe~H vérifie
+=== EN CS7a
+The section studied in Appendix~H satisfies
+
+@@ CS7b-I-337 | FR v1.0 337-341 | FR CS6 377-383 | EN 337-341
+--- FR v1.0
+lorsque l'intersection est transverse et qu'aucune portion de frontière
+ne contient la section entière. En général, la frontière de la
+restriction est à comprendre relativement à $Z_{\mathrm{ext}}$ ; elle
+peut différer de la simple intersection en cas de tangence ou de
+coïncidence locale.
++++ FR CS6
+si et seulement si chaque point de cette intersection est adhérent, dans
+$Z_{\mathrm{ext}}$, aux deux régions de réponse restreintes à
+$Z_{\mathrm{ext}}$ (accessibilité bilatérale). La frontière de la
+restriction, prise relativement à $Z_{\mathrm{ext}}$, est toujours
+contenue dans l'intersection~; la condition d'accessibilité bilatérale,
+nécessaire et suffisante pour l'égalité, n'est pas différentielle. Elle
+peut échouer en cas de tangence ou de coïncidence locale.
+=== EN CS7a
+when the intersection is transverse and no portion of the boundary
+contains the entire section. In general, the boundary of the
+restriction is to be understood relative to $Z_{\mathrm{ext}}$; it
+may differ from the mere intersection in case of tangency or of
+local coincidence.
+
+@@ CS7b-I-367 | FR v1.0 367-371 | FR CS6 409-414 | EN 367-371
+--- FR v1.0
+La coordonnée $z_i$ est active localement au voisinage de $z$ s'il existe
+un voisinage $U\ni z$ sur lequel la carte de réponse ne se factorise pas
+par la projection oubliant $z_i$. Équivalemment, il existe dans tout
+voisinage suffisamment petit une paire de points ne différant que selon
+$z_i$ et donnant des réponses distinctes.
++++ FR CS6
+La coordonnée $z_i$ est active localement en $z$ si tout voisinage de
+$z$ contient une paire de points ne différant que selon $z_i$ et donnant
+des réponses distinctes. Équivalemment, il n'existe aucun voisinage
+$U\ni z$ sur lequel la carte de réponse, restreinte à $U$, se factorise
+par la projection oubliant $z_i$~: une telle factorisation existe
+exactement lorsque $U$ ne contient aucune paire de ce type.
+=== EN CS7a
+The coordinate $z_i$ is locally active in a neighborhood of $z$ if there exists
+a neighborhood $U\ni z$ on which the response map does not factor
+through the projection forgetting $z_i$. Equivalently, in every
+sufficiently small neighborhood there exists a pair of points differing only in
+$z_i$ and giving distinct responses.
+
+@@ CS7b-I-386 | FR v1.0 386-387 | FR CS6 429-437 | EN 386-387
+--- FR v1.0
+que par une autre classe de sondes. Pour les tableaux de synthèse du
+Tome III, le codage est : $0$ pour aucune activité détectée, $L$ pour
++++ FR CS6
+que par une autre classe de sondes. Deux témoins élémentaires, sur
+$Z=\mathbb R^2$ avec la coordonnée $x$ et l'ablation $x:=0$, le
+montrent. Pour la réponse $\mathbf 1[x\geq1]$, la coordonnée $x$ est
+active globalement sur $\mathbb R^2$, mais non localement en $(0,0)$~:
+la réponse est constante sur le voisinage $\{x<1\}$. Pour la réponse
+$\mathbf 1[x\leq0]$, l'ablation laisse $(0,0)$ fixe, de sorte que $x$
+n'y est pas active ponctuellement, alors qu'elle y est active
+localement, par les paires $(0,0)$, $(t,0)$ avec $t>0$ petit. Pour les tableaux de synthèse du
+Tome~III, le codage est~: $0$ pour aucune activité détectée, $L$ pour
+=== EN CS7a
+only by another class of probes. For the summary tables of
+Book III, the coding is: $0$ for no activity detected, $L$ for
+
+@@ CS7b-I-489 | FR v1.0 489-490 | FR CS6 539-541 | EN 489-490
+--- FR v1.0
+partir de l'état regrainé ; son transport à une histoire concaténée
+requiert la compatibilité au suffixe de l'Appendice~G.
++++ FR CS6
+partir de l'état regrainé~; son transport à une histoire concaténée,
+par l'identité de transport \eqref{eq:annexe-G-identite-transport},
+requiert la compatibilité au suffixe de l'Annexe~G.
+=== EN CS7a
+from the reseeded state; its transport to a concatenated history
+requires the suffix compatibility of Appendix~G.
+
+@@ CS7b-I-514 | FR v1.0 514-513 | FR CS6 565-572 | EN 514-513
+--- FR v1.0
++++ FR CS6
+\paragraph{Instanciation.}
+Les résultats de cette annexe sont établis sous (A1)--(A4). La
+vérification complète de (A3) dans le modèle canonique, que l'encadré
+sur l'hypothèse markovienne motive par l'inertie de $ssc$, celle de
+l'invariance des transitions par alignement et le raccord exact avec
+l'Annexe~H relèvent de l'instanciation~; elles restent des
+obligations ouvertes.
+
+=== EN CS7a
+
+@@ CS7b-I-554 | FR v1.0 554-554 | FR CS6 613-613 | EN 554-554
+--- FR v1.0
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction à la section éteinte, carte nue de l'Appendice~H \\
++++ FR CS6
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction à la section éteinte, carte nue de l'Annexe~H \\
+=== EN CS7a
+$\IWSRespMap_{\mathcal P,\IWSRes}$ & restriction to the extinguished section, bare map of Appendix~H \\
+
