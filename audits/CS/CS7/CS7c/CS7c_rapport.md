@@ -212,4 +212,12 @@ CS8 (relecture critique indépendante et préparation de la clôture du volume I
 
 ## 12. Commits et tag
 
-(complété à la clôture)
+| objet | valeur |
+|---|---|
+| commit des sources anglaises stabilisées (immuable) | `84dd55ae3c11564f4d3e08c994571f636cdd1c19` : sources EN, figures anglaises, `JOURNAL_EN.csv`, dossier d'audit CS7c |
+| commit documentaire | manifeste régénéré sur `84dd55a` et ce §12 ; ne modifie aucune source anglaise ou française (vérifié par `git diff --stat 84dd55a`) |
+| tag local annoté | `iws-volI-en-cs7c`, sur le commit documentaire ; non publié |
+| PDF anglais (`84dd55a`, deux compilations) | `3b396f0060c5844c96f7d884cad29829d95ccc8c25acfaf6a406466ab621cdd1` |
+| `reference_CS8/MANIFESTE_EN.txt` | `305f815046e3522952be72554a3c41cae06e876bf6020b295935dfbc5c74d96f` |
+| `JOURNAL_EN.csv` | `86f4ed051717ce227b97265aa3eb109a9d7ecdc0bdfd33c79f44314b23ffd452` |
+| `sorties/cs7c_corrections.csv` | `3c3199675811b2fb5670283426829814b8e6b3d0543527d01105f94b643d4884` |

@@ -1,5 +1,5 @@
 # Référence anglaise du volume I pour CS8 (état CS7c)
-base : tag iws-volI-en-cs7b (1d781d2f011448b0b0794c16e05b48b88f749839) + corrections CS7c de l'arbre de travail ; non commité à la date du manifeste
+commit immuable des sources anglaises stabilisées : 84dd55ae3c11564f4d3e08c994571f636cdd1c19 (Volume_I/_EN_ identique à ce commit, vérifié)
 corrections CS7c : audits/CS/CS7/CS7c/sorties/cs7c_corrections.csv (depuis iws-volI-en-cs7b, 1d781d2f011448b0b0794c16e05b48b88f749839)
 référence scientifique : français 461e28e (iws-volI-fr-cs6, MANIFESTE_FR.txt)
 branche : consolidation/cs
