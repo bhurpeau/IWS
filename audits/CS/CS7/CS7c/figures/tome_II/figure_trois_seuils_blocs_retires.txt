@@ -1,0 +1,54 @@
+q
+1 0 -0 1 34.1735005 27.819495283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (r) 20.8333333333 (epos stable) ] TJ
+ET
+Q
+
+q
+1 0 -0 1 131.564677 27.819495283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (r) 20.8333333333 (ésistance) ] TJ
+ET
+Q
+
+q
+1 0 -0 1 277.4892165 27.819495283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (captur) 20.8333333333 (e possible) ] TJ
+ET
+Q
+
+q
+1 0 -0 1 274.6142165 17.731995283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (selon le pr) 20.8333333333 (otocole) ] TJ
+ET
+Q
+
+q
+1 0 -0 1 429.9593525 27.819495283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (branche r) 20.8333333333 (ésistante) ] TJ
+ET
+Q
+
+q
+1 0 -0 1 454.29529 17.731995283 cm
+BT
+/F2 9 Tf
+0 0 Td
+[ (instable) ] TJ
+ET
+Q
+

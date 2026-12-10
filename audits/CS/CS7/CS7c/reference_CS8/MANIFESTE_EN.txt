@@ -1,0 +1,49 @@
+# Référence anglaise du volume I pour CS8 (état CS7c)
+base : tag iws-volI-en-cs7b (1d781d2f011448b0b0794c16e05b48b88f749839) + corrections CS7c de l'arbre de travail ; non commité à la date du manifeste
+corrections CS7c : audits/CS/CS7/CS7c/sorties/cs7c_corrections.csv (depuis iws-volI-en-cs7b, 1d781d2f011448b0b0794c16e05b48b88f749839)
+référence scientifique : français 461e28e (iws-volI-fr-cs6, MANIFESTE_FR.txt)
+branche : consolidation/cs
+chaîne : pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026) ; BibTeX 0.99e (TeX Live 2026)
+paramètres : SOURCE_DATE_EPOCH=1796816233 (date du commit ae032a1) ; FORCE_SOURCE_DATE=1 ; pdflatex, bibtex, pdflatex, pdflatex ; copie de Volume_I/_EN_
+compilations : 2, deux PDF identiques
+bilan : 337 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 0 ; underfull 12
+PDF sha256 : 3b396f0060c5844c96f7d884cad29829d95ccc8c25acfaf6a406466ab621cdd1
+labels : FR CS6 541, EN 541 ; absents EN [] ; en plus EN [] ; numéros imprimés différents : 0 []
+
+## Sources, ressources graphiques, macros (.sty) et style bibliographique (.bst) de Volume_I/_EN_, sha256
+1b7242cd109c417d6756c052b6e606506984d0d4050eca426867b79eec7c43a9  Volume_I/_EN_/Annexes/IWS_ANNEXE_A.tex
+4ae9632009c6b2308e67424bccf5fd9649af39b37dcdb67a7d8c1ea2eae7160f  Volume_I/_EN_/Annexes/IWS_ANNEXE_B.tex
+12bc77c4aa3a993e27eae7e96efab683a7d1225295f45edb22d2f5bb4884e564  Volume_I/_EN_/Annexes/IWS_ANNEXE_C.tex
+345bdf33ea5b5b80732b0dbbba1e0eb6920e40f42a4e6aed286342d89a4c58ee  Volume_I/_EN_/Annexes/IWS_ANNEXE_D.tex
+66510e96bed4fc0f09bb5c5eee53490d2c91b390f80275fab75b75f281c9d213  Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex
+c536098cab5eac1e0320c156882bc957c526036759c153c844e615a5ac99e084  Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex
+276b7a16348425b4b9e4580300ff50c45a1b8048fbeaf6985e4b37ba6ec68221  Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex
+4d0177a8d7f25690031930a07f9ea1864aa7121176231efc96b49d6d01fba57c  Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex
+e45e1fdece476fa99728d3d314cee936b5fbba977ebd6450427c38128b742455  Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex
+70bca9dccf4c426446d3040fb81b0a883ee2f8102004122bfaef3844e2a74b10  Volume_I/_EN_/Annexes/IWS_ANNEXE_J.tex
+4d8c1189b6c940eb67442efa2832bfbfa5304274fdbc4aeb30f90cb3461f8319  Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex
+a52bd8e9072575a2fb1c6bdbbff648339df8e0a6a04ea4cf737cb0f519341912  Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex
+d9d9deeb63784d459e4a2b3cf8bdf115affa0b1f4a18d08367245da73b77a052  Volume_I/_EN_/IWS_PART_I.tex
+1819fdf2acc572df79bb0b1887e142a78f57d869d8139076eeedb44092335be5  Volume_I/_EN_/IWS_PART_II.tex
+8a304c6f7a9fa36a8235422054980ec284ce2f30b7bb49e2a1ab2af405943448  Volume_I/_EN_/IWS_PART_III.tex
+4711bd4c4657d3957f2cebf87ff1d00976bd6983d969e41d0c3615e9c849e24a  Volume_I/_EN_/IWS_TOME_I_II_REFERENCES.bib
+f935cf956c30c93c5e6286a9800c00bc6e2efd27260599ec9ab8560de327323e  Volume_I/_EN_/TABLE_ENONCES.tex
+5f3dac6393c37b2e5fdc23d84e96436626b2a5eecdcc166b561ffe4d8a9b8a8e  Volume_I/_EN_/fig/planche_III_question.pdf
+bbfb08c001d23cc6a66b41115480c9371aa5c8b96cf902d71d827ecfd8595ba4  Volume_I/_EN_/fig/planche_III_question.tex
+2e2874cae90c52a7edb04c7d6bfcc1f3e1feca375eb7632b28f8c42e99204dab  Volume_I/_EN_/fig/planche_II_reste.pdf
+4dd9af60e0aa8203f3b2b91ca4da6bb4b3135b67af49c3db1ee171286bd5f3a4  Volume_I/_EN_/fig/planche_II_reste.tex
+36adfc0a106f4f136069449972910f98188f022fbf0253569a619e5cc6c0d2ad  Volume_I/_EN_/fig/planche_I_sillon.pdf
+2a1908e2d4c05ad215957d0547be668bf510ba41dee20ca4272950b495531bbf  Volume_I/_EN_/fig/planche_I_sillon.tex
+ffc75d078e793bdf137f97817b5d0dbd2c0089c3390e47283293a804220209bc  Volume_I/_EN_/fig/scientifiques/en/figure_duree_appropriation.pdf
+19b476ed995c0b92796310f3a63ed97af07e8d88be92f866f524f700d76cc0c8  Volume_I/_EN_/fig/scientifiques/en/figure_frontiere_reponse.png
+65d74da371c43e8a68d570d0e3bcdf83dbdd231a7cb5879bf315a1ef3e91163b  Volume_I/_EN_/fig/scientifiques/en/figure_raccord_frontiere.png
+d6fafb2038b09d38449df0d6f740ec08096404ed0be8fd708e775acdd644844f  Volume_I/_EN_/fig/scientifiques/en/figure_separabilite_budgets.png
+1a36cdcde9cff42fd90ce84ebe328bffb38d202fe2de9d65a45600e5003421e7  Volume_I/_EN_/fig/scientifiques/en/figure_trois_seuils.pdf
+b785c204f5966c63878fbba3d237ab2fef6ecb68d05a310166e4333c7bd1ae01  Volume_I/_EN_/fig/scientifiques/figure_duree_appropriation.pdf
+c22285ab19c8edd5bc8625d55e0609777a6a35bd50e966c1a7a5accc91920a85  Volume_I/_EN_/fig/scientifiques/figure_frontiere_reponse.png
+a24918f3ce4defa22a9e5be392f0437edd4b54a2fc4c1f26eaec45c29e4e27eb  Volume_I/_EN_/fig/scientifiques/figure_raccord_frontiere.png
+a112cd8b56dbbf7a0471d464400711691c8c4c50ce5e9497b105ff125a2b5041  Volume_I/_EN_/fig/scientifiques/figure_separabilite_budgets.png
+7a7cd54a962d829133937373775d6706a85d1df010c1dbec1098acaba47b829e  Volume_I/_EN_/fig/scientifiques/figure_trois_seuils.pdf
+082825d3f06c81f07f53ae60cf19bb12f6153a51e3206b063774fa56d6d06395  Volume_I/_EN_/iws-notations.sty
+6c72d8a26308345f410423993726e65843153929b116b34db82e56cc86366b30  Volume_I/_EN_/iws-unsrt-doi.bst
+8875cfb2600af2e2909c1aed12c7b984c8309778f08c3419f06366a43292f730  Volume_I/_EN_/main.tex

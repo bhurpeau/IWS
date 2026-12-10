@@ -1,0 +1,5 @@
+EN compilation 1 : 3b396f0060c5844c96f7d884cad29829d95ccc8c25acfaf6a406466ab621cdd1 ; 337 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 0 ; underfull 12
+EN compilation 2 : 3b396f0060c5844c96f7d884cad29829d95ccc8c25acfaf6a406466ab621cdd1 ; 337 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 0 ; underfull 12
+EN : deux PDF identiques
+FR 461e28e (CS6) : 5dbeff5470f4de594088e24a165c301b7184dfe26e80c4301abc157cb7387efd ; 337 pages ; erreurs 0 ; indéfinis 0 ; avertissements LaTeX 0 ; overfull 0 ; underfull 15
+labels : FR CS6 541, EN 541 ; absents EN [] ; en plus EN [] ; numéros imprimés différents : 0 []

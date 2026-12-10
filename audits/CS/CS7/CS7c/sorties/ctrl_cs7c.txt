@@ -1,0 +1,84 @@
+C0 traçabilité : arbre EN reproduit par cs7c_corrections.py : True
+C1 nature des changements EN iws-volI-en-cs7b → travail :
+   main.tex                       nombres : -{} +{} ; maths : -[] +[]
+   IWS_PART_II.tex                nombres : -{} +{} ; maths : -['\\text{externalstate}\\longrightarrow\\text{writingintothetrace}\\longrightarrow\\text{modificationoftherestoringterm}\\longrightarrow\\text{evolutionofthestate}.'] +['\\begin{aligned}&\\text{externalstate}\\longrightarrow\\text{writingintothetrace}\\\\&\\qquad\\longrightarrow\\text{modificationoftherestoringterm}\\longrightarrow\\text{evolutionofthestate}.\\end{aligned}']
+   IWS_PART_III.tex               nombres : -{} +{} ; maths : -['X_0\\in\\mathfrakX'] +['X_0\\in\\mathfrakX,']
+   TABLE_ENONCES.tex              nombres : -{'0.075': 1, '0.46': 1} +{'0.085': 1, '0.45': 1} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_B.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_D.tex       nombres : -{} +{} ; maths : -['\\boxed{\\text{loadingofthetrace}+\\text{temporaryinstabilityofthereststate}+\\text{crossingoftheautonomoussaddle}.}'] +['\\boxed{\\begin{array}{c}\\text{loadingofthetrace}+\\text{temporaryinstabilityofthereststate}\\\\+\\text{crossingoftheautonomoussaddle}.\\end{array}}']
+   Annexes/IWS_ANNEXE_E.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_G.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_H.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_I.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_J.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_K.tex       nombres : -{} +{} ; maths : -[] +[]
+   Annexes/IWS_ANNEXE_L.tex       nombres : -{} +{} ; maths : -[] +[]
+   main.tex                       nombres : -{} +{} ; maths : -[] +[]
+   renvois, statuts et macros inchangés : True
+fichier                              FR     EN   concord.   blocs longueur marqueurs
+main.tex                            329    313        310       4        0         2
+IWS_PART_I.tex                     1490   1489       1487       3        0         5
+IWS_PART_II.tex                    1913   1912       1912       1        0         6
+IWS_PART_III.tex                   2415   2415       2412       2        0        10
+TABLE_ENONCES.tex                    99     99         99       0        0         1
+IWS_TOME_I_II_REFERENCES.bib        170    170          0       0        0         0
+Annexes/IWS_ANNEXE_A.tex           1203   1203       1201       1        0         1
+Annexes/IWS_ANNEXE_B.tex           1195   1193       1190       3        0         4
+Annexes/IWS_ANNEXE_C.tex           1965   1965       1963       3        0         2
+Annexes/IWS_ANNEXE_D.tex           2262   2262       2252       2        0         4
+Annexes/IWS_ANNEXE_E.tex           2321   2325       2319       2        0         7
+Annexes/IWS_ANNEXE_F.tex           1577   1577       1566       3        0         9
+Annexes/IWS_ANNEXE_G.tex           1280   1280       1276       2        0         3
+Annexes/IWS_ANNEXE_H.tex           1023   1022       1020       3        0        12
+Annexes/IWS_ANNEXE_I.tex            640    640        640       0        0         1
+Annexes/IWS_ANNEXE_J.tex            576    576        576       0        0         0
+Annexes/IWS_ANNEXE_K.tex            552    550        549       3        0         2
+Annexes/IWS_ANNEXE_L.tex            655    657        655       1        0         2
+catégories : {'marqueur': 71, 'texte_suppression': 9, 'texte_insertion': 4, 'math': 13, 'ordre': 5, 'insertion': 1, 'suppression': 1}
+fichier                              FR     EN   concord.   blocs longueur marqueurs
+main.tex                            329    329        327       0        0         2
+IWS_PART_I.tex                     1490   1489       1487       3        0         5
+IWS_PART_II.tex                    1913   1915       1908       6        0         6
+IWS_PART_III.tex                   2415   2415       2410       4        0        10
+TABLE_ENONCES.tex                    99     99         99       0        0         1
+IWS_TOME_I_II_REFERENCES.bib        170    170          0       0        0         0
+Annexes/IWS_ANNEXE_A.tex           1203   1203       1201       1        0         1
+Annexes/IWS_ANNEXE_B.tex           1195   1194       1190       3        0         4
+Annexes/IWS_ANNEXE_C.tex           1965   1965       1963       3        0         2
+Annexes/IWS_ANNEXE_D.tex           2262   2265       2252       5        0         4
+Annexes/IWS_ANNEXE_E.tex           2321   2325       2319       2        0         7
+Annexes/IWS_ANNEXE_F.tex           1577   1577       1566       3        0         9
+Annexes/IWS_ANNEXE_G.tex           1280   1280       1276       2        0         3
+Annexes/IWS_ANNEXE_H.tex           1023   1022       1020       3        0        12
+Annexes/IWS_ANNEXE_I.tex            640    640        640       0        0         1
+Annexes/IWS_ANNEXE_J.tex            576    576        576       0        0         0
+Annexes/IWS_ANNEXE_K.tex            552    550        549       3        0         2
+Annexes/IWS_ANNEXE_L.tex            655    657        655       1        0         2
+catégories : {'marqueur': 71, 'texte_suppression': 7, 'math': 14, 'insertion': 5, 'structure': 5, 'ordre': 5, 'suppression': 1, 'texte_insertion': 2}
+C2 squelettes : blocs non concordants FR 461e28e / EN : 39 (référence CS7b : 33) ; nouveaux 11 ; disparus 5
+   nouveau : ('IWS_PART_II.tex', 'math', "FR seul : ['M:\\\\text{}'] | EN seul : ['M:&\\\\text{}', 'M:\\\\begin{aligned}']")
+   nouveau : ('IWS_PART_II.tex', 'math', "FR seul : ['M:\\\\longrightarrow'] | EN seul : ['M:&\\\\longrightarrow', 'M:\\\\\\\\']")
+   nouveau : ('IWS_PART_II.tex', 'insertion', "FR seul : [] | EN seul : ['M:\\\\end{aligned}']")
+   nouveau : ('IWS_PART_II.tex', 'structure', "FR seul : ['includegraphics:fig/scientifiques/figure_trois_seuils.pdf'] | EN seul : ['includegraphics:fig/scientifiques/en/figure_trois_seuils.pdf']")
+   nouveau : ('IWS_PART_II.tex', 'structure', "FR seul : ['includegraphics:fig/scientifiques/figure_duree_appropriation.pdf'] | EN seul : ['includegraphics:fig/scientifiques/en/figure_duree_appropriation.pdf']")
+   nouveau : ('IWS_PART_III.tex', 'structure', "FR seul : ['includegraphics:fig/scientifiques/figure_frontiere_reponse.png'] | EN seul : ['includegraphics:fig/scientifiques/en/figure_frontiere_reponse.png']")
+   nouveau : ('IWS_PART_III.tex', 'structure', "FR seul : ['includegraphics:fig/scientifiques/figure_raccord_frontiere.png'] | EN seul : ['includegraphics:fig/scientifiques/en/figure_raccord_frontiere.png']")
+   nouveau : ('IWS_PART_III.tex', 'structure', "FR seul : ['includegraphics:fig/scientifiques/figure_separabilite_budgets.png'] | EN seul : ['includegraphics:fig/scientifiques/en/figure_separabilite_budgets.png']")
+   nouveau : ('Annexes/IWS_ANNEXE_D.tex', 'insertion', "FR seul : [] | EN seul : ['M:\\\\begin{array}{c}']")
+   nouveau : ('Annexes/IWS_ANNEXE_D.tex', 'insertion', "FR seul : [] | EN seul : ['M:\\\\\\\\']")
+   nouveau : ('Annexes/IWS_ANNEXE_D.tex', 'insertion', "FR seul : [] | EN seul : ['M:\\\\end{array}']")
+   disparu : ('main.tex', 'texte_suppression', "FR seul : ['T'] | EN seul : []")
+   disparu : ('main.tex', 'texte_insertion', "FR seul : [] | EN seul : ['T']")
+   disparu : ('IWS_PART_III.tex', 'math', "FR seul : ['M:X_0\\\\in\\\\mathfrakX,'] | EN seul : ['M:X_0\\\\in\\\\mathfrakX']")
+C3 renvois : 0 fichiers en écart
+C4 valeurs : 2 fichiers en écart
+   IWS_PART_II.tex : FR seul {} ; EN seul {'0.10': 2, '0.05': 1, '0.08': 1, '31.6': 1, '31.7': 1, '24.8': 3, '0.15': 1, '17.8': 1, '17.9': 1, '0.20': 2, '14.9': 1, '15.0': 2, '0.30': 2, '12.2': 1, '12.3': 2, '88.9': 1, '32.1': 1, '26.2': 1, '0.03607': 1, '0.0753': 1, '0.1632': 1}
+   TABLE_ENONCES.tex : FR seul {'0.075': 1, '0.46': 1} ; EN seul {'0.085': 1, '0.45': 1}
+C5 statuts : 0 fichiers en écart
+C6 macros : 0 fichiers en écart
+   statuts EN (toutes sources) : {'CHOICE': 1, 'CONJ': 1, 'CTRL': 2, 'DEF': 5, 'INTERP': 1, 'NUM': 4, 'OPEN': 6, 'PROP': 61, 'PROP-COND': 11, 'PROP-NUM': 6}
+   iws-notations.sty identique à 461e28e : True
+   iws-unsrt-doi.bst identique à 461e28e : True
+C7 DOI : EN 13, FR 13, ensembles identiques : True
+C8 intégrité : modifications hors _EN_ : aucune ; tags inchangés : True ; figures originales G0 : True
+bilan : conforme (C1, C2 et C4 : écarts listés, à justifier)

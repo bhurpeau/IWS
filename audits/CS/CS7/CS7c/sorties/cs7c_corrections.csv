@@ -1,0 +1,48 @@
+id,fichier,ancien,nouveau,occurrences,lignes_EN,reference
+CS7c-T-01,TABLE_ENONCES.tex,& Separation depth & equivalence,& Separability depth & equivalence,1,92,G-09
+CS7c-T-02,IWS_PART_III.tex,The separation depth⏎,The separability depth⏎,1,2386,G-09
+CS7c-T-03,Annexes/IWS_ANNEXE_G.tex,"No class, no separation depth and","No class, no separability depth and",1,33,G-09
+CS7c-T-04,Annexes/IWS_ANNEXE_G.tex,values of the separation depth,values of the separability depth,1,1086,G-09
+CS7c-T-05,Annexes/IWS_ANNEXE_G.tex,& Separation depth of \(X\),& Separability depth of \(X\),1,1228,G-09
+CS7c-T-06,Annexes/IWS_ANNEXE_L.tex,what separation depth is associated,what separability depth is associated,1,10,G-09
+CS7c-T-07,Annexes/IWS_ANNEXE_L.tex,The answer is the separation depth,The answer is the separability depth,1,12,G-09
+CS7c-T-08,Annexes/IWS_ANNEXE_L.tex,"governed by the separation depth,","governed by the separability depth,",1,31,G-09
+CS7c-T-09,Annexes/IWS_ANNEXE_L.tex,--- separation depth.},--- separability depth.},1,72,G-09
+CS7c-T-10,Annexes/IWS_ANNEXE_L.tex,Ultrametric inequality for separation depth},Ultrametric separability inequality},1,103,G-09 ; FR « Inégalité ultramétrique de séparabilité »
+CS7c-T-11,Annexes/IWS_ANNEXE_L.tex,& separation depth \\,& separability depth \\,1,645,G-09
+CS7c-T-12,Annexes/IWS_ANNEXE_L.tex,The separation depth provides,The separability depth provides,1,655,G-09
+CS7c-T-13,Annexes/IWS_ANNEXE_L.tex,"from another by a separation depth,","from another by a separability depth,",1,657,G-09
+CS7c-T-14,Annexes/IWS_ANNEXE_E.tex,\subsection{Fixed cycle of the interface},\subsection{Fixed interface cycle},1,1114,G-05
+CS7c-T-15,Annexes/IWS_ANNEXE_E.tex,The cycle of the interface creates,The interface cycle creates,1,1501,G-05
+CS7c-T-16,Annexes/IWS_ANNEXE_E.tex,period gap,period discrepancy,6,1236;1238;1253;1256;1265;1283,G-50
+CS7c-T-17,Annexes/IWS_ANNEXE_H.tex,and $b$ is an adherent point of $\{,and $b$ lies in the closure of $\{,1,446,G-35
+CS7c-T-18,Annexes/IWS_ANNEXE_H.tex,and if $b$ is an adherent point of⏎,and if $b$ lies in the closure of⏎,1,472,G-35
+CS7c-T-19,Annexes/IWS_ANNEXE_H.tex,$b$ is an adherent point of this set,$b$ lies in the closure of this set,1,478,G-35
+CS7c-T-20,Annexes/IWS_ANNEXE_I.tex,"this intersection is an adherent point, in⏎","this intersection lies in the closure, in⏎",1,377,G-35
+CS7c-T-21,Annexes/IWS_ANNEXE_J.tex,"in $C^\circ$ is an adherent point, in⏎","in $C^\circ$ lies in the closure, in⏎",1,218,G-35
+CS7c-T-22,Annexes/IWS_ANNEXE_J.tex,each zero is an adherent point of the⏎,each zero lies in the closure of the⏎,1,249,G-35
+CS7c-T-23,Annexes/IWS_ANNEXE_J.tex,hence $q$ is an adherent point of⏎,hence $q$ lies in the closure of⏎,1,256,G-35
+CS7c-T-24,Annexes/IWS_ANNEXE_J.tex,since $q$ is an adherent point of both,since $q$ lies in the closure of both,1,279,G-35
+CS7c-T-25,Annexes/IWS_ANNEXE_L.tex,A regraduation \(c,A regrading \(c,1,578,G-42
+CS7c-T-26,Annexes/IWS_ANNEXE_G.tex,\emph{anchored complete behavioral quotient},\emph{complete anchored behavioral quotient},1,674,G-44
+CS7c-T-27,Annexes/IWS_ANNEXE_H.tex,Compression without linearity assumption},Compression without a linearity assumption},1,593,G-52
+CS7c-T-28,TABLE_ENONCES.tex,Exact compression without linearity assumption,Exact compression without a linearity assumption,1,72,G-52
+CS7c-T-29,Annexes/IWS_ANNEXE_K.tex,plasticity and underdetermination of its support},plasticity and undecidability of its support},1,235,AN-CS7b-08 ; A-CS-49
+CS7c-T-30,Annexes/IWS_ANNEXE_K.tex,It leaves underdetermined only whether that⏎variable,It only prevents deciding whether that⏎variable,1,239,AN-CS7b-08 ; FR « interdit seulement de décider si »
+CS7c-L-01,IWS_PART_III.tex,The path travelled,The path traveled,1,2409,CS7c.2 (américain)
+CS7c-F-01,IWS_PART_II.tex,{fig/scientifiques/figure_trois_seuils.pdf},{fig/scientifiques/en/figure_trois_seuils.pdf},1,630,A-CS-45
+CS7c-F-02,IWS_PART_II.tex,{fig/scientifiques/figure_duree_appropriation.pdf},{fig/scientifiques/en/figure_duree_appropriation.pdf},1,786,A-CS-45
+CS7c-F-03,IWS_PART_III.tex,{fig/scientifiques/figure_frontiere_reponse.png},{fig/scientifiques/en/figure_frontiere_reponse.png},1,1705,A-CS-45
+CS7c-F-04,IWS_PART_III.tex,{fig/scientifiques/figure_raccord_frontiere.png},{fig/scientifiques/en/figure_raccord_frontiere.png},1,2180,A-CS-45
+CS7c-F-05,IWS_PART_III.tex,{fig/scientifiques/figure_separabilite_budgets.png},{fig/scientifiques/en/figure_separabilite_budgets.png},1,2394,A-CS-45
+CS7c-F-06,IWS_PART_III.tex,"\emph{histoires reelles (F-III.6, $D\geq 15$)}","\emph{real histories (F-III.6, $D\geq 15$)}",1,1706,CS7c.3 : libellé de la figure traduit
+CS7c-P-01,main.tex,⏎\planche{,⏎\hspace{0pt}⏎\vfill⏎\planche{,3,186;196;207,DH-01 (encadrement du français)
+CS7c-P-02,main.tex,⏎\input{IWS_PART_,⏎\vfill⏎\hspace{0pt}⏎\newpage⏎\input{IWS_PART_,3,193;207;221,DH-01
+CS7c-P-03,main.tex,\title{Inner World System},\title{IWS --- Inner World System},1,119,CS7c.4 (couverture)
+CS7c-P-04,main.tex,"\subtitle{Hybrid core, open system, interface and histories}","\subtitle{Volume I}⏎\subtitle{Hybrid core, open system, interface and histories}",1,126,CS7c.4 (couverture)
+CS7c-E-01,IWS_PART_III.tex,Let one and the same initial realization⏎\[⏎X_0\in\mathfrak X⏎\]⏎be subjected to two histories,"Consider one and the same initial realization⏎\[⏎X_0\in\mathfrak X,⏎\]⏎and subject it to two histories",1,439,DH-06 ; A-CS-55 : « it » désigne sans ambiguïté la réalisation \(X_0\) (et non \(\mathfrak X\))
+CS7c-P-05,main.tex,{Book I --- The Furrow},{Book I --- The furrow},1,191,CS7c.2 (casse des titres de planche)
+CS7c-E-02,IWS_PART_II.tex,\[⏎\text{external state}⏎\longrightarrow⏎\text{writing into the trace}⏎\longrightarrow⏎\text{modification of the restoring term}⏎\longrightarrow⏎\text{evolution of the state}.⏎\],\[⏎\begin{aligned}⏎&\text{external state}⏎\longrightarrow⏎\text{writing into the trace}⏎\\⏎&\qquad\longrightarrow⏎\text{modification of the restoring term}⏎\longrightarrow⏎\text{evolution of the state}.⏎\end{aligned}⏎\],1,98,"CS7c.5 : overfull 62,9 pt (chaîne causale coupée en deux lignes)"
+CS7c-E-03,Annexes/IWS_ANNEXE_D.tex,\boxed{⏎\text{loading of the trace}⏎+⏎\text{temporary instability of the rest state}⏎+⏎\text{crossing of the autonomous saddle}.⏎},\boxed{⏎\begin{array}{c}⏎\text{loading of the trace}⏎+⏎\text{temporary instability of the rest state}⏎\\⏎+⏎\text{crossing of the autonomous saddle}.⏎\end{array}⏎},1,1895,"CS7c.5 : overfull 31,6 pt (D l. 1902, encadré sur deux lignes)"
+CS7c-E-04,Annexes/IWS_ANNEXE_B.tex,\section{Difference from the abbreviated formulation in the body of the text},\section{Difference from the abbreviated formulation in the body of the text}⏎\sectionmark{Difference from the abbreviated formulation},1,1059,"CS7c.5 : en-tête courant trop large (64,6 pt) ; titre et table des matières inchangés"
+CS7c-E-05,TABLE_ENONCES.tex,@{}p{0.075\textwidth}p{0.135\textwidth}p{0.46\textwidth}p{0.245\textwidth}@{},@{}p{0.085\textwidth}p{0.135\textwidth}p{0.45\textwidth}p{0.245\textwidth}@{},1,11,CS7c.5 : en-têtes « Statement » trop larges (4 pt) ; largeur totale inchangée

@@ -1,0 +1,25 @@
+figure_trois_seuils.pdf : blocs retirés 6 ; flux 2995 -> 2394
+figure_duree_appropriation.pdf : blocs retirés 4 ; flux 6494 -> 5399
+original figure_duree_appropriation.pdf     empreinte G0 : True
+original figure_frontiere_reponse.png       empreinte G0 : True
+original figure_raccord_frontiere.png       empreinte G0 : True
+original figure_separabilite_budgets.png    empreinte G0 : True
+original figure_trois_seuils.pdf            empreinte G0 : True
+Tome III figure_separabilite_budgets.png    rendu FR identique pixel pour pixel : True
+Tome III figure_frontiere_reponse.png       rendu FR identique pixel pour pixel : True
+Tome III figure_raccord_frontiere.png       rendu FR identique pixel pour pixel : True
+Tome II  figure_trois_seuils.pdf            pixels modifiés hors des mots retirés : 0 ; taille [521.519, 118.368] / [521.517, 118.368] : True
+Tome II  figure_duree_appropriation.pdf     pixels modifiés hors des mots retirés : 0 ; taille [436.677, 277.712] / [436.676, 277.711] : True
+Tome II final figure_trois_seuils.pdf        pixels du dessin modifiés : 0 ; graduations et annotations conservées : 20/20 ; libellés anglais : stable rest resistance capture possible depending on the protocol resistant branch unstable ; chevauchements : aucun ; distance minimale libellé–dessin : non mesurée (> 12 px) : True
+Tome II final figure_duree_appropriation.pdf pixels du dessin modifiés : 0 ; graduations et annotations conservées : 10/10 ; libellés anglais : linearized prediction complete dyad critical duration T * (g) intensity g ; chevauchements : aucun ; distance minimale libellé–dessin : non mesurée (> 12 px) : True
+bilan figures : conforme
+b785c204f5966c63878fbba3d237ab2fef6ecb68d05a310166e4333c7bd1ae01  Volume_I/_EN_/fig/scientifiques/figure_duree_appropriation.pdf
+7a7cd54a962d829133937373775d6706a85d1df010c1dbec1098acaba47b829e  Volume_I/_EN_/fig/scientifiques/figure_trois_seuils.pdf
+c22285ab19c8edd5bc8625d55e0609777a6a35bd50e966c1a7a5accc91920a85  Volume_I/_EN_/fig/scientifiques/figure_frontiere_reponse.png
+a24918f3ce4defa22a9e5be392f0437edd4b54a2fc4c1f26eaec45c29e4e27eb  Volume_I/_EN_/fig/scientifiques/figure_raccord_frontiere.png
+a112cd8b56dbbf7a0471d464400711691c8c4c50ce5e9497b105ff125a2b5041  Volume_I/_EN_/fig/scientifiques/figure_separabilite_budgets.png
+ffc75d078e793bdf137f97817b5d0dbd2c0089c3390e47283293a804220209bc  Volume_I/_EN_/fig/scientifiques/en/figure_duree_appropriation.pdf
+19b476ed995c0b92796310f3a63ed97af07e8d88be92f866f524f700d76cc0c8  Volume_I/_EN_/fig/scientifiques/en/figure_frontiere_reponse.png
+65d74da371c43e8a68d570d0e3bcdf83dbdd231a7cb5879bf315a1ef3e91163b  Volume_I/_EN_/fig/scientifiques/en/figure_raccord_frontiere.png
+d6fafb2038b09d38449df0d6f740ec08096404ed0be8fd708e775acdd644844f  Volume_I/_EN_/fig/scientifiques/en/figure_separabilite_budgets.png
+1a36cdcde9cff42fd90ce84ebe328bffb38d202fe2de9d65a45600e5003421e7  Volume_I/_EN_/fig/scientifiques/en/figure_trois_seuils.pdf
