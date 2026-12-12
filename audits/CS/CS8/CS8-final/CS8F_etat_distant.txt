@@ -1,0 +1,18 @@
+# État du dépôt distant origin, relevé en lecture seule (git ls-remote), 2026-12-12 19:21 CET
+a129eb64b7668b79f55de3c7ab2b2a5d90533bae	HEAD
+a129eb64b7668b79f55de3c7ab2b2a5d90533bae	refs/heads/harmonisation/g0
+a129eb64b7668b79f55de3c7ab2b2a5d90533bae	refs/heads/main
+4622b8c9cd4fc24bebb109de4b09599b3a9fa8d6	refs/tags/g0-baseline
+c74fa047171ff51e308f1855d8f636add2ac33ca	refs/tags/g0-baseline^{}
+c6c646e77b88163c10fffc4c48e4b6dc1f537e9e	refs/tags/g0.1-inventaire-ref
+05afddd8149d115a763dc72eb889c8aa607699ee	refs/tags/g0.1-inventaire-ref^{}
+72a2054ea313ac8b8727dfbf66153f0dc90afd29	refs/tags/iws-notations-v1.0
+6ec49050040ff3d23cb7ca583a7059e736164cd2	refs/tags/iws-notations-v1.0^{}
+
+main locale                 : a129eb64b7668b79f55de3c7ab2b2a5d90533bae
+origin/main (suivi local)   : a129eb64b7668b79f55de3c7ab2b2a5d90533bae
+main distante               : a129eb64b7668b79f55de3c7ab2b2a5d90533bae
+main distante ancêtre du commit des sources 2761422 : oui
+tag iws-volI-v1.0 : distant 0 ; local 0
+branche consolidation/cs distante : 0
+releases GitHub existantes : iws-notations-v1.0, g0-baseline ; aucune pour iws-volI-v1.0

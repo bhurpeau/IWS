@@ -1,0 +1,24 @@
+FR réf : 337 pages ; Overfull 0 ; Underfull 15 ; références/citations indéfinies 0 ; LaTeX Warning {} ; avertissements de paquets {'tcolorbox': 1}
+         titre='' ; auteur='' ; langue=[]
+EN réf : 337 pages ; Overfull 0 ; Underfull 12 ; références/citations indéfinies 0 ; LaTeX Warning {} ; avertissements de paquets {'tcolorbox': 1}
+         titre='' ; auteur='' ; langue=[]
+FR     : 337 pages ; Overfull 0 ; Underfull 15 ; références/citations indéfinies 0 ; LaTeX Warning {} ; avertissements de paquets {'tcolorbox': 1}
+         titre='IWS — Inner World System, Volume I' ; auteur='BadH' ; langue=[b'(fr-FR)']
+EN     : 337 pages ; Overfull 0 ; Underfull 12 ; références/citations indéfinies 0 ; LaTeX Warning {} ; avertissements de paquets {'tcolorbox': 1}
+         titre='IWS — Inner World System, Volume I' ; auteur='BadH' ; langue=[b'(en-US)']
+labels FR réf / FR : 541 / 541 ; communs 541 ; numéros différents 0
+labels EN réf / EN : 541 / 541 ; communs 541 ; numéros différents 0
+labels FR / EN : 541 / 541 ; communs 541 ; numéros différents 0
+citations : {'FR réf': 17, 'EN réf': 17, 'FR': 17, 'EN': 17} identiques : True
+DOI : {'FR réf': 13, 'EN réf': 13, 'FR': 13, 'EN': 13} identiques : True
+.bbl inchangés : FR True ; EN True
+table des énoncés : {'FR réf': (64, {'PROP': 53, 'PROP-COND': 7, 'PROP-NUM': 2, 'DEF': 4, 'OUVERT': 1}), 'EN réf': (64, {'PROP': 53, 'PROP-COND': 7, 'PROP-NUM': 2, 'DEF': 4, 'OUVERT': 1}), 'FR': (64, {'PROP': 53, 'PROP-COND': 7, 'PROP-NUM': 2, 'DEF': 4, 'OUVERT': 1}), 'EN': (64, {'PROP': 53, 'PROP-COND': 7, 'PROP-NUM': 2, 'DEF': 4, 'OUVERT': 1})} identiques : True
+table des matières FR : 627 -> 627 entrées ; entrées changées (hors page) :
+table des matières EN : 627 -> 627 entrées ; entrées changées (hors page) :
+   + \contentsline {chapter}{\numberline {27}Priming by a slow interface variable}
+   + \contentsline {chapter}{\numberline {30}Appropriation, priming and specific memory}
+   + \contentsline {chapter}{\numberline {L}Ultrametrics and separability}
+   + \contentsline {section}{\numberline {30.2}Priming}
+   + \contentsline {section}{\numberline {F.19}Scalar interface priming}
+   + \contentsline {section}{\numberline {F.20}Effect of priming}
+   + \contentsline {section}{\numberline {L.7}Separability tree}

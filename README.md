@@ -22,6 +22,20 @@ Il est organisé en trois livres, complétés par les annexes mathématiques A �
 - [Document maître](Volume_I/main.tex)
 - [Annexes mathématiques](Volume_I/Annexes/)
 - [Table des énoncés](Volume_I/TABLE_ENONCES.tex)
+- [Version anglaise : sources LaTeX](Volume_I/_EN_/) et [document maître](Volume_I/_EN_/main.tex)
+
+**Version 1.0 (décembre 2026), en français et en anglais, identifiée par le tag `iws-volI-v1.0`.**
+
+| Version | Sources | Statut |
+|---|---|---|
+| Française | `Volume_I/` (hors `_EN_/`) | Référence scientifique, version 1.0 |
+| Anglaise | `Volume_I/_EN_/` | Traduction alignée sur le français, version 1.0 |
+
+Les deux versions ont les mêmes énoncés, les mêmes statuts et la même numérotation. Elles ont fait l'objet d'une lecture comparative interne, qui n'est pas une expertise scientifique externe. Le volume contient des résultats démontrés, conditionnels, numériques et des questions ouvertes ; leurs statuts figurent dans la table des énoncés.
+
+- [Bilan de la campagne de consolidation CS](audits/CS/CS8/CS8-final/CS8F_bilan_campagne.md)
+- [Obligations et questions ouvertes](audits/CS/CS8/CS8-final/CS8F_obligations_ouvertes.md)
+- [Manifeste bilingue de la version 1.0](audits/CS/CS8/CS8-final/CS8F_MANIFESTE_BILINGUE.txt)
 
 ### Volume II — Classe, présentations et transformations
 
@@ -56,18 +70,20 @@ Le présent dépôt constitue la référence documentaire et scientifique commun
 
 Le dépôt `iws-lean` formalise les résultats analytiques d'IWS à l'aide de Lean 4, Mathlib et LeanForControl.
 
-État au 26 novembre 2026 (commit `e9fb1a6`, tag `annex-d-certified-v4.36.0`, Lean et Mathlib `v4.36.0`) :
+Référence documentaire : commit `19ce946` d'`iws-lean` (Lean et Mathlib `v4.36.0`). Les périmètres, les tags et les hypothèses de chaque certification sont détaillés dans le README de ce dépôt.
 
-| Annexe | Objet | Statut |
+| Annexe | Nature de la certification | Statut |
 |---|---|---|
-| A | Bonne position et exécutions hybrides | Formalisation achevée |
-| C | Réduction homogène et paysage autonome | Formalisation achevée |
-| D | Résistance et influence extérieure | Formalisation achevée |
-| Autres annexes | Développements complémentaires | À formaliser |
+| A, B, C, D | Système concret | Certifiée |
+| E | Interfaces réduites R1 et R2 | Certifiée ; questions ouvertes préservées |
+| F | Protocoles numériques | Hors périmètre de la certification Lean |
+| G | Cadre abstrait, et instanciation scalaire sur le système de D | Certifiée |
+| H, I, J, K | Couche abstraite | Certifiée |
+| L | Couche abstraite | Certifiée |
 
-Le corpus comprend 905 théorèmes IWS audités. Les dépendances axiomatiques sont limitées à `propext`, `Classical.choice` et `Quot.sound`, sans `sorryAx`. Ce bilan, versionné dans `iws-lean`, a été reproduit pendant le chantier G0 (G0.8-d : `lake build` et audit des axiomes sur le même périmètre).
+Une certification *abstraite* porte sur une couche abstraite, sous hypothèses déclarées ; elle ne vérifie pas le modèle canonique. L'audit global compte 2337 théorèmes selon le critère défini dans `iws-lean`. Les dépendances axiomatiques sont limitées à `propext`, `Classical.choice` et `Quot.sound`, sans `sorryAx`.
 
-Le chantier G0 n'a modifié aucun énoncé, aucune définition ni aucune preuve Lean. Ses actualisations documentaires (note sur les copies `tex/`, raccord avec le manuscrit harmonisé, hypothèses de `c2_pos`, sous-total de l'annexe D corrigé à 128) ont été faites sur les branches `g0.8-d/documentation` (`5aac567`) et `g0.9/documentation` (`ed3c5bd`), intégrées à `main` par avance rapide ; le commit `e9fb1a6` et son tag `annex-d-certified-v4.36.0` restent la référence de la certification. Le raccord entre manuscrit et formalisation est documenté dans [`notations/lean_crosswalk.csv`](notations/lean_crosswalk.csv) (36 correspondances).
+Au moment du chantier G0 (novembre 2026), le périmètre certifié se limitait aux annexes A, C et D (commit `e9fb1a6`, tag `annex-d-certified-v4.36.0`). Le raccord entre manuscrit et formalisation établi par G0 est documenté dans [`notations/lean_crosswalk.csv`](notations/lean_crosswalk.csv) (36 correspondances).
 
 La formalisation analytique ne constitue pas une certification systématique des résultats numériques, des conjectures ou des questions ouvertes du manuscrit.
 
@@ -136,7 +152,7 @@ La formalisation de l'annexe G et des annexes qui en découlent doit s'appuyer s
 
 - le **corpus harmonisé** : manuscrits des volumes I et II ;
 - le **référentiel notationnel** consolidé : `notations/` ;
-- le **périmètre certifié par Lean** : annexes A, C et D, commit `e9fb1a6` d'`iws-lean`.
+- le **périmètre certifié par Lean à la date de G0** : annexes A, C et D, commit `e9fb1a6` d'`iws-lean`.
 
 Ce tag ne constitue pas une certification mathématique intégrale d'IWS, et G0 n'est pas l'achèvement scientifique du programme. Les questions de recherche ouvertes et les réserves non bloquantes sont recensées dans la synthèse finale et dans `RESERVES.md`.
 
@@ -170,6 +186,13 @@ cd Volume_I
 latexmk -pdf main.tex
 ```
 
+Volume I, version anglaise :
+
+```bash
+cd Volume_I/_EN_
+latexmk -pdf main.tex
+```
+
 Volume II :
 
 ```bash
@@ -195,6 +218,8 @@ Elles aboutissent sans erreur ni référence non définie ; détails dans le [ma
 
 Depuis le chantier G0, le volume I charge les macros sémantiques du référentiel par `Volume_I/iws-notations.sty`, copie contrôlée de `notations/latex/iws-notations.sty` (ne pas l'éditer à la main ; elle est régénérée par `notations/scripts/render_registry.py`). Les compilations finales (même séquence, `SOURCE_DATE_EPOCH` fixé) donnent 309 pages pour le volume I et 42 pour le volume II, sans erreur ni référence non définie ; empreintes dans le [manifeste final](audits/G0/G0_09_final_manifest.md).
 
+La version 1.0 du volume I compte 337 pages dans chaque langue. La chaîne, les paramètres et les empreintes qui permettent de reproduire les deux PDF octet pour octet figurent dans le [manifeste bilingue](audits/CS/CS8/CS8-final/CS8F_MANIFESTE_BILINGUE.txt).
+
 ## 6. Organisation du dépôt
 
 ```text
@@ -209,7 +234,8 @@ IWS/
 │   ├── TABLE_ENONCES.tex
 │   ├── iws-notations.sty      (copie contrôlée du référentiel)
 │   ├── Annexes/
-│   └── fig/
+│   ├── fig/
+│   └── _EN_/                  (version anglaise, même organisation)
 ├── Volume_II/
 │   ├── IWS_volume_II_classe_objets_transformations_v5_17.tex
 │   ├── NOTES_V5_17.md
@@ -218,6 +244,7 @@ IWS/
 ├── audits/
 │   ├── diag_rho_volI.md
 │   ├── IWS_VolII_audit_notations_v5_16.md
+│   ├── CS/                    (campagne de consolidation du volume I : CS0 à CS8, journaux, manifestes)
 │   └── G0/                    (chantier G0 : plans, rapports, contrôles, inventaires de début et de fin)
 │       ├── PLAN_G0.md
 │       ├── STATUS.md

@@ -1,0 +1,18 @@
+fichiers modifiés : 15 ; ajoutés : ['Volume_I/fig/scientifiques/fr/figure_frontiere_reponse.png', 'Volume_I/fig/scientifiques/fr/figure_raccord_frontiere.png', 'Volume_I/fig/scientifiques/fr/figure_separabilite_budgets.png'] ; supprimés : []
+Volume_I/Annexes/IWS_ANNEXE_D.tex            référence + corrections = texte actuel : True
+Volume_I/Annexes/IWS_ANNEXE_G.tex            référence + corrections = texte actuel : True
+Volume_I/IWS_PART_III.tex                    référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex       référence + corrections = texte actuel : True
+Volume_I/_EN_/IWS_PART_II.tex                référence + corrections = texte actuel : True
+Volume_I/_EN_/IWS_PART_III.tex               référence + corrections = texte actuel : True
+Volume_I/_EN_/TABLE_ENONCES.tex              référence + corrections = texte actuel : True
+Volume_I/_EN_/main.tex                       référence + corrections = texte actuel : True
+Volume_I/main.tex                            référence + corrections = texte actuel : True
+corrections par arbitrage : {('AR-01', 'EN'): 37, ('AR-02', 'EN'): 1, ('AR-02', 'FR'): 3, ('AR-03', 'FR'): 4, ('AR-04', 'EN'): 1, ('AR-04', 'FR'): 1, ('AR-05', 'FR'): 1, ('AR-06', 'FR'): 1, ('AR-07', 'EN'): 1, ('AR-07', 'FR'): 1, ('AR-08', 'EN'): 2, ('AR-08', 'FR'): 2, ('AR-09', 'EN'): 1, ('AR-09', 'FR'): 1, ('AR-10', 'EN'): 1, ('AR-11', 'EN'): 2, ('AR-12', 'EN'): 1, ('AR-13', 'EN'): 1, ('AR-14', 'EN'): 1} ; total 63
+BILAN : conforme

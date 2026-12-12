@@ -1,0 +1,3 @@
+couverture_lecture : 23 lignes de données ; mal structurées avant 5, après 0 ; champs {10: 24} ; identifiants uniques True
+concordance_scientifique : 28 lignes de données ; mal structurées avant 27, après 0 ; champs {7: 29} ; identifiants uniques True
+ecarts_bilingues : 55 lignes de données ; mal structurées avant 0, après 0 ; champs {8: 56} ; identifiants uniques True

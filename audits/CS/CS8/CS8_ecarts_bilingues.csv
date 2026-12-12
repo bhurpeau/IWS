@@ -1,0 +1,56 @@
+id;source;lieu;description;controle_CS8;verdict_CS8;categorie;remarque
+#1;CS7c;Partie I 1165/1164;\mathrm{suivante}→\mathrm{next};vérifié (source);conforme;différence linguistique légitime;
+#2;CS7c;Partie I 1194/1193;idem;vérifié (source);conforme;différence linguistique légitime;
+#3;CS7c;Annexe K 378;\mathrm{constante}→\mathrm{constant};vérifié (source);conforme;différence linguistique légitime;
+#4;CS7c;Partie III 1265–1266;\text{…} traduit;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#5;CS7c;Annexe A 953–954;\text{…} traduit;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#6;CS7c;Annexe C 1962;texte de planche en mode math;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#7;CS7c;Annexe D 2252–2259/2255–2262;texte de la planche de synthèse;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#8;CS7c;Annexe F 1557–1565;texte de planche;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#9;CS7c;Annexe H 466;« la continuité de … en »;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#10;CS7c;Annexe H 911/910;\text{(Théorème~\ref…)};vérifié (lecture appariée);conforme;différence linguistique légitime;
+#11;CS7c;Annexe F 574;d'ordre~\(4\) → fourth-order;vérifié (source);conforme;différence linguistique légitime;
+#12;CS7c;Annexe F 589;"[1{,}02 g_K;0{,}16] → [1.02 g_K,0.16]";vérifié (source);conforme;différence linguistique légitime;valeurs identiques
+#13;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#14;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#15;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#16;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#17;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#18;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#19;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#20;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#21;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#22;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;#22 = insertion « between events » (E l.1648), explicitation conforme (C-023)
+#23;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#24;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#25;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#26;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#27;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#28;CS7c;voir CS7c §1.2;reflux de lignes;"vérifié (lecture appariée ; criblage)";conforme;différence éditoriale légitime;
+#29–31;CS7c;Partie II 99–108;chaîne causale en aligned;vérifié (source);conforme;différence éditoriale légitime;texte et flèches identiques
+#32–34;CS7c;Annexe D 1896–1903;encadré en array{c};vérifié (source);conforme;différence éditoriale légitime;contenu identique
+#35–39;CS7c;"Partie II 633, 789 ; Partie III 1705, 2180, 2394";chemins fig/scientifiques/en/;vérifié (source);conforme;différence éditoriale légitime;voir C-037
+#40;CS7c;couverture;IWS / IWS — Inner World System + Volume I;vérifié (PDF);"conforme ; harmonisation proposée";différence éditoriale légitime;C-045, A-CS-56
+#41;CS7c;planches, tomes, table;Tome → Book;vérifié (PDF);conforme;différence linguistique légitime;G-16
+#42;CS7c;Partie II tableaux;24,8 → 24.8;vérifié (criblage NUM);conforme;différence linguistique légitime;
+#43;CS7c;TABLE_ENONCES l.11;colonnes 0,075/0,46 → 0,085/0,45;vérifié (source);conforme;différence éditoriale légitime;"somme identique ; C-020"
+#44;CS7c;Annexe B, B.12;\sectionmark abrégé (EN l.1060);vérifié (source);conforme;différence éditoriale légitime;
+#45;CS7c;cinq figures;libellés traduits;vérifié (rejeu, raster, visuel);conforme;différence linguistique légitime;C-037
+#46;CS7c;légende fig:t3-frontiere-reponse;histoires reelles → real histories;vérifié (source);"conforme ; FR sans accent";anomalie FR (historique);C-038
+#47;CS7c;non-vacuité;non-vacuity / non-emptiness;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#48;CS7c;K l.353, III l.2277;sous-déterminé → underdetermined;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#49;CS7c;K.6, K l.239;indécidabilité / only prevents deciding;vérifié (lecture appariée);conforme;différence linguistique légitime;
+#50;CS7c;G l.975;profondeur de séparation → separation depth;vérifié;"conforme à la source FR ; terme FR isolé désignant ℓ";anomalie commune (arbitrée A-CS-54, côté EN);C-026
+#51;CS7c;III l.438–441;Consider … and subject it to;vérifié (source);conforme;différence linguistique légitime;A-CS-55
+#52;CS7c;bibliographie;« \doilink → \href »;vérifié (.bbl compilés);"INEXACT : les deux .bbl emploient \doilink ; seules 2 notes et 1 titre diffèrent";anomalie documentaire CS7c;"C-009 ; sans effet sur les PDF"
+#53;CS7c;.sty, .bst;identiques;vérifié (octet);conforme;concordance vérifiée;C-035
+pagination;CS7c;PDF;pagination interne différente;vérifié (table des matières);conforme : 386 entrées, écarts de 1 page;différence éditoriale légitime;C-044
+S8-01;CS8;main.tex EN l.328;\backmatter avant \end{document}, absent du FR;constaté en CS8;"non répertorié ; sans effet sur le PDF";différence éditoriale non répertoriée;C-001
+S8-02;CS8;Partie II, III, Annexes E, F, H, TABLE (34 lignes EN);amorçage / amorce → preconditioning;constaté en CS8;"non répertorié ; collision avec préconditionnement / preconditioner ; absent du glossaire";divergence sémantique (terminologique) — à arbitrer;C-015
+S8-03;CS8;Annexe I l.568;inertie → inertia (ailleurs inertness);constaté en CS8;non répertorié;différence linguistique (incohérence EN mineure);C-029
+S8-04;CS8;Annexe K l.330, 463;"paire témoin → control pair ; un témoin → a control (l.273 : witness pair)";constaté en CS8;non répertorié;différence linguistique (incohérence EN mineure);C-032
+S8-05;CS8;Annexe L l.363;Arbre de séparabilité → Separation tree;constaté en CS8;non répertorié;différence terminologique mineure;C-034
+S8-06;CS8;main.tex l.323/322;Ultramétrique et séparabilité → Ultrametric and separability;constaté en CS8;"non répertorié ; suggestion idiomatique";différence linguistique légitime (suggestion);C-003
+S8-07;CS8;TABLE_ENONCES l.45;par les cascades → under complete cascades;constaté en CS8;"non répertorié ; précision conforme à l'Annexe C";différence linguistique légitime;C-018
+S8-08;CS8;Annexe E l.1648;évoluent … le long de cet horaire → evolve … between events according to this schedule;constaté en CS8;"répertorié implicitement (#22, reflux) ; contenu ajouté";différence linguistique légitime;C-023
+S8-09;CS8;bibliographie;"4 champs traduits dans 2 entrées (note leanforcontrol ; titre, howpublished, note iwslean)";constaté en CS8;répertorié sous #52 de façon inexacte;différence linguistique légitime;C-036

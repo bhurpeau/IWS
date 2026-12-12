@@ -1,0 +1,2 @@
+JOURNAL_FR : 259 lignes existantes (seul etat_EN change), 14 ajoutées ; {'traité (CS7b, commit 1d781d2)': 239, 'sans objet (registre commun aux deux langues)': 4, 'sans objet': 22, 'traité (CS8-final, commit 2761422)': 8}
+JOURNAL_EN : 1019 lignes existantes (seul etat_integration change), 49 ajoutées ; {'intégré (CS7a, commit 2f094d0)': 590, 'intégré (CS7b, commit 1d781d2)': 361, 'sans objet': 16, 'intégré (CS7c, commit 84dd55a)': 52, 'intégré (CS8-final, commit 2761422)': 49}

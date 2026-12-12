@@ -1,0 +1,24 @@
+unite;fichier_FR (461e28e);fichier_EN (84dd55a);lignes_FR;lignes_EN;mode_de_lecture;controles_automatiques;etendue;resultat;constats
+couverture, avant-propos, positionnement, statut, planches (légendes), conclusion générale, titres des annexes;Volume_I/main.tex;Volume_I/_EN_/main.tex;intégral;intégral;lecture appariée ligne à ligne (cs8_paires.py) des lignes différentes, lecture du contexte;criblage formules/renvois/nombres/négations (screen.py);intégrale;concordant;C-001, C-002, C-003, C-004, C-005, C-045
+Tome I (noyau);Volume_I/IWS_PART_I.tex;Volume_I/_EN_/IWS_PART_I.tex;1–1489;1–1489;lecture appariée par unités scientifiques;idem;intégrale;concordant;C-006, C-007, C-015-bis
+Tome II (interfaces);Volume_I/IWS_PART_II.tex;Volume_I/_EN_/IWS_PART_II.tex;intégral;intégral;idem;idem;intégrale;"concordant ; divergence terminologique";C-014, C-015
+Tome III (histoires, compression, plasticité, géométrie);Volume_I/IWS_PART_III.tex;Volume_I/_EN_/IWS_PART_III.tex;1–2414;1–2415;idem;idem;intégrale;concordant;C-016, C-017
+Table des énoncés;Volume_I/TABLE_ENONCES.tex;Volume_I/_EN_/TABLE_ENONCES.tex;intégral;intégral;idem (statuts ligne à ligne);idem;intégrale;concordant;C-018, C-020
+Annexe A;Annexes/IWS_ANNEXE_A.tex;_EN_/Annexes/IWS_ANNEXE_A.tex;intégral;intégral;idem;idem;intégrale;concordant;C-021
+Annexe B;Annexes/IWS_ANNEXE_B.tex;_EN_/Annexes/IWS_ANNEXE_B.tex;intégral;intégral;idem;idem;intégrale;concordant;C-021
+Annexe C;Annexes/IWS_ANNEXE_C.tex;_EN_/Annexes/IWS_ANNEXE_C.tex;intégral;intégral;idem;idem;intégrale;concordant;C-021
+Annexe D;Annexes/IWS_ANNEXE_D.tex;_EN_/Annexes/IWS_ANNEXE_D.tex;intégral;intégral;idem;idem;intégrale;"concordant ; coquille FR";C-019, C-021
+Annexe E;Annexes/IWS_ANNEXE_E.tex;_EN_/Annexes/IWS_ANNEXE_E.tex;intégral;intégral;idem;idem;intégrale;concordant;C-022, C-023
+Annexe F;Annexes/IWS_ANNEXE_F.tex;_EN_/Annexes/IWS_ANNEXE_F.tex;intégral;intégral;idem;idem;intégrale;concordant;C-024
+Annexe G;Annexes/IWS_ANNEXE_G.tex;_EN_/Annexes/IWS_ANNEXE_G.tex;intégral;intégral;idem;idem;intégrale;concordant;C-025, C-026
+Annexe H;Annexes/IWS_ANNEXE_H.tex;_EN_/Annexes/IWS_ANNEXE_H.tex;intégral;intégral;idem;idem;intégrale;concordant;C-027
+Annexe I;Annexes/IWS_ANNEXE_I.tex;_EN_/Annexes/IWS_ANNEXE_I.tex;intégral;intégral;idem;idem;intégrale;concordant;C-028, C-029
+Annexe J;Annexes/IWS_ANNEXE_J.tex;_EN_/Annexes/IWS_ANNEXE_J.tex;intégral;intégral;idem;idem;intégrale;concordant;C-030
+Annexe K;Annexes/IWS_ANNEXE_K.tex;_EN_/Annexes/IWS_ANNEXE_K.tex;intégral;intégral;idem;idem;intégrale;concordant;C-031, C-032
+Annexe L;Annexes/IWS_ANNEXE_L.tex;_EN_/Annexes/IWS_ANNEXE_L.tex;intégral;intégral;idem;idem;intégrale;concordant;C-033, C-034
+planches I–III (sources TikZ);fig/planche_*.tex;_EN_/fig/planche_*.tex;—;—;diff octet à octet;—;intégrale;identiques;C-035
+notations, style bibliographique;iws-notations.sty, iws-unsrt-doi.bst;idem;—;—;diff octet à octet;—;intégrale;identiques;C-035
+bibliographie;IWS_TOME_I_II_REFERENCES.bib;idem;—;—;diff intégral + .bbl compilés;13 DOI, 17 clés;intégrale;4 champs traduits (2 entrées);C-036, C-009
+figures scientifiques (5);fig/scientifiques/*;_EN_/fig/scientifiques/en/*;—;—;examen visuel côte à côte;"sha256 ; rejeu Tome III (pixel/octet) ; raster Tome II";intégrale;"concordant ; accents FR manquants";C-037, C-038
+PDF compilés (2);main.pdf FR;main.pdf EN;337 p.;337 p.;"examen visuel par échantillon (couverture, pages de Tome, de partie, planches, pages blanches) ; table des matières intégrale (texte)";pdfinfo, pdftotext, structure de la table des matières (386 entrées);"table des matières intégrale ; pages de corps : échantillon";"conforme ; anomalies éditoriales mineures";C-039 à C-044
+limite;—;—;—;—;"les lignes identiques FR/EN (formules seules, environnements) n'ont pas été relues comme texte ; le corps des PDF n'a pas été relu page à page à l'écran (lecture faite sur les sources) ; une seule relecture (pas de seconde relecture indépendante)";—;—;—;—

@@ -1,0 +1,135 @@
+"id","arbitrage","langue","fichier","ligne_reference","ancien","nouveau"
+"CS8F-001","AR-05","FR","Volume_I/Annexes/IWS_ANNEXE_D.tex","42","sur son puit positif","sur son puits positif"
+"CS8F-002","AR-04","FR","Volume_I/Annexes/IWS_ANNEXE_G.tex","975","la profondeur de séparation
+\eqref{eq:annexe-G-longueur-separation}","la profondeur de séparabilité
+\eqref{eq:annexe-G-longueur-separation}"
+"CS8F-003","AR-03","FR","Volume_I/IWS_PART_III.tex","1705","{fig/scientifiques/figure_frontiere_reponse.png}","{fig/scientifiques/fr/figure_frontiere_reponse.png}"
+"CS8F-004","AR-03","FR","Volume_I/IWS_PART_III.tex","2180","{fig/scientifiques/figure_raccord_frontiere.png}","{fig/scientifiques/fr/figure_raccord_frontiere.png}"
+"CS8F-005","AR-03","FR","Volume_I/IWS_PART_III.tex","2394","{fig/scientifiques/figure_separabilite_budgets.png}","{fig/scientifiques/fr/figure_separabilite_budgets.png}"
+"CS8F-006","AR-03","FR","Volume_I/IWS_PART_III.tex","1706","histoires reelles","histoires réelles"
+"CS8F-007","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_E.tex","2319","scalar preconditioning;","scalar priming;"
+"CS8F-008","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","987","\section{Scalar preconditioning of the interface}","\section{Scalar interface priming}"
+"CS8F-009","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1047","\section{Effect of preconditioning}","\section{Effect of priming}"
+"CS8F-010","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1102","\text{without preconditioning} & 17","\text{without priming} & 17"
+"CS8F-011","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1112","part of the preconditioning comes","part of the priming comes"
+"CS8F-012","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1242","\text{without preconditioning}
+","\text{without priming}
+"
+"CS8F-013","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1280","The preconditioning becomes exactly invisible","The priming episode becomes exactly invisible"
+"CS8F-014","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1286","relative to the arm without preconditioning.","relative to the arm without priming."
+"CS8F-015","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1323","the transferability of a preconditioning","the transferability of a priming episode"
+"CS8F-016","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1323","the order of several preconditionings.","the order of several priming episodes."
+"CS8F-017","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1344","Does the preconditioning come","Does the priming come"
+"CS8F-018","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_F.tex","1576","\text{directional preconditioning of","\text{directional priming of"
+"CS8F-019","AR-04","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_G.tex","975","the separation depth
+\eqref{eq:annexe-G-longueur-separation}","the separability depth
+\eqref{eq:annexe-G-longueur-separation}"
+"CS8F-020","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex","743","composition with a preconditioning.","composition with a priming episode."
+"CS8F-021","AR-01","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_H.tex","813","preconditioned histories,","primed histories,"
+"CS8F-022","AR-10","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_I.tex","568","motivates by the inertia of $ssc$","motivates by the inertness of $ssc$"
+"CS8F-023","AR-11","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex","330","A control pair with the same $z_4$","A witness pair with the same $z_4$"
+"CS8F-024","AR-11","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_K.tex","462","is a control for the structural part (i)","is a witness of the structural part (i)"
+"CS8F-025","AR-12","EN","Volume_I/_EN_/Annexes/IWS_ANNEXE_L.tex","364","\section{Separation tree}","\section{Separability tree}"
+"CS8F-026","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1458","\chapter{Preconditioning by a slow","\chapter{Priming by a slow"
+"CS8F-027","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1519","without preconditioning & 17/24","without priming & 17/24"
+"CS8F-028","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1520","full scalar preconditioning & 24/24","full scalar priming & 24/24"
+"CS8F-029","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1528","produces an \textbf{interface preconditioning} if","produces \textbf{interface priming} if"
+"CS8F-030","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1545","without preconditioning & 17 & 75","without priming & 17 & 75"
+"CS8F-031","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1550","part of the preconditioning therefore comes","part of the priming therefore comes"
+"CS8F-032","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1557","\text{preconditioning}","\text{priming}"
+"CS8F-033","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1586","After a preconditioning exposure","After a priming exposure"
+"CS8F-034","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1612","baseline without preconditioning","baseline without priming"
+"CS8F-035","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1615","The preconditioning is global.","The priming is global."
+"CS8F-036","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1764","\chapter{Appropriation, preconditioning and","\chapter{Appropriation, priming and"
+"CS8F-037","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1779","\section{Preconditioning}","\section{Priming}"
+"CS8F-038","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1781","A preconditioning leaves the system","Priming leaves the system"
+"CS8F-039","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1799","Preconditioning bears on their","Priming bears on their"
+"CS8F-040","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1845","the preconditioning and directional-memory controls","the priming and directional-memory controls"
+"CS8F-041","AR-01","EN","Volume_I/_EN_/IWS_PART_II.tex","1863","that several preconditionings compose","that several priming episodes compose"
+"CS8F-042","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1069","contains a preconditioning episode $P$","contains a priming episode $P$"
+"CS8F-043","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1069","but without this preconditioning.","but without this priming episode."
+"CS8F-044","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1082","that the preconditioning remains silent","that the priming episode remains silent"
+"CS8F-045","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1097","then the preconditioning has transformed","then the priming episode has transformed"
+"CS8F-046","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1101","The preconditioning therefore does not merely","The priming episode therefore does not merely"
+"CS8F-047","AR-01","EN","Volume_I/_EN_/IWS_PART_III.tex","1133","preceding the preconditioning.","preceding the priming episode."
+"CS8F-048","AR-01","EN","Volume_I/_EN_/TABLE_ENONCES.tex","33","& Interface preconditioning &","& Interface priming &"
+"CS8F-049","AR-13","EN","Volume_I/_EN_/main.tex","322","\chapter{Ultrametric and separability}","\chapter{Ultrametrics and separability}"
+"CS8F-050","AR-14","EN","Volume_I/_EN_/main.tex","328","\backmatter
+\end{document}","\end{document}"
+"CS8F-051","AR-07","EN","Volume_I/_EN_/main.tex","55","\makeatletter
+
+\providecommand*{\toclevel@tome}{-2}%","\makeatletter
+
+% Table of contents: wider box for five-character section numbers (37.10 and following).
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.9em}}
+
+\providecommand*{\toclevel@tome}{-2}%"
+"CS8F-052","AR-08","EN","Volume_I/_EN_/main.tex","75","\makeatother
+
+\newcounter{tome}","% Blank pages inserted before or after a Book page carry neither running head nor folio.
+\renewcommand*{\cleardoublepage}{%
+  \clearpage
+  \if@twoside\ifodd\c@page\else
+    \hbox{}\thispagestyle{empty}\newpage
+  \fi\fi
+}
+
+\makeatother
+
+\newcounter{tome}"
+"CS8F-053","AR-08","EN","Volume_I/_EN_/main.tex","48","\newcommand{\planche}[4]{%
+","\newcommand{\planche}[4]{%
+  \thispagestyle{plain}%
+"
+"CS8F-054","AR-09","EN","Volume_I/_EN_/main.tex","118","\urlstyle{same}
+","\urlstyle{same}
+\hypersetup{%
+  pdftitle={IWS — Inner World System, Volume I},%
+  pdfauthor={BadH},%
+  pdflang={en-US}%
+}
+"
+"CS8F-055","AR-02","EN","Volume_I/_EN_/main.tex","129","\date{September 2026}","\date{Version 1.0 --- December 2026}"
+"CS8F-056","AR-07","FR","Volume_I/main.tex","55","\makeatletter
+
+\providecommand*{\toclevel@tome}{-2}%","\makeatletter
+
+% Table des matières : boîte élargie pour les numéros de section à cinq caractères (37.10 et suivants).
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.9em}}
+
+\providecommand*{\toclevel@tome}{-2}%"
+"CS8F-057","AR-08","FR","Volume_I/main.tex","75","\makeatother
+
+\newcounter{tome}","% Les pages blanches insérées avant ou après une page de Tome ne portent ni en-tête ni folio.
+\renewcommand*{\cleardoublepage}{%
+  \clearpage
+  \if@twoside\ifodd\c@page\else
+    \hbox{}\thispagestyle{empty}\newpage
+  \fi\fi
+}
+
+\makeatother
+
+\newcounter{tome}"
+"CS8F-058","AR-08","FR","Volume_I/main.tex","48","\newcommand{\planche}[4]{%
+","\newcommand{\planche}[4]{%
+  \thispagestyle{plain}%
+"
+"CS8F-059","AR-09","FR","Volume_I/main.tex","118","\urlstyle{same}
+","\urlstyle{same}
+\hypersetup{%
+  pdftitle={IWS — Inner World System, Volume I},%
+  pdfauthor={BadH},%
+  pdflang={fr-FR}%
+}
+"
+"CS8F-060","AR-06","FR","Volume_I/main.tex","109","\babelprovide[main,import]{french}
+","\babelprovide[main,import]{french}
+\setlocalecaption{french}{part}{Partie}
+"
+"CS8F-061","AR-02","FR","Volume_I/main.tex","119","\title{IWS}
+","\title{IWS --- Inner World System}
+"
+"CS8F-062","AR-02","FR","Volume_I/main.tex","126","\subtitle{Noyau hybride","\subtitle{Volume I}
+\subtitle{Noyau hybride"
+"CS8F-063","AR-02","FR","Volume_I/main.tex","128","\date{septembre 2026}","\date{Version 1.0 --- décembre 2026}"

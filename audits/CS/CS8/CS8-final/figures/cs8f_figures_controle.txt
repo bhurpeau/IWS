@@ -1,0 +1,16 @@
+chaînes modifiées :
+  f3_x : 'contenu mnesique  s  (le long de $u_1$)' -> 'contenu mnésique  s  (le long de $u_1$)'
+  f9_l1 : 'branche inferieure $s_c^-$' -> 'branche inférieure $s_c^-$'
+  f9_l2 : 'branche superieure $s_c^+$ (fibre bornee)' -> 'branche supérieure $s_c^+$ (fibre bornée)'
+  f9_l3 : 'histoires reelles (F-III.6, $D\\geq 15$)' -> 'histoires réelles (F-III.6, $D\\geq 15$)'
+  f9_y : 'frontiere en $s$' -> 'frontière en $s$'
+  f9_t : "F-III.9 -- trois sections de la frontiere d'appropriation $\\Sigma_P$ (sonde 80)" -> "F-III.9 -- trois sections de la frontière d'appropriation $\\Sigma_P$ (sonde 80)"
+  f10_bord : 'bord noir = approprie' -> 'bord noir = approprié'
+  f10_t : 'F-III.10 -- la region de reorganisation : calendrier n (couleur) et issue (bord)\nles nappes de $\\Sigma_P$ se raccordent-elles aux bords de cellules ?' -> 'F-III.10 -- la région de réorganisation : calendrier n (couleur) et issue (bord)\nles nappes de $\\Sigma_P$ se raccordent-elles aux bords de cellules ?'
+figure_separabilite_budgets.png : taille (540, 1350) ; rendu historique rejoué : 0 pixel(s) différent(s) de l'original, écart maximal 0/255 ; marges figées = marges automatiques : True
+   écart dû aux accents hors des boîtes de libellés : 0 ; fichier final (rendu accentué) : 2445 pixels modifiés, 0 hors des boîtes
+figure_frontiere_reponse.png : taille (616, 2007) ; rendu historique rejoué : 0 pixel(s) différent(s) de l'original, écart maximal 0/255 ; marges figées = marges automatiques : True
+   écart dû aux accents hors des boîtes de libellés : 0 ; fichier final (rendu accentué) : 13682 pixels modifiés, 0 hors des boîtes
+figure_raccord_frontiere.png : taille (900, 1425) ; rendu historique rejoué : 213 pixel(s) différent(s) de l'original, écart maximal 1/255 ; marges figées = marges automatiques : True
+   écart dû aux accents hors des boîtes de libellés : 0 ; fichier final (original + zones de libellés du rendu accentué) : 1267 pixels modifiés, 0 hors des boîtes
+BILAN : conforme
