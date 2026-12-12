@@ -46,6 +46,7 @@
   left=2mm,right=2mm,top=1.5mm,bottom=1.5mm
 }
 \newcommand{\planche}[4]{%
+  \thispagestyle{plain}%
   \begin{center}\includegraphics[height=#1]{#2}\end{center}
   \vspace{-0.15cm}
   {\small\textsc{#3}}\\[0.10cm]
@@ -53,6 +54,9 @@
   \vspace{0.55cm}
 }
 \makeatletter
+
+% Table des matières : boîte élargie pour les numéros de section à cinq caractères (37.10 et suivants).
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.9em}}
 
 \providecommand*{\toclevel@tome}{-2}%
 \newcommand{\l@tome}[2]{%
@@ -70,6 +74,14 @@
     #1\nobreak\hfill
     \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
   \endgroup
+}
+
+% Les pages blanches insérées avant ou après une page de Tome ne portent ni en-tête ni folio.
+\renewcommand*{\cleardoublepage}{%
+  \clearpage
+  \if@twoside\ifodd\c@page\else
+    \hbox{}\thispagestyle{empty}\newpage
+  \fi\fi
 }
 
 \makeatother
@@ -107,6 +119,7 @@
 \setcounter{secnumdepth}{3}
 \usepackage[bidi=default]{babel}
 \babelprovide[main,import]{french}
+\setlocalecaption{french}{part}{Partie}
 \let\LanguageShortHands\languageshorthands
 \def\languageshorthands#1{}
 \usepackage{iftex}
@@ -116,16 +129,22 @@
 \usepackage{bookmark}
 \usepackage{xurl}
 \urlstyle{same}
-\title{IWS}
+\hypersetup{%
+  pdftitle={IWS — Inner World System, Volume I},%
+  pdfauthor={BadH},%
+  pdflang={fr-FR}%
+}
+\title{IWS --- Inner World System}
 \usepackage{etoolbox}
 \makeatletter
 \providecommand{\subtitle}[1]{% add subtitle to \maketitle
   \apptocmd{\@title}{\par {\large #1 \par}}{}{}
 }
 \makeatother
+\subtitle{Volume I}
 \subtitle{Noyau hybride, système ouvert, interface et histoires}
 \author{BadH}
-\date{septembre 2026}
+\date{Version 1.0 --- décembre 2026}
 
 \begin{document}
 \frontmatter

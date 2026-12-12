@@ -46,6 +46,7 @@
   left=2mm,right=2mm,top=1.5mm,bottom=1.5mm
 }
 \newcommand{\planche}[4]{%
+  \thispagestyle{plain}%
   \begin{center}\includegraphics[height=#1]{#2}\end{center}
   \vspace{-0.15cm}
   {\small\textsc{#3}}\\[0.10cm]
@@ -53,6 +54,9 @@
   \vspace{0.55cm}
 }
 \makeatletter
+
+% Table of contents: wider box for five-character section numbers (37.10 and following).
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.9em}}
 
 \providecommand*{\toclevel@tome}{-2}%
 \newcommand{\l@tome}[2]{%
@@ -70,6 +74,14 @@
     #1\nobreak\hfill
     \nobreak\hb@xt@\@pnumwidth{\hss #2}\par
   \endgroup
+}
+
+% Blank pages inserted before or after a Book page carry neither running head nor folio.
+\renewcommand*{\cleardoublepage}{%
+  \clearpage
+  \if@twoside\ifodd\c@page\else
+    \hbox{}\thispagestyle{empty}\newpage
+  \fi\fi
 }
 
 \makeatother
@@ -116,6 +128,11 @@
 \usepackage{bookmark}
 \usepackage{xurl}
 \urlstyle{same}
+\hypersetup{%
+  pdftitle={IWS — Inner World System, Volume I},%
+  pdfauthor={BadH},%
+  pdflang={en-US}%
+}
 \title{IWS --- Inner World System}
 \usepackage{etoolbox}
 \makeatletter
@@ -126,7 +143,7 @@
 \subtitle{Volume I}
 \subtitle{Hybrid core, open system, interface and histories}
 \author{BadH}
-\date{September 2026}
+\date{Version 1.0 --- December 2026}
 
 \begin{document}
 \frontmatter
@@ -319,11 +336,10 @@ remains capable of modifying its futures.
 \chapter{State--law presentation equivalence for plasticity}\label{annexe-equivalence-presentation-plasticite}
 \input{Annexes/IWS_ANNEXE_K}
 
-\chapter{Ultrametric and separability}\label{annexe-ultrametrique-separabilite}
+\chapter{Ultrametrics and separability}\label{annexe-ultrametrique-separabilite}
 \input{Annexes/IWS_ANNEXE_L}
 
 \clearpage
 \input{TABLE_ENONCES}
 
-\backmatter
 \end{document}
